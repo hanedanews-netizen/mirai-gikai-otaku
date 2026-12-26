@@ -1,0 +1,39 @@
+"""Run with python check.py http://127.0.0.1:8000/gikai/ and Playwright."""
+import json
+import sys
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+base = sys.argv[1].rstrip("/") + "/"
+errors = []
+with sync_playwright() as automation:
+    browser = automation.chromium.launch(executable_path="/usr/bin/chromium")
+    page = browser.new_page(viewport={"width": 1280, "height": 1000})
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.on("response", lambda r: errors.append(r.url) if r.status >= 400 else None)
+    page.goto(base, wait_until="networkidle")
+    assert page.locator(".grid a").count() == 23
+    for code in range(13101, 13124):
+        ward = json.loads((Path(__file__).parent / str(code) / "ward.json").read_text())
+        link = page.locator(".grid a").filter(has_text=ward["name"])
+        assert link.evaluate("a => a.href") == f"{base}{code}/"
+    page.fill("input", "１３１１１")
+    page.locator(".grid a").click()
+    page.wait_for_url(base + "13111/")
+    page.fill("input", "補正予算")
+    page.locator("summary").first.click()
+    assert "令和8年" in page.locator("details[open]").inner_text()
+    page.get_by_role("button", name="否決").click()
+    page.get_by_text("該当する議案はありません。").wait_for(timeout=3000)
+    page.set_viewport_size({"width": 360, "height": 780})
+    for code in range(13101, 13124):
+        ward = json.loads((Path(__file__).parent / str(code) / "ward.json").read_text())
+        assert page.goto(f"{base}{code}/").status == 200
+        assert page.locator("h1").inner_text() == "みらい議会＠" + ward["name"]
+        assert page.locator("details").count() == len(ward["bills"])
+        assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+    page.get_by_text("← 23区一覧").click()
+    page.wait_for_url(base)
+    assert not errors, errors
+    browser.close()
+    print(base, "23 wards OK")
