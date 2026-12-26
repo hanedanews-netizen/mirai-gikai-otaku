@@ -784,5 +784,332 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf",
+      "name": "熊谷市立老人福祉センター条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf",
+      "name": "熊谷市火災予防条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_05.pdf",
+      "name": "熊谷市立第一水光園庭球場条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_08.pdf",
+      "name": "熊谷市火災予防条例の一部を改正する条例案",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/007/099/R0812_08.pdf",
+      "name": "熊谷市立老人福祉センター条例の一部を改正する条例案",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/626/r0712_05.pdf",
+      "name": "令和7年度熊谷市一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/626/r0712_05.pdf",
+      "name": "熊谷市行政組織条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/626/r0712_05.pdf",
+      "name": "熊谷市入学準備金貸付条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/626/r0712_05.pdf",
+      "name": "熊谷市育英資金貸付に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/626/r0712_05.pdf",
+      "name": "熊谷市立文化センター条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/626/r0712_05.pdf",
+      "name": "令和7年度熊谷市の一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/626/r0712_09.pdf",
+      "name": "熊谷市行政組織条例の一部を改正する条例案",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/626/r0712_09.pdf",
+      "name": "熊谷市入学準備金貸付条例の一部を改正する条例案",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/626/r0712_09.pdf",
+      "name": "熊谷市立文化センター条例の一部を改正する条例案",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/626/r0712_09.pdf",
+      "name": "熊谷市育英資金貸付に関する条例の一部を改正する条例案",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/shisei/shigikai/1006743/1004625/1004626.html",
+      "name": "熊谷市消防団員等公務災害補償条例の一部を改正する条例案",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06121905.pdf",
+      "name": "令和6年度熊谷市一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06121905.pdf",
+      "name": "熊谷市公告式条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06121905.pdf",
+      "name": "熊谷市立体育施設条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06121905.pdf",
+      "name": "熊谷市立児童クラブ条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06121905.pdf",
+      "name": "熊谷市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06121905.pdf",
+      "name": "熊谷市駐車場事業特別会計条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06121905.pdf",
+      "name": "令和6年度熊谷市の一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06121905.pdf",
+      "name": "熊谷市行政手続条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06121905.pdf",
+      "name": "熊谷市職員退職手当条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06121905.pdf",
+      "name": "熊谷市税条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06121905.pdf",
+      "name": "熊谷市人事行政の運営等の状況の公表に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06121905.pdf",
+      "name": "熊谷市屋外広告物条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06121905.pdf",
+      "name": "熊谷市公民館条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06121905.pdf",
+      "name": "熊谷市公民館使用条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06121905.pdf",
+      "name": "熊谷市農業活性化センター条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06121905.pdf",
+      "name": "熊谷市農業集落排水施設条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06121905.pdf",
+      "name": "熊谷市農業集落排水施設条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06121905.pdf",
+      "name": "熊谷市下水道条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06121905.pdf",
+      "name": "熊谷市水道事業給水条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06121905.pdf",
+      "name": "熊谷市個人番号の利用に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06112909.pdf",
+      "name": "熊谷市公告式条例の一部を改正する条例案",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06112909.pdf",
+      "name": "熊谷市立体育施設条例の一部を改正する条例案",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06112909.pdf",
+      "name": "熊谷市立児童クラブ条例の一部を改正する条例案",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06112909.pdf",
+      "name": "熊谷市国民健康保険税条例の一部を改正する条例案",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06112909.pdf",
+      "name": "熊谷市農業活性化センター条例の一部を改正する条例案",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06112909.pdf",
+      "name": "熊谷市農業集落排水施設条例等の一部を改正する条例案",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06112909.pdf",
+      "name": "熊谷市企業の立地及び拡大の支援に関する条例の一部を改正する条例案",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/627/r06112909.pdf",
+      "name": "熊谷市個人番号の利用に関する条例の一部を改正する条例案",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/628/r051205gian.pdf",
+      "name": "熊谷市印鑑条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/628/r051205gian.pdf",
+      "name": "熊谷市立児童クラブ条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/628/r051205gian.pdf",
+      "name": "熊谷市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/628/r051205gian.pdf",
+      "name": "熊谷市災害派遣手当等の額に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/628/r051205gian.pdf",
+      "name": "熊谷市個人番号の利用に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/628/r051209giansiryou.pdf",
+      "name": "熊谷市印鑑条例の一部を改正する条例案",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/628/r051209giansiryou.pdf",
+      "name": "熊谷市立児童クラブ条例の一部を改正する条例案",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/628/r051209giansiryou.pdf",
+      "name": "熊谷市国民健康保険税条例の一部を改正する条例案",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/628/r051209giansiryou.pdf",
+      "name": "熊谷市個人番号の利用に関する条例の一部を改正する条例案",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/629/r0412no5.pdf",
+      "name": "令和4年度熊谷市一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/629/r0412no5.pdf",
+      "name": "熊谷市手数料徴収条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/629/r0412no5.pdf",
+      "name": "熊谷市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/629/r0412no5.pdf",
+      "name": "令和4年度熊谷市の一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/629/r0412no5.pdf",
+      "name": "熊谷市職員定数条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/629/r0412no5.pdf",
+      "name": "熊谷市農業集落排水施設条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/629/r0412no5.pdf",
+      "name": "熊谷市公共下水道事業運営審議会条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/629/r0412no5.pdf",
+      "name": "熊谷市情報公開・個人情報保護審議会条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/629/r0412no5.pdf",
+      "name": "熊谷市情報公開・個人情報保護審査会条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/629/r0412no5.pdf",
+      "name": "熊谷市債権管理条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/629/r0412no11.pdf",
+      "name": "熊谷市手数料徴収条例の一部を改正する条例案",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/629/r0412no11.pdf",
+      "name": "熊谷市国民健康保険税条例の一部を改正する条例案",
+      "number": ""
+    }
+  ]
 }

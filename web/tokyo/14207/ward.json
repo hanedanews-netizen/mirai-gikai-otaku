@@ -101,6 +101,14 @@
     },
     {
       "year": 2025,
+      "title": "令和7年第3回茅ヶ崎市議会定例会 執行部による提出議案の趣旨説明その2(9月24日)",
+      "url": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/064/796/R7t3_youshi02_0924.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
       "title": "ちがさき市議会だより234号令和7年第3回定例会(9月1日から9月30日)",
       "url": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/1024.pdf",
       "checked": "2026-12-26",
@@ -173,6 +181,14 @@
     },
     {
       "year": 2024,
+      "title": "令和6年第3回茅ヶ崎市議会定例会 執行部による提出議案の趣旨説明その2(9月27日)",
+      "url": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/059/538/R6t3_youshi_0927.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
       "title": "令和6年第3回定例会に関する資料(令和6年9月)",
       "url": "https://www.city.chigasaki.kanagawa.jp/gikai/1034992/1059538.html",
       "checked": "2026-12-26",
@@ -202,6 +218,14 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第3回茅ヶ崎市議会定例会 執行部による提出議案の趣旨説明(9月22日)",
+      "url": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/054/468/R5T3gianyoushi2.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
     },
     {
       "year": 2023,
@@ -258,8 +282,133 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第3回茅ヶ崎市議会定例会 執行部による提出議案の趣旨説明(8月25日)",
+      "url": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/049/797/R4T3yousi825.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 80
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/0123.pdf",
+      "name": "令和7年度茅ヶ崎市一般会計補正予算(第11号)",
+      "number": "議案第136号"
+    },
+    {
+      "source": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/0123.pdf",
+      "name": "令和7年度茅ヶ崎市一般会計補正予算(第10号)",
+      "number": "議案第132号"
+    },
+    {
+      "source": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/0123.pdf",
+      "name": "茅ヶ崎市会計年度任用職員の報酬等に関する条例の一部を改正する条例",
+      "number": "議案第131号"
+    },
+    {
+      "source": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/0123.pdf",
+      "name": "茅ヶ崎市火災予防条例の一部を改正する条例",
+      "number": "議案第120号"
+    },
+    {
+      "source": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/0123.pdf",
+      "name": "茅ヶ崎市斎場条例の一部を改正する条例",
+      "number": "議案第119号"
+    },
+    {
+      "source": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/0123.pdf",
+      "name": "茅ヶ崎市地域集会施設条例の一部を改正する条例",
+      "number": "議案第114号"
+    },
+    {
+      "source": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/0123.pdf",
+      "name": "茅ヶ崎市公告式条例の一部を改正する条例",
+      "number": "議案第111号"
+    },
+    {
+      "source": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/0123.pdf",
+      "name": "令和7年度茅ヶ崎市病院事業会計補正予算(第2号)",
+      "number": "議案第110号"
+    },
+    {
+      "source": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/0123.pdf",
+      "name": "令和7年度茅ヶ崎市公共下水道事業会計補正予算(第3号)",
+      "number": "議案第109号"
+    },
+    {
+      "source": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/0123.pdf",
+      "name": "令和7年度茅ヶ崎市公共下水道事業会計補正予算(第2号)",
+      "number": "議案第108号"
+    },
+    {
+      "source": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/0123.pdf",
+      "name": "令和7年度茅ヶ崎市介護保険事業特別会計補正予算(第3号)",
+      "number": "議案第107号"
+    },
+    {
+      "source": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/0123.pdf",
+      "name": "令和7年度茅ヶ崎市介護保険事業特別会計補正予算(第2号)",
+      "number": "議案第106号"
+    },
+    {
+      "source": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/0123.pdf",
+      "name": "令和7年度茅ヶ崎市後期高齢者医療事業特別会計補正予算(第2号)",
+      "number": "議案第105号"
+    },
+    {
+      "source": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/0123.pdf",
+      "name": "令和7年度茅ヶ崎市国民健康保険事業特別会計補正予算(第3号)",
+      "number": "議案第104号"
+    },
+    {
+      "source": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/0123.pdf",
+      "name": "令和7年度茅ヶ崎市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "議案第103号"
+    },
+    {
+      "source": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/0123.pdf",
+      "name": "令和7年度茅ヶ崎市一般会計補正予算(第9号)",
+      "number": "議案第102号"
+    },
+    {
+      "source": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/0123.pdf",
+      "name": "令和7年度茅ヶ崎市一般会計補正予算(第8号)",
+      "number": "議案第101号"
+    },
+    {
+      "source": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/0123.pdf",
+      "name": "茅ヶ崎市附属機関設置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/001/081/0123.pdf",
+      "name": "茅ヶ崎市地域コミュニティの認定等に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/064/796/R7t3_youshi02_0924.pdf",
+      "name": "令和7年度茅ヶ崎市一般会計補正予算(第7号)",
+      "number": "議案第97号"
+    },
+    {
+      "source": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/059/538/R6t3_youshi_0927.pdf",
+      "name": "令和6年度茅ヶ崎市一般会計補正予算(第9号)",
+      "number": "議案第83号"
+    },
+    {
+      "source": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/054/468/R5T3gianyoushi2.pdf",
+      "name": "令和5年度茅ヶ崎市一般会計補正予算(第7号)",
+      "number": "議案第93号"
+    },
+    {
+      "source": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/049/797/R4T3yousi825.pdf",
+      "name": "令和4年度茅ヶ崎市一般会計補正予算(第6号)",
+      "number": "議案第50号"
+    }
+  ]
 }

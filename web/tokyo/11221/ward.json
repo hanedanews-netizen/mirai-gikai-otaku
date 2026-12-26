@@ -2,7 +2,47 @@
   "code": "11221",
   "name": "草加市",
   "url": "https://www.city.soka.saitama.jp/li/060/100/index.html",
-  "sources": [],
+  "sources": [
+    {
+      "year": 2022,
+      "title": "(令和4年度そうか市議会だよりNo.246令和4年11月)そうか市議会だよりNo.246令和4年11月-草加市役所",
+      "url": "https://www.city.soka.saitama.jp/kohosoka/r04/22110530/",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2022,
+      "title": "(令和4年度そうか市議会だよりNo.245令和4年8月)そうか市議会だよりNo.245令和4年8月-草加市役所",
+      "url": "https://www.city.soka.saitama.jp/kohosoka/r04/22080530/",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 80
+    },
+    {
+      "year": 2022,
+      "title": "(令和4年度そうか市議会だよりNo.244令和4年5月)そうか市議会だよりNo.244令和4年5月-草加市役所",
+      "url": "https://www.city.soka.saitama.jp/kohosoka/r04/22050560/",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 50
+    },
+    {
+      "year": 2022,
+      "title": "(令和4年度そうか市議会だよりNo.248令和5年2月)そうか市議会だよりNo.248令和5年2月-草加市役所",
+      "url": "https://www.city.soka.saitama.jp/kohosoka/r04/23020560/",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "url": "https://www.city.soka.saitama.jp/kohosoka/r04/22080530/2208sigi_04.pdf",
+      "year": 2022,
+      "title": "2022年8月5日 そうか市議会だより 4面",
+      "topics": "",
+      "checked": "2026-12-26"
+    }
+  ],
   "bills": [],
   "guides": [
     {
@@ -14,5 +54,12 @@
       "title": "そうか市議会だよりの表紙の写真を募集しています-草加市役所"
     }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "name": "こども医療費支給に関する条例等の一部改正",
+      "number": "",
+      "source": "https://www.city.soka.saitama.jp/kohosoka/r04/22080530/2208sigi_04.pdf"
+    }
+  ]
 }

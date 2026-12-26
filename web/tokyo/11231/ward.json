@@ -529,5 +529,607 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/15270.html",
+      "name": "桶川市財政状況の公表に関する条例及び桶川市公共下水道事業の設置等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/15270.html",
+      "name": "桶川市敬老祝金条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/15270.html",
+      "name": "桶川市職員の給与に関する条例及び桶川市一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/r812giankekka.pdf",
+      "name": "令和8年度桶川市一般会計補正予算(第4回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/r812giankekka.pdf",
+      "name": "令和8年度桶川市一般会計補正予算(第5回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/r812giankekka.pdf",
+      "name": "令和8年度桶川市国民健康保険特別会計補正予算(第2回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/r812giankekka.pdf",
+      "name": "令和8年度桶川市介護保険特別会計補正予算(第3回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/r812giankekka.pdf",
+      "name": "令和8年度桶川市後期高齢者医療特別会計補正予算(第2回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/r812giankekka.pdf",
+      "name": "令和8年度桶川市公共下水道事業会計補正予算(第2回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/14862.html",
+      "name": "桶川市認可地縁団体印鑑条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/r8-9giketu.pdf",
+      "name": "令和8年度桶川市一般会計補正予算(第3回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/r8-9giketu.pdf",
+      "name": "令和8年度桶川市国民健康保険特別会計補正予算(第1回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/r8-9giketu.pdf",
+      "name": "令和8年度桶川市介護保険特別会計補正予算(第2回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/r8-9giketu.pdf",
+      "name": "令和8年度桶川市後期高齢者医療特別会計補正予算(第1回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/r8-9giketu.pdf",
+      "name": "令和8年度桶川市公共下水道事業会計補正予算(第1回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/14643.html",
+      "name": "桶川市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/14613.html",
+      "name": "令和8年度桶川市公共下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/14613.html",
+      "name": "桶川市行政手続条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/14613.html",
+      "name": "桶川市印鑑条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/14613.html",
+      "name": "桶川市職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/14613.html",
+      "name": "桶川市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/14300.html",
+      "name": "桶川市部設置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/14300.html",
+      "name": "桶川市自転車駐車場条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/14300.html",
+      "name": "桶川市職員の旅費に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/14300.html",
+      "name": "桶川市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/14300.html",
+      "name": "桶川市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/14300.html",
+      "name": "桶川市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/14300.html",
+      "name": "桶川市職員の給与に関する条例及び桶川市一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/r7-12giketu.pdf",
+      "name": "令和7年度桶川市一般会計補正予算(第5回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/r7-12giketu.pdf",
+      "name": "令和7年度桶川市国民健康保険特別会計補正予算(第3回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/r7-12giketu.pdf",
+      "name": "令和7年度桶川市公共下水道事業会計補正予算(第4回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/r7-12giketu.pdf",
+      "name": "令和7年度桶川市一般会計補正予算(第6回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/r7-12giketu.pdf",
+      "name": "令和7年度桶川市国民健康保険特別会計補正予算(第4回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/r7-12giketu.pdf",
+      "name": "令和7年度桶川市介護保険特別会計補正予算(第3回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/r7-12giketu.pdf",
+      "name": "令和7年度桶川市後期高齢者医療特別会計補正予算(第3回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/r7-12giketu.pdf",
+      "name": "令和7年度桶川市公共下水道事業会計補正予算(第5回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/14293.html",
+      "name": "桶川市個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/14293.html",
+      "name": "桶川市重度心身障害者医療費支給条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/giankekka-r79.pdf",
+      "name": "令和7年度桶川市一般会計補正予算(第4回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/giankekka-r79.pdf",
+      "name": "令和7年度桶川市国民健康保険特別会計補正予算(第2回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/giankekka-r79.pdf",
+      "name": "令和7年度桶川市介護保険特別会計補正予算(第2回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/giankekka-r79.pdf",
+      "name": "令和7年度桶川市後期高齢者医療特別会計補正予算(第2回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/giankekka-r79.pdf",
+      "name": "令和7年度桶川市公共下水道事業会計補正予算(第3回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/13408.html",
+      "name": "桶川市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/13408.html",
+      "name": "桶川市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/13408.html",
+      "name": "桶川市道の駅整備事業者選定委員会設置条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/13408.html",
+      "name": "桶川市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/13158.html",
+      "name": "令和7年度桶川市公共下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/13158.html",
+      "name": "桶川市個人番号の利用及び特定個人情報の提供に関する条例及び桶川市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/13158.html",
+      "name": "桶川市監査委員条例及び公共下水道事業の設置等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/13158.html",
+      "name": "桶川市監査委員条例及び桶川市公共下水道事業の設置等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/13158.html",
+      "name": "桶川市手数料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/13158.html",
+      "name": "桶川市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/13158.html",
+      "name": "桶川市非常勤消防団員に係る退職報償金の支給に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/13158.html",
+      "name": "桶川市非常勤消防団員に係る退職報償金の支払に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/13158.html",
+      "name": "桶川市職員の給与に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/12924.html",
+      "name": "桶川市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/12924.html",
+      "name": "桶川市下水道条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/12924.html",
+      "name": "桶川市職員の給与に関する条例及び桶川市一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/6-12sinsakekka.pdf",
+      "name": "令和6年度桶川市一般会計補正予算(第6回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/6-12sinsakekka.pdf",
+      "name": "令和6年度桶川市後期高齢者医療特別会計補正予算(第2回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/6-12sinsakekka.pdf",
+      "name": "令和6年度桶川市一般会計補正予算(第7回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/6-12sinsakekka.pdf",
+      "name": "令和6年度桶川市国民健康保険特別会計補正予算(第3回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/6-12sinsakekka.pdf",
+      "name": "令和6年度桶川市介護保険特別会計補正予算(第2回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/6-12sinsakekka.pdf",
+      "name": "令和6年度桶川市後期高齢者医療特別会計補正予算(第3回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/6-12sinsakekka.pdf",
+      "name": "令和6年度桶川市公共下水道事業会計補正予算(第2回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/12721.html",
+      "name": "桶川市個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/12721.html",
+      "name": "桶川市子育て支援施設の設置及び管理条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/12721.html",
+      "name": "桶川市子育て支援施設の設置及び管理条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/12721.html",
+      "name": "桶川市国民健康保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/6-9sinsakekka.pdf",
+      "name": "令和6年度桶川市一般会計補正予算(第4回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/6-9sinsakekka.pdf",
+      "name": "令和6年度桶川市国民健康保険特別会計補正予算(第2回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/6-9sinsakekka.pdf",
+      "name": "令和6年度桶川市介護保険特別会計補正予算(第1回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/6-9sinsakekka.pdf",
+      "name": "令和6年度桶川市後期高齢者医療特別会計補正予算(第1回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/6-9sinsakekka.pdf",
+      "name": "令和6年度桶川市公共下水道事業会計補正予算(第1回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/12502.html",
+      "name": "桶川市職員の旅費に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/12502.html",
+      "name": "桶川市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/12502.html",
+      "name": "桶川市手数料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/12502.html",
+      "name": "桶川市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/12319.html",
+      "name": "令和6年度桶川市公共下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/12319.html",
+      "name": "桶川市監査委員条例及び公共下水道事業の設置等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/12319.html",
+      "name": "桶川市監査委員条例及び桶川市公共下水道事業の設置等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/12319.html",
+      "name": "桶川市高齢者等借上型市営住宅設置及び管理条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/12319.html",
+      "name": "桶川市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/12319.html",
+      "name": "桶川市介護保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/12085.html",
+      "name": "桶川市災害派遣手当等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/12085.html",
+      "name": "桶川市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/12085.html",
+      "name": "桶川市重度心身障害者医療費支給条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/12085.html",
+      "name": "桶川市重度医療費支給に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/12085.html",
+      "name": "桶川市職員の給与に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/5-12giansinsakekka.pdf",
+      "name": "令和5年度桶川市一般会計補正予算(第5回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/5-12giansinsakekka.pdf",
+      "name": "令和5年度桶川市国民健康保険特別会計補正予算(第2回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/5-12giansinsakekka.pdf",
+      "name": "令和5年度桶川市一般会計補正予算(第6回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/5-12giansinsakekka.pdf",
+      "name": "令和5年度桶川市国民健康保険特別会計補正予算(第3回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/5-12giansinsakekka.pdf",
+      "name": "令和5年度桶川市介護保険特別会計補正予算(第2回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/5-12giansinsakekka.pdf",
+      "name": "令和5年度桶川市公共下水道事業会計補正予算(第2回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/11861.html",
+      "name": "桶川市公民館設置及び管理条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/11407.html",
+      "name": "桶川市印鑑条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/11407.html",
+      "name": "桶川市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/11407.html",
+      "name": "桶川市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/11084.html",
+      "name": "令和5年度桶川市公共下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/11084.html",
+      "name": "桶川市個人情報保護法施行条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/11084.html",
+      "name": "桶川市個人情報法施行条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/11084.html",
+      "name": "桶川市手数料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/11084.html",
+      "name": "桶川市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/11084.html",
+      "name": "桶川市こども育成審議会条例及び桶川市子育て支援施設の設置及び管理条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/11084.html",
+      "name": "桶川市国民健康保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/11084.html",
+      "name": "桶川市下水道使用料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/10482.html",
+      "name": "桶川市職員の給与に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/10482.html",
+      "name": "桶川市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/soshiki/gikai/gikaijimukyoku/teirei/10482.html",
+      "name": "桶川市手数料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/4-12sinsakekka.pdf",
+      "name": "令和4年度桶川市一般会計補正予算(第6回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/4-12sinsakekka.pdf",
+      "name": "令和4年度桶川市国民健康保険特別会計補正予算(第2回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/4-12sinsakekka.pdf",
+      "name": "令和4年度桶川市介護保険特別会計補正予算(第2回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/4-12sinsakekka.pdf",
+      "name": "令和4年度桶川市公共下水道事業会計補正予算(第2回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/4-9sinsakekka.pdf",
+      "name": "令和4年度桶川市一般会計補正予算(第4回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/4-9sinsakekka.pdf",
+      "name": "令和4年度桶川市国民健康保険特別会計補正予算(第1回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/4-9sinsakekka.pdf",
+      "name": "令和4年度桶川市介護保険特別会計補正予算(第1回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/4-9sinsakekka.pdf",
+      "name": "令和4年度桶川市公共下水道事業会計補正予算(第1回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.okegawa.lg.jp/material/files/group/2/4-9sinsakekka.pdf",
+      "name": "令和4年度桶川市一般会計補正予算(第5回)",
+      "number": ""
+    }
+  ]
 }

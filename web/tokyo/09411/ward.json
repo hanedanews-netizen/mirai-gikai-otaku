@@ -421,5 +421,347 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/6b16348c55fc4.pdf",
+      "name": "那珂川町印鑑条例の一部改正について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/6b16348c55fc4.pdf",
+      "name": "那珂川町職員等の旅費に関する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/6b16348c55fc4.pdf",
+      "name": "那珂川町職員の給与に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/6b16348c55fc4.pdf",
+      "name": "令和8年度那珂川町一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/6aab693a03b1e.pdf",
+      "name": "那珂川町税条例の一部改正について",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/6aab693a03b1e.pdf",
+      "name": "那珂川町都市計画審議会条例の一部改正について",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/6aab693a03b1e.pdf",
+      "name": "那珂川町農畜産物処理加工施設条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/6aab693a03b1e.pdf",
+      "name": "令和8年度那珂川町一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/6aab693a03b1e.pdf",
+      "name": "那珂川町議会委員会条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/691d2fadbd467.pdf",
+      "name": "令和7年度那珂川町一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/691d2faf00cee.pdf",
+      "name": "那珂川町まちづくり審議会条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/691d2faf00cee.pdf",
+      "name": "令和6年度那珂川町一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001691-0.html",
+      "name": "令和4年度那珂川町水道事業会計補正予算(第2号)",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001691-0.html",
+      "name": "令和4年度那珂川町農業集落排水事業特別会計補正予算(第1号)",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001691-0.html",
+      "name": "令和4年度那珂川町下水道事業特別会計補正予算(第2号)",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001691-0.html",
+      "name": "令和4年度那珂川町介護保険特別会計補正予算(第2号)",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001691-0.html",
+      "name": "令和4年度那珂川町一般会計補正予算(第6号)",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001691-0.html",
+      "name": "那珂川町奨学金貸与条例の一部改正について",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001691-0.html",
+      "name": "那珂川町土砂等の埋立て等による土壌の汚染及び災害の発生の防止に関する条例の一部改正について",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001691-0.html",
+      "name": "那珂川町税条例等の一部改正について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001691-0.html",
+      "name": "那珂川町ケーブルテレビ施設条例の一部改正について",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001691-0.html",
+      "name": "那珂川町職員の給与に関する条例の一部改正について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001691-0.html",
+      "name": "那珂川町長等の給与及び旅費に関する条例の一部改正について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001691-0.html",
+      "name": "那珂川町議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001691-0.html",
+      "name": "地方公務員法の一部を改正する法律の施行に伴う関係条例の一部改正について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001691-0.html",
+      "name": "那珂川町職員の定年等に関する条例の一部改正について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001691-0.html",
+      "name": "那珂川町課設置条例の一部改正について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001691-0.html",
+      "name": "人権擁護委員の推薦意見について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001690-0.html",
+      "name": "令和4年度那珂川町一般会計補正予算(第5号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001690-0.html",
+      "name": "令和4年度那珂川町一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001689-0.html",
+      "name": "令和3年度那珂川町水道事業未処分利益剰余金の処分について",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001689-0.html",
+      "name": "令和4年度那珂川町水道事業会計補正予算(第1号)",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001689-0.html",
+      "name": "令和4年度那珂川町下水道事業特別会計補正予算(第1号)",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001689-0.html",
+      "name": "令和4年度那珂川町介護保険特別会計補正予算(第1号)",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001689-0.html",
+      "name": "令和4年度那珂川町ケーブルテレビ事業特別会計補正予算(第1号)",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001689-0.html",
+      "name": "令和4年度那珂川町一般会計補正予算(第3号)",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001689-0.html",
+      "name": "那珂川町手数料条例の一部改正について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001689-0.html",
+      "name": "那珂川町職員の降給に関する条例の一部改正について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001689-0.html",
+      "name": "那珂川町の議会の議員及び長の選挙における選挙運動の公費負担に関する条例の一部改正について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001689-0.html",
+      "name": "那珂川町印鑑条例の一部改正について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001689-0.html",
+      "name": "那珂川町教育委員会委員の任命同意について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001688-0.html",
+      "name": "財産の取得について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001688-0.html",
+      "name": "令和4年度那珂川町一般会計補正予算(第2号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001687-0.html",
+      "name": "馬頭中学校校舎改修工事(B棟)第I期請負契約の締結について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001687-0.html",
+      "name": "令和4年度那珂川町一般会計補正予算(第1号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001687-0.html",
+      "name": "那珂川町国民健康保険税条例の一部改正について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001686-0.html",
+      "name": "那珂川町監査委員の選任同意について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001686-0.html",
+      "name": "那珂川町税条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001685-0.html",
+      "name": "令和4年度各会計予算",
+      "number": "議案29号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001685-0.html",
+      "name": "令和4年度那珂川町水道事業会計予算",
+      "number": "議案第29号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001685-0.html",
+      "name": "令和4年度那珂川町農業集落排水事業特別会計予算",
+      "number": "議案第28号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001685-0.html",
+      "name": "令和4年度那珂川町下水道事業特別会計予算",
+      "number": "議案第27号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001685-0.html",
+      "name": "令和4年度那珂川町介護保険特別会計予算",
+      "number": "議案第26号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001685-0.html",
+      "name": "令和4年度那珂川町後期高齢者医療特別会計予算",
+      "number": "議案第25号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001685-0.html",
+      "name": "令和4年度那珂川町国民健康保険特別会計予算",
+      "number": "議案第24号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001685-0.html",
+      "name": "令和4年度那珂川町ケーブルテレビ事業特別会計予算",
+      "number": "議案第23号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001685-0.html",
+      "name": "令和4年度那珂川町一般会計予算",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001685-0.html",
+      "name": "那珂川町青少年旅行村「那珂川グリーンヒル」に係る指定管理者の指定について",
+      "number": "議案第21号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001685-0.html",
+      "name": "まほろばの湯湯親館等の施設に係る指定管理者の指定について",
+      "number": "議案第20号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001685-0.html",
+      "name": "那珂川町高額療養費資金貸付基金条例の廃止について",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001685-0.html",
+      "name": "那珂川町体育施設条例の一部改正について",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001685-0.html",
+      "name": "那珂川町重度心身障がい者医療費助成に関する条例の一部改正について",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001685-0.html",
+      "name": "那珂川町馬頭総合福祉センター条例の一部改正について",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001685-0.html",
+      "name": "那珂川町消防団員の定員、任免、給与、服務等に関する条例の一部改正について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001685-0.html",
+      "name": "那珂川町特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部改正について",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001685-0.html",
+      "name": "那珂川町職員の育児休業等に関する条例の一部改正について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001685-0.html",
+      "name": "那珂川町職員の勤務時間、休日及び休暇に関する条例の一部改正について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.town.tochigi-nakagawa.lg.jp/0208/info-0000001685-0.html",
+      "name": "那珂川町犯罪被害者等支援条例の制定について",
+      "number": "議案第2号"
+    }
+  ]
 }

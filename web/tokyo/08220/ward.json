@@ -440,5 +440,87 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.tsukuba.lg.jp/material/files/group/172/R8_12_giinnbetsusannpiichirann.pdf",
+      "name": "つくば市印鑑条例の一部を改正する条例について",
+      "number": "議案第58号"
+    },
+    {
+      "source": "https://www.city.tsukuba.lg.jp/material/files/group/172/R809giketukekkagiinnbetuhyouketuichirann.pdf",
+      "name": "つくば市監査委員条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tsukuba.lg.jp/material/files/group/172/12sannpiichirann.pdf",
+      "name": "つくば市税条例の一部を改正する条例について",
+      "number": "議案第70号"
+    },
+    {
+      "source": "https://www.city.tsukuba.lg.jp/material/files/group/172/12sannpiichirann.pdf",
+      "name": "つくば市行政手続条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tsukuba.lg.jp/material/files/group/172/9tukiteireikaigiketukekka.pdf",
+      "name": "つくば市下水道条例の一部を改正する条例について",
+      "number": "議案第50号"
+    },
+    {
+      "source": "https://www.city.tsukuba.lg.jp/material/files/group/172/9tukiteireikaigiketukekka.pdf",
+      "name": "令和7年度つくば市一般会計補正予算(第3号)",
+      "number": "議案第30号"
+    },
+    {
+      "source": "https://www.city.tsukuba.lg.jp/material/files/group/172/9tukiteireikaigiketukekka.pdf",
+      "name": "つくば市立保育所条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tsukuba.lg.jp/material/files/group/172/R6-12_kaigikekka.pdf",
+      "name": "令和6年度つくば市一般会計補正予算(第6号)",
+      "number": "議案第50号"
+    },
+    {
+      "source": "https://www.city.tsukuba.lg.jp/material/files/group/172/R6-12_kaigikekka.pdf",
+      "name": "つくば市介護保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tsukuba.lg.jp/material/files/group/172/R6_11_kinkyukaigigiketsukekka.pdf",
+      "name": "令和6年度つくば市一般会計補正予算(第5号)",
+      "number": "議案第47号"
+    },
+    {
+      "source": "https://www.city.tsukuba.lg.jp/material/files/group/172/R6_11_kinkyukaigigiketsukekka.pdf",
+      "name": "つくば市議会委員会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tsukuba.lg.jp/material/files/group/172/R512_giketsukekka_hyouketsukekka.pdf",
+      "name": "令和5年度つくば市一般会計補正予算(第6号)",
+      "number": "議案第118号"
+    },
+    {
+      "source": "https://www.city.tsukuba.lg.jp/material/files/group/172/R512_giketsukekka_hyouketsukekka.pdf",
+      "name": "つくば市印鑑条例の一部を改正する条例について",
+      "number": "議案第100号"
+    },
+    {
+      "source": "https://www.city.tsukuba.lg.jp/material/files/group/172/R512_giketsukekka_hyouketsukekka.pdf",
+      "name": "つくば市立保育所条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tsukuba.lg.jp/material/files/group/172/R512_giketsukekka_hyouketsukekka.pdf",
+      "name": "つくば市都市公園条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tsukuba.lg.jp/material/files/group/172/R509giketsukekkahyouketsukekka_r.pdf",
+      "name": "令和5年度つくば市一般会計補正予算(第4号)",
+      "number": "議案第70号"
+    }
+  ]
 }

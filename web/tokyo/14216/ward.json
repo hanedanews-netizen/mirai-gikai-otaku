@@ -124,6 +124,14 @@
     },
     {
       "year": 2025,
+      "title": "令和7年座間市議会第1回定例会",
+      "url": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/011/621/hyouketsuR070219.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
       "title": "令和7年審議結果",
       "url": "https://www.city.zama.kanagawa.jp/shigikai/kekka/1011616/index.html",
       "checked": "2026-12-26",
@@ -165,6 +173,14 @@
       "year": 2024,
       "title": "令和6年第1回定例会審議結果",
       "url": "https://www.city.zama.kanagawa.jp/shigikai/kekka/1009899/1009926.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年座間市議会第1回定例会",
+      "url": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/009/926/hyouketsuR60222.pdf",
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 30
@@ -240,5 +256,17 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/011/621/hyouketsuR070219.pdf",
+      "name": "令和6年度座間市一般会計補正予算(第9号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/009/926/hyouketsuR60222.pdf",
+      "name": "座間市手数料条例の一部を改正する条例",
+      "number": ""
+    }
+  ]
 }

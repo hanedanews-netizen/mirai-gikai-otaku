@@ -389,5 +389,202 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R8_12_giketukekkaitirann.pdf",
+      "name": "三郷市認可地縁団体印鑑条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R8_12_giketukekkaitirann.pdf",
+      "name": "三郷市道路占用料条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R8_12_giketukekkaitirann.pdf",
+      "name": "三郷市火災予防条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R8_12_giketukekkaitirann.pdf",
+      "name": "令和8年度三郷市一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R8_12_giketukekkaitirann.pdf",
+      "name": "令和8年度三郷市国民健康保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R8_12_giketukekkaitirann.pdf",
+      "name": "令和8年度三郷市後期高齢者医療特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R8_12_giketukekkaitirann.pdf",
+      "name": "三郷市議会の個人情報の保護に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R8_9_sinngikekkakaihabetu.pdf",
+      "name": "三郷市振り込め詐欺等の被害防止に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R8_9_sinngikekkakaihabetu.pdf",
+      "name": "令和8年度三郷市一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R8_9_sinngikekkakaihabetu.pdf",
+      "name": "令和8年度三郷市国民健康保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R8_9_sinngikekkakaihabetu.pdf",
+      "name": "令和8年度三郷市介護保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R8_9_sinngikekkakaihabetu.pdf",
+      "name": "令和8年度三郷市後期高齢者医療特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R7_12_giketukekkaitirann.pdf",
+      "name": "三郷市児童発達支援センター設置及び管理条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R7_12_giketukekkaitirann.pdf",
+      "name": "令和7年度三郷市一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R7_12_giketukekkaitirann.pdf",
+      "name": "令和7年度三郷市国民健康保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R7_12_giketukekkaitirann.pdf",
+      "name": "令和7年度三郷市公共下水道事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R6_12_kaihabetu_sinngikekka.pdf",
+      "name": "三郷市下水道条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R6_12_kaihabetu_sinngikekka.pdf",
+      "name": "令和6年度三郷市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R6_12_kaihabetu_sinngikekka.pdf",
+      "name": "令和6年度三郷市国民健康保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R6_12_kaihabetu_sinngikekka.pdf",
+      "name": "令和6年度三郷市公共下水道事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R5_12_giketukekka_kaihabetu.pdf",
+      "name": "三郷市行政組織条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R5_12_giketukekka_kaihabetu.pdf",
+      "name": "三郷市会計年度任用職員の報酬等に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R5_12_giketukekka_kaihabetu.pdf",
+      "name": "三郷市手数料徴収条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R5_12_giketukekka_kaihabetu.pdf",
+      "name": "三郷市市営住宅設置及び管理条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R5_12_giketukekka_kaihabetu.pdf",
+      "name": "三郷市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R5_12_giketukekka_kaihabetu.pdf",
+      "name": "三郷市重度心身障害者医療費支給に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R5_12_giketukekka_kaihabetu.pdf",
+      "name": "令和5年度三郷市一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R5_12_giketukekka_kaihabetu.pdf",
+      "name": "令和5年度三郷市国民健康保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R5_12_giketukekka_kaihabetu.pdf",
+      "name": "令和5年度三郷市公共下水道事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/R5_12_giketukekka_kaihabetu.pdf",
+      "name": "令和5年度三郷市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/3772-1.pdf",
+      "name": "三郷市行政組織条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/3772-1.pdf",
+      "name": "三郷市職員の定年等に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/3772-1.pdf",
+      "name": "三郷市手数料徴収条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/3772-1.pdf",
+      "name": "三郷市立老人憩いの家設置及び管理条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/3772-1.pdf",
+      "name": "三郷市こども医療費支給に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/3772-1.pdf",
+      "name": "令和4年度三郷市一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/3772-1.pdf",
+      "name": "令和4年度三郷市国民健康保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/3772-1.pdf",
+      "name": "令和4年度三郷市上水道事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misato.lg.jp/material/files/group/57/3772-1.pdf",
+      "name": "令和4年度三郷市公共下水道事業特別会計補正予算(第1号)",
+      "number": ""
+    }
+  ]
 }

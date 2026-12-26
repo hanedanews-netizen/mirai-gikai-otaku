@@ -188,6 +188,22 @@
       "sequence": 30
     },
     {
+      "year": 2023,
+      "title": "令和5年第1回定例会",
+      "url": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/kankyoukaigiroku.files/R50308kannkyou.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回定例会",
+      "url": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/bunkyoukaigiroku.files/230307bunnkyou.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
       "year": 2022,
       "title": "令和4年第4回定例会",
       "url": "https://www.city.ryugasaki.ibaraki.jp/shigikai/teireikai/r4/R4-4.html",
@@ -269,5 +285,147 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/kankyoukaigiroku.files/R50308kannkyou.pdf",
+      "name": "令和5年度龍ケ崎市下水道事業会計予算",
+      "number": "議案第32号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/kankyoukaigiroku.files/R50308kannkyou.pdf",
+      "name": "令和5年度龍ケ崎市下水道事業特別会計予算について",
+      "number": "議案第32号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/bunkyoukaigiroku.files/230307bunnkyou.pdf",
+      "name": "令和5年度龍ケ崎市後期高齢者医療事業特別会計予算",
+      "number": "議案第31号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/bunkyoukaigiroku.files/230307bunnkyou.pdf",
+      "name": "令和5年度龍ケ崎市障がい児支援サービス事業特別会計予算",
+      "number": "議案第30号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/bunkyoukaigiroku.files/230307bunnkyou.pdf",
+      "name": "令和5年度龍ケ崎市介護保険事業特別会計予算",
+      "number": "議案第29号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/bunkyoukaigiroku.files/230307bunnkyou.pdf",
+      "name": "令和5年度龍ケ崎市国民健康保険事業特別会計予算",
+      "number": "議案第28号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/kankyoukaigiroku.files/R50308kannkyou.pdf",
+      "name": "令和5年度龍ケ崎市一般会計予算",
+      "number": "議案第27号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/kankyoukaigiroku.files/R50308kannkyou.pdf",
+      "name": "令和4年度龍ケ崎市下水道事業会計補正予算(第4号)",
+      "number": "議案第26号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/bunkyoukaigiroku.files/230307bunnkyou.pdf",
+      "name": "令和4年度龍ケ崎市介護サービス事業特別会計補正予算(第1号)",
+      "number": "議案第25号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/bunkyoukaigiroku.files/230307bunnkyou.pdf",
+      "name": "令和4年度龍ケ崎市介護保険事業特別会計補正予算(第4号)",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/bunkyoukaigiroku.files/230307bunnkyou.pdf",
+      "name": "令和4年度龍ケ崎市国民健康保険事業特別会計補正予算(第4号)",
+      "number": "議案第21号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/kankyoukaigiroku.files/R50308kannkyou.pdf",
+      "name": "令和4年度龍ケ崎市一般会計補正予算(第9号)",
+      "number": "議案第20号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/kankyoukaigiroku.files/R50308kannkyou.pdf",
+      "name": "龍ケ崎市地域公共交通協議会条例の一部を改正する条例について",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/kankyoukaigiroku.files/R50308kannkyou.pdf",
+      "name": "龍ケ崎市印鑑条例の一部を改正する条例について",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/bunkyoukaigiroku.files/230307bunnkyou.pdf",
+      "name": "龍ケ崎市国民健康保険条例の一部を改正する条例について",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/bunkyoukaigiroku.files/230307bunnkyou.pdf",
+      "name": "龍ケ崎市障がい者自立支援協議会条例の一部を改正する条例",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/bunkyoukaigiroku.files/230307bunnkyou.pdf",
+      "name": "龍ケ崎市子ども・子育て会議条例の一部を改正する条例について",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/kankyoukaigiroku.files/R50308kannkyou.pdf",
+      "name": "龍ケ崎市税条例等の一部を改正する条例について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/bunkyoukaigiroku.files/230307bunnkyou.pdf",
+      "name": "龍ケ崎市特別会計設置条例の一部を改正する条例について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/kankyoukaigiroku.files/R50308kannkyou.pdf",
+      "name": "龍ケ崎市道路の構造の技術的基準を定める条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/bunkyoukaigiroku.files/230307bunnkyou.pdf",
+      "name": "令和5年度の一般会計予算について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/kankyoukaigiroku.files/220914kannkyou.pdf",
+      "name": "令和4年度龍ケ崎市下水道事業会計補正予算(第1号)",
+      "number": "議案第21号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/bunkyoukaigiroku.files/220913bunnkyou.pdf",
+      "name": "令和4年度龍ケ崎市後期高齢者医療事業特別会計補正予算(第1号)",
+      "number": "議案第20号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/bunkyoukaigiroku.files/220913bunnkyou.pdf",
+      "name": "令和4年度龍ケ崎市介護保険事業特別会計補正予算(第1号)",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/bunkyoukaigiroku.files/220913bunnkyou.pdf",
+      "name": "令和4年度龍ケ崎市国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/bunkyoukaigiroku.files/220913bunnkyou.pdf",
+      "name": "令和4年度龍ケ崎市一般会計補正予算(第4号)",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/kankyoukaigiroku.files/220914kannkyou.pdf",
+      "name": "龍ケ崎市土採取事業規制条例の一部を改正する条例について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.ryugasaki.ibaraki.jp/shigikai/kaigiroku/bunkyoukaigiroku.files/220913bunnkyou.pdf",
+      "name": "令和4年度龍ケ崎市一般会計補正予算(第3号)",
+      "number": ""
+    }
+  ]
 }

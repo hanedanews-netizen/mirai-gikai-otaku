@@ -45,6 +45,14 @@
     },
     {
       "year": 2026,
+      "title": "令和8年第1回八千代町議会定例会 審議結果",
+      "url": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1773794709_doc_62_0.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
       "title": "令和8年第1回(1月)八千代町議会臨時会",
       "url": "https://www.town.ibaraki-yachiyo.lg.jp/page/page011939.html",
       "checked": "2026-12-26",
@@ -93,6 +101,14 @@
     },
     {
       "year": 2025,
+      "title": "令和7年第1回八千代町議会定例会 審議結果",
+      "url": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1742867067_doc_61_0.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
       "title": "令和7年第1回(2月)八千代町議会臨時会",
       "url": "https://www.town.ibaraki-yachiyo.lg.jp/page/page011035.html",
       "checked": "2026-12-26",
@@ -135,6 +151,14 @@
       "year": 2024,
       "title": "令和6年第1回(3月)八千代町議会定例会",
       "url": "https://www.town.ibaraki-yachiyo.lg.jp/page/page009653.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回八千代町議会定例会 審議結果",
+      "url": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1711680510_doc_62_0.pdf",
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 30
@@ -218,8 +242,118 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回八千代町議会定例会 審議結果",
+      "url": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1647504579_doc_61_0.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1773794709_doc_62_0.pdf",
+      "name": "令和8年度八千代町下水道事業会計予算",
+      "number": "議案第27号"
+    },
+    {
+      "source": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1773794709_doc_62_0.pdf",
+      "name": "令和8年度八千代町水道事業会計予算",
+      "number": "議案第26号"
+    },
+    {
+      "source": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1773794709_doc_62_0.pdf",
+      "name": "令和8年度八千代町介護保険特別会計予算",
+      "number": "議案第24号"
+    },
+    {
+      "source": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1773794709_doc_62_0.pdf",
+      "name": "令和8年度八千代町一般会計予算",
+      "number": "議案第21号"
+    },
+    {
+      "source": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1742867067_doc_61_0.pdf",
+      "name": "令和7年度八千代町下水道事業会計予算",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1742867067_doc_61_0.pdf",
+      "name": "令和7年度八千代町水道事業会計予算",
+      "number": "議案第21号"
+    },
+    {
+      "source": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1742867067_doc_61_0.pdf",
+      "name": "令和7年度八千代町介護保険特別会計予算",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1742867067_doc_61_0.pdf",
+      "name": "令和7年度八千代町一般会計予算",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1742867067_doc_61_0.pdf",
+      "name": "八千代町下水道条例の一部を改正する条例",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1711680510_doc_62_0.pdf",
+      "name": "令和6年度八千代町下水道事業会計予算",
+      "number": "議案第29号"
+    },
+    {
+      "source": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1711680510_doc_62_0.pdf",
+      "name": "令和6年度八千代町水道事業会計予算",
+      "number": "議案第28号"
+    },
+    {
+      "source": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1711680510_doc_62_0.pdf",
+      "name": "令和6年度八千代町介護保険特別会計予算",
+      "number": "議案第26号"
+    },
+    {
+      "source": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1711680510_doc_62_0.pdf",
+      "name": "令和6年度八千代町一般会計予算",
+      "number": "議案第23号"
+    },
+    {
+      "source": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1711680510_doc_62_0.pdf",
+      "name": "八千代町介護保険条例の一部を改正する条例",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1711680510_doc_62_0.pdf",
+      "name": "八千代町政治倫理条例の一部を改正する条例",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1711680510_doc_62_0.pdf",
+      "name": "八千代町手数料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1647504579_doc_61_0.pdf",
+      "name": "令和4年度八千代町水道事業会計予算",
+      "number": "議案第26号"
+    },
+    {
+      "source": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1647504579_doc_61_0.pdf",
+      "name": "令和4年度八千代町下水道事業特別会計予算",
+      "number": "議案第25号"
+    },
+    {
+      "source": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1647504579_doc_61_0.pdf",
+      "name": "令和4年度八千代町介護保険特別会計予算",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1647504579_doc_61_0.pdf",
+      "name": "令和4年度八千代町一般会計予算",
+      "number": "議案第19号"
+    }
+  ]
 }

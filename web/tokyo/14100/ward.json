@@ -485,5 +485,337 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/r8_4t_1215sanpi.pdf",
+      "name": "令和8年度横浜市一般会計補正予算(第3号)",
+      "number": "第94号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/r8_4t_1215sanpi.pdf",
+      "name": "横浜市立学校条例の一部改正",
+      "number": "第67号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/r8_4t_1215sanpi.pdf",
+      "name": "横浜市港湾施設条例の一部改正",
+      "number": "第66号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/r8_4t_1215sanpi.pdf",
+      "name": "横浜市道路占用料条例の一部改正",
+      "number": "第65号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/r8_4t_1215sanpi.pdf",
+      "name": "横浜市建築協定条例の一部改正",
+      "number": "第64号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/r8_4t_1215sanpi.pdf",
+      "name": "横浜市河川占用料条例の一部改正",
+      "number": "第62号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/r8_4t_1215sanpi.pdf",
+      "name": "横浜市下水道条例の一部改正",
+      "number": "第61号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/r8_4t_1215sanpi.pdf",
+      "name": "横浜市公園条例の一部改正",
+      "number": "第60号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/r8_4t_1215sanpi.pdf",
+      "name": "横浜市児童相談所条例の一部改正",
+      "number": "第58号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/r8_4t_1215sanpi.pdf",
+      "name": "横浜市印鑑条例の一部改正",
+      "number": "第57号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/r8_4t_1215sanpi.pdf",
+      "name": "横浜市会個人情報の保護に関する条例の一部改正",
+      "number": "第14号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/r8_4t_1215sanpi.pdf",
+      "name": "令和8年度横浜市病院事業会計補正予算(第1号)",
+      "number": "第2号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/gianR08-4.html",
+      "name": "横浜市一般職職員の給与に関する条例等の一部改正",
+      "number": "第46号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20251218_sanpi.pdf",
+      "name": "令和7年度横浜市一般会計補正予算(第4号)",
+      "number": "第74号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20251218_sanpi.pdf",
+      "name": "令和7年度横浜市中央卸売市場費会計補正予算(第1号)",
+      "number": "第73号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20251218_sanpi.pdf",
+      "name": "令和7年度横浜市一般会計補正予算(第3号)",
+      "number": "第72号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20251218_sanpi.pdf",
+      "name": "横浜市下水道条例の一部改正",
+      "number": "第53号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20251218_sanpi.pdf",
+      "name": "横浜市児童相談所条例の一部改正",
+      "number": "第52号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20251218_sanpi.pdf",
+      "name": "横浜市中央卸売市場条例の一部改正",
+      "number": "第51号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20251218_sanpi.pdf",
+      "name": "横浜市文化基金条例の一部改正",
+      "number": "第50号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20251218_sanpi.pdf",
+      "name": "横浜市スポーツ推進審議会条例の一部改正",
+      "number": "第49号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20251218_sanpi.pdf",
+      "name": "横浜市地区センター条例の一部改正",
+      "number": "第48号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20251218_sanpi.pdf",
+      "name": "横浜市個人情報の保護に関する条例の一部改正",
+      "number": "第47号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20251218_sanpi.pdf",
+      "name": "横浜市の保有する情報の公開に関する条例の一部改正",
+      "number": "第46号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20251218_sanpi.pdf",
+      "name": "横浜市手数料条例の一部改正",
+      "number": "第45号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20251218_sanpi.pdf",
+      "name": "横浜市スポーツ・レクリエーション振興基金条例の制定",
+      "number": "第44号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20251218_sanpi.pdf",
+      "name": "横浜市区づくり推進基金条例の制定",
+      "number": "第43号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20251218_sanpi.pdf",
+      "name": "横浜市水道条例の一部改正",
+      "number": "第4号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20251126_sanpi.pdf",
+      "name": "横浜市一般職職員の給与に関する条例等の一部改正",
+      "number": "第42号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20241219_sanpi.pdf",
+      "name": "令和6年度横浜市一般会計補正予算(第5号)",
+      "number": "第86号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20241219_sanpi.pdf",
+      "name": "令和6年度横浜市一般会計補正予算(第4号)",
+      "number": "第85号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20241219_sanpi.pdf",
+      "name": "横浜市狭あい道路の整備の促進に関する条例等の一部改正",
+      "number": "第61号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20241219_sanpi.pdf",
+      "name": "横浜市生活環境の保全等に関する条例の一部改正",
+      "number": "第60号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20241219_sanpi.pdf",
+      "name": "横浜市福祉のまちづくり条例の一部改正",
+      "number": "第58号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20241219_sanpi.pdf",
+      "name": "横浜市地区センター条例の一部改正",
+      "number": "第57号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20241219_sanpi.pdf",
+      "name": "横浜市手数料条例の一部改正",
+      "number": "第56号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20241219_sanpi.pdf",
+      "name": "横浜市水道条例の一部改正",
+      "number": "第3号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20241129_sanpi.pdf",
+      "name": "横浜市一般職職員の給与に関する条例等の一部改正",
+      "number": "第54号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20231220_giketu.pdf",
+      "name": "令和5年度横浜市一般会計補正予算(第4号)",
+      "number": "第78号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20231220_giketu.pdf",
+      "name": "横浜市奨学条例の一部改正",
+      "number": "第60号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20231220_giketu.pdf",
+      "name": "横浜市火災予防条例の一部改正",
+      "number": "第59号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20231220_giketu.pdf",
+      "name": "横浜市消防団の設置等に関する条例の一部改正",
+      "number": "第58号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20231220_giketu.pdf",
+      "name": "横浜市港湾施設条例の一部改正",
+      "number": "第57号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20231220_giketu.pdf",
+      "name": "横浜市河川占用料条例の一部改正",
+      "number": "第56号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20231220_giketu.pdf",
+      "name": "横浜市道路占用料条例の一部改正",
+      "number": "第55号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20231220_giketu.pdf",
+      "name": "横浜市公園条例の一部改正",
+      "number": "第53号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20231220_giketu.pdf",
+      "name": "横浜市下水道条例の一部改正",
+      "number": "第52号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20231220_giketu.pdf",
+      "name": "横浜市国民健康保険条例の一部改正",
+      "number": "第51号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20231220_giketu.pdf",
+      "name": "横浜市地区センター条例の一部改正",
+      "number": "第50号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20231220_giketu.pdf",
+      "name": "横浜市手数料条例の一部改正",
+      "number": "第47号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/0154_20231130.pdf",
+      "name": "横浜市一般職職員の給与に関する条例等の一部改正",
+      "number": "第45号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/0145_20221223.pdf",
+      "name": "令和4年度横浜市一般会計補正予算(第7号)",
+      "number": "第98号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/0145_20221223.pdf",
+      "name": "令和4年度横浜市中央と畜場費会計補正予算(第1号)",
+      "number": "第97号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/0145_20221223.pdf",
+      "name": "令和4年度横浜市中央卸売市場費会計補正予算(第1号)",
+      "number": "第96号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/0145_20221223.pdf",
+      "name": "令和4年度横浜市港湾整備事業費会計補正予算(第1号)",
+      "number": "第95号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/0145_20221223.pdf",
+      "name": "令和4年度横浜市一般会計補正予算(第6号)",
+      "number": "第94号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/0145_20221223.pdf",
+      "name": "横浜市立学校条例の一部改正",
+      "number": "第72号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/0145_20221223.pdf",
+      "name": "横浜市建築基準条例の一部改正",
+      "number": "第70号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/0145_20221223.pdf",
+      "name": "横浜市営住宅条例の一部改正",
+      "number": "第69号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/0145_20221223.pdf",
+      "name": "横浜市公園条例の一部改正",
+      "number": "第68号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/0145_20221223.pdf",
+      "name": "横浜市スポーツ施設条例等の一部改正",
+      "number": "第67号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/0145_20221223.pdf",
+      "name": "横浜市公会堂条例の一部改正",
+      "number": "第66号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/0145_20221223.pdf",
+      "name": "横浜市の保有する情報の公開に関する条例の一部改正",
+      "number": "第64号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/0145_20221223.pdf",
+      "name": "横浜市手数料条例の一部改正",
+      "number": "第63号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20221129_sannpi.pdf",
+      "name": "令和4年度横浜市一般会計補正予算(第5号)",
+      "number": "第57号議案"
+    },
+    {
+      "source": "https://www.city.yokohama.lg.jp/shikai/kiroku/kekka/kaihabetsu.files/20221129_sannpi.pdf",
+      "name": "横浜市一般職職員の給与に関する条例等の一部改正",
+      "number": "第56号議案"
+    }
+  ]
 }

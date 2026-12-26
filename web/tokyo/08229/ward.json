@@ -669,5 +669,227 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1795501313_doc_186_0.pdf",
+      "name": "稲敷市都市公園条例の一部改正について",
+      "number": "議案第100号"
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1795501313_doc_186_0.pdf",
+      "name": "稲敷市社会体育施設条例の一部改正について",
+      "number": "議案第98号"
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1795501313_doc_186_0.pdf",
+      "name": "稲敷市手数料徴収条例の一部改正について",
+      "number": "議案第97号"
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1795501313_doc_186_0.pdf",
+      "name": "稲敷市職員の給与に関する条例等の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1795501313_doc_186_0.pdf",
+      "name": "稲敷市立学校体育施設開放条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1795501317_doc_186_0.pdf",
+      "name": "令和8年度稲敷市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1795501317_doc_186_0.pdf",
+      "name": "令和8年度稲敷市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1795501317_doc_186_0.pdf",
+      "name": "令和8年度稲敷市一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1795501317_doc_186_0.pdf",
+      "name": "令和8年度稲敷市国民健康保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1795501317_doc_186_0.pdf",
+      "name": "令和8年度稲敷市介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1795501317_doc_186_0.pdf",
+      "name": "令和8年度稲敷市後期高齢者医療特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1795501317_doc_186_0.pdf",
+      "name": "令和8年度稲敷市下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1765517248_doc_186_0.pdf",
+      "name": "令和7年度稲敷市一般会計補正予算(第9号)",
+      "number": "議案第107号"
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1765517248_doc_186_0.pdf",
+      "name": "稲敷市手数料徴収条例の一部改正について",
+      "number": "議案第104号"
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1765517248_doc_186_0.pdf",
+      "name": "稲敷市印鑑条例の一部改正について",
+      "number": "議案第102号"
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1765517248_doc_186_0.pdf",
+      "name": "稲敷市職員の給与に関する条例等の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1764047188_doc_186_0.pdf",
+      "name": "令和7年度稲敷市国民健康保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1764047188_doc_186_0.pdf",
+      "name": "令和7年度稲敷市介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1764047188_doc_186_0.pdf",
+      "name": "令和7年度稲敷市古渡財産区特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1764047188_doc_186_0.pdf",
+      "name": "令和7年度稲敷市後期高齢者医療特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1764047188_doc_186_0.pdf",
+      "name": "令和7年度稲敷市介護サービス事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1764047188_doc_186_0.pdf",
+      "name": "令和7年度稲敷市工業用水道事業清算特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1764047188_doc_186_0.pdf",
+      "name": "令和7年度稲敷市下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1732596269_doc_186_0.pdf",
+      "name": "令和6年度稲敷市一般会計補正予算(第5号)",
+      "number": "議案第111号"
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1732596269_doc_186_0.pdf",
+      "name": "稲敷市都市公園条例の一部改正について",
+      "number": "議案第108号"
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1732596269_doc_186_0.pdf",
+      "name": "稲敷市立学校体育施設開放条例の一部改正について",
+      "number": "議案第106号"
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1732596269_doc_186_0.pdf",
+      "name": "稲敷市社会体育施設条例の一部改正について",
+      "number": "議案第105号"
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1732596269_doc_186_0.pdf",
+      "name": "稲敷市立学校設置条例の一部改正について",
+      "number": "議案第103号"
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1732596269_doc_186_0.pdf",
+      "name": "稲敷市手数料徴収条例の一部改正について",
+      "number": "議案第102号"
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1732596269_doc_186_0.pdf",
+      "name": "稲敷市職員の給与に関する条例の一部改正について",
+      "number": "議案第101号"
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1732596269_doc_186_0.pdf",
+      "name": "稲敷市医療福祉費支給に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1732596269_doc_186_0.pdf",
+      "name": "稲敷市職員の給与に関する条例等の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1695967735_doc_186_0.pdf",
+      "name": "令和5年度稲敷市一般会計補正予算(第5号)",
+      "number": "議案第63号"
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1695967735_doc_186_0.pdf",
+      "name": "稲敷市職員の給与に関する条例の一部改正について",
+      "number": "議案第60号"
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1695967735_doc_186_0.pdf",
+      "name": "稲敷市職員の特殊勤務手当に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1682309865_doc_186_0.pdf",
+      "name": "令和5年度稲敷市一般会計補正予算(第2号)",
+      "number": "議案第46号"
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1682309865_doc_186_0.pdf",
+      "name": "稲敷市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1682309865_doc_186_0.pdf",
+      "name": "稲敷市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1682309865_doc_186_0.pdf",
+      "name": "稲敷市国民健康保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1682309865_doc_186_0.pdf",
+      "name": "令和4年度稲敷市一般会計補正予算(第12号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1682309865_doc_186_0.pdf",
+      "name": "令和4年度稲敷市国民健康保険特別会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1658308844_doc_186_0.pdf",
+      "name": "令和4年度稲敷市下水道事業会計補正予算(第1号)",
+      "number": "議案第59号"
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1658308844_doc_186_0.pdf",
+      "name": "令和4年度稲敷市水道事業会計補正予算(第1号)",
+      "number": "議案第58号"
+    },
+    {
+      "source": "https://www.city.inashiki.lg.jp/data/doc/1658308844_doc_186_0.pdf",
+      "name": "令和4年度稲敷市一般会計補正予算(第5号)",
+      "number": "議案第57号"
+    }
+  ]
 }

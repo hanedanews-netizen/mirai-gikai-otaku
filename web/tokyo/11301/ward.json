@@ -101,6 +101,14 @@
     },
     {
       "year": 2025,
+      "title": "第57号議案(令和7年12月定例会)",
+      "url": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/2025-12gi57go.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
       "title": "令和7年9月議案処理結果一覧",
       "url": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R7-9kekka.pdf",
       "checked": "2026-12-26",
@@ -130,8 +138,202 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年12月定例会予定表",
+      "url": "https://inamachi.gsl-service.net/doc/2019122700123/file_contents/2024-12Tkaikiyotei.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年9月定例会予定表",
+      "url": "https://inamachi.gsl-service.net/doc/2019122700123/file_contents/2024-9Tkaikiyotei.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年6月定例会予定表",
+      "url": "https://inamachi.gsl-service.net/doc/2019122700123/file_contents/2024-6Tkaikiyotei.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年3月定例会予定表",
+      "url": "https://inamachi.gsl-service.net/doc/2019122700123/file_contents/2024-3Tkaikiyotei.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年12月定例会予定表",
+      "url": "https://inamachi.gsl-service.net/doc/2019122700123/file_contents/2023-12Tkaikiyotei.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年9月定例会予定表",
+      "url": "https://inamachi.gsl-service.net/doc/2019122700123/file_contents/2023-9Tkaikiyotei.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年6月定例会予定表",
+      "url": "https://inamachi.gsl-service.net/doc/2019122700123/file_contents/2023-6Tkaikiyotei.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "令和5年5月臨時会予定表",
+      "url": "https://inamachi.gsl-service.net/doc/2019122700123/file_contents/2023-5Rkaikiyotei.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 50
+    },
+    {
+      "year": 2023,
+      "title": "令和5年3月定例会予定表",
+      "url": "https://inamachi.gsl-service.net/doc/2019122700123/file_contents/2023-3Tkaikiyotei.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R8-12kekka.pdf",
+      "name": "令和8年度伊奈町一般会計補正予算(第8号)",
+      "number": "第92号議案"
+    },
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R8-12-ichiran.pdf",
+      "name": "令和8年度伊奈町介護保険特別会計補正予算(第4号)",
+      "number": "第88号議案"
+    },
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R8-12-ichiran.pdf",
+      "name": "令和8年度伊奈町国民健康保険特別会計補正予算(第3号)",
+      "number": "第87号議案"
+    },
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R8-12-ichiran.pdf",
+      "name": "令和8年度伊奈町一般会計補正予算(第7号)",
+      "number": "第86号議案"
+    },
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R8-12-ichiran.pdf",
+      "name": "伊奈町子ども医療費支給に関する条例等の一部を改正する条例",
+      "number": "第85号議案"
+    },
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R8-12-ichiran.pdf",
+      "name": "伊奈町特別職の職員で非常勤の者等の報酬及び費用弁償に関する条例の一部を改正する条例",
+      "number": "第83号議案"
+    },
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R8-12-ichiran.pdf",
+      "name": "令和8年度伊奈町公共下水道事業会計補正予算(第2号)",
+      "number": "第82号議案"
+    },
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R8-12-ichiran.pdf",
+      "name": "令和8年度伊奈町水道事業会計補正予算(第3号)",
+      "number": "第81号議案"
+    },
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R8-12-ichiran.pdf",
+      "name": "令和8年度伊奈町介護保険特別会計補正予算(第3号)",
+      "number": "第80号議案"
+    },
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R8-12-ichiran.pdf",
+      "name": "令和8年度伊奈町中部特定土地区画整理事業特別会計補正予算(第2号)",
+      "number": "第79号議案"
+    },
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R8-12-ichiran.pdf",
+      "name": "令和8年度伊奈町国民健康保険特別会計補正予算(第2号)",
+      "number": "第78号議案"
+    },
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R8-12-ichiran.pdf",
+      "name": "令和8年度伊奈町一般会計補正予算(第6号)",
+      "number": "第77号議案"
+    },
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R8-12-ichiran.pdf",
+      "name": "伊奈町職員の給与に関する条例の一部を改正する条例",
+      "number": "第76号議案"
+    },
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R7-12kekka.pdf",
+      "name": "令和7年度伊奈町一般会計補正予算(第9号)",
+      "number": "第75号議案"
+    },
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R7-12kekka.pdf",
+      "name": "令和7年度伊奈町介護保険特別会計補正予算(第4号)",
+      "number": "第68号議案"
+    },
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R7-12kekka.pdf",
+      "name": "令和7年度伊奈町国民健康保険特別会計補正予算(第3号)",
+      "number": "第67号議案"
+    },
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R7-12kekka.pdf",
+      "name": "令和7年度伊奈町一般会計補正予算(第8号)",
+      "number": "第66号議案"
+    },
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R7-12kekka.pdf",
+      "name": "伊奈町職員の給与に関する条例の一部を改正する条例",
+      "number": "第65号議案"
+    },
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R7-12kekka.pdf",
+      "name": "令和7年度伊奈町公共下水道事業会計補正予算(第2号)",
+      "number": "第62号議案"
+    },
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R7-12kekka.pdf",
+      "name": "令和7年度伊奈町水道事業会計補正予算(第2号)",
+      "number": "第61号議案"
+    },
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R7-12kekka.pdf",
+      "name": "令和7年度伊奈町介護保険特別会計補正予算(第3号)",
+      "number": "第60号議案"
+    },
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R7-12kekka.pdf",
+      "name": "令和7年度伊奈町国民健康保険特別会計補正予算(第2号)",
+      "number": "第58号議案"
+    },
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/R7-12kekka.pdf",
+      "name": "令和7年度伊奈町一般会計補正予算(第7号)",
+      "number": "第57号議案"
+    },
+    {
+      "source": "https://inamachi.gsl-service.net/doc/2019122700147/file_contents/2025-12gi57go.pdf",
+      "name": "令和7年度伊奈町の一般会計補正予算(第7号)",
+      "number": ""
+    }
+  ]
 }

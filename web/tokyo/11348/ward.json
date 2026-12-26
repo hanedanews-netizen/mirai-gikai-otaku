@@ -120,5 +120,422 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1783578612_doc_63_0.pdf",
+      "name": "鳩山町地域包括ケアセンター条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1783578612_doc_63_0.pdf",
+      "name": "令和8年度鳩山町一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1771460671_doc_65_0.pdf",
+      "name": "鳩山町行政手続条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1771460671_doc_65_0.pdf",
+      "name": "鳩山町国民健康保険税条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1771460671_doc_65_0.pdf",
+      "name": "鳩山町介護保険条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1771460671_doc_65_0.pdf",
+      "name": "令和7年度鳩山町一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1771460671_doc_65_0.pdf",
+      "name": "令和7年度鳩山町国民健康保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1771460671_doc_65_0.pdf",
+      "name": "令和7年度鳩山町後期高齢者医療特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1771460671_doc_65_0.pdf",
+      "name": "令和7年度鳩山町介護保険特別会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1771460671_doc_65_0.pdf",
+      "name": "令和7年度鳩山町水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1771460671_doc_65_0.pdf",
+      "name": "令和7年度鳩山町下水道事業会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1771460671_doc_65_0.pdf",
+      "name": "令和8年度鳩山町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1771460671_doc_65_0.pdf",
+      "name": "令和8年度鳩山町国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1771460671_doc_65_0.pdf",
+      "name": "令和8年度鳩山町後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1771460671_doc_65_0.pdf",
+      "name": "令和8年度鳩山町介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1771460671_doc_65_0.pdf",
+      "name": "令和8年度鳩山町水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1771460671_doc_65_0.pdf",
+      "name": "令和8年度鳩山町下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1766024210_doc_65_0.pdf",
+      "name": "鳩山町手話言語条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1766024210_doc_65_0.pdf",
+      "name": "鳩山町税条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1766024210_doc_65_0.pdf",
+      "name": "令和6年度鳩山町一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1766024210_doc_65_0.pdf",
+      "name": "令和7年度鳩山町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1766024210_doc_65_0.pdf",
+      "name": "令和7年度鳩山町国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1766024210_doc_65_0.pdf",
+      "name": "令和7年度鳩山町後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1766024210_doc_65_0.pdf",
+      "name": "令和7年度鳩山町介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1766024210_doc_65_0.pdf",
+      "name": "令和7年度鳩山町水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1766024210_doc_65_0.pdf",
+      "name": "令和7年度鳩山町下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1766024210_doc_65_0.pdf",
+      "name": "鳩山町企業誘致条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1766024210_doc_65_0.pdf",
+      "name": "令和7年度鳩山町一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1766024210_doc_65_0.pdf",
+      "name": "令和7年度鳩山町一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1766024210_doc_65_0.pdf",
+      "name": "令和7年度鳩山町一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1766024210_doc_65_0.pdf",
+      "name": "鳩山町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1762410701_doc_63_0.pdf",
+      "name": "鳩山町犯罪被害者等支援条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1762410701_doc_63_0.pdf",
+      "name": "鳩山町介護保険条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1762410701_doc_63_0.pdf",
+      "name": "令和5年度鳩山町一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1762410701_doc_63_0.pdf",
+      "name": "令和6年度鳩山町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1762410701_doc_63_0.pdf",
+      "name": "令和6年度鳩山町国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1762410701_doc_63_0.pdf",
+      "name": "令和6年度鳩山町後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1762410701_doc_63_0.pdf",
+      "name": "令和6年度鳩山町介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1762410701_doc_63_0.pdf",
+      "name": "令和6年度鳩山町水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1762410701_doc_63_0.pdf",
+      "name": "令和6年度鳩山町下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1762410701_doc_63_0.pdf",
+      "name": "鳩山町税条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1762410701_doc_63_0.pdf",
+      "name": "令和6年度鳩山町一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1762410701_doc_63_0.pdf",
+      "name": "令和6年度鳩山町一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1762410701_doc_63_0.pdf",
+      "name": "令和6年度鳩山町一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1762410701_doc_63_0.pdf",
+      "name": "鳩山町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1762410701_doc_63_0.pdf",
+      "name": "鳩山町国民健康保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1703736989_doc_63_0.pdf",
+      "name": "鳩山町水防団条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1703736989_doc_63_0.pdf",
+      "name": "鳩山町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1703736989_doc_63_0.pdf",
+      "name": "鳩山町国民健康保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1703736989_doc_63_0.pdf",
+      "name": "令和4年度鳩山町一般会計補正予算(第10号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1703736989_doc_63_0.pdf",
+      "name": "令和5年度鳩山町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1703736989_doc_63_0.pdf",
+      "name": "令和5年度鳩山町国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1703736989_doc_63_0.pdf",
+      "name": "令和5年度鳩山町後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1703736989_doc_63_0.pdf",
+      "name": "令和5年度鳩山町介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1703736989_doc_63_0.pdf",
+      "name": "令和5年度鳩山町水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1703736989_doc_63_0.pdf",
+      "name": "令和5年度鳩山町下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1703736989_doc_63_0.pdf",
+      "name": "鳩山町議会基本条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1703736989_doc_63_0.pdf",
+      "name": "鳩山町税条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1703736989_doc_63_0.pdf",
+      "name": "鳩山町印鑑条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1703736989_doc_63_0.pdf",
+      "name": "令和5年度鳩山町一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1703736989_doc_63_0.pdf",
+      "name": "令和5年度鳩山町一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1703736989_doc_63_0.pdf",
+      "name": "令和5年度鳩山町一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1703736989_doc_63_0.pdf",
+      "name": "鳩山町議会委員会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1703736989_doc_63_0.pdf",
+      "name": "鳩山町手数料徴収条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1703736989_doc_63_0.pdf",
+      "name": "令和5年度鳩山町一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1675144084_doc_63_0.pdf",
+      "name": "鳩山町健康長寿のまちづくり推進条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1675144084_doc_63_0.pdf",
+      "name": "鳩山町個人情報保護条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1675144084_doc_63_0.pdf",
+      "name": "鳩山町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1675144084_doc_63_0.pdf",
+      "name": "令和4年度鳩山町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1675144084_doc_63_0.pdf",
+      "name": "令和4年度鳩山町国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1675144084_doc_63_0.pdf",
+      "name": "令和4年度鳩山町後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1675144084_doc_63_0.pdf",
+      "name": "令和4年度鳩山町農業集落排水事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1675144084_doc_63_0.pdf",
+      "name": "令和4年度鳩山町介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1675144084_doc_63_0.pdf",
+      "name": "令和4年度鳩山町水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1675144084_doc_63_0.pdf",
+      "name": "鳩山町議会基本条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1675144084_doc_63_0.pdf",
+      "name": "令和4年度鳩山町一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1675144084_doc_63_0.pdf",
+      "name": "令和4年度鳩山町一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1675144084_doc_63_0.pdf",
+      "name": "令和4年度鳩山町一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1675144084_doc_63_0.pdf",
+      "name": "令和4年度鳩山町水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1675144084_doc_63_0.pdf",
+      "name": "令和4年度鳩山町一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1675144084_doc_63_0.pdf",
+      "name": "令和4年度鳩山町一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1675144084_doc_63_0.pdf",
+      "name": "鳩山町税条例等の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hatoyama.saitama.jp/data/doc/1675144084_doc_63_0.pdf",
+      "name": "鳩山町梅沢集会所条例を廃止する条例",
+      "number": ""
+    }
+  ]
 }

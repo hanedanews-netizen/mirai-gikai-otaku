@@ -140,6 +140,13 @@
       "sequence": 20
     },
     {
+      "year": 2024,
+      "title": "2024年 議案",
+      "url": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
       "year": 2023,
       "title": "第156号(第3回定例会/令和5年(2023年)11月1日発行)",
       "url": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori156.pdf",
@@ -180,6 +187,21 @@
       "sequence": 20
     },
     {
+      "year": 2023,
+      "title": "2023年 議案",
+      "url": "https://www.city.miura.kanagawa.jp/material/files/group/44/r5-4gian.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会 第4回定例会(12月6日~12月16日)",
+      "url": "https://www.city.miura.kanagawa.jp/material/files/group/44/singikekka_r4-4.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
       "year": 2022,
       "title": "第151号(第3回定例会/令和4年(2022年)11月1日発行)",
       "url": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori151.pdf",
@@ -213,5 +235,592 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori165.pdf",
+      "name": "三浦市市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori165.pdf",
+      "name": "三浦市みどりの条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori165.pdf",
+      "name": "三浦市水道事業給水条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori165.pdf",
+      "name": "令和7年度三浦市一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori165.pdf",
+      "name": "令和7年度三浦市国民健康保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori165.pdf",
+      "name": "令和7年度三浦市後期高齢者医療事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori165.pdf",
+      "name": "令和7年度三浦市介護保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori165.pdf",
+      "name": "令和7年度三浦市市場事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori165.pdf",
+      "name": "令和7年度三浦市公共下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori165.pdf",
+      "name": "三浦市職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori165.pdf",
+      "name": "三浦市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori165.pdf",
+      "name": "三浦市特別職の職員の給与及び旅費に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori165.pdf",
+      "name": "三浦市病院事業管理者の給与及び旅費に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori165.pdf",
+      "name": "三浦市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori165.pdf",
+      "name": "三浦市下水道条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori164.pdf",
+      "name": "令和7年度三浦市公共下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori164.pdf",
+      "name": "三浦市特別職の職員の給与及び旅費に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori164.pdf",
+      "name": "令和7年度三浦市一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori161.pdf",
+      "name": "令和6年度三浦市一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori161.pdf",
+      "name": "三浦市職員の給与に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori161.pdf",
+      "name": "三浦市市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori161.pdf",
+      "name": "三浦市道路占用料条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori161.pdf",
+      "name": "令和6年度三浦市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori161.pdf",
+      "name": "令和6年度三浦市国民健康保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori161.pdf",
+      "name": "令和6年度三浦市後期高齢者医療事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori161.pdf",
+      "name": "令和6年度三浦市介護保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori161.pdf",
+      "name": "令和6年度三浦市市場事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori161.pdf",
+      "name": "令和6年度三浦市水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori160.pdf",
+      "name": "三浦市立学校設置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori160.pdf",
+      "name": "令和6年度三浦市一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori157.pdf",
+      "name": "三浦市職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori157.pdf",
+      "name": "三浦市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori157.pdf",
+      "name": "三浦市病院事業企業職員の給与の種類及び基準に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori157.pdf",
+      "name": "三浦市特別職の職員の給与及び旅費に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori157.pdf",
+      "name": "三浦市病院事業管理者の給与及び旅費に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori157.pdf",
+      "name": "三浦市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori157.pdf",
+      "name": "三浦市市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori157.pdf",
+      "name": "令和5年度三浦市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori157.pdf",
+      "name": "令和5年度三浦市国民健康保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori157.pdf",
+      "name": "令和5年度三浦市介護保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori157.pdf",
+      "name": "令和5年度三浦市市場事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori157.pdf",
+      "name": "令和5年度三浦市公共下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori157.pdf",
+      "name": "三浦市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori157.pdf",
+      "name": "令和5年度三浦市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "name": "令和6年度三浦市一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "name": "令和6年度の三浦市一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "name": "令和6年度三浦市一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "name": "令和6年度の三浦市一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "name": "三浦市職員の給与に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "name": "三浦市職員の給与に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "name": "三浦市消防団条例等の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "name": "三浦市まちづくり条例等の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "name": "三浦市議会の個人情報の保護に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "name": "三浦市職員の給与に関する条例等の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "name": "三浦市道路占用料条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "name": "三浦市道路占用料条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "name": "三浦市河川占用料条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "name": "令和6年度三浦市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "name": "令和6年度の三浦市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "name": "令和6年度三浦市国民健康保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "name": "令和6年度の三浦市国民健康保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "name": "令和6年度の三浦市後期高齢者医療事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "name": "令和6年度三浦市介護保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "name": "令和6年度の三浦市介護保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "name": "令和6年度三浦市市場事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "name": "令和6年度の三浦市市場事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r6-4gian.pdf",
+      "name": "令和6年度三浦市水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori156.pdf",
+      "name": "三浦市水道事業給水条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori156.pdf",
+      "name": "三浦市下水道条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori156.pdf",
+      "name": "令和5年度三浦市一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori156.pdf",
+      "name": "令和5年度三浦市市場事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori156.pdf",
+      "name": "三浦市印鑑条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori152.pdf",
+      "name": "三浦市市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r5-4gian.pdf",
+      "name": "三浦市職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r5-4gian.pdf",
+      "name": "三浦市単純労務職員の給与の種類及び基準に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r5-4gian.pdf",
+      "name": "三浦市職員の育児休業等に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r5-4gian.pdf",
+      "name": "令和5年度三浦市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r5-4gian.pdf",
+      "name": "令和5年度の三浦市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r5-4gian.pdf",
+      "name": "令和5年度三浦市国民健康保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r5-4gian.pdf",
+      "name": "令和5年度の三浦市国民健康保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r5-4gian.pdf",
+      "name": "令和5年度三浦市介護保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r5-4gian.pdf",
+      "name": "令和5年度の三浦市介護保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r5-4gian.pdf",
+      "name": "令和5年度三浦市市場事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r5-4gian.pdf",
+      "name": "令和5年度の三浦市市場事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r5-4gian.pdf",
+      "name": "令和5年度三浦市公共下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r5-4gian.pdf",
+      "name": "令和5年度三浦市公共下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r5-4gian.pdf",
+      "name": "三浦市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r5-4gian.pdf",
+      "name": "令和5年度三浦市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/r5-4gian.pdf",
+      "name": "令和5年度の三浦市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/singikekka_r4-4.pdf",
+      "name": "令和4年度三浦市一般会計補正予算(第6号)",
+      "number": "議案第84号"
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/singikekka_r4-4.pdf",
+      "name": "令和4年度三浦市公共下水道事業会計補正予算(第2号)",
+      "number": "議案第83号"
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/singikekka_r4-4.pdf",
+      "name": "令和4年度三浦市病院事業会計補正予算(第1号)",
+      "number": "議案第82号"
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/singikekka_r4-4.pdf",
+      "name": "令和4年度三浦市市場事業特別会計補正予算(第2号)",
+      "number": "議案第81号"
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/singikekka_r4-4.pdf",
+      "name": "令和4年度三浦市介護保険事業特別会計補正予算(第1号)",
+      "number": "議案第80号"
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/singikekka_r4-4.pdf",
+      "name": "令和4年度三浦市後期高齢者医療事業特別会計補正予算(第1号)",
+      "number": "議案第79号"
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/singikekka_r4-4.pdf",
+      "name": "令和4年度三浦市国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議案第78号"
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/singikekka_r4-4.pdf",
+      "name": "令和4年度三浦市一般会計補正予算(第5号)",
+      "number": "議案第77号"
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/singikekka_r4-4.pdf",
+      "name": "三浦市市税条例の一部を改正する条例",
+      "number": "議案第65号"
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/singikekka_r4-4.pdf",
+      "name": "三浦市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "number": "議案第64号"
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/singikekka_r4-4.pdf",
+      "name": "三浦市病院事業管理者の給与及び旅費に関する条例の一部を改正する条例",
+      "number": "議案第63号"
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/singikekka_r4-4.pdf",
+      "name": "三浦市特別職の職員の給与及び旅費に関する条例の一部を改正する条例",
+      "number": "議案第62号"
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/singikekka_r4-4.pdf",
+      "name": "三浦市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "number": "議案第61号"
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/singikekka_r4-4.pdf",
+      "name": "三浦市職員の給与に関する条例の一部を改正する条例",
+      "number": "議案第60号"
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/singikekka_r4-4.pdf",
+      "name": "三浦市病院事業企業職員の給与の種類及び基準に関する条例の一部を改正する条例",
+      "number": "議案第59号"
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/singikekka_r4-4.pdf",
+      "name": "三浦市職員の退職手当に関する条例の一部を改正する条例",
+      "number": "議案第57号"
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/singikekka_r4-4.pdf",
+      "name": "三浦市職員の懲戒の手続及び効果に関する条例等の一部を改正する条例",
+      "number": "議案第56号"
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/singikekka_r4-4.pdf",
+      "name": "三浦市職員の定年等に関する条例の一部を改正する条例",
+      "number": "議案第55号"
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/singikekka_r4-4.pdf",
+      "name": "三浦市印鑑条例の一部を改正する条例",
+      "number": "議案第54号"
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori151.pdf",
+      "name": "三浦市職員の育児休業等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori151.pdf",
+      "name": "三浦市三崎水産物地方卸売市場条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori151.pdf",
+      "name": "令和4年度三浦市一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori151.pdf",
+      "name": "令和4年度三浦市市場事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori151.pdf",
+      "name": "令和4年度三浦市一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori148.pdf",
+      "name": "三浦市水道事業給水条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori148.pdf",
+      "name": "三浦市道路占用料条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori148.pdf",
+      "name": "三浦市部設置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miura.kanagawa.jp/material/files/group/44/dayori148.pdf",
+      "name": "三浦市下水道条例の一部を改正する条例",
+      "number": ""
+    }
+  ]
 }

@@ -5,6 +5,14 @@
   "sources": [
     {
       "year": 2026,
+      "title": "令和8年第3回臨時会開催|組織・業務案内|東京都新島村",
+      "url": "https://www.niijima.com/soshiki/gikaijimukyoku/news/2026-1019-1006-28.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
       "title": "議会だより第117号(令和8年8月)",
       "url": "https://www.niijima.com/gikai/gikaidayori/2026/2026-0812-0926-28.html",
       "checked": "2026-12-26",
@@ -171,5 +179,12 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.niijima.com/soshiki/gikaijimukyoku/news/2026-1019-1006-28.html",
+      "name": "令和8年度一般会計補正予算",
+      "number": ""
+    }
+  ]
 }

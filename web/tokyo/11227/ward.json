@@ -460,5 +460,437 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "埼玉県市町村総合事務組合を組織する地方公共団体の数の減少及び同組合の規約の変更について",
+      "number": "議案第94号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞地区一部事務組合の共同処理する事務の変更及び規約変更について",
+      "number": "議案第93号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "監査委員選任に関する同意を求めることについて",
+      "number": "議案第92号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "財産の処分について",
+      "number": "議案第79号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "財産の無償貸付けについて",
+      "number": "議案第77号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市職員等の旅費に関する条例",
+      "number": "議案第76号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市児童生徒の自殺が起きたときの背景詳細調査委員会条例",
+      "number": "議案第75号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市下水道条例の一部を改正する条例",
+      "number": "議案第74号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市水道事業給水条例の一部を改正する条例",
+      "number": "議案第73号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例",
+      "number": "議案第72号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市道路占用料徴収条例の一部を改正する条例",
+      "number": "議案第71号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市農業委員会の委員の定数を定める条例の一部を改正する条例",
+      "number": "議案第70号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市乳児等通園支援事業の設備及び運営の基準に関する条例の一部を改正する条例",
+      "number": "議案第69号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市特定教育・保育施設、特定地域型保育事業及び特定乳児等通園支援事業の運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議案第68号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の一部を改正する条例",
+      "number": "議案第67号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議案第66号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市保育園設置及び管理条例の一部を改正する条例",
+      "number": "議案第65号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市集会施設設置及び管理条例の一部を改正する条例",
+      "number": "議案第64号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市コミュニティセンター設置及び管理条例の一部を改正する条例",
+      "number": "議案第63号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "溝沼子どもプール設置及び管理条例の一部を改正する条例",
+      "number": "議案第62号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市公民館設置及び管理条例の一部を改正する条例",
+      "number": "議案第61号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市手数料徴収条例の一部を改正する条例",
+      "number": "議案第60号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "市長及び副市長の給与等に関する条例等の一部を改正する条例",
+      "number": "議案第59号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市職員の給与に関する条例の一部を改正する条例",
+      "number": "議案第58号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市自転車駐車場設置及び管理条例の一部を改正する条例",
+      "number": "議案第57号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市部室設置条例の一部を改正する条例",
+      "number": "議案第56号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "​​令和8年度(2026年度)朝霞市下水道事業会計補正予算(第1号)",
+      "number": "議案第55号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "令和8年度(2026年度)朝霞市水道事業会計補正予算(第1号)",
+      "number": "議案第54号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "​​令和8年度(2026年度)朝霞市介護保険特別会計補正予算(第2号)",
+      "number": "議案第52号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen12gatushichouteishutugiannogoannnai.html",
+      "name": "令和8年度(2026年度)朝霞市一般会計補正予算(第4号)",
+      "number": "議案第50号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/114254.pdf",
+      "name": "朝霞市議会の個人情報の保護に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen10gaturinzishichouteishutugiannogoannnai.html",
+      "name": "工事請負契約の変更契約の締結について",
+      "number": "議案第49号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen9gatushichouteishutugiannogoannnai.html",
+      "name": "人権擁護委員候補者の推薦に関する意見を求めることについて",
+      "number": "議案第45号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen9gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市障害者ふれあいセンター設置及び管理条例の一部を改正する条例",
+      "number": "議案第42号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen9gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市税条例の一部を改正する条例",
+      "number": "議案第41号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen9gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市印鑑条例の一部を改正する条例",
+      "number": "議案第40号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen9gatushichouteishutugiannogoannnai.html",
+      "name": "令和7年度(2025年度)朝霞市一般会計歳入歳出決算認定について",
+      "number": "議案第30号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen6gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市介護保険条例の一部を改正する条例",
+      "number": "議案第27号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen6gatushichouteishutugiannogoannnai.html",
+      "name": "地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例",
+      "number": "議案第26号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen6gatushichouteishutugiannogoannnai.html",
+      "name": "令和8年度(2026年度)朝霞市一般会計補正予算(第1号)",
+      "number": "議案第25号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen6gatushichouteishutugiannogoannnai.html",
+      "name": "専決処分の承認を求めることについて",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen3gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市総合福祉センター設置及び管理条例の一部を改正する条例",
+      "number": "議案第21号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen3gatushichouteishutugiannogoannnai.html",
+      "name": "固定資産評価審査委員会委員選任に関する同意を求めることについて",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen3gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen3gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市機構改革に伴う関係条例の整理に関する条例",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen3gatushichouteishutugiannogoannnai.html",
+      "name": "朝霞市国民健康保険税条例の一部を改正する条例",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen3gatushichouteishutugiannogoannnai.html",
+      "name": "職員の勤務時間、休日及び休暇に関する条例の一部を改正する条例",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen3gatushichouteishutugiannogoannnai.html",
+      "name": "令和7年度(2025年度)朝霞市後期高齢者医療特別会計補正予算(第3号)",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen3gatushichouteishutugiannogoannnai.html",
+      "name": "令和7年度(2025年度)朝霞市介護保険特別会計補正予算(第2号)",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen3gatushichouteishutugiannogoannnai.html",
+      "name": "令和7年度(2025年度)朝霞市国民健康保険特別会計補正予算(第3号)",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen3gatushichouteishutugiannogoannnai.html",
+      "name": "令和7年度(2025年度)朝霞市一般会計補正予算(第7号)",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen3gatushichouteishutugiannogoannnai.html",
+      "name": "令和8年度(2026年度)朝霞市下水道事業会計予算",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen3gatushichouteishutugiannogoannnai.html",
+      "name": "令和8年度(2026年度)朝霞市水道事業会計予算",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen3gatushichouteishutugiannogoannnai.html",
+      "name": "令和8年度(2026年度)朝霞市後期高齢者医療特別会計予算",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen3gatushichouteishutugiannogoannnai.html",
+      "name": "令和8年度(2026年度)朝霞市介護保険特別会計予算",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen3gatushichouteishutugiannogoannnai.html",
+      "name": "令和8年度(2026年度)朝霞市国民健康保険特別会計予算",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen3gatushichouteishutugiannogoannnai.html",
+      "name": "令和8年度(2026年度)朝霞市一般会計予算",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/soshiki/4/reiwa8nen1gaturinzishichouteishutugiannogoannnai.html",
+      "name": "令和7年度(2025年度)朝霞市一般会計補正予算(第6号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/107343.pdf",
+      "name": "朝霞市部室設置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/107343.pdf",
+      "name": "朝霞市職員定数条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/107343.pdf",
+      "name": "朝霞市職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/107343.pdf",
+      "name": "朝霞市手数料徴収条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/107343.pdf",
+      "name": "朝霞市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/107343.pdf",
+      "name": "朝霞市放課後児童クラブの設備及び運営の基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/107343.pdf",
+      "name": "朝霞市下水道条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/107343.pdf",
+      "name": "朝霞市駐車場設置及び管理条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/105138.pdf",
+      "name": "朝霞市個人番号の利用に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/105138.pdf",
+      "name": "朝霞市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/105138.pdf",
+      "name": "朝霞市重度心身障害者医療費の支給に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/105138.pdf",
+      "name": "朝霞市企業職員の給与の種類及び基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/105138.pdf",
+      "name": "朝霞市水道事業給水条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/98913.pdf",
+      "name": "朝霞市児童虐待防止等検討委員会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/98913.pdf",
+      "name": "朝霞市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/98913.pdf",
+      "name": "朝霞市体育施設設置及び管理条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/98913.pdf",
+      "name": "朝霞市職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/98913.pdf",
+      "name": "朝霞市議会の個人情報の保護に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/91430.pdf",
+      "name": "朝霞市議会委員会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/91467.pdf",
+      "name": "朝霞市印鑑条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/91467.pdf",
+      "name": "朝霞市職員定数条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/91467.pdf",
+      "name": "朝霞市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/91467.pdf",
+      "name": "朝霞市道路占用料徴収条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/91467.pdf",
+      "name": "朝霞市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/83380.pdf",
+      "name": "朝霞市職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/83380.pdf",
+      "name": "朝霞市手数料徴収条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/81303.pdf",
+      "name": "朝霞市税条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.asaka.lg.jp/uploaded/attachment/81303.pdf",
+      "name": "朝霞市手数料徴収条例等の一部を改正する条例",
+      "number": ""
+    }
+  ]
 }

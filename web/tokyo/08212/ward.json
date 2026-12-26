@@ -116,6 +116,14 @@
     },
     {
       "year": 2023,
+      "title": "R05.06.01令和5年常陸太田市第3回定例会(第1号)",
+      "url": "https://www.city.hitachiota.ibaraki.jp/data/doc/1692159620_doc_94_0.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
       "title": "令和5年第4回臨時会(7月)",
       "url": "https://www.city.hitachiota.ibaraki.jp/shigikai/others/kaigiroku/page009358.html",
       "checked": "2026-12-26",
@@ -152,6 +160,14 @@
       "url": "https://www.city.hitachiota.ibaraki.jp/shigikai/others/kaigiroku/index.html",
       "checked": "2026-12-26",
       "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "R04.09.01令和4年常陸太田市第5回定例会(第1号)",
+      "url": "https://www.city.hitachiota.ibaraki.jp/data/doc/1673847842_doc_94_0.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 150
     },
     {
       "year": 2022,
@@ -211,5 +227,107 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.hitachiota.ibaraki.jp/data/doc/1692159620_doc_94_0.pdf",
+      "name": "令和5年度常陸太田市一般会計補正予算(第3号)について",
+      "number": "議案第43号"
+    },
+    {
+      "source": "https://www.city.hitachiota.ibaraki.jp/data/doc/1692159620_doc_94_0.pdf",
+      "name": "常陸太田市個人番号の利用に関する条例の一部改正について",
+      "number": "議案第38号"
+    },
+    {
+      "source": "https://www.city.hitachiota.ibaraki.jp/data/doc/1692159620_doc_94_0.pdf",
+      "name": "常陸太田市職員定数条例の一部改正について",
+      "number": "議案第37号"
+    },
+    {
+      "source": "https://www.city.hitachiota.ibaraki.jp/data/doc/1692159620_doc_94_0.pdf",
+      "name": "令和4年度常陸太田市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hitachiota.ibaraki.jp/data/doc/1692159620_doc_94_0.pdf",
+      "name": "令和4年度常陸太田市水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hitachiota.ibaraki.jp/data/doc/1692159620_doc_94_0.pdf",
+      "name": "令和4年度常陸太田市簡易水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hitachiota.ibaraki.jp/data/doc/1692159620_doc_94_0.pdf",
+      "name": "令和4年度常陸太田市下水道事業等会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hitachiota.ibaraki.jp/data/doc/1692159620_doc_94_0.pdf",
+      "name": "常陸太田市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hitachiota.ibaraki.jp/data/doc/1692159620_doc_94_0.pdf",
+      "name": "常陸太田市国民健康保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hitachiota.ibaraki.jp/data/doc/1692159620_doc_94_0.pdf",
+      "name": "令和4年度一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hitachiota.ibaraki.jp/data/doc/1692159620_doc_94_0.pdf",
+      "name": "令和4年度一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hitachiota.ibaraki.jp/data/doc/1692159620_doc_94_0.pdf",
+      "name": "常陸太田市地域交流センターの設置及び管理に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hitachiota.ibaraki.jp/data/doc/1673847842_doc_94_0.pdf",
+      "name": "令和4年度常陸太田市簡易水道事業会計補正予算(第1号)",
+      "number": "議案第84号"
+    },
+    {
+      "source": "https://www.city.hitachiota.ibaraki.jp/data/doc/1673847842_doc_94_0.pdf",
+      "name": "令和4年度常陸太田市水道事業会計補正予算(第1号)について",
+      "number": "議案第83号"
+    },
+    {
+      "source": "https://www.city.hitachiota.ibaraki.jp/data/doc/1673847842_doc_94_0.pdf",
+      "name": "令和4年度常陸太田市介護保険特別会計補正予算(第1号)",
+      "number": "議案第82号"
+    },
+    {
+      "source": "https://www.city.hitachiota.ibaraki.jp/data/doc/1673847842_doc_94_0.pdf",
+      "name": "令和4年度常陸太田市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第81号"
+    },
+    {
+      "source": "https://www.city.hitachiota.ibaraki.jp/data/doc/1673847842_doc_94_0.pdf",
+      "name": "令和4年度常陸太田市国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第80号"
+    },
+    {
+      "source": "https://www.city.hitachiota.ibaraki.jp/data/doc/1673847842_doc_94_0.pdf",
+      "name": "令和4年度常陸太田市一般会計補正予算(第6号)について",
+      "number": "議案第79号"
+    },
+    {
+      "source": "https://www.city.hitachiota.ibaraki.jp/data/doc/1673847842_doc_94_0.pdf",
+      "name": "常陸太田市奨学資金貸与条例の一部改正について",
+      "number": "議案第68号"
+    },
+    {
+      "source": "https://www.city.hitachiota.ibaraki.jp/data/doc/1673847842_doc_94_0.pdf",
+      "name": "常陸太田市職員の育児休業等に関する条例の一部改正について",
+      "number": "議案第67号"
+    }
+  ]
 }

@@ -229,5 +229,22 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.isumi.lg.jp/material/files/group/51/8-3teireikaikaigikekka9-18.pdf",
+      "name": "いすみ市印鑑条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.isumi.lg.jp/material/files/group/51/kaigikekka7-3-2.pdf",
+      "name": "いすみ市空家等対策協議会設置条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.isumi.lg.jp/material/files/group/51/kaigikekka5-4.pdf",
+      "name": "いすみ市手数料条例の一部を改正する条例",
+      "number": ""
+    }
+  ]
 }

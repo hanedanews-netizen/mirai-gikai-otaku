@@ -73,6 +73,13 @@
       "topics": ""
     },
     {
+      "year": 2026,
+      "title": "2026年 議員提出議案第1号",
+      "url": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/014/366/giinnteisyutu.1.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "令和7年逗子市議会第4回定例会付議案件の議案等と審議結果等",
       "url": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1013545.html",
@@ -134,6 +141,13 @@
       "topics": ""
     },
     {
+      "year": 2025,
+      "title": "2025年 議員提出議案第2号",
+      "url": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/013/213/r7-3t-giin2.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
       "year": 2024,
       "title": "令和6年逗子市議会第4回定例会付議案件の議案等と審議結果等",
       "url": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1012027.html",
@@ -177,6 +191,13 @@
       "year": 2024,
       "title": "令和6年審議結果",
       "url": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/index.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年度一般会計・特別会計予算書及び予算に関する説明書(議案第23号~27号)",
+      "url": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/009/934/sasikae-070212.pdf",
       "checked": "2026-12-26",
       "topics": ""
     },
@@ -228,6 +249,20 @@
       "topics": ""
     },
     {
+      "year": 2023,
+      "title": "令和5年度一般会計・特別会計予算書及び予算に関する説明書(議案第18号~22号)",
+      "url": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/008/360/r5gian18-22.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "2023年 議員提出議案第1号",
+      "url": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/008/360/r5giinnteishutu1.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "令和4年以前の審議結果",
       "url": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008186/index.html",
@@ -243,5 +278,772 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1014913.html",
+      "name": "令和8年度逗子市下水道事業会計補正予算(第2号)",
+      "number": "議案第70号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1014913.html",
+      "name": "令和8年度逗子市介護保険事業特別会計補正予算(第2号)",
+      "number": "議案第69号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1014913.html",
+      "name": "令和8年度逗子市後期高齢者医療事業特別会計補正予算(第1号)",
+      "number": "議案第68号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1014913.html",
+      "name": "令和8年度逗子市国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議案第67号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1014913.html",
+      "name": "令和8年度逗子市一般会計補正予算(第3号)",
+      "number": "議案第66号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1014913.html",
+      "name": "逗子市火災予防条例の一部改正について",
+      "number": "議案第65号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1014913.html",
+      "name": "逗子市下水道条例の一部改正について",
+      "number": "議案第64号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1014913.html",
+      "name": "逗子市都市公園条例の一部改正について",
+      "number": "議案第63号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1014913.html",
+      "name": "逗子市小児の医療費の助成に関する条例の一部改正について",
+      "number": "議案第62号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1014913.html",
+      "name": "逗子市職員給与条例等の一部改正について",
+      "number": "議案第61号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1014662.html",
+      "name": "令和8年度逗子市一般会計補正予算(第2号)",
+      "number": "議案第49号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1014662.html",
+      "name": "逗子市景観条例の一部改正について",
+      "number": "議案第48号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1014662.html",
+      "name": "逗子市認可地縁団体印鑑条例の一部改正について",
+      "number": "議案第47号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1014366.html",
+      "name": "令和8年度逗子市介護保険事業特別会計補正予算(第1号)",
+      "number": "議案第40号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1014366.html",
+      "name": "令和8年度逗子市一般会計補正予算(第1号)",
+      "number": "議案第39号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1014366.html",
+      "name": "逗子市漁業振興センター条例の一部改正について",
+      "number": "議案第38号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1014366.html",
+      "name": "逗子市印鑑条例の一部改正について",
+      "number": "議案第37号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1014366.html",
+      "name": "逗子市議会議員政治倫理条例の一部改正について",
+      "number": "議員提出議案第1号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1013732.html",
+      "name": "令和8年度逗子市下水道事業会計予算",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1013732.html",
+      "name": "令和8年度逗子市介護保険事業特別会計予算",
+      "number": "議案第21号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1013732.html",
+      "name": "令和8年度逗子市後期高齢者医療事業特別会計予算",
+      "number": "議案第20号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1013732.html",
+      "name": "令和8年度逗子市国民健康保険事業特別会計予算",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1013732.html",
+      "name": "令和8年度逗子市一般会計予算",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1013732.html",
+      "name": "令和7年度逗子市下水道事業会計補正予算(第4号)",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1013732.html",
+      "name": "令和7年度逗子市介護保険事業特別会計補正予算(第3号)",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1013732.html",
+      "name": "令和7年度逗子市後期高齢者医療事業特別会計補正予算(第3号)",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1013732.html",
+      "name": "令和7年度逗子市国民健康保険事業特別会計補正予算(第3号)",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1013732.html",
+      "name": "令和7年度逗子市一般会計補正予算(第9号)",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1013732.html",
+      "name": "逗子市国民健康保険条例の一部改正について",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1013732.html",
+      "name": "逗子市職員の旅費に関する条例等の一部改正について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1013732.html",
+      "name": "逗子市職員給与条例及び逗子市一般職の任期付職員の採用等に関する条例の一部改正について",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1013732.html",
+      "name": "逗子市事務分掌条例の一部改正について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1013732.html",
+      "name": "逗子市情報公開条例の一部改正について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013728/1013732.html",
+      "name": "逗子市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1013727/1013733/1013734.html",
+      "name": "令和7年度逗子市一般会計補正予算(第7号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/014/366/giinnteisyutu.1.pdf",
+      "name": "逗子市議会議員政治倫理条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1013545.html",
+      "name": "令和7年度逗子市下水道事業会計補正予算(第3号)",
+      "number": "議案第68号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1013545.html",
+      "name": "令和7年度逗子市介護保険事業特別会計補正予算(第2号)",
+      "number": "議案第67号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1013545.html",
+      "name": "令和7年度逗子市後期高齢者医療事業特別会計補正予算(第2号)",
+      "number": "議案第66号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1013545.html",
+      "name": "令和7年度逗子市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "議案第65号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1013545.html",
+      "name": "令和7年度逗子市一般会計補正予算(第5号)",
+      "number": "議案第64号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1013545.html",
+      "name": "逗子市火災予防条例の一部改正について",
+      "number": "議案第63号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1013545.html",
+      "name": "逗子市下水道条例の一部改正について",
+      "number": "議案第62号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1013545.html",
+      "name": "逗子市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+      "number": "議案第60号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1013545.html",
+      "name": "逗子市保育所条例の一部改正について",
+      "number": "議案第59号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1013545.html",
+      "name": "逗子市職員給与条例等の一部改正について",
+      "number": "議案第58号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1013545.html",
+      "name": "逗子市常勤特別職職員の給与及び旅費に関する条例の一部改正について",
+      "number": "議案第57号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1013545.html",
+      "name": "逗子市議会議員及び逗子市長の選挙における選挙運動の公費負担に関する条例の一部改正について",
+      "number": "議案第55号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1013545.html",
+      "name": "逗子市行政手続条例の一部改正について",
+      "number": "議案第54号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1013545.html",
+      "name": "逗子市乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について",
+      "number": "議案第51号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1013545.html",
+      "name": "逗子市情報通信技術を活用した行政の推進等に関する条例の制定について",
+      "number": "議案第50号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1013213.html",
+      "name": "令和7年度逗子市後期高齢者医療事業特別会計補正予算(第1号)",
+      "number": "議案第41号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1013213.html",
+      "name": "令和7年度逗子市国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議案第40号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1013213.html",
+      "name": "令和7年度逗子市一般会計補正予算(第4号)",
+      "number": "議案第39号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1013213.html",
+      "name": "逗子市議会議員政治倫理条例の一部改正について",
+      "number": "議員提出議案第2号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1012809.html",
+      "name": "令和7年度逗子市介護保険事業特別会計補正予算(第1号)",
+      "number": "議案第30号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1012809.html",
+      "name": "令和7年度逗子市一般会計補正予算(第2号)",
+      "number": "議案第29号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1012809.html",
+      "name": "逗子市職員の育児休業等に関する条例の一部改正について",
+      "number": "議案第28号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1012368.html",
+      "name": "令和7年度逗子市下水道事業会計予算",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1012368.html",
+      "name": "令和7年度逗子市介護保険事業特別会計予算",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1012368.html",
+      "name": "令和7年度逗子市後期高齢者医療事業特別会計予算",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1012368.html",
+      "name": "令和7年度逗子市国民健康保険事業特別会計予算",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1012368.html",
+      "name": "令和7年度逗子市一般会計予算",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1012368.html",
+      "name": "令和6年度逗子市下水道事業会計補正予算(第3号)",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1012368.html",
+      "name": "令和6年度逗子市介護保険事業特別会計補正予算(第2号)",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1012368.html",
+      "name": "令和6年度逗子市後期高齢者医療事業特別会計補正予算(第2号)",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1012368.html",
+      "name": "令和6年度逗子市国民健康保険事業特別会計補正予算(第3号)",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1012368.html",
+      "name": "令和6年度逗子市一般会計補正予算(第7号)",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1012368.html",
+      "name": "逗子市営住宅条例の一部改正について",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1012368.html",
+      "name": "逗子市職員の退職手当に関する条例の一部改正について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1012363/1012364/1012368.html",
+      "name": "逗子市議会の個人情報の保護に関する条例の一部を改正する条例",
+      "number": "議員提出議案第1号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/013/213/r7-3t-giin2.pdf",
+      "name": "逗子市議会議員政治倫理条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1012027.html",
+      "name": "令和6年度逗子市下水道事業会計補正予算(第2号)",
+      "number": "議案第68号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1012027.html",
+      "name": "令和6年度逗子市介護保険事業特別会計補正予算(第1号)",
+      "number": "議案第67号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1012027.html",
+      "name": "令和6年度逗子市後期高齢者医療事業特別会計補正予算(第1号)",
+      "number": "議案第66号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1012027.html",
+      "name": "令和6年度逗子市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "議案第65号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1012027.html",
+      "name": "令和6年度逗子市一般会計補正予算(第5号)",
+      "number": "議案第64号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1012027.html",
+      "name": "逗子市地域包括支援センターの職員等に関する基準を定める条例の一部改正について",
+      "number": "議案第63号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1012027.html",
+      "name": "逗子市職員給与条例等の一部改正について",
+      "number": "議案第62号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1012027.html",
+      "name": "逗子市情報公開条例及び逗子市個人情報の保護に関する条例の一部改正について",
+      "number": "議案第61号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1012027.html",
+      "name": "逗子市犯罪被害者等支援条例の制定について",
+      "number": "議案第58号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1012027.html",
+      "name": "逗子市職員退職手当基金条例の制定について",
+      "number": "議案第57号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1012027.html",
+      "name": "逗子市地域公共交通活性化協議会条例の制定について",
+      "number": "議案第56号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1010966.html",
+      "name": "令和6年度逗子市一般会計補正予算(第3号)",
+      "number": "議案第46号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1010966.html",
+      "name": "逗子市国民健康保険条例の一部改正について",
+      "number": "議案第44号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1010619.html",
+      "name": "令和6年度逗子市下水道事業会計補正予算(第1号)",
+      "number": "議案第37号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1010619.html",
+      "name": "令和6年度逗子市国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議案第36号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1010619.html",
+      "name": "令和6年度逗子市一般会計補正予算(第2号)",
+      "number": "議案第35号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1010619.html",
+      "name": "逗子市子ども・子育て会議条例の一部改正について",
+      "number": "議案第34号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1009934.html",
+      "name": "令和6年度逗子市下水道事業会計予算",
+      "number": "議案第27号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1009934.html",
+      "name": "令和6年度逗子市介護保険事業特別会計予算",
+      "number": "議案第26号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1009934.html",
+      "name": "令和6年度逗子市後期高齢者医療事業特別会計予算",
+      "number": "議案第25号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1009934.html",
+      "name": "令和6年度逗子市国民健康保険事業特別会計予算",
+      "number": "議案第24号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1009934.html",
+      "name": "令和6年度逗子市一般会計予算",
+      "number": "議案第23号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1009934.html",
+      "name": "令和5年度逗子市下水道事業会計補正予算(第3号)",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1009934.html",
+      "name": "令和5年度逗子市介護保険事業特別会計補正予算(第4号)",
+      "number": "議案第21号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1009934.html",
+      "name": "令和5年度逗子市後期高齢者医療事業特別会計補正予算(第3号)",
+      "number": "議案第20号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1009934.html",
+      "name": "令和5年度逗子市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1009934.html",
+      "name": "令和5年度逗子市一般会計補正予算(第9号)",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1009934.html",
+      "name": "令和5年度逗子市一般会計補正予算(第8号)",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1009934.html",
+      "name": "逗子市営住宅条例の一部改正について",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1009934.html",
+      "name": "逗子市まちづくり条例及び逗子市景観条例の一部改正について",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1009934.html",
+      "name": "逗子市介護保険条例の一部改正について",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1009934.html",
+      "name": "逗子市地域活動センター条例の一部改正について",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1009934.html",
+      "name": "逗子市手数料条例の一部改正について",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1009934.html",
+      "name": "逗子市印鑑条例の一部改正について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1009920/1009929/1009934.html",
+      "name": "逗子市情報公開条例の一部改正について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/009/934/sasikae-070212.pdf",
+      "name": "令和6年度逗子市の一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/009/934/sasikae-070212.pdf",
+      "name": "令和6年度逗子市の国民健康保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/009/934/sasikae-070212.pdf",
+      "name": "令和6年度逗子市の後期高齢者医療事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/009/934/sasikae-070212.pdf",
+      "name": "令和6年度逗子市の介護保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1009638.html",
+      "name": "令和5年度逗子市一般会計補正予算(第7号)",
+      "number": "議案第78号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1009638.html",
+      "name": "逗子市国民健康保険条例の一部改正について",
+      "number": "議案第77号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1009638.html",
+      "name": "令和5年度逗子市下水道事業会計補正予算(第2号)",
+      "number": "議案第76号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1009638.html",
+      "name": "令和5年度逗子市介護保険事業特別会計補正予算(第3号)",
+      "number": "議案第75号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1009638.html",
+      "name": "令和5年度逗子市後期高齢者医療事業特別会計補正予算(第2号)",
+      "number": "議案第74号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1009638.html",
+      "name": "令和5年度逗子市国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議案第73号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1009638.html",
+      "name": "令和5年度逗子市一般会計補正予算(第6号)",
+      "number": "議案第72号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1009638.html",
+      "name": "逗子市火災予防条例の一部改正について",
+      "number": "議案第70号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1009638.html",
+      "name": "逗子市社会教育委員条例の一部改正について",
+      "number": "議案第69号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1009638.html",
+      "name": "逗子市放課後児童クラブ条例の一部改正について",
+      "number": "議案第68号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1009638.html",
+      "name": "逗子市市税条例の一部改正について",
+      "number": "議案第67号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1009638.html",
+      "name": "逗子市職員給与条例及び逗子市会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
+      "number": "議案第66号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1009638.html",
+      "name": "逗子市職員給与条例等の一部改正について",
+      "number": "議案第65号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1009638.html",
+      "name": "逗子市総合計画審議会条例の一部改正について",
+      "number": "議案第64号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1009218.html",
+      "name": "令和5年度逗子市介護保険事業特別会計補正予算(第2号)",
+      "number": "議案第54号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1009218.html",
+      "name": "令和5年度逗子市後期高齢者医療事業特別会計補正予算(第1号)",
+      "number": "議案第53号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1009218.html",
+      "name": "令和5年度逗子市一般会計補正予算(第5号)",
+      "number": "議案第52号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1009218.html",
+      "name": "逗子市特定教育・保育施設及び特定地域型保育事業並びに特定子ども・子育て支援施設等の運営に関する基準を定める条例の一部改正について",
+      "number": "議案第51号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1009218.html",
+      "name": "逗子市災害派遣手当等の支給に関する条例の一部改正について",
+      "number": "議案第50号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1008732.html",
+      "name": "令和5年度逗子市一般会計補正予算(第3号)",
+      "number": "議案第40号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1008732.html",
+      "name": "逗子市職員の特殊勤務手当に関する条例及び逗子市会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
+      "number": "議案第36号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1008732.html",
+      "name": "逗子市印鑑条例の一部改正について",
+      "number": "議案第35号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1008360.html",
+      "name": "令和5年度逗子市下水道事業会計予算",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1008360.html",
+      "name": "令和5年度逗子市介護保険事業特別会計予算",
+      "number": "議案第21号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1008360.html",
+      "name": "令和5年度逗子市後期高齢者医療事業特別会計予算",
+      "number": "議案第20号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1008360.html",
+      "name": "令和5年度逗子市国民健康保険事業特別会計予算",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1008360.html",
+      "name": "令和5年度逗子市一般会計予算",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1008360.html",
+      "name": "令和4年度逗子市下水道事業会計補正予算(第3号)",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1008360.html",
+      "name": "令和4年度逗子市介護保険事業特別会計補正予算(第2号)",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1008360.html",
+      "name": "令和4年度逗子市後期高齢者医療事業特別会計補正予算(第2号)",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1008360.html",
+      "name": "令和4年度逗子市国民健康保険事業特別会計補正予算(第3号)",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1008360.html",
+      "name": "令和4年度逗子市一般会計補正予算(第9号)",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1008360.html",
+      "name": "逗子市子ども・子育て会議条例の一部改正について",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1008360.html",
+      "name": "逗子市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1008360.html",
+      "name": "逗子市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1008360.html",
+      "name": "逗子市会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/shisei/gikai/1005359/1008089/1008090/1008360.html",
+      "name": "逗子市職員定数条例の一部改正について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/008/360/r5gian18-22.pdf",
+      "name": "令和5年度逗子市の一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/008/360/r5gian18-22.pdf",
+      "name": "令和5年度逗子市の国民健康保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/008/360/r5gian18-22.pdf",
+      "name": "令和5年度逗子市の後期高齢者医療事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/008/360/r5gian18-22.pdf",
+      "name": "令和5年度逗子市の介護保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/008/360/r5giinnteishutu1.pdf",
+      "name": "逗子市個人情報の保護に関する条例の一部改正",
+      "number": ""
+    }
+  ]
 }

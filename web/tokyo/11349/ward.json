@@ -12,8 +12,30 @@
     },
     {
       "year": 2025,
+      "title": "その他の議案等/令和7年度補正予算/その他の議案等/審議した議案と各議員の賛否",
+      "url": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayori81/tokigawagikai81-w-4-5.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
       "title": "-埼玉県ときがわ町-令和7年議会だより-埼玉県ときがわ町-",
       "url": "https://www.town.tokigawa.lg.jp/Info/3195",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第3回定例会 審議した議案と各議員の賛否/町の考えを問う",
+      "url": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR6/No4/10-11.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "2024年 議会の構成/審議した議案と各議員の賛否",
+      "url": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR6/No02/No73_2-3.pdf",
       "checked": "2026-12-26",
       "topics": ""
     },
@@ -49,6 +71,13 @@
     },
     {
       "year": 2022,
+      "title": "2022年 その他の議案/小川地区衛生組合議会報告/比企広域市町村圏組合議会報告/審議した議案と各議員の賛否/議会の動き",
+      "url": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR4/No03/No66_4-5.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
       "title": "-埼玉県ときがわ町-令和4年議会だより-埼玉県ときがわ町-",
       "url": "https://www.town.tokigawa.lg.jp/Info/2447",
       "checked": "2026-12-26",
@@ -56,5 +85,237 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.tokigawa.lg.jp/Info/3405",
+      "name": "令和8年度特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/Info/3405",
+      "name": "令和8年度事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayori81/tokigawagikai81-w-4-5.pdf",
+      "name": "令和7年度一般会計補正予算(第4号)",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayori81/tokigawagikai81-w-4-5.pdf",
+      "name": "令和7年度一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/Info/3195",
+      "name": "令和7年度一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/Info/3195",
+      "name": "令和7年度特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/Info/3195",
+      "name": "令和7年度事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR6/No4/10-11.pdf",
+      "name": "令和6年度浄化槽事業会計補正予算(第1号)",
+      "number": "議案第51号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR6/No4/10-11.pdf",
+      "name": "令和6年度水道事業会計補正予算(第1号)",
+      "number": "議案第50号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR6/No4/10-11.pdf",
+      "name": "令和6年度介護保険特別会計補正予算(第1号)",
+      "number": "議案第49号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR6/No4/10-11.pdf",
+      "name": "令和6年度後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第48号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR6/No4/10-11.pdf",
+      "name": "令和6年度国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第47号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR6/No4/10-11.pdf",
+      "name": "令和6年度一般会計補正予算(第4号)",
+      "number": "議案第46号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR6/No4/10-11.pdf",
+      "name": "令和6年度一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR6/No02/No73_2-3.pdf",
+      "name": "令和6年度浄化槽事業会計予算",
+      "number": "議案第33号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR6/No02/No73_2-3.pdf",
+      "name": "令和6年度水道事業会計予算",
+      "number": "議案第32号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR6/No02/No73_2-3.pdf",
+      "name": "令和6年度関口茂八翁奨学事業特別会計予算",
+      "number": "議案第31号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR6/No02/No73_2-3.pdf",
+      "name": "令和6年度介護保険特別会計予算",
+      "number": "議案第30号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR6/No02/No73_2-3.pdf",
+      "name": "令和6年度後期高齢者医療特別会計予算",
+      "number": "議案第29号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR6/No02/No73_2-3.pdf",
+      "name": "令和6年度国民健康保険特別会計予算",
+      "number": "議案第28号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR6/No02/No73_2-3.pdf",
+      "name": "令和6年度一般会計予算",
+      "number": "議案第27号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR6/No02/No73_2-3.pdf",
+      "name": "令和5年度一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/Info/2936",
+      "name": "令和6年度特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/Info/2936",
+      "name": "令和6年度事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR5/No03/no70_4-5.pdf",
+      "name": "令和5年度一般会計補正予算(第3号)",
+      "number": "議案第41号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR5/No03/no70_4-5.pdf",
+      "name": "令和5年度一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR5/No03/no70_4-5.pdf",
+      "name": "令和5年度一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR5/No02/no69_10-11.pdf",
+      "name": "令和5年度水道事業会計予算",
+      "number": "議案第29号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR5/No02/no69_10-11.pdf",
+      "name": "令和5年度関口茂八翁奨学事業特別会計予算",
+      "number": "議案第28号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR5/No02/no69_10-11.pdf",
+      "name": "令和5年度浄化槽設置管理事業特別会計予算",
+      "number": "議案第27号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR5/No02/no69_10-11.pdf",
+      "name": "令和5年度介護保険特別会計予算",
+      "number": "議案第26号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR5/No02/no69_10-11.pdf",
+      "name": "令和5年度後期高齢者医療特別会計予算",
+      "number": "議案第25号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR5/No02/no69_10-11.pdf",
+      "name": "令和5年度国民健康保険特別会計予算",
+      "number": "議案第24号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR5/No02/no69_10-11.pdf",
+      "name": "令和5年度一般会計予算",
+      "number": "議案第23号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR5/No02/no69_10-11.pdf",
+      "name": "令和4年度水道事業会計補正予算(第3号)",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR5/No02/no69_10-11.pdf",
+      "name": "令和4年度関口茂八翁奨学事業特別会計補正予算(第1号)",
+      "number": "議案第21号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR5/No02/no69_10-11.pdf",
+      "name": "令和4年度浄化槽設置管理事業特別会計補正予算(第3号)",
+      "number": "議案第20号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR5/No02/no69_10-11.pdf",
+      "name": "令和4年度介護保険特別会計補正予算(第4号)",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR5/No02/no69_10-11.pdf",
+      "name": "令和4年度後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR5/No02/no69_10-11.pdf",
+      "name": "令和4年度国民健康保険特別会計補正予算(第3号)",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR5/No02/no69_10-11.pdf",
+      "name": "令和4年度一般会計補正予算(第8号)",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/Info/2670",
+      "name": "令和5年度特別会計・事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR4/No03/No66_4-5.pdf",
+      "name": "令和4年度介護保険特別会計補正予算(第1号)",
+      "number": "議案第36号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/div/203010/pdf/gikaidayoriR4/No03/No66_4-5.pdf",
+      "name": "令和4年度一般会計補正予算(第2号)",
+      "number": "議案第35号"
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/Info/2447",
+      "name": "令和4年度一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tokigawa.lg.jp/Info/2447",
+      "name": "令和4年度特別会計・事業会計予算",
+      "number": ""
+    }
+  ]
 }

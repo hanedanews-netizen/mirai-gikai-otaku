@@ -491,5 +491,242 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaikaihabetu.pdf",
+      "name": "愛川町職員の給与に関する条例及び愛川町一般職の任期付職員の採用等に関する条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaikaihabetu.pdf",
+      "name": "愛川町長等常勤の特別職の給与に関する条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaikaihabetu.pdf",
+      "name": "愛川町税条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaikaihabetu.pdf",
+      "name": "愛川町国民健康保険条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaikaihabetu.pdf",
+      "name": "愛川町火災予防条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaikaihabetu.pdf",
+      "name": "令和8年度愛川町国民健康保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaikaihabetu.pdf",
+      "name": "令和8年度愛川町介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaikaihabetu.pdf",
+      "name": "令和8年度愛川町公共下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaikaihabetu.pdf",
+      "name": "令和8年度愛川町水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaikaihabetu.pdf",
+      "name": "令和8年度愛川町一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R8dai4kaiteireikaisinngikekka.pdf",
+      "name": "令和8年度愛川町後期高齢者医療特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/dai3kaiteireikaikaihabetu.pdf",
+      "name": "愛川町基金条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/dai3kaiteireikaikaihabetu.pdf",
+      "name": "令和8年度愛川町一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/dai3kaiteireikaikaihabetu.pdf",
+      "name": "令和8年度愛川町国民健康保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/dai3kaiteireikaikaihabetu.pdf",
+      "name": "令和8年度愛川町介護保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/dai3kaiteireikaikaihabetu.pdf",
+      "name": "令和8年度愛川町公共下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/dai3kaiteireikaikaihabetu.pdf",
+      "name": "令和8年度愛川町一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai4kaiteireikaikaihabetu.pdf",
+      "name": "愛川町職員の給与に関する条例及び愛川町一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai4kaiteireikaikaihabetu.pdf",
+      "name": "愛川町長等常勤の特別職の給与に関する条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai4kaiteireikaikaihabetu.pdf",
+      "name": "愛川町火災予防条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai4kaiteireikaikaihabetu.pdf",
+      "name": "令和7年度愛川町一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai4kaiteireikaikaihabetu.pdf",
+      "name": "令和7年度愛川町国民健康保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai4kaiteireikaikaihabetu.pdf",
+      "name": "令和7年度愛川町介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai4kaiteireikaikaihabetu.pdf",
+      "name": "令和7年度愛川町公共下水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/gikaidai4kaiteireikaikaihabetu.pdf",
+      "name": "令和7年度愛川町一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/7210rinnjikaikaihagiketuitirannhyou.pdf",
+      "name": "令和6年度愛川町一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/R66gatuteireikaikaihagiketuitiran.pdf",
+      "name": "令和6年度愛川町一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/kaihagiketu0601.pdf",
+      "name": "愛川町手数料条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/kaihagiketu12gatu.pdf",
+      "name": "愛川町部等設置条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/kaihagiketu12gatu.pdf",
+      "name": "愛川町職員の給与に関する条例及び愛川町一般職の任期付職員の採用等に関する条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/kaihagiketu12gatu.pdf",
+      "name": "愛川町税条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/kaihagiketu12gatu.pdf",
+      "name": "令和5年度愛川町一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/kaihagiketu12gatu.pdf",
+      "name": "令和5年度愛川町国民健康保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/kaihagiketu12gatu.pdf",
+      "name": "令和5年度愛川町介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/kaihagiketu12gatu.pdf",
+      "name": "令和5年度愛川町公共下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/kaihagiketu12gatu.pdf",
+      "name": "愛川町国民健康保険税条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/kaihagiketu12gatu.pdf",
+      "name": "令和5年度愛川町一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/kaihagiketu12gatu.pdf",
+      "name": "令和5年度愛川町国民健康保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/20230114result.pdf",
+      "name": "令和4年度愛川町一般会計補正予算(第9号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/20221214result.pdf",
+      "name": "愛川町税条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/20221214result.pdf",
+      "name": "令和4年度愛川町一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/20221214result.pdf",
+      "name": "令和4年度愛川町国民健康保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/20221214result.pdf",
+      "name": "令和4年度愛川町介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/20221214result.pdf",
+      "name": "令和4年度愛川町公共下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/20221214result.pdf",
+      "name": "令和4年度愛川町水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/20221214kaiharesult.pdf",
+      "name": "愛川町職員の定年等に関する条例等の一部を改正する等の条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.aikawa.kanagawa.jp/material/files/group/22/20221214kaiharesult.pdf",
+      "name": "愛川町職員の給与に関する条例及び愛川町一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+      "number": ""
+    }
+  ]
 }

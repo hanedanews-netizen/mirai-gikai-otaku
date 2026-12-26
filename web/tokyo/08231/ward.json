@@ -140,6 +140,13 @@
       "sequence": 20
     },
     {
+      "url": "https://www.city.sakuragawa.lg.jp/data/doc/1707459217_doc_27_0.pdf",
+      "year": 2024,
+      "title": "2024年発行 桜川市議会だより74号（前年12月定例会）",
+      "topics": "",
+      "checked": "2026-12-26"
+    },
+    {
       "year": 2023,
       "title": "桜川市議会だより第73号【令和5年11月1日発行】",
       "url": "https://www.city.sakuragawa.lg.jp/gikai/gikai_magazine/page008763.html",
@@ -213,5 +220,42 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.sakuragawa.lg.jp/data/doc/1707459217_doc_27_0.pdf",
+      "number": "",
+      "name": "犯罪被害者等支援条例"
+    },
+    {
+      "source": "https://www.city.sakuragawa.lg.jp/data/doc/1707459217_doc_27_0.pdf",
+      "number": "",
+      "name": "印鑑条例の一部改正"
+    },
+    {
+      "source": "https://www.city.sakuragawa.lg.jp/data/doc/1707459217_doc_27_0.pdf",
+      "number": "",
+      "name": "手数料徴収条例の一部改正"
+    },
+    {
+      "source": "https://www.city.sakuragawa.lg.jp/data/doc/1707459217_doc_27_0.pdf",
+      "number": "",
+      "name": "手数料徴収条例の特例に関する条例の一部改正"
+    },
+    {
+      "source": "https://www.city.sakuragawa.lg.jp/data/doc/1707459217_doc_27_0.pdf",
+      "number": "",
+      "name": "国民健康保険税条例の一部改正"
+    },
+    {
+      "source": "https://www.city.sakuragawa.lg.jp/data/doc/1707459217_doc_27_0.pdf",
+      "number": "",
+      "name": "旧高久家住宅の設置及び管理に関する条例の一部改正"
+    },
+    {
+      "source": "https://www.city.sakuragawa.lg.jp/data/doc/1707459217_doc_27_0.pdf",
+      "number": "",
+      "name": "市立学校設置条例の一部改正"
+    }
+  ]
 }

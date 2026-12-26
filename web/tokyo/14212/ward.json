@@ -463,5 +463,667 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html",
+      "name": "令和8年度厚木市病院事業会計補正予算(第1号)",
+      "number": "議案第76号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html",
+      "name": "令和8年度厚木市介護保険事業特別会計補正予算(第1号)",
+      "number": "議案第75号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html",
+      "name": "令和8年度厚木市国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議案第74号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html",
+      "name": "令和8年度厚木市一般会計補正予算(第2号)",
+      "number": "議案第73号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html",
+      "name": "厚木市住みよいまちづくり条例の一部を改正する条例について",
+      "number": "議案第64号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html",
+      "name": "厚木市斎場条例の一部を改正する条例について",
+      "number": "議案第63号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html",
+      "name": "厚木市立老人憩の家条例の一部を改正する条例について",
+      "number": "議案第62号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/55032.html",
+      "name": "厚木市市税条例の一部を改正する条例について",
+      "number": "議案第61号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html",
+      "name": "令和8年度厚木市公共下水道事業会計補正予算(第1号)",
+      "number": "議案第47号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r8kekka_2/52924.html",
+      "name": "令和8年度厚木市一般会計補正予算(第1号)",
+      "number": "議案第46号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/50425.html",
+      "name": "令和7年度厚木市一般会計補正予算(第6号)",
+      "number": "議案第121号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/50425.html",
+      "name": "令和7年度厚木市公共下水道事業会計補正予算(第3号)",
+      "number": "議案第120号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/50425.html",
+      "name": "令和7年度厚木市病院事業会計補正予算(第2号)",
+      "number": "議案第119号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/50425.html",
+      "name": "令和7年度厚木市介護保険事業特別会計補正予算(第1号)",
+      "number": "議案第118号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/50425.html",
+      "name": "令和7年度厚木市国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議案第117号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/50425.html",
+      "name": "令和7年度厚木市後期高齢者医療事業特別会計補正予算(第1号)",
+      "number": "議案第116号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/50425.html",
+      "name": "令和7年度厚木市一般会計補正予算(第5号)",
+      "number": "議案第115号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/50425.html",
+      "name": "厚木市議会議員及び厚木市長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について",
+      "number": "議案第112号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/50425.html",
+      "name": "厚木市火災予防条例の一部を改正する条例について",
+      "number": "議案第111号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/50425.html",
+      "name": "厚木市建築基準条例の一部を改正する条例について",
+      "number": "議案第110号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/50425.html",
+      "name": "厚木市建築関係手数料条例の一部を改正する条例について",
+      "number": "議案第109号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/50425.html",
+      "name": "厚木市みんなで守る美しい環境のまちづくり条例の一部を改正する条例について",
+      "number": "議案第108号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/50425.html",
+      "name": "厚木市企業等の立地促進等に関する条例の一部を改正する条例について",
+      "number": "議案第107号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/50425.html",
+      "name": "厚木市客引き行為等防止条例の一部を改正する条例について",
+      "number": "議案第106号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/50425.html",
+      "name": "厚木市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第105号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/50425.html",
+      "name": "厚木市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第104号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/50425.html",
+      "name": "厚木市附属機関の設置に関する条例の一部を改正する条例について",
+      "number": "議案第103号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/50425.html",
+      "name": "厚木市行政手続における特定の個人を識別するための番号の利用に関する条例の一部を改正する条例について",
+      "number": "議案第102号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/50425.html",
+      "name": "厚木市職員の旅費に関する条例の一部を改正する条例について",
+      "number": "議案第101号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/50425.html",
+      "name": "厚木市職員の給与に関する条例及び厚木市一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
+      "number": "議案第98号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/50425.html",
+      "name": "厚木市非常勤特別職職員の報酬及び費用弁償に関する条例の一部を改正する条例について",
+      "number": "議案第97号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/50425.html",
+      "name": "厚木市常勤特別職職員の給与及び旅費に関する条例及び厚木市病院事業管理者の給与及び旅費に関する条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/47663.html",
+      "name": "令和7年度厚木市公共下水道事業会計補正予算(第1号)",
+      "number": "議案第60号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/47663.html",
+      "name": "令和7年度厚木市病院事業会計補正予算(第1号)",
+      "number": "議案第59号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/47663.html",
+      "name": "令和7年度厚木市一般会計補正予算(第1号)",
+      "number": "議案第58号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/47663.html",
+      "name": "厚木市立保健福祉センター条例の一部を改正する条例について",
+      "number": "議案第50号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/47663.html",
+      "name": "厚木市市税条例の一部を改正する条例について",
+      "number": "議案第49号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r7kekka_1/47663.html",
+      "name": "厚木市職員の育児休業等に関する条例の一部を改正する条例について",
+      "number": "議案第48号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/45237.html",
+      "name": "令和6年度厚木市公共下水道事業会計補正予算(第1号)",
+      "number": "議案第91号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/45237.html",
+      "name": "令和6年度厚木市病院事業会計補正予算(第1号)",
+      "number": "議案第90号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/45237.html",
+      "name": "令和6年度厚木市介護保険事業特別会計補正予算(第1号)",
+      "number": "議案第89号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/45237.html",
+      "name": "令和6年度厚木市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "議案第88号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/45237.html",
+      "name": "令和6年度厚木市後期高齢者医療事業特別会計補正予算(第1号)",
+      "number": "議案第87号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/45237.html",
+      "name": "令和6年度厚木市一般会計補正予算(第6号)",
+      "number": "議案第86号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/45237.html",
+      "name": "厚木市開発許可等基準条例の一部を改正する条例について",
+      "number": "議案第82号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/45237.html",
+      "name": "厚木市建築基準条例の一部を改正する条例について",
+      "number": "議案第81号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/45237.html",
+      "name": "厚木市附属機関の設置に関する条例の一部を改正する条例について",
+      "number": "議案第80号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/45237.html",
+      "name": "厚木市常勤特別職職員の給与及び旅費に関する条例及び厚木市病院事業管理者の給与及び旅費に関する条例の一部を改正する条例について",
+      "number": "議案第78号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/45237.html",
+      "name": "厚木市職員の給与に関する条例及び厚木市一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
+      "number": "議案第77号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/42341.html",
+      "name": "令和6年度厚木市国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議案第43号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/42341.html",
+      "name": "令和6年度厚木市一般会計補正予算(第2号)",
+      "number": "議案第42号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/42341.html",
+      "name": "令和6年度厚木市一般会計補正予算(第1号)",
+      "number": "議案第41号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/42341.html",
+      "name": "厚木市議会委員会条例の一部を改正する条例について",
+      "number": "議員提出議案第2号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/40338.html",
+      "name": "厚木市手数料条例の一部を改正する条例について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/41114.html",
+      "name": "令和6年度厚木市公共下水道事業会計予算",
+      "number": "議案第27号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/41114.html",
+      "name": "令和6年度厚木市病院事業会計予算",
+      "number": "議案第26号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/41114.html",
+      "name": "令和6年度厚木市学校給食事業特別会計予算",
+      "number": "議案第25号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/41114.html",
+      "name": "令和6年度厚木市介護保険事業特別会計予算",
+      "number": "議案第24号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/41114.html",
+      "name": "令和6年度厚木市国民健康保険事業特別会計予算",
+      "number": "議案第23号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/41114.html",
+      "name": "令和6年度厚木市後期高齢者医療事業特別会計予算",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/41114.html",
+      "name": "令和6年度厚木市公共用地取得事業特別会計予算",
+      "number": "議案第21号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/41114.html",
+      "name": "令和6年度厚木市一般会計予算",
+      "number": "議案第20号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/41114.html",
+      "name": "厚木市国民健康保険条例の一部を改正する条例について",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/41114.html",
+      "name": "厚木市介護保険条例の一部を改正する条例について",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/41114.html",
+      "name": "厚木市特別会計条例の一部を改正する条例について",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/41114.html",
+      "name": "厚木市職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/41114.html",
+      "name": "令和5年度厚木市公共下水道事業会計補正予算(第2号)",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/41114.html",
+      "name": "令和5年度厚木市病院事業会計補正予算(第2号)",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/41114.html",
+      "name": "令和5年度厚木市介護保険事業特別会計補正予算(第2号)",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/41114.html",
+      "name": "令和5年度厚木市国民健康保険事業特別会計補正予算(第3号)",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/41114.html",
+      "name": "令和5年度厚木市後期高齢者医療事業特別会計補正予算(第2号)",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/41114.html",
+      "name": "令和5年度厚木市公共用地取得事業特別会計補正予算(第1号)",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/3/r6kekka2/41114.html",
+      "name": "令和5年度厚木市一般会計補正予算(第7号)",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/38881.html",
+      "name": "令和5年度厚木市公共下水道事業会計補正予算(第1号)",
+      "number": "議案第90号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/38881.html",
+      "name": "令和5年度厚木市病院事業会計補正予算(第1号)",
+      "number": "議案第89号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/38881.html",
+      "name": "令和5年度厚木市介護保険事業特別会計補正予算(第1号)",
+      "number": "議案第88号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/38881.html",
+      "name": "令和5年度厚木市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "議案第87号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/38881.html",
+      "name": "令和5年度厚木市後期高齢者医療事業特別会計補正予算(第1号)",
+      "number": "議案第86号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/38881.html",
+      "name": "令和5年度厚木市一般会計補正予算(第6号)",
+      "number": "議案第85号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/38881.html",
+      "name": "令和5年度厚木市一般会計補正予算(第5号)",
+      "number": "議案第84号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/38881.html",
+      "name": "厚木市学校給食費に関する条例の一部を改正する条例について",
+      "number": "議案第78号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/38881.html",
+      "name": "厚木市国民健康保険条例の一部を改正する条例について",
+      "number": "議案第77号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/38881.html",
+      "name": "厚木市市税条例の一部を改正する条例について",
+      "number": "議案第76号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/38881.html",
+      "name": "厚木市常勤特別職職員の給与及び旅費に関する条例及び厚木市病院事業管理者の給与及び旅費に関する条例の一部を改正する条例について",
+      "number": "議案第74号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/38881.html",
+      "name": "厚木市職員の給与に関する条例及び厚木市一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
+      "number": "議案第73号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/38881.html",
+      "name": "厚木市部等設置条例の一部を改正する条例について",
+      "number": "議案第72号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/38881.html",
+      "name": "厚木市職員の懲戒免除等に関する条例を廃止する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/38001.html",
+      "name": "令和5年度厚木市国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議案第69号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/38001.html",
+      "name": "令和5年度厚木市一般会計補正予算(第4号)",
+      "number": "議案第68号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/38001.html",
+      "name": "厚木市火災予防条例の一部を改正する条例について",
+      "number": "議案第62号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/38001.html",
+      "name": "厚木市営自転車等駐車場条例の一部を改正する条例について",
+      "number": "議案第61号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/36209.html",
+      "name": "令和5年度厚木市一般会計補正予算(第1号)",
+      "number": "議案第36号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/36633.html",
+      "name": "令和5年度厚木市一般会計補正予算(第2号)",
+      "number": "議案第48号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/36633.html",
+      "name": "厚木市立情報プラザ条例を廃止する条例について",
+      "number": "議案第46号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/36633.html",
+      "name": "厚木市営体育施設条例の一部を改正する条例について",
+      "number": "議案第45号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/36633.html",
+      "name": "厚木市印鑑条例の一部を改正する条例について",
+      "number": "議案第43号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/36633.html",
+      "name": "厚木市職員の特殊勤務手当に関する条例の一部を改正する条例について",
+      "number": "議案第41号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/36633.html",
+      "name": "令和4年度厚木市病院事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/36633.html",
+      "name": "令和4年度厚木市公共下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/35341.html",
+      "name": "令和5年度厚木市公共下水道事業会計予算",
+      "number": "議案第32号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/35341.html",
+      "name": "令和5年度厚木市病院事業会計予算",
+      "number": "議案第31号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/35341.html",
+      "name": "令和5年度厚木市介護保険事業特別会計予算",
+      "number": "議案第30号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/35341.html",
+      "name": "令和5年度厚木市国民健康保険事業特別会計予算",
+      "number": "議案第29号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/35341.html",
+      "name": "令和5年度厚木市後期高齢者医療事業特別会計予算",
+      "number": "議案第28号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/35341.html",
+      "name": "令和5年度厚木市公共用地取得事業特別会計予算",
+      "number": "議案第27号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/35341.html",
+      "name": "令和5年度厚木市一般会計予算",
+      "number": "議案第26号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/35341.html",
+      "name": "厚木市建築関係手数料条例の一部を改正する条例について",
+      "number": "議案第25号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/35341.html",
+      "name": "厚木市立ふれあいプラザ条例の一部を改正する条例",
+      "number": "議案第24号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/35341.html",
+      "name": "厚木市子どもの医療費助成に関する条例の一部を改正する条例について",
+      "number": "議案第23号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/35341.html",
+      "name": "厚木市職員定数条例の一部を改正する条例について",
+      "number": "議案第21号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/35341.html",
+      "name": "厚木市附属機関の設置に関する条例の一部を改正する条例",
+      "number": "議案第20号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/35341.html",
+      "name": "令和4年度厚木市公共下水道事業会計補正予算(第2号)",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/35341.html",
+      "name": "令和4年度厚木市病院事業会計補正予算(第2号)",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/35341.html",
+      "name": "令和4年度厚木市介護保険事業特別会計補正予算(第2号)",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/35341.html",
+      "name": "令和4年度厚木市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/35341.html",
+      "name": "令和4年度厚木市後期高齢者医療事業特別会計補正予算(第2号)",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/35341.html",
+      "name": "令和4年度厚木市公共用地取得事業特別会計補正予算(第1号)",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/35341.html",
+      "name": "令和4年度厚木市一般会計補正予算(第12号)",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/shigikai/4/7/r5gian_1/35341.html",
+      "name": "厚木市議会政務活動費の交付に関する条例の一部を改正する条例について",
+      "number": "議員提出議案第1号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/material/files/group/63/gikaidayori.pdf",
+      "name": "令和4年度厚木市一般会計補正予算(第7号)",
+      "number": "議案第80号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/material/files/group/63/gikaidayori.pdf",
+      "name": "令和4年度厚木市一般会計補正予算(第6号)",
+      "number": "議案第78号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/material/files/group/63/gikaidayori.pdf",
+      "name": "令和4年度厚木市一般会計補正予算(第5号)",
+      "number": "議案第77号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/material/files/group/63/gikaidayori.pdf",
+      "name": "厚木市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例について",
+      "number": "議案第66号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/material/files/group/63/gikaidayori.pdf",
+      "name": "厚木市環境基本条例の一部を改正する条例について",
+      "number": "議案第65号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/material/files/group/63/gikaidayori.pdf",
+      "name": "令和4年度厚木市一般会計補正予算(第4号)",
+      "number": "議案第43号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/material/files/group/63/gikaidayori.pdf",
+      "name": "厚木市職員の育児休業等に関する条例の一部を改正する条例について",
+      "number": "議案第42号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/material/files/group/63/gikaidayori259gou.pdf",
+      "name": "令和4年度厚木市一般会計補正予算(第3号)",
+      "number": "議案第41号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/material/files/group/63/gikaidayori259gou.pdf",
+      "name": "令和4年度厚木市一般会計補正予算(第2号)",
+      "number": "議案第40号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/material/files/group/63/gikaidayori259gou.pdf",
+      "name": "令和4年度厚木市一般会計補正予算(第1号)",
+      "number": "議案第39号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/material/files/group/63/gikaidayori259gou.pdf",
+      "name": "厚木市学校給食センター条例の一部を改正する条例について",
+      "number": "議案第34号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/material/files/group/63/gikaidayori259gou.pdf",
+      "name": "厚木市立病院の診療費等に関する条例の一部を改正する条例について",
+      "number": "議案第33号"
+    },
+    {
+      "source": "https://www.city.atsugi.kanagawa.jp/material/files/group/63/gikaidayori259gou.pdf",
+      "name": "厚木市建築関係手数料条例の一部を改正する条例について",
+      "number": "議案第32号"
+    }
+  ]
 }

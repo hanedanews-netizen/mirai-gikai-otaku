@@ -197,5 +197,377 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202612giketsukekkasaisashikae.pdf",
+      "name": "令和8年度川口市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202612giketsukekkasaisashikae.pdf",
+      "name": "令和8年度川口市水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202612giketsukekkasaisashikae.pdf",
+      "name": "令和8年度川口市下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202612giketsukekkasaisashikae.pdf",
+      "name": "川口市公告式条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202612giketsukekkasaisashikae.pdf",
+      "name": "川口市交通安全対策協議会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202612giketsukekkasaisashikae.pdf",
+      "name": "川口市立公民館設置及び管理条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202612giketsukekkasaisashikae.pdf",
+      "name": "川口市都市公園条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202612giketsukekkasaisashikae.pdf",
+      "name": "川口市道路河川占用料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202612giketsukekkasaisashikae.pdf",
+      "name": "川口市下水道条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202612giketsukekkasaisashikae.pdf",
+      "name": "川口市火災予防条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202612giketsukekkasaisashikae.pdf",
+      "name": "川口市職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202512giketsukekka.pdf",
+      "name": "令和7年度川口市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202512giketsukekka.pdf",
+      "name": "令和7年度川口市水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202512giketsukekka.pdf",
+      "name": "令和7年度川口市下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202512giketsukekka.pdf",
+      "name": "川口市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202512giketsukekka.pdf",
+      "name": "川口市自転車駐車場条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202512giketsukekka.pdf",
+      "name": "川口市違法駐車等防止条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202512giketsukekka.pdf",
+      "name": "川口市障害者福祉手当支給条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202512giketsukekka.pdf",
+      "name": "川口市立公民館設置及び管理条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202512giketsukekka.pdf",
+      "name": "川口市立図書館設置及び管理条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202512giketsukekka.pdf",
+      "name": "川口市立科学館設置及び管理条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202512giketsukekka.pdf",
+      "name": "令和7年度川口市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202509giketsukekka.pdf",
+      "name": "令和7年度川口市一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202509giketsukekka.pdf",
+      "name": "令和7年度川口市水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202509giketsukekka.pdf",
+      "name": "令和7年度川口市下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202509giketsukekka.pdf",
+      "name": "令和7年度川口市病院事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202509giketsukekka.pdf",
+      "name": "川口市職員の旅費に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202509giketsukekka.pdf",
+      "name": "川口市事務手数料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202509giketsukekka.pdf",
+      "name": "川口市立学校設置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202509giketsukekka.pdf",
+      "name": "川口市放課後児童クラブ条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202509giketsukekka.pdf",
+      "name": "川口市学校給食条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202509giketsukekka.pdf",
+      "name": "川口市水道事業給水条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202509giketsukekka.pdf",
+      "name": "川口市下水道条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202412giketsukekka.pdf",
+      "name": "令和6年度川口市一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202412giketsukekka.pdf",
+      "name": "令和6年度川口市水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202412giketsukekka.pdf",
+      "name": "令和6年度川口市下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202412giketsukekka.pdf",
+      "name": "令和6年度川口市病院事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202412giketsukekka.pdf",
+      "name": "川口市職員退職手当支給条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202412giketsukekka.pdf",
+      "name": "川口市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202412giketsukekka.pdf",
+      "name": "川口市犯罪被害者等支援条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202412giketsukekka.pdf",
+      "name": "川口市霊園設置及び管理条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202412giketsukekka.pdf",
+      "name": "川口市下水道条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202412giketsukekka.pdf",
+      "name": "川口市職員の給与に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202412giketsukekka.pdf",
+      "name": "令和6年度川口市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202409giketsukekka.pdf",
+      "name": "令和6年度川口市一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202409giketsukekka.pdf",
+      "name": "令和6年度川口市水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202409giketsukekka.pdf",
+      "name": "川口市国民健康保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202312giketsukekka.pdf",
+      "name": "令和5年度川口市一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202312giketsukekka.pdf",
+      "name": "令和5年度川口市水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202312giketsukekka.pdf",
+      "name": "令和5年度川口市下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202312giketsukekka.pdf",
+      "name": "令和5年度川口市病院事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202312giketsukekka.pdf",
+      "name": "川口市支所設置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202312giketsukekka.pdf",
+      "name": "川口市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202312giketsukekka.pdf",
+      "name": "川口市都市公園条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202312giketsukekka.pdf",
+      "name": "川口市道路河川占用料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202312giketsukekka.pdf",
+      "name": "令和5年度川口市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202312giketsukekka.pdf",
+      "name": "川口市職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202312giketsukekka.pdf",
+      "name": "令和5年度川口市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202309giketsukekka.pdf",
+      "name": "令和5年度川口市一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202309giketsukekka.pdf",
+      "name": "川口市立学校設置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202309giketsukekka.pdf",
+      "name": "川口市火災予防条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202212giketsukekka.pdf",
+      "name": "令和4年度川口市一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202212giketsukekka.pdf",
+      "name": "令和4年度川口市水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202212giketsukekka.pdf",
+      "name": "令和4年度川口市下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202212giketsukekka.pdf",
+      "name": "川口市情報公開条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202212giketsukekka.pdf",
+      "name": "川口市職員退職手当支給条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202212giketsukekka.pdf",
+      "name": "川口市自転車駐車場条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202212giketsukekka.pdf",
+      "name": "川口市立公民館設置及び管理条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202212giketsukekka.pdf",
+      "name": "令和4年度川口市一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202212giketsukekka.pdf",
+      "name": "川口市職員の給与に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202209giketsukekka.pdf",
+      "name": "令和4年度川口市一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202209giketsukekka.pdf",
+      "name": "令和4年度川口市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202209giketsukekka.pdf",
+      "name": "令和4年度川口市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://kawaguchi.gsl-service.net/doc/2014072400529/file_contents/202209giketsukekka.pdf",
+      "name": "川口市議会委員会条例の一部を改正する条例",
+      "number": ""
+    }
+  ]
 }

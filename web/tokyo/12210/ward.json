@@ -88,5 +88,62 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.mobara.chiba.jp/cmsfiles/contents/0000008/8194/R6.12.12.02.pdf",
+      "name": "茂原市建築基準法関係手数料条例の一部を改正する条例",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://www.city.mobara.chiba.jp/cmsfiles/contents/0000008/8194/R6.12.12.02.pdf",
+      "name": "茂原市青少年問題協議会設置条例の一部を改正する条例",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.city.mobara.chiba.jp/cmsfiles/contents/0000008/8194/R6.12.12.02.pdf",
+      "name": "茂原市手数料条例の一部を改正する条例の制定について",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.mobara.chiba.jp/cmsfiles/contents/0000008/8194/R6.12.12.02.pdf",
+      "name": "茂原市職員の給与に関する条例の一部を改正する条例",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.mobara.chiba.jp/cmsfiles/contents/0000008/8194/R6.12.12.02.pdf",
+      "name": "茂原市教育長の給与等に関する条例の一部を改正する条例",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.city.mobara.chiba.jp/cmsfiles/contents/0000008/8194/R6.12.12.02.pdf",
+      "name": "茂原市行政組織条例の一部を改正する条例の制定について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.mobara.chiba.jp/cmsfiles/contents/0000008/8194/R6.12.12.02.pdf",
+      "name": "令和6年度茂原市下水道事業会計補正予算(第2号)",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.mobara.chiba.jp/cmsfiles/contents/0000008/8194/R6.12.12.02.pdf",
+      "name": "令和6年度茂原市一般会計補正予算(第5号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.mobara.chiba.jp/cmsfiles/contents/0000008/8194/R6.9.pdf",
+      "name": "茂原市国民健康保険条例の一部を改正する条例の制定",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.mobara.chiba.jp/cmsfiles/contents/0000008/8194/R6.9.pdf",
+      "name": "令和6年度茂原市下水道事業会計補正予算(第1号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.mobara.chiba.jp/cmsfiles/contents/0000008/8194/R6.9.pdf",
+      "name": "令和6年度茂原市一般会計補正予算(第3号)",
+      "number": "議案第1号"
+    }
+  ]
 }

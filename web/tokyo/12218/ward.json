@@ -256,5 +256,27 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.katsuura.lg.jp/uploaded/life/11744_29918_misc.pdf",
+      "name": "勝浦市空家等対策の促進に関する条例の一部を改正する条例の制定について",
+      "number": "議案第58号"
+    },
+    {
+      "source": "https://www.city.katsuura.lg.jp/uploaded/life/11744_29918_misc.pdf",
+      "name": "勝浦市廃棄物の処理及び清掃に関する条例の一部を改正する条例の制定について",
+      "number": "議案第57号"
+    },
+    {
+      "source": "https://www.city.katsuura.lg.jp/uploaded/life/11744_29918_misc.pdf",
+      "name": "勝浦市行政組織条例の一部を改正する条例の制定について",
+      "number": "議案第54号"
+    },
+    {
+      "source": "https://www.city.katsuura.lg.jp/uploaded/life/11744_29918_misc.pdf",
+      "name": "勝浦市議会の個人情報の保護に関する条例の一部を改正にする条例の制定",
+      "number": ""
+    }
+  ]
 }

@@ -629,5 +629,12 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.yamato.lg.jp/gyosei/soshik/29/shigikai/honkaigi_iinkai/4361.html",
+      "name": "令和7年度大和市一般会計予算",
+      "number": ""
+    }
+  ]
 }

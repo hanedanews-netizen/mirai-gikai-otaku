@@ -564,5 +564,962 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/45130.html",
+      "name": "工事請負契約の変更契約の締結について",
+      "number": "第94号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/45130.html",
+      "name": "朝霞地区一部事務組合の共同処理する事務の変更及び規約変更について",
+      "number": "第93号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/45130.html",
+      "name": "埼玉県市町村総合事務組合を組織する地方公共団体の数の減少及び同組合の規約の変更について",
+      "number": "第92号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/45130.html",
+      "name": "志木市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "第91号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/45130.html",
+      "name": "志木市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "第90号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/45130.html",
+      "name": "志木市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "number": "第89号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/45130.html",
+      "name": "志木市特別職員の給与に関する条例及び志木市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "number": "第88号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/45130.html",
+      "name": "志木市職員の給与に関する条例及び志木市一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+      "number": "第87号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/45130.html",
+      "name": "令和8年度志木市下水道事業会計補正予算(第2号)",
+      "number": "第86号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/45130.html",
+      "name": "令和8年度志木市国民健康保険特別会計補正予算(第2号)",
+      "number": "第85号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/45130.html",
+      "name": "令和8年度志木市一般会計補正予算(第5号)",
+      "number": "第84号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/45130.html",
+      "name": "令和8年度志木市一般会計補正予算(第4号)",
+      "number": "第83号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/45130.html",
+      "name": "志木市監査委員の選任について",
+      "number": "第82号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/43104.html",
+      "name": "令和7年度志木市下水道事業会計決算の認定について",
+      "number": "第81号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/43104.html",
+      "name": "令和7年度志木市水道事業会計決算の認定について",
+      "number": "第80号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/43104.html",
+      "name": "令和7年度志木市後期高齢者医療特別会計歳入歳出決算認定について",
+      "number": "第79号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/43104.html",
+      "name": "令和7年度志木市介護保険特別会計歳入歳出決算認定について",
+      "number": "第78号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/43104.html",
+      "name": "令和7年度志木市志木駅東口地下駐車場事業特別会計歳入歳出決算認定について",
+      "number": "第77号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/43104.html",
+      "name": "令和7年度志木市国民健康保険特別会計歳入歳出決算認定について",
+      "number": "第76号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/43104.html",
+      "name": "令和7年度志木市一般会計歳入歳出決算認定について",
+      "number": "第75号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/43104.html",
+      "name": "財産の取得について",
+      "number": "第74号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/43104.html",
+      "name": "志木市道路占用料徴収条例の一部を改正する条例",
+      "number": "第73号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/43104.html",
+      "name": "志木市保育の実施等に関する条例の一部を改正する条例",
+      "number": "第72号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/43104.html",
+      "name": "志木市学童保育条例の一部を改正する条例",
+      "number": "第71号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/43104.html",
+      "name": "志木市印鑑条例の一部を改正する条例",
+      "number": "第70号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/43104.html",
+      "name": "志木市税条例の一部を改正する条例",
+      "number": "第69号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/43104.html",
+      "name": "使用料等の額の見直しに係る関係条例の整備に関する条例",
+      "number": "第68号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/43104.html",
+      "name": "志木市手数料条例の一部を改正する条例",
+      "number": "第67号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/43104.html",
+      "name": "令和8年度志木市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "第66号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/43104.html",
+      "name": "令和8年度志木市介護保険特別会計補正予算(第2号)",
+      "number": "第65号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/43104.html",
+      "name": "令和8年度志木市志木駅東口地下駐車場事業特別会計補正予算(第1号)",
+      "number": "第64号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/43104.html",
+      "name": "令和8年度志木市国民健康保険特別会計補正予算(第1号)",
+      "number": "第63号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/43104.html",
+      "name": "令和8年度志木市一般会計補正予算(第3号)",
+      "number": "第62号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/43104.html",
+      "name": "人権擁護委員の推薦につき意見を求めることについて",
+      "number": "第61号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/43104.html",
+      "name": "志木市教育委員会委員の任命について",
+      "number": "第60号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/41164.html",
+      "name": "令和8年度志木市下水道事業会計補正予算(第1号)",
+      "number": "第59号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/41164.html",
+      "name": "令和8年度志木市一般会計補正予算(第2号)",
+      "number": "第58号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/41164.html",
+      "name": "指定管理者の指定の変更について",
+      "number": "第56号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/41164.html",
+      "name": "工事請負契約の締結について",
+      "number": "第52号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/41164.html",
+      "name": "志木市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例",
+      "number": "第51号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/41164.html",
+      "name": "令和8年度志木市介護保険特別会計補正予算(第1号)",
+      "number": "第50号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/41164.html",
+      "name": "令和8年度志木市一般会計補正予算(第1号)",
+      "number": "第49号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "和解することについて",
+      "number": "第42号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "令和7年度志木市一般会計補正予算(第13号)",
+      "number": "第41号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "志木市道路線の認定及び廃止について",
+      "number": "第40号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "損害賠償の額を定めることについて",
+      "number": "第39号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "指定管理者の指定について",
+      "number": "第36号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "志木市立郷土資料館条例を廃止する条例",
+      "number": "第33号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "志木市立秋ケ瀬運動場施設条例の一部を改正する条例",
+      "number": "第32号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "志木立学校設置条例等の一部を改正する条例",
+      "number": "第31号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "志木市自転車駐車場条例の一部を改正する条例",
+      "number": "第30号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "志木市国民健康保険税条例の一部を改正する条例",
+      "number": "第29号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "志木市子育て支援センター条例の一部を改正する条例",
+      "number": "第26号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "志木市介護保険条例の一部を改正する条例",
+      "number": "第25号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "志木市敬老祝金条例の一部を改正する条例",
+      "number": "第24号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "志木市職員の旅費に関する条例等の一部を改正する条例",
+      "number": "第23号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "志木市行政手続条例の一部を改正する条例",
+      "number": "第22号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "志木市歴史館条例",
+      "number": "第21号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "志木市特定乳児等通園支援事業の運営に関する基準を定める条例",
+      "number": "第20号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "令和8年度志木市水道事業会計・下水道事業会計予算",
+      "number": "第19号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "令和8年度志木市一般会計・特別会計予算",
+      "number": "第17号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "令和7年度志木市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "第12号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "令和7年度志木市介護保険特別会計補正予算(第3号)",
+      "number": "第11号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "令和7年度志木市国民健康保険特別会計補正予算(第3号)",
+      "number": "第10号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "令和7年度志木市一般会計補正予算(第12号)",
+      "number": "第9号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "令和7年度志木市一般会計補正予算(第11号)",
+      "number": "第8号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "志木市固定資産評価審査委員会委員の選任について",
+      "number": "第5号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/38686.html",
+      "name": "志木市公平委員会委員の選任について",
+      "number": "第2号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/36765.html",
+      "name": "工事請負契約の変更契約の締結について",
+      "number": "第102号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/36765.html",
+      "name": "志木市特別職員の給与に関する条例及び志木市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "number": "第101号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/36765.html",
+      "name": "志木市職員の給与に関する条例及び志木市一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+      "number": "第100号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/21106.pdf",
+      "name": "令和7年度志木市一般会計補正予算(第8号)",
+      "number": "第99号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/36765.html",
+      "name": "財産の処分について",
+      "number": "第98号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/36765.html",
+      "name": "工事請負契約の締結について",
+      "number": "第97号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/36765.html",
+      "name": "志木市の議会議員及び長の選挙における選挙運動用自動車の使用等の公営に関する条例の一部を改正する条例",
+      "number": "第96号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/36765.html",
+      "name": "志木市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "第95号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/36765.html",
+      "name": "志木市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "第94号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/36765.html",
+      "name": "志木市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "第93号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/36765.html",
+      "name": "志木市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "number": "第92号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/21106.pdf",
+      "name": "志木市印鑑条例の一部を改正する条例",
+      "number": "第91号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/36765.html",
+      "name": "志木市公共施設安心安全化基金条例の一部を改正する条例",
+      "number": "第90号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/21106.pdf",
+      "name": "志木市個人番号の利用に関する条例の一部を改正する条例",
+      "number": "第89号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/21106.pdf",
+      "name": "令和7年度志木市下水道事業会計補正予算(第1号)",
+      "number": "第88号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/21106.pdf",
+      "name": "令和7年度志木市介護保険特別会計補正予算(第2号)",
+      "number": "第87号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/21106.pdf",
+      "name": "令和7年度志木市国民健康保険特別会計補正予算(第2号)",
+      "number": "第86号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/21106.pdf",
+      "name": "令和7年度志木市一般会計補正予算(第7号)",
+      "number": "第85号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/21106.pdf",
+      "name": "令和7年度志木市一般会計補正予算(第6号)",
+      "number": "第84号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/36765.html",
+      "name": "第二次志木市将来ビジョン(第六次志木市総合振興計画)将来構想の策定について",
+      "number": "第83号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/34646.html",
+      "name": "令和6年度志木市後期高齢者医療特別会計歳入歳出決算認定について",
+      "number": "第81号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/34646.html",
+      "name": "令和6年度志木市介護保険特別会計歳入歳出決算認定について",
+      "number": "第80号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/34646.html",
+      "name": "令和6年度志木市志木駅東口地下駐車場事業特別会計歳入歳出決算認定について",
+      "number": "第79号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/34646.html",
+      "name": "令和6年度志木市国民健康保険特別会計歳入歳出決算認定について",
+      "number": "第78号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/34646.html",
+      "name": "令和6年度志木市一般会計歳入歳出決算認定について",
+      "number": "第77号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/34646.html",
+      "name": "志木市水道事業給水条例及び志木市下水道条例の一部を改正する条例",
+      "number": "第76号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/34646.html",
+      "name": "志木市子ども医療費の助成に関する条例及び志木市ひとり親家庭等の医療費の支給に関する条例の一部を改正する条例",
+      "number": "第75号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/34646.html",
+      "name": "志木市重度心身障害者医療費支給に関する条例の一部を改正する条例",
+      "number": "第74号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/34646.html",
+      "name": "志木市税条例の一部を改正する条例",
+      "number": "第73号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/34646.html",
+      "name": "令和7年度志木市水道事業会計補正予算(第1号)",
+      "number": "第72号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/34646.html",
+      "name": "令和7年度志木市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "第71号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/34646.html",
+      "name": "令和7年度志木市介護保険特別会計補正予算(第1号)",
+      "number": "第70号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/34646.html",
+      "name": "令和7年度志木市志木駅東口地下駐車場事業特別会計補正予算(第1号)",
+      "number": "第69号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/34646.html",
+      "name": "令和7年度志木市国民健康保険特別会計補正予算(第1号)",
+      "number": "第68号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/34646.html",
+      "name": "令和7年度志木市一般会計補正予算(第4号)",
+      "number": "第67号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/34646.html",
+      "name": "志木市農業委員会委員の任命について",
+      "number": "第54号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/34646.html",
+      "name": "志木市教育委員会委員の任命について",
+      "number": "第52号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/31668.html",
+      "name": "令和6年度志木市下水道事業利益剰余金の処分及び決算の認定について",
+      "number": "第51号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/31668.html",
+      "name": "令和6年度志木市水道事業利益剰余金の処分及び決算の認定について",
+      "number": "第50号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/31668.html",
+      "name": "財産の取得について",
+      "number": "第48号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/31668.html",
+      "name": "志木市水道事業に係る技術上の監督を要する水道の布設工事等を定める条例の一部を改正する条例",
+      "number": "第45号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/31668.html",
+      "name": "志木市企業職員の給与の種類及び基準に関する条例の一部を改正する条例",
+      "number": "第44号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/31668.html",
+      "name": "志木市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例",
+      "number": "第43号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/31668.html",
+      "name": "志木市総合福祉センター条例の一部を改正する条例",
+      "number": "第42号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/31668.html",
+      "name": "志木市職員の育児休業等に関する条例及び志木市職員の勤務時間、休日及び休暇に関する条例の一部を改正する条例",
+      "number": "第41号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/31668.html",
+      "name": "令和7年度志木市一般会計補正予算(第3号)",
+      "number": "第40号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/31668.html",
+      "name": "人権擁護委員の推薦につき意見を求めることについて",
+      "number": "第39号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/31668.html",
+      "name": "志木市教育委員会教育長の任命について",
+      "number": "第38号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/31668.html",
+      "name": "志木市副市長の選任について",
+      "number": "第37号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/30605.html",
+      "name": "令和7年度志木市一般会計補正予算(第1号)",
+      "number": "第32号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/28127.html",
+      "name": "控訴の提起について",
+      "number": "第28号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/28127.html",
+      "name": "志木市道路線の認定について",
+      "number": "第27号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/28127.html",
+      "name": "志木市下水道条例の一部を改正する条例",
+      "number": "第26号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/28127.html",
+      "name": "志木市国民健康保険税条例の一部を改正する条例",
+      "number": "第25号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/28127.html",
+      "name": "志木市保育の実施等に関する条例の一部を改正する条例",
+      "number": "第23号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/28127.html",
+      "name": "志木市児童福祉審議会条例の一部を改正する条例",
+      "number": "第22号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/28127.html",
+      "name": "志木市介護保険条例の一部を改正する条例",
+      "number": "第21号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/28127.html",
+      "name": "志木市非常勤消防団員に係る退職報償金の支給に関する条例の一部を改正する条例",
+      "number": "第20号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/28127.html",
+      "name": "志木市手数料条例の一部を改正する条例",
+      "number": "第19号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/28127.html",
+      "name": "志木市職員の勤務時間、休日及び休暇に関する条例の一部を改正する条例",
+      "number": "第18号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/28127.html",
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例",
+      "number": "第17号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/28127.html",
+      "name": "志木市乳児等通園支援事業の設備及び運営に関する基準を定める条例",
+      "number": "第16号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/28127.html",
+      "name": "志木市債権管理条例",
+      "number": "第15号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/28127.html",
+      "name": "令和7年度志木市水道事業会計・下水道事業会計予算",
+      "number": "第14号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/28127.html",
+      "name": "令和7年度志木市一般会計・特別会計予算",
+      "number": "第12号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/28127.html",
+      "name": "令和6年度志木市水道事業会計補正予算(第2号)",
+      "number": "第7号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/28127.html",
+      "name": "令和6年度志木市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "第6号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/28127.html",
+      "name": "令和6年度志木市介護保険特別会計補正予算(第3号)",
+      "number": "第5号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/28127.html",
+      "name": "令和6年度志木市志木駅東口地下駐車場事業特別会計補正予算(第1号)",
+      "number": "第4号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/28127.html",
+      "name": "令和6年度志木市国民健康保険特別会計補正予算(第4号)",
+      "number": "第3号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/28127.html",
+      "name": "令和6年度志木市一般会計補正予算(第9号)",
+      "number": "第2号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/28127.html",
+      "name": "令和6年度志木市一般会計補正予算(第8号)",
+      "number": "第1号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/25498.html",
+      "name": "志木市企業職員の給与の種類及び基準に関する条例の一部を改正する条例",
+      "number": "第78号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/25498.html",
+      "name": "志木市特別職員の給与に関する条例及び志木市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "number": "第77号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/25498.html",
+      "name": "志木市職員の給与に関する条例等の一部を改正する条例",
+      "number": "第76号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/25498.html",
+      "name": "令和6年度志木市一般会計補正予算(第7号)",
+      "number": "第75号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/25498.html",
+      "name": "志木市国民健康保険条例の一部を改正する条例",
+      "number": "第74号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/25498.html",
+      "name": "志木市個人番号の利用に関する条例の一部を改正する条例",
+      "number": "第73号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/25498.html",
+      "name": "令和6年度志木市介護保険特別会計補正予算(第2号)",
+      "number": "第72号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/25498.html",
+      "name": "令和6年度志木市国民健康保険特別会計補正予算(第3号)",
+      "number": "第71号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/25498.html",
+      "name": "令和6年度志木市一般会計補正予算(第6号)",
+      "number": "第70号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/25498.html",
+      "name": "人権擁護委員の推薦につき意見を求めることについて",
+      "number": "第68号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/23662.html",
+      "name": "埼玉県後期高齢者医療広域連合規約の変更について",
+      "number": "第66号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/23662.html",
+      "name": "令和5年度志木市下水道事業利益剰余金の処分及び決算の認定について",
+      "number": "第65号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/23662.html",
+      "name": "令和5年度志木市水道事業利益剰余金の処分及び決算の認定について",
+      "number": "第64号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/23662.html",
+      "name": "令和5年度志木市後期高齢者医療特別会計歳入歳出決算認定について",
+      "number": "第63号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/23662.html",
+      "name": "令和5年度志木市介護保険特別会計歳入歳出決算認定について",
+      "number": "第62号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/23662.html",
+      "name": "令和5年度志木市志木駅東口地下駐車場事業特別会計歳入歳出決算認定について",
+      "number": "第61号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/23662.html",
+      "name": "令和5年度志木市国民健康保険特別会計歳入歳出決算認定について",
+      "number": "第60号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/23662.html",
+      "name": "令和5年度志木市一般会計歳入歳出決算認定について",
+      "number": "第59号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/23662.html",
+      "name": "志木市水道事業に係る技術上の監督を要する水道の布設工事等を定める条例の一部を改正する条例",
+      "number": "第58号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/23662.html",
+      "name": "志木市税条例の一部を改正する条例",
+      "number": "第56号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/23662.html",
+      "name": "令和6年度志木市水道事業会計補正予算(第1号)",
+      "number": "第55号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/23662.html",
+      "name": "令和6年度志木市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "第54号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/23662.html",
+      "name": "令和6年度志木市介護保険特別会計補正予算(第1号)",
+      "number": "第53号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/23662.html",
+      "name": "令和6年度志木市国民健康保険特別会計補正予算(第2号)",
+      "number": "第52号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/23662.html",
+      "name": "令和6年度志木市一般会計補正予算(第4号)",
+      "number": "第51号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/23662.html",
+      "name": "志木市教育委員会委員の任命について",
+      "number": "第50号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/21634.html",
+      "name": "工事請負契約の締結について",
+      "number": "第49号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/21634.html",
+      "name": "志木市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "第48号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/21634.html",
+      "name": "令和6年度志木市国民健康保険特別会計補正予算(第1号)",
+      "number": "第46号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/site/gikai/21634.html",
+      "name": "令和6年度志木市一般会計補正予算(第3号)",
+      "number": "第45号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/12647.pdf",
+      "name": "令和5年度志木市一般会計補正予算(第8号)",
+      "number": "第73号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/12647.pdf",
+      "name": "志木市収入印紙等購買基金条例の一部を改正する条例",
+      "number": "第66号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/12647.pdf",
+      "name": "志木市国民健康保険税条例の一部を改正する条例",
+      "number": "第64号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/12647.pdf",
+      "name": "志木市税条例の一部を改正する条例",
+      "number": "第62号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/12647.pdf",
+      "name": "志木市個人番号の利用に関する条例の一部を改正する条例",
+      "number": "第61号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/12647.pdf",
+      "name": "令和5年度志木市介護保険特別会計補正予算(第2号)",
+      "number": "第60号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/12647.pdf",
+      "name": "令和5年度志木市国民健康保険特別会計補正予算(第2号)",
+      "number": "第59号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/12647.pdf",
+      "name": "令和5年度志木市一般会計補正予算(第7号)",
+      "number": "第58号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/12613.pdf",
+      "name": "志木市災害派遣手当等の額を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/12613.pdf",
+      "name": "志木市市道の構造等の基準に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/8297.pdf",
+      "name": "志木市景観条例の一部を改正する条例",
+      "number": "第94号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/8297.pdf",
+      "name": "志木市手数料条例の一部を改正する条例",
+      "number": "第93号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/8297.pdf",
+      "name": "令和4年度志木市一般会計補正予算(第8号)",
+      "number": "第87号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/8294.pdf",
+      "name": "令和4年度志木市一般会計補正予算(第7号)",
+      "number": "第85号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/8294.pdf",
+      "name": "志木市ふれあいプラザ条例を廃止する条例",
+      "number": "第76号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/8294.pdf",
+      "name": "志木市役所出張所設置条例の一部を改正する条例",
+      "number": "第75号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/8294.pdf",
+      "name": "志木市民会館条例の一部を改正する条例",
+      "number": "第74号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/8294.pdf",
+      "name": "志木市税条例等の一部を改正する条例",
+      "number": "第73号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/8294.pdf",
+      "name": "志木市手数料条例等の一部を改正する条例",
+      "number": "第72号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/8294.pdf",
+      "name": "令和4年度志木市介護保険特別会計補正予算(第1号)",
+      "number": "第67号議案"
+    },
+    {
+      "source": "https://www.city.shiki.lg.jp/uploaded/attachment/8294.pdf",
+      "name": "令和4年度志木市一般会計補正予算(第6号)",
+      "number": "第64号議案"
+    }
+  ]
 }

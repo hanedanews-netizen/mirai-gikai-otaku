@@ -13,8 +13,24 @@
     },
     {
       "year": 2026,
+      "title": "令和8年第6回壬生町議会定例会 定例会議案一覧",
+      "url": "https://www.town.mibu.tochigi.jp/docs/2021072900034/file_contents/R0812.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 180
+    },
+    {
+      "year": 2026,
       "title": "令和8年第5回壬生町議会定例会会期日程",
       "url": "https://www.town.mibu.tochigi.jp/docs/2021072900010/file_contents/R0809.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 150
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第5回壬生町議会定例会 定例会議案一覧",
+      "url": "https://www.town.mibu.tochigi.jp/docs/2021072900034/file_contents/R0809.pdf",
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 150
@@ -213,5 +229,87 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.mibu.tochigi.jp/docs/2021072900034/file_contents/R0812.pdf",
+      "name": "令和8年度壬生町下水道事業会計補正予算(第2号)",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.town.mibu.tochigi.jp/docs/2021072900034/file_contents/R0812.pdf",
+      "name": "令和8年度壬生町水道事業会計補正予算(第1号)",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.town.mibu.tochigi.jp/docs/2021072900034/file_contents/R0812.pdf",
+      "name": "令和8年度壬生町後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.town.mibu.tochigi.jp/docs/2021072900034/file_contents/R0812.pdf",
+      "name": "令和8年度壬生町介護保険事業特別会計補正予算(第2号)",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.town.mibu.tochigi.jp/docs/2021072900034/file_contents/R0812.pdf",
+      "name": "令和8年度壬生町国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.town.mibu.tochigi.jp/docs/2021072900034/file_contents/R0812.pdf",
+      "name": "令和8年度壬生町一般会計補正予算(第2号)",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.town.mibu.tochigi.jp/docs/2021072900034/file_contents/R0812.pdf",
+      "name": "壬生町家庭的保育事業等の設備及び運営の基準に関する条例の一部改正",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.town.mibu.tochigi.jp/docs/2021072900034/file_contents/R0812.pdf",
+      "name": "壬生町職員の給与に関する条例等の一部改正について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.town.mibu.tochigi.jp/docs/2021072900034/file_contents/R0812.pdf",
+      "name": "壬生町長等の給与及び旅費に関する条例の一部改正について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.town.mibu.tochigi.jp/docs/2021072900034/file_contents/R0809.pdf",
+      "name": "令和8年度壬生町下水道事業会計補正予算(第1号)",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.town.mibu.tochigi.jp/docs/2021072900034/file_contents/R0809.pdf",
+      "name": "令和8年度壬生町後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.town.mibu.tochigi.jp/docs/2021072900034/file_contents/R0809.pdf",
+      "name": "令和8年度壬生町介護保険事業特別会計補正予算(第1号)",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.town.mibu.tochigi.jp/docs/2021072900034/file_contents/R0809.pdf",
+      "name": "令和8年度壬生町国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.town.mibu.tochigi.jp/docs/2021072900034/file_contents/R0809.pdf",
+      "name": "令和8年度壬生町一般会計補正予算(第1号)",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.town.mibu.tochigi.jp/docs/2021072900034/file_contents/R0809.pdf",
+      "name": "壬生町太陽光発電設備の適正な設置及び管理に関する条例の制定について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.town.mibu.tochigi.jp/docs/2021072900034/file_contents/R0809.pdf",
+      "name": "壬生町土採取事業規制条例の制定について",
+      "number": "議案第1号"
+    }
+  ]
 }

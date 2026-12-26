@@ -38,6 +38,7 @@ class DailyTests(unittest.TestCase):
     def test_dates_within_a_session(self):
         w = json.loads((ROOT/"14100/ward.json").read_text())
         w["bills"] = []
+        w["titleIndex"] = []
         w["sources"] = [dict(year=year,title=f"第4回定例会(12月{day}日議決)",
                              sequence=120,url=w["url"]+str(year)+str(day))
                         for year,day in [(2025,22),(2026,4),(2026,15)]]

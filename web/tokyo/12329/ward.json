@@ -581,5 +581,267 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1796969553_doc_123_0.pdf",
+      "name": "栄町火災予防条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1796969553_doc_123_0.pdf",
+      "name": "令和8年度栄町一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1796969553_doc_123_0.pdf",
+      "name": "令和8年度栄町国民健康保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1796969553_doc_123_0.pdf",
+      "name": "令和8年度栄町後期高齢者医療特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1796969553_doc_123_0.pdf",
+      "name": "令和8年度栄町介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1796969553_doc_123_0.pdf",
+      "name": "令和8年度栄町下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1789716817_doc_123_0.pdf",
+      "name": "栄町印鑑条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1789716817_doc_123_0.pdf",
+      "name": "栄町税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1789716817_doc_123_0.pdf",
+      "name": "令和8年度栄町一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1789716817_doc_123_0.pdf",
+      "name": "令和8年度栄町国民健康保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1789716817_doc_123_0.pdf",
+      "name": "令和8年度栄町後期高齢者医療特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1789716817_doc_123_0.pdf",
+      "name": "令和8年度栄町介護保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1789716817_doc_123_0.pdf",
+      "name": "令和8年度栄町下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1765525206_doc_123_0.pdf",
+      "name": "栄町税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1765525206_doc_123_0.pdf",
+      "name": "栄町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1765525206_doc_123_0.pdf",
+      "name": "栄町火災予防条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1765525206_doc_123_0.pdf",
+      "name": "令和7年度栄町一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1765525206_doc_123_0.pdf",
+      "name": "令和7年度栄町国民健康保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1765525206_doc_123_0.pdf",
+      "name": "令和7年度栄町後期高齢者医療特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1765525206_doc_123_0.pdf",
+      "name": "令和7年度栄町介護保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1765525206_doc_123_0.pdf",
+      "name": "令和7年度栄町下水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1758264801_doc_123_0.pdf",
+      "name": "栄町使用料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1758264801_doc_123_0.pdf",
+      "name": "令和7年度栄町一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1758264801_doc_123_0.pdf",
+      "name": "令和7年度栄町国民健康保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1758264801_doc_123_0.pdf",
+      "name": "令和7年度栄町後期高齢者医療特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1758264801_doc_123_0.pdf",
+      "name": "令和7年度栄町介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1758264801_doc_123_0.pdf",
+      "name": "令和7年度栄町下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1734067356_doc_123_0.pdf",
+      "name": "栄町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1734067356_doc_123_0.pdf",
+      "name": "栄町中小企業資金融資条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1734067356_doc_123_0.pdf",
+      "name": "令和6年度栄町一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1734067356_doc_123_0.pdf",
+      "name": "令和6年度栄町国民健康保険特別会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1734067356_doc_123_0.pdf",
+      "name": "令和6年度栄町後期高齢者医療特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1734067356_doc_123_0.pdf",
+      "name": "令和6年度栄町介護保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1734067356_doc_123_0.pdf",
+      "name": "令和6年度下水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1726815582_doc_123_0.pdf",
+      "name": "栄町国民健康保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1726815582_doc_123_0.pdf",
+      "name": "令和6年度栄町一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1726815582_doc_123_0.pdf",
+      "name": "令和6年度栄町国民健康保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1726815582_doc_123_0.pdf",
+      "name": "令和6年度栄町後期高齢者医療特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1726815582_doc_123_0.pdf",
+      "name": "令和6年度栄町介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1726815582_doc_123_0.pdf",
+      "name": "令和6年度栄町下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1702615756_doc_123_0.pdf",
+      "name": "栄町印鑑条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1702615756_doc_123_0.pdf",
+      "name": "栄町手数料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1702615756_doc_123_0.pdf",
+      "name": "栄町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1702615756_doc_123_0.pdf",
+      "name": "栄町火災予防条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1702615756_doc_123_0.pdf",
+      "name": "令和5年度栄町一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1702615756_doc_123_0.pdf",
+      "name": "令和5年度栄町一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1695367899_doc_123_0.pdf",
+      "name": "令和5年度栄町一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1695367899_doc_123_0.pdf",
+      "name": "令和5年度栄町一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1671169122_doc_123_0.pdf",
+      "name": "栄町行政組織条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1671169122_doc_123_0.pdf",
+      "name": "栄町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1671169122_doc_123_0.pdf",
+      "name": "令和4年度栄町一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.sakae.chiba.jp/data/doc/1663836054_doc_123_0.pdf",
+      "name": "令和4年度栄町一般会計補正予算(第4号)",
+      "number": ""
+    }
+  ]
 }

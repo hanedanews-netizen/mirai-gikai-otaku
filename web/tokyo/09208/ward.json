@@ -793,5 +793,512 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1797820924_doc_570_0.pdf",
+      "name": "小山市職員の給与に関する条例等の一部改正について",
+      "number": "議案第107号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1797820924_doc_570_0.pdf",
+      "name": "小山市火災予防条例の一部改正について",
+      "number": "議案第98号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1797820924_doc_570_0.pdf",
+      "name": "小山市道路占用料徴収条例の一部改正について",
+      "number": "議案第97号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1797820924_doc_570_0.pdf",
+      "name": "小山市個人番号の利用及び特定個人情報の提供に関する条例の一部改正について",
+      "number": "議案第96号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1797820924_doc_570_0.pdf",
+      "name": "小山市国民健康保険条例及び小山市後期高齢者医療に関する条例の一部改正について",
+      "number": "議案第95号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1797820924_doc_570_0.pdf",
+      "name": "小山市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
+      "number": "議案第94号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1797820924_doc_570_0.pdf",
+      "name": "小山市公園墓地の使用及び管理に関する条例の一部改正について",
+      "number": "議案第93号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1797820924_doc_570_0.pdf",
+      "name": "小山市職員の特殊勤務手当に関する条例の一部改正について",
+      "number": "議案第92号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1797820924_doc_570_0.pdf",
+      "name": "小山市副市長の定数を定める条例の一部改正について",
+      "number": "議案第91号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1797820924_doc_570_0.pdf",
+      "name": "小山市公共空間における迷惑行為の防止に関する条例の制定について",
+      "number": "議案第89号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1797820924_doc_570_0.pdf",
+      "name": "令和8年度小山市下水道事業会計補正予算(第2号)",
+      "number": "議案第88号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1797820924_doc_570_0.pdf",
+      "name": "令和8年度小山市水道事業会計補正予算(第1号)",
+      "number": "議案第87号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1797820924_doc_570_0.pdf",
+      "name": "令和8年度小山市介護保険特別会計補正予算(第2号)",
+      "number": "議案第86号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1797820924_doc_570_0.pdf",
+      "name": "令和8年度小山市国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第85号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1797820924_doc_570_0.pdf",
+      "name": "令和8年度小山市一般会計補正予算(第3号)",
+      "number": "議案第84号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1797820924_doc_570_0.pdf",
+      "name": "小山市議会の個人情報の保護に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1795156290_doc_570_0.pdf",
+      "name": "令和8年度小山市の一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1795156290_doc_570_0.pdf",
+      "name": "令和8年度小山市の国民健康保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1795156290_doc_570_0.pdf",
+      "name": "令和8年度小山市の介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1795156290_doc_570_0.pdf",
+      "name": "小山市出張所設置条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1795156290_doc_570_0.pdf",
+      "name": "小山市有墓地設置条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1795156290_doc_570_0.pdf",
+      "name": "小山市水道事業及び下水道事業の設置等に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1795156290_doc_570_0.pdf",
+      "name": "小山市学童保育館条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1795156290_doc_570_0.pdf",
+      "name": "小山市副市長の定数を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1795156290_doc_570_0.pdf",
+      "name": "小山市職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1795156290_doc_570_0.pdf",
+      "name": "小山市公園墓地の使用及び管理に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1795156290_doc_570_0.pdf",
+      "name": "小山市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1795156290_doc_570_0.pdf",
+      "name": "小山市国民健康保険条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1795156290_doc_570_0.pdf",
+      "name": "小山市後期高齢者医療に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1795156290_doc_570_0.pdf",
+      "name": "小山市道路占用料徴収条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1795156290_doc_570_0.pdf",
+      "name": "小山市火災予防条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1795156290_doc_570_0.pdf",
+      "name": "小山市市営キャンプ場条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766106221_doc_570_0.pdf",
+      "name": "小山市職員の給与に関する条例等の一部改正について",
+      "number": "議案第120号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766106221_doc_570_0.pdf",
+      "name": "令和7年度小山市一般会計補正予算(第5号)",
+      "number": "議案第118号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766106221_doc_570_0.pdf",
+      "name": "令和7年度小山市の一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766106221_doc_570_0.pdf",
+      "name": "令和7年度小山市の与良川水系湛水防除事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766106221_doc_570_0.pdf",
+      "name": "小山市職員の給与に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766106221_doc_570_0.pdf",
+      "name": "小山市職員の給与に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766106221_doc_570_0.pdf",
+      "name": "小山市長等の給与及び旅費に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766106221_doc_570_0.pdf",
+      "name": "小山市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766106221_doc_570_0.pdf",
+      "name": "小山市会計年度任用職員の給与及び費用弁償に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766106221_doc_570_0.pdf",
+      "name": "小山市企業職員の給与の種類及び基準に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766106221_doc_570_0.pdf",
+      "name": "小山市技能労務職員の給与の種類及び基準に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766372253_doc_570_0.pdf",
+      "name": "令和7年度小山市与良川水系湛水防除事業特別会計補正予算(第1号)",
+      "number": "議案第119号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766372253_doc_570_0.pdf",
+      "name": "小山市火災予防条例の一部改正について",
+      "number": "議案第105号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766372253_doc_570_0.pdf",
+      "name": "小山市保育所条例の一部改正について",
+      "number": "議案第104号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766372253_doc_570_0.pdf",
+      "name": "小山市下水道条例の一部改正について",
+      "number": "議案第103号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766372253_doc_570_0.pdf",
+      "name": "小山市水道事業給水条例の一部改正について",
+      "number": "議案第102号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766372253_doc_570_0.pdf",
+      "name": "令和7年度小山市下水道事業会計補正予算(第2号)",
+      "number": "議案第101号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766372253_doc_570_0.pdf",
+      "name": "令和7年度小山市水道事業会計補正予算(第1号)",
+      "number": "議案第100号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766372253_doc_570_0.pdf",
+      "name": "令和7年度小山市墓園やすらぎの森事業特別会計補正予算(第1号)",
+      "number": "議案第99号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766372253_doc_570_0.pdf",
+      "name": "令和7年度小山市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第98号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766372253_doc_570_0.pdf",
+      "name": "令和7年度小山市介護保険特別会計補正予算(第2号)",
+      "number": "議案第97号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766372253_doc_570_0.pdf",
+      "name": "令和7年度小山市国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第96号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766372253_doc_570_0.pdf",
+      "name": "令和7年度小山市一般会計補正予算(第4号)",
+      "number": "議案第95号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1766372253_doc_570_0.pdf",
+      "name": "小山市議会議員及び小山市長の選挙における選挙運動の公費負担に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1734653418_doc_570_0.pdf",
+      "name": "小山市職員の給与に関する条例等の一部改正について",
+      "number": "議案第124号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1734653418_doc_570_0.pdf",
+      "name": "令和6年度小山市一般会計補正予算(第6号)",
+      "number": "議案第123号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1734653418_doc_570_0.pdf",
+      "name": "令和6年度小山市の一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1734653418_doc_570_0.pdf",
+      "name": "小山市職員の給与に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1734653418_doc_570_0.pdf",
+      "name": "小山市職員の給与に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1734653418_doc_570_0.pdf",
+      "name": "小山市長等の給与及び旅費に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1734653418_doc_570_0.pdf",
+      "name": "小山市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1734653418_doc_570_0.pdf",
+      "name": "小山市会計年度任用職員の給与及び費用弁償に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1703477833_doc_143_0.pdf",
+      "name": "小山市国民健康保険税条例の一部改正について",
+      "number": "議案第108号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1703477833_doc_143_0.pdf",
+      "name": "令和5年度小山市一般会計補正予算(第5号)",
+      "number": "議案第107号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1703477833_doc_143_0.pdf",
+      "name": "小山市火災予防条例の一部改正について",
+      "number": "議案第96号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1703477833_doc_143_0.pdf",
+      "name": "小山市道路占用料徴収条例の一部改正について",
+      "number": "議案第95号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1703477833_doc_143_0.pdf",
+      "name": "小山市まちの駅設置及び管理に関する条例の一部改正について",
+      "number": "議案第94号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1703477833_doc_143_0.pdf",
+      "name": "小山市医療費助成に関する条例の一部改正について",
+      "number": "議案第92号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1703477833_doc_143_0.pdf",
+      "name": "小山市職員の給与に関する条例等の一部改正について",
+      "number": "議案第91号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1703477833_doc_143_0.pdf",
+      "name": "小山市公共施設等整備基金条例の制定について",
+      "number": "議案第90号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1703477833_doc_143_0.pdf",
+      "name": "令和5年度小山市下水道事業会計補正予算(第1号)",
+      "number": "議案第89号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1703477833_doc_143_0.pdf",
+      "name": "令和5年度小山市水道事業会計補正予算(第1号)",
+      "number": "議案第88号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1703477833_doc_143_0.pdf",
+      "name": "令和5年度小山市病院事業債管理事業特別会計補正予算(第1号)",
+      "number": "議案第87号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1703477833_doc_143_0.pdf",
+      "name": "令和5年度小山市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第86号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1703477833_doc_143_0.pdf",
+      "name": "令和5年度小山市介護保険特別会計補正予算(第2号)",
+      "number": "議案第85号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1703477833_doc_143_0.pdf",
+      "name": "令和5年度小山市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第84号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1703477833_doc_143_0.pdf",
+      "name": "令和5年度小山市一般会計補正予算(第4号)",
+      "number": "議案第83号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1695876336_doc_8_0.pdf",
+      "name": "小山市立博物館条例の一部改正について",
+      "number": "議案第76号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1695876336_doc_8_0.pdf",
+      "name": "小山市手数料条例の一部改正について",
+      "number": "議案第75号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1695876336_doc_8_0.pdf",
+      "name": "小山市学童保育館条例の一部改正について",
+      "number": "議案第74号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1695876336_doc_8_0.pdf",
+      "name": "小山市税条例の一部改正について",
+      "number": "議案第73号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1695876336_doc_8_0.pdf",
+      "name": "小山市職員の特殊勤務手当に関する条例の一部改正について",
+      "number": "議案第72号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1695876336_doc_8_0.pdf",
+      "name": "令和5年度小山市テクノパーク小山南部造成事業特別会計補正予算(第1号)",
+      "number": "議案第59号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1695876336_doc_8_0.pdf",
+      "name": "令和5年度小山市介護保険特別会計補正予算(第1号)",
+      "number": "議案第58号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1695876336_doc_8_0.pdf",
+      "name": "令和5年度小山市国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第57号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1695876336_doc_8_0.pdf",
+      "name": "令和5年度小山市一般会計補正予算(第3号)",
+      "number": "議案第56号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1692949548_doc_8_0.pdf",
+      "name": "小山市立生涯学習センター条例の一部改正について",
+      "number": "議案第84号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1692949548_doc_8_0.pdf",
+      "name": "小山市医療費助成に関する条例の一部改正について",
+      "number": "議案第83号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1692949548_doc_8_0.pdf",
+      "name": "小山市職員の給与に関する条例等の一部改正について",
+      "number": "議案第82号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1692949548_doc_8_0.pdf",
+      "name": "小山市公の施設に係る指定管理者の指定手続等に関する条例の一部改正について",
+      "number": "議案第81号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1692949548_doc_8_0.pdf",
+      "name": "小山市住宅新築資金等に係る償還金債権の放棄に関する条例の制定について",
+      "number": "議案第80号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1692949548_doc_8_0.pdf",
+      "name": "令和4年度小山市下水道事業会計補正予算(第1号)",
+      "number": "議案第79号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1692949548_doc_8_0.pdf",
+      "name": "令和4年度小山市水道事業会計補正予算(第1号)",
+      "number": "議案第78号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1692949548_doc_8_0.pdf",
+      "name": "令和4年度小山市テクノパーク小山南部造成事業特別会計補正予算(第1号)",
+      "number": "議案第77号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1692949548_doc_8_0.pdf",
+      "name": "令和4年度小山市墓園やすらぎの森事業特別会計補正予算(第1号)",
+      "number": "議案第76号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1692949548_doc_8_0.pdf",
+      "name": "令和4年度小山市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第75号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1692949548_doc_8_0.pdf",
+      "name": "令和4年度小山市一般会計補正予算(第4号)",
+      "number": "議案第74号"
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1692949548_doc_8_0.pdf",
+      "name": "小山市議会議員及び小山市長の選挙における選挙運動の公費負担に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oyama.tochigi.jp/data/doc/1692949544_doc_8_0.pdf",
+      "name": "令和4年度小山市一般会計補正予算(第3号)",
+      "number": "議案第73号"
+    }
+  ]
 }

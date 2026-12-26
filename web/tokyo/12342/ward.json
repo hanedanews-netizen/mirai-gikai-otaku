@@ -896,5 +896,17 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.kozaki.chiba.jp/profile/gikai/schedule/files/24.7giziroku1.pdf",
+      "name": "令和6年度神崎町一般会計補正予算(第3号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.town.kozaki.chiba.jp/profile/gikai/schedule/files/22.10.giziroku.pdf",
+      "name": "令和4年度神崎町一般会計補正予算(第4号)",
+      "number": "議案第1号"
+    }
+  ]
 }

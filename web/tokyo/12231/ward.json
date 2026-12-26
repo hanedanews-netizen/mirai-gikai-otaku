@@ -245,5 +245,207 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000014/14916/8-4fugijiken.pdf",
+      "name": "令和8年度印西市介護保険特別会計補正予算(第2号)",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000014/14916/8-4fugijiken.pdf",
+      "name": "令和8年度印西市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000014/14916/8-4fugijiken.pdf",
+      "name": "令和8年度印西市一般会計補正予算(第5号)",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000014/14916/8-4fugijiken.pdf",
+      "name": "印西市水道事業給水条例の一部を改正する条例の制定について",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000014/14916/8-4fugijiken.pdf",
+      "name": "印西市都市公園条例の一部を改正する条例の制定について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000014/14916/8-4fugijiken.pdf",
+      "name": "印西市国民健康保険税条例の一部を改正する条例の制定について",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000014/14916/8-4fugijiken.pdf",
+      "name": "印西市国民健康保険条例の一部を改正する条例の制定について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000014/14916/8-4fugijiken.pdf",
+      "name": "印西市税条例の一部を改正する条例の制定について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/kaigikekka7-4.pdf",
+      "name": "令和7年度印西市一般会計補正予算(第5号)",
+      "number": "議案第25号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/kaigikekka7-4.pdf",
+      "name": "令和7年度印西市一般会計補正予算(第4号)",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/kaigikekka7-4.pdf",
+      "name": "印西市手数料条例の一部を改正する条例の制定について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/kaigikekka7-3.pdf",
+      "name": "令和7年度印西市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/kaigikekka7-3.pdf",
+      "name": "令和7年度印西市介護保険特別会計補正予算(第1号)",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/kaigikekka7-3.pdf",
+      "name": "令和7年度印西市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/kaigikekka7-3.pdf",
+      "name": "令和7年度印西市一般会計補正予算(第3号)",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/kaigikekka7-3.pdf",
+      "name": "印西市中小企業資金融資条例を廃止する条例",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/kaigikekka7-3.pdf",
+      "name": "印西市議会基本条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/kaigikekka5-4.pdf",
+      "name": "印西市手数料条例の一部を改正する条例の制定について",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/kaigikekka5-4.pdf",
+      "name": "令和5年度印西市一般会計補正予算(第6号)",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/kaigikekka5-4.pdf",
+      "name": "令和5年度印西市介護保険特別会計補正予算(第2号)",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/kaigikekka5-4.pdf",
+      "name": "令和5年度印西市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/kaigikekka5-4.pdf",
+      "name": "令和5年度印西市一般会計補正予算(第5号)",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/kaigikekka5-4.pdf",
+      "name": "印西市環境審議会条例の一部を改正する条例の制定について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/kaigikekka5-4.pdf",
+      "name": "印西市国民健康保険税条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/kaigikekka5-4.pdf",
+      "name": "印西市議会議員の請負の状況の公表に関する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/R5-3kaigikekka.pdf",
+      "name": "令和5年度印西市介護保険特別会計補正予算(第1号)",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/R5-3kaigikekka.pdf",
+      "name": "令和5年度印西市一般会計補正予算(第4号)",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/R4-4kaigikekka.pdf",
+      "name": "令和4年度印西市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/R4-4kaigikekka.pdf",
+      "name": "令和4年度印西市介護保険特別会計補正予算(第2号)",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/R4-4kaigikekka.pdf",
+      "name": "令和4年度印西市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/R4-4kaigikekka.pdf",
+      "name": "令和4年度印西市一般会計補正予算(第6号)",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/R4-4kaigikekka.pdf",
+      "name": "印西市手数料条例の一部を改正する条例の制定について",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/R4-4kaigikekka.pdf",
+      "name": "印西市情報公開条例の一部を改正する条例の制定について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/R4-4kaigikekka.pdf",
+      "name": "印西市行政不服審査条例の制定について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/R4-4kaigikekka.pdf",
+      "name": "印西市空き地の雑草等の除去に関する条例の制定について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/R4-4kaigikekka.pdf",
+      "name": "印西市議会の個人情報の保護に関する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/R4-3kaigikekka.pdf",
+      "name": "令和4年度印西市一般会計補正予算(第5号)",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/R4-3kaigikekka.pdf",
+      "name": "令和4年度印西市介護保険特別会計補正予算(第1号)",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/R4-3kaigikekka.pdf",
+      "name": "令和4年度印西市国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.inzai.lg.jp/cmsfiles/contents/0000000/60/R4-3kaigikekka.pdf",
+      "name": "令和4年度印西市一般会計補正予算(第4号)",
+      "number": "議案第4号"
+    }
+  ]
 }

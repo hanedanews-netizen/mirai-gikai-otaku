@@ -381,5 +381,422 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/23641.pdf",
+      "name": "令和8年度鴨川市病院事業会計補正予算(第2号)",
+      "number": "議案第93号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/23641.pdf",
+      "name": "令和8年度鴨川市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第92号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/23641.pdf",
+      "name": "令和8年度鴨川市介護保険特別会計補正予算(第2号)",
+      "number": "議案第91号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/23641.pdf",
+      "name": "令和8年度鴨川市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第90号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/23641.pdf",
+      "name": "令和8年度鴨川市一般会計補正予算(第6号)",
+      "number": "議案第89号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/23465.pdf",
+      "name": "鴨川市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議案第82号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/23641.pdf",
+      "name": "鴨川市宿泊税条例の制定について",
+      "number": "議案第79号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/23465.pdf",
+      "name": "令和8年度鴨川市一般会計予算について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/23465.pdf",
+      "name": "鴨川市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/23465.pdf",
+      "name": "鴨川市証紙条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/23465.pdf",
+      "name": "令和8年度鴨川市国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/23465.pdf",
+      "name": "令和8年度鴨川市介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/23465.pdf",
+      "name": "令和8年度鴨川市後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/23465.pdf",
+      "name": "令和8年度鴨川市病院事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/20691.pdf",
+      "name": "令和7年度鴨川市一般会計補正予算(第6号)",
+      "number": "議案第75号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/20691.pdf",
+      "name": "令和7年度鴨川市病院事業会計補正予算(第1号)",
+      "number": "議案第74号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/20691.pdf",
+      "name": "令和7年度鴨川市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第73号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/20691.pdf",
+      "name": "令和7年度鴨川市介護保険特別会計補正予算(第2号)",
+      "number": "議案第72号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/20691.pdf",
+      "name": "令和7年度鴨川市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第71号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/20691.pdf",
+      "name": "令和7年度鴨川市一般会計補正予算(第5号)",
+      "number": "議案第70号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/20691.pdf",
+      "name": "鴨川市立国保病院使用料及び手数料条例の制定について",
+      "number": "議案第62号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/20691.pdf",
+      "name": "鴨川市附属機関設置条例の一部を改正する条例の制定について",
+      "number": "議案第58号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/20691.pdf",
+      "name": "鴨川市行政組織条例の一部を改正する条例の制定について",
+      "number": "議案第57号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/20691.pdf",
+      "name": "鴨川市犯罪被害者等支援条例の制定について",
+      "number": "議案第55号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/20691.pdf",
+      "name": "鴨川市老人憩の家の設置及び管理に関する条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/20692.pdf",
+      "name": "令和7年度鴨川市水道事業会計補正予算(第1号)",
+      "number": "議案第52号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/20692.pdf",
+      "name": "令和7年度鴨川市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第51号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/20692.pdf",
+      "name": "令和7年度鴨川市介護保険特別会計補正予算(第1号)",
+      "number": "議案第50号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/20692.pdf",
+      "name": "令和7年度鴨川市国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第49号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/20692.pdf",
+      "name": "令和7年度鴨川市一般会計補正予算(第3号)",
+      "number": "議案第48号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/20692.pdf",
+      "name": "鴨川市職員の育児休業等に関する条例等の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/20692.pdf",
+      "name": "鴨川市役所支所及び出張所の設置に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/20692.pdf",
+      "name": "鴨川市公民館の設置及び管理に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/17841.pdf",
+      "name": "令和6年度鴨川市一般会計補正予算(第5号)",
+      "number": "議案第63号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/17841.pdf",
+      "name": "令和6年度鴨川市病院事業会計補正予算(第2号)",
+      "number": "議案第60号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/17841.pdf",
+      "name": "令和6年度鴨川市水道事業会計補正予算(第1号)",
+      "number": "議案第59号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/17841.pdf",
+      "name": "令和6年度鴨川市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第58号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/17841.pdf",
+      "name": "令和6年度鴨川市介護保険特別会計補正予算(第2号)",
+      "number": "議案第57号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/17841.pdf",
+      "name": "令和6年度鴨川市国民健康保険特別会計補正予算(第3号)",
+      "number": "議案第56号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/17841.pdf",
+      "name": "令和6年度鴨川市一般会計補正予算(第4号)",
+      "number": "議案第55号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/17841.pdf",
+      "name": "鴨川市附属機関設置条例の一部を改正する条例の制定について",
+      "number": "議案第48号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/17841.pdf",
+      "name": "鴨川市一般職の職員の給与等に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/17841.pdf",
+      "name": "鴨川市看護師等修学資金貸付条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/17204.pdf",
+      "name": "令和6年度鴨川市病院事業会計補正予算(第1号)",
+      "number": "議案第45号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/17204.pdf",
+      "name": "令和6年度鴨川市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第44号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/17204.pdf",
+      "name": "令和6年度鴨川市介護保険特別会計補正予算(第1号)",
+      "number": "議案第43号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/17204.pdf",
+      "name": "令和6年度鴨川市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第42号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/17204.pdf",
+      "name": "令和6年度鴨川市一般会計補正予算(第2号)",
+      "number": "議案第41号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/15043.pdf",
+      "name": "令和5年度鴨川市一般会計補正予算(第8号)",
+      "number": "議案第76号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/15043.pdf",
+      "name": "鴨川市手数料条例の一部を改正する条例の制定について",
+      "number": "議案第75号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/15043.pdf",
+      "name": "令和5年度鴨川市病院事業会計補正予算(第1号)",
+      "number": "議案第74号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/15043.pdf",
+      "name": "令和5年度鴨川市水道事業会計補正予算(第2号)",
+      "number": "議案第73号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/15043.pdf",
+      "name": "令和5年度鴨川市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第72号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/15043.pdf",
+      "name": "令和5年度鴨川市介護保険特別会計補正予算(第2号)",
+      "number": "議案第71号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/15043.pdf",
+      "name": "令和5年度鴨川市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第70号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/15043.pdf",
+      "name": "令和5年度鴨川市一般会計補正予算(第7号)",
+      "number": "議案第69号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/15043.pdf",
+      "name": "鴨川市国民健康保険税条例の一部を改正する条例の制定について",
+      "number": "議案第65号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/15043.pdf",
+      "name": "鴨川市附属機関設置条例の一部を改正する条例の制定について",
+      "number": "議案第62号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/15043.pdf",
+      "name": "鴨川市子ども医療費の助成に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/14504.pdf",
+      "name": "令和5年度鴨川市一般会計補正予算(第5号)",
+      "number": "議案第60号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/14504.pdf",
+      "name": "令和5年度鴨川市水道事業会計補正予算(第1号)",
+      "number": "議案第57号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/14504.pdf",
+      "name": "令和5年度鴨川市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第56号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/14504.pdf",
+      "name": "令和5年度鴨川市介護保険特別会計補正予算(第1号)",
+      "number": "議案第55号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/14504.pdf",
+      "name": "令和5年度鴨川市国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第54号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/14504.pdf",
+      "name": "令和5年度鴨川市一般会計補正予算(第4号)",
+      "number": "議案第53号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/13883.pdf",
+      "name": "令和4年度鴨川市一般会計補正予算(第7号)",
+      "number": "議案第56号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/13883.pdf",
+      "name": "令和4年度鴨川市病院事業会計補正予算(第2号)",
+      "number": "議案第55号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/13883.pdf",
+      "name": "令和4年度鴨川市水道事業会計補正予算(第2号)",
+      "number": "議案第54号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/13883.pdf",
+      "name": "令和4年度鴨川市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第53号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/13883.pdf",
+      "name": "令和4年度鴨川市介護保険特別会計補正予算(第2号)",
+      "number": "議案第52号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/13883.pdf",
+      "name": "令和4年度鴨川市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第51号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/13883.pdf",
+      "name": "令和4年度鴨川市一般会計補正予算(第6号)",
+      "number": "議案第50号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/13883.pdf",
+      "name": "鴨川市水道事業給水条例の一部を改正する条例の制定について",
+      "number": "議案第46号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/13883.pdf",
+      "name": "鴨川市職員の定年等に関する条例等の一部を改正する等の条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/13884.pdf",
+      "name": "令和4年度鴨川市一般会計補正予算(第4号)",
+      "number": "議案第40号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/13884.pdf",
+      "name": "令和4年度鴨川市病院事業会計補正予算(第1号)",
+      "number": "議案第38号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/13884.pdf",
+      "name": "令和4年度鴨川市水道事業会計補正予算(第1号)",
+      "number": "議案第37号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/13884.pdf",
+      "name": "令和4年度鴨川市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第36号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/13884.pdf",
+      "name": "令和4年度鴨川市介護保険特別会計補正予算(第1号)",
+      "number": "議案第35号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/13884.pdf",
+      "name": "令和4年度鴨川市国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第34号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/13884.pdf",
+      "name": "令和4年度鴨川市一般会計補正予算(第3号)",
+      "number": "議案第33号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/13884.pdf",
+      "name": "鴨川市附属機関設置条例の一部を改正する条例の制定について",
+      "number": "議案第29号"
+    },
+    {
+      "source": "https://www.city.kamogawa.lg.jp/uploaded/attachment/13884.pdf",
+      "name": "鴨川市職員の育児休業等に関する条例の一部を改正する条例の制定",
+      "number": ""
+    }
+  ]
 }

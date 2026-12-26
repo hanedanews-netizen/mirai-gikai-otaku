@@ -125,5 +125,12 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.nasu.lg.jp/0340/info-0000002764-1.html",
+      "name": "令和4年度各会計予算",
+      "number": ""
+    }
+  ]
 }

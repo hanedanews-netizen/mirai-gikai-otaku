@@ -237,5 +237,62 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/47551/giantouhyoukekka.pdf",
+      "name": "柏市一般職職員給与条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/47551/giantouhyoukekka.pdf",
+      "name": "柏市会計年度任用職員給与等条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/47551/giantouhyoukekka.pdf",
+      "name": "柏市火災予防条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/47551/giantouhyoukekka.pdf",
+      "name": "柏市障害支援区分等審査会委員定数条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/47551/giantouhyoukekka.pdf",
+      "name": "柏市立高等学校授業料等徴収条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/47551/giantouhyoukekka.pdf",
+      "name": "柏市公共下水道事業受益者負担条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/47551/giantouhyoukekka.pdf",
+      "name": "柏市特別職職員給与条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/47551/giantouhyoukekka.pdf",
+      "name": "柏市議会個人情報保護条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/gyosei/assembly/regular_meeting/teireikai/r8teireikai4/gianichiran.html",
+      "name": "柏市障害支援区分等審査会委員定数条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/gikaigiji/assembly/pr/r06/gikaidayori11gatsu.html",
+      "name": "柏市緊急通報システムサービス手数料条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/gikaigiji/assembly/pr/r05/gikaidayori2gatsu.html",
+      "name": "柏市子ども・子育て支援複合施設条例の制定",
+      "number": ""
+    }
+  ]
 }

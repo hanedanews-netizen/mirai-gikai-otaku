@@ -208,5 +208,17 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.hasuda.saitama.jp/gikai/shise/shigikai/nitte/0801rinjikainittei.html",
+      "name": "令和7年度蓮田市一般会計補正予算(第7号)",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.hasuda.saitama.jp/gikai/shise/shigikai/nitte/0701rinjikainittei.html",
+      "name": "令和6年度蓮田市一般会計補正予算(第6号)",
+      "number": "議案第1号"
+    }
+  ]
 }

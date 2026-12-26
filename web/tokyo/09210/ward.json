@@ -417,5 +417,187 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2026021700024/file_contents/4.pdf",
+      "name": "令和8年度大田原市介護保険特別会計補正予算(第3号)",
+      "number": "議案第101号"
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2026021700024/file_contents/4.pdf",
+      "name": "令和8年度大田原市一般会計補正予算(第4号)",
+      "number": "議案第99号"
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2026021700024/file_contents/4.pdf",
+      "name": "大田原市水道事業給水条例の一部を改正する条例の制定",
+      "number": "議案第96号"
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2026021700024/file_contents/4.pdf",
+      "name": "大田原市法定外公共物管理条例の一部を改正する条例の制定",
+      "number": "議案第95号"
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2026021700024/file_contents/4.pdf",
+      "name": "大田原市道路占用料条例の一部を改正する条例の制定",
+      "number": "議案第94号"
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2026011900014/file_contents/R812_singikekka.pdf",
+      "name": "大田原市道路占用料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2026021700024/file_contents/4.pdf",
+      "name": "大田原市一般職の職員の給与に関する条例等の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2026021700024/file_contents/4.pdf",
+      "name": "大田原市一般職の職員の給与に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2026021700024/file_contents/4.pdf",
+      "name": "大田原市一般職の職員の給与に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2026021700024/file_contents/4.pdf",
+      "name": "大田原市一般職の任期付職員の採用及び給与の特例に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2026021700024/file_contents/4.pdf",
+      "name": "大田原市会計年度任用職員の給与及び費用弁償に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2026021700024/file_contents/4.pdf",
+      "name": "大田原市法定外公共物管理条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2026021700024/file_contents/4.pdf",
+      "name": "大田原市水道事業給水条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2026021700024/file_contents/4.pdf",
+      "name": "大田原市歴史民俗資料館の設置及び管理に関する条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2026021700024/file_contents/4.pdf",
+      "name": "令和8年度大田原市の一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2026021700024/file_contents/4.pdf",
+      "name": "令和8年度大田原市国民健康保険事業費特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2026021700024/file_contents/4.pdf",
+      "name": "令和8年度大田原市の国民健康保険事業費特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2026021700024/file_contents/4.pdf",
+      "name": "令和8年度大田原市の介護保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2026021700024/file_contents/4.pdf",
+      "name": "令和8年度大田原市後期高齢者医療特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2026021700024/file_contents/4.pdf",
+      "name": "令和8年度大田原市の後期高齢者医療特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2013112200044/file_contents/file_202512243111830_1.pdf",
+      "name": "大田原市職員等の旅費に関する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2013112200044/file_contents/file_202512243111830_1.pdf",
+      "name": "令和7年度大田原市一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2013112200044/file_contents/file_202592651626_1.pdf",
+      "name": "大田原市税条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2013112200044/file_contents/file_202592651626_1.pdf",
+      "name": "大田原市手数料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2013112200044/file_contents/file_202592651626_1.pdf",
+      "name": "大田原市都市公園条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2013112200044/file_contents/file_202592651626_1.pdf",
+      "name": "令和7年度大田原市一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2025020500017/file_contents/R06_12shingikekka.pdf",
+      "name": "大田原市総合文化会館条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2025020500017/file_contents/R06_09shingikekka.pdf",
+      "name": "大田原市税条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2025020500017/file_contents/R06_09shingikekka.pdf",
+      "name": "大田原市企業誘致条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2025020500017/file_contents/R06_09shingikekka.pdf",
+      "name": "大田原市奨学基金条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2024042500050/file_contents/R05_12shingikekka.pdf",
+      "name": "大田原市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2024042500050/file_contents/R05_12shingikekka.pdf",
+      "name": "大田原市印鑑条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2024042500050/file_contents/R05_12shingikekka.pdf",
+      "name": "大田原市火葬場条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2024042500050/file_contents/R05_09shingikekka.pdf",
+      "name": "大田原市手数料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2024042500050/file_contents/R05_09shingikekka.pdf",
+      "name": "大田原市合併振興基金条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ohtawara.tochigi.jp/gikai/docs/2024042500050/file_contents/R05_09shingikekka.pdf",
+      "name": "大田原市出張所設置条例を廃止する条例",
+      "number": ""
+    }
+  ]
 }

@@ -70,5 +70,22 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/25123.pdf",
+      "name": "矢板市職員の特殊勤務手当に関する条例の一部改正について",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/25123.pdf",
+      "name": "矢板市認可地縁団体印鑑の登録及び証明に関する条例の一部改正",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/25123.pdf",
+      "name": "矢板市は基本条例の制定",
+      "number": ""
+    }
+  ]
 }

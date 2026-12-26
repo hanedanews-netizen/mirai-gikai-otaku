@@ -16,6 +16,10 @@ def links(doc, selector):
 def verify():
     top = links(page(""), ".prefectures a")
     assert len(top) == len(regions) == 7
+    index = json.loads((root/"out/titles.json").read_text())
+    assert set(index["councils"]) == set(codes)
+    from collections import Counter
+    expected = Counter()
     seen = set()
     for pref, name in regions.items():
         url = f"/gikai/{pref}/"
@@ -35,6 +39,12 @@ def verify():
             props = json.loads(detail.select_one("#__NEXT_DATA__").string)["props"]["pageProps"]
             assert props["ward"]["sources"] == w["sources"]
             assert len(props["entries"]) == len(w["bills"])
+            assert "議案名検索" in [b.text for b in detail.select("button")]
+            refs = {s["url"]:i for i,s in enumerate(w["sources"])}
+            assert props["names"] == [[refs[t["source"]], t["number"], t["name"]] for t in w.get("titleIndex",[])]
+            for b in w["bills"] + w.get("titleIndex",[]):
+                year = w["sources"][refs[b["source"]]]["year"]
+                expected[year, code, b["number"], b["name"], b["source"]] += 1
             end = props["endYear"]
             years = list(range(end, end-5, -1))
             buttons = detail.select(".years button")
@@ -53,6 +63,7 @@ def verify():
             assert [b["year"] for b in bills]==sorted((b["year"] for b in bills), reverse=True), code
             if not w["sources"]:assert "未収録" in detail.select_one(".notice").text
             seen.add(code)
+    assert expected == Counter((y,c,n,t,index["urls"][i]) for y,c,n,t,i in index["rows"])
     assert seen == set(codes) and len(seen)==316
     print("Verified 7 prefectures and 316 municipalities")
 

@@ -19,6 +19,14 @@
     },
     {
       "year": 2025,
+      "title": "令和7年第1回(3月)定例会 議決結果",
+      "url": "https://www.city.satte.lg.jp/material/files/group/31/kekka0703.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
       "title": "2025年の定例会・臨時会について/幸手市",
       "url": "https://www.city.satte.lg.jp/parliament/1/r3teireirinjikai_4/14291.html",
       "checked": "2026-12-26",
@@ -33,6 +41,14 @@
     },
     {
       "year": 2024,
+      "title": "令和6年第1回(3月)定例会 議決結果",
+      "url": "https://www.city.satte.lg.jp/material/files/group/31/kekka0603.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
       "title": "令和6年の定例会・臨時会/幸手市",
       "url": "https://www.city.satte.lg.jp/parliament/1/r3teireirinjikai_3/index.html",
       "checked": "2026-12-26",
@@ -44,6 +60,14 @@
       "url": "https://www.city.satte.lg.jp/parliament/1/r3teireirinjikai_3/13453.html",
       "checked": "2026-12-26",
       "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回(3月)定例会 議決結果",
+      "url": "https://www.city.satte.lg.jp/material/files/group/31/kekka0503.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
     },
     {
       "year": 2023,
@@ -68,5 +92,37 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/kekka0703.pdf",
+      "name": "令和7年度幸手市水道事業会計予算",
+      "number": "議案第24号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/kekka0703.pdf",
+      "name": "令和7年度幸手市一般会計予算",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/kekka0603.pdf",
+      "name": "令和6年度幸手市水道事業会計予算",
+      "number": "議案第30号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/kekka0603.pdf",
+      "name": "令和6年度幸手市一般会計予算",
+      "number": "議案第25号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/kekka0503.pdf",
+      "name": "令和5年度幸手市水道事業会計予算",
+      "number": "議案第23号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/kekka0503.pdf",
+      "name": "令和5年度幸手市一般会計予算",
+      "number": "議案第17号"
+    }
+  ]
 }

@@ -293,5 +293,187 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/R8dai4kairinjikai.pdf",
+      "name": "令和7年度草津町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/R8dai4kairinjikai.pdf",
+      "name": "令和7年度草津町公共下水道事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/R8dai4kairinjikai.pdf",
+      "name": "草津町税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/R8dai4kairinjikai.pdf",
+      "name": "草津町都市計画税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/R8dai4kairinjikai.pdf",
+      "name": "草津町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/R75.pdf",
+      "name": "草津町温泉使用条例の一部を改正する条例について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/R75.pdf",
+      "name": "草津町町営賃貸住宅管理条例の一部を改正する条例について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/R75.pdf",
+      "name": "草津町職員の給与に関する条例等の一部を改正する条例について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/R68rinji.pdf",
+      "name": "草津町職員の給与に関する条例等の一部を改正する条例について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/R68rinji.pdf",
+      "name": "草津町議会議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/R68rinji.pdf",
+      "name": "令和6年度草津町公共下水道事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/R68rinji.pdf",
+      "name": "令和6年度水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/R68rinji.pdf",
+      "name": "令和6年度草津町温泉温水供給事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/R68rinji.pdf",
+      "name": "令和6年度草津町千客万来事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/R63.pdf",
+      "name": "草津町福祉医療費支給に関する条例の一部を改正する条例について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/R63.pdf",
+      "name": "令和5年度草津町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/R63.pdf",
+      "name": "令和5年度草津町公共下水道事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/r5dai7kai-teireikai.pdf",
+      "name": "草津町条例の左横書き等の整備に伴う特別措置に関する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/r5dai7kai-teireikai.pdf",
+      "name": "草津町議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/r5dai7kai-teireikai.pdf",
+      "name": "草津町職員の給与に関する条例等の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/r5dai7kai-teireikai.pdf",
+      "name": "草津町国民健康保険税条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/r5dai7kai-teireikai.pdf",
+      "name": "草津町千客万来事業の設置等に関する条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/r5dai7kai-teireikai.pdf",
+      "name": "草津町索道旅客運送条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/r5dai7kai-teireikai.pdf",
+      "name": "草津町条例の横書き等の整備に伴う特別措置に関する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/r5dai7kai-teireikai.pdf",
+      "name": "草津町議会議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/r5dai4kai-teireikai.pdf",
+      "name": "草津町犯罪被害者等支援条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/r5dai4kai-teireikai.pdf",
+      "name": "草津町印鑑登録及び証明に関する条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/r5dai4kai-teireikai.pdf",
+      "name": "草津町税条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/r5dai4kai-teireikai.pdf",
+      "name": "草津町福祉医療費支給に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/r410.pdf",
+      "name": "草津町公共下水道事業の設置等に関する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/r410.pdf",
+      "name": "草津町職員の定年等に関する条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/r410.pdf",
+      "name": "草津町職員の給与に関する条例等の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/r410.pdf",
+      "name": "草津町福祉医療費支給に関する条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/r410.pdf",
+      "name": "草津町職員の定年等に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/r4dai4kai-rinjikai.pdf",
+      "name": "草津町税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kusatsu.gunma.jp/s012/100/030/1654156951891/r4dai4kai-rinjikai.pdf",
+      "name": "草津町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    }
+  ]
 }

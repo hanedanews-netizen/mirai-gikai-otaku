@@ -19,8 +19,9 @@ export function getStaticPaths() {
 }
 export function getStaticProps({ params }) {
   if (regions[params.code]) return { props: { pref: params.code, list: directory(params.code) } };
-  const { bills, ...ward } = loadWard(params.code);
+  const { bills, titleIndex = [], ...ward } = loadWard(params.code);
   const refs = new Map(ward.sources.map((s, i) => [s.url, i]));
+  const names = titleIndex.map(b => [refs.get(b.source), b.number, b.name]);
   const entries = bills.map((b) => [
     refs.get(b.source),
     b.number,
@@ -34,7 +35,7 @@ export function getStaticProps({ params }) {
   const fiscal = ["13107", "13118"].includes(ward.code);
   const jst = new Date(Date.now() + 9 * 3600000);
   const endYear = jst.getUTCFullYear() - Number(fiscal && jst.getUTCMonth() < 3);
-  return { props: { ward, entries, endYear, fiscal } };
+  return { props: { ward, entries, names, endYear, fiscal } };
 }
 const labels = {
   ...BILL_STATUS_GROUP_LABELS,
@@ -44,7 +45,7 @@ const labels = {
 export default function Page(props) {
   return props.pref ? <Directory key={props.pref} {...props} /> : <Council key={props.ward.code} {...props} />;
 }
-function Council({ ward, entries, endYear, fiscal }) {
+function Council({ ward, entries, names, endYear, fiscal }) {
   const records = useMemo(
     () =>
       entries.map(
@@ -66,6 +67,9 @@ function Council({ ward, entries, endYear, fiscal }) {
       ),
     [ward, entries],
   );
+  const titles = useMemo(() => [...entries, ...names]
+    .sort((a,b) => a[0]-b[0])
+    .map(([id, number, name]) => ({...ward.sources[id], number, name})), [entries, names, ward]);
   const [q, set] = useState("");
   const [group, select] = useState("all");
   const recentYears = Array.from({ length: 5 }, (_, i) => endYear - i);
@@ -80,7 +84,12 @@ function Council({ ward, entries, endYear, fiscal }) {
   const defaultView = records.some(b => b.year === latest?.year) ? "bills" : "sources";
   const [view, show] = useState(defaultView);
   const bills = view === "bills";
-  const covered = new Set((bills ? records : ward.sources).map(x => x.year));
+  const searching = view === "names";
+  const words = q.normalize("NFKC").trim().split(/\s+/);
+  const matches = searching ? titles.filter(t => inYear(t) &&
+    words.every(w => (t.number+t.name).normalize("NFKC").replace(/\s/g,"").includes(w))) : [];
+  const query = ["site:"+new URL(ward.url).hostname, ward.name, "議案", year ? "令和"+(year-2018)+suffix : "", q].join(" ");
+  const covered = new Set((bills ? records : searching ? titles : ward.sources).map(x => x.year));
   const gaps = recentYears.filter(y => !covered.has(y));
   const active = group === "deliberating" || group === "waiting";
   const inProgress = records.filter((b) =>
@@ -122,7 +131,14 @@ function Council({ ward, entries, endYear, fiscal }) {
           )}
           <button
             type="button"
-            aria-pressed={!bills}
+            aria-pressed={searching}
+            onClick={() => { show("names"); select("all"); expand(20); }}
+          >
+            議案名検索
+          </button>
+          <button
+            type="button"
+            aria-pressed={view === "sources"}
             onClick={() => {
               show("sources");
               reset();
@@ -162,7 +178,7 @@ function Council({ ward, entries, endYear, fiscal }) {
               key={y}
               type="button"
               aria-pressed={year === y}
-              disabled={y !== 0 && !available.has(y)}
+              disabled={!searching && y !== 0 && !available.has(y)}
               title={y && !available.has(y) ? "資料未収録" : undefined}
               onClick={() => {
                 if (bills && !records.some(b => y ? b.year === y : recentYears.includes(b.year))) show("sources");
@@ -181,7 +197,7 @@ function Council({ ward, entries, endYear, fiscal }) {
             <strong>{endYear - 4}〜{endYear}{suffix}の収録分を新しい順に表示</strong>
             <br />
             {available.size > 0 && gaps.length > 0 && (
-              <>{bills ? "議案単位で未収録" : "資料未収録"}　{gaps.join("・")}{suffix}。{bills && "「議会資料」もご確認ください。"}<br /></>
+              <>{searching ? "議案名未収録" : bills ? "議案単位で未収録" : "資料未収録"}　{gaps.join("・")}{suffix}。{bills && "「議会資料」もご確認ください。"}<br /></>
             )}
           </>
         )}
@@ -210,14 +226,14 @@ function Council({ ward, entries, endYear, fiscal }) {
       )}
       <div className="bar">
         <h2>
-          {bills ? "議案" : "資料"}{" "}
-          <small>{bills ? results.length : sources.length}件</small>
+          {searching ? "議案名" : bills ? "議案" : "資料"}{" "}
+          <small>{searching ? matches.length : bills ? results.length : sources.length}件</small>
         </h2>
         <input
           type="search"
           aria-label="検索"
           placeholder={
-            bills ? "議案名・委員会で検索" : "会期・資料のキーワードで検索"
+            searching ? "議案名・番号で検索" : bills ? "議案名・委員会で検索" : "会期・資料のキーワードで検索"
           }
           value={q}
           onChange={(e) => {
@@ -275,7 +291,25 @@ function Council({ ward, entries, endYear, fiscal }) {
           さらに表示
         </button>
       )}
-      {!bills &&
+      {searching && (
+        <>
+          <p className="notice">
+            {titles.length ? "議案一覧と、公式資料本文から抽出した議案名の候補を検索します。年は資料の掲載年・会期に基づきます。提出・採決の有無は原資料でご確認ください。" : "サイト内の議案名は未収録です。キーワードを入力して外部検索をご利用ください。"}
+            <br />
+            <a className="external" href={"https://www.google.com/search?q="+encodeURIComponent(query)} target="_blank" rel="noreferrer">
+              {ward.name}公式サイトをGoogleで検索 ↗
+            </a>（クリック時に検索語を送信）
+          </p>
+          {matches.slice(0,limit).map((t,i) => (
+            <a className="record name-hit" key={i} href={t.url}>
+              <small>{t.year}{suffix}　{t.title}</small>
+              <strong>{t.number} {t.name} ↗</strong>
+            </a>
+          ))}
+          {matches.length > limit && <button className="more" onClick={() => expand(limit+20)}>さらに表示</button>}
+        </>
+      )}
+      {view === "sources" &&
         sources.map((s) => (
           <a className="record" href={s.url} key={s.url}>
             <small>
@@ -285,9 +319,9 @@ function Council({ ward, entries, endYear, fiscal }) {
             {s.topics && <span>資料中の語句　{s.topics}</span>}
           </a>
         ))}
-      {!(bills ? results : sources).length && (
+      {!(searching ? matches : bills ? results : sources).length && (
         <section className="empty">
-          {active && !q
+          {searching ? "収録分に該当する議案名はありません。" : active && !q
             ? "現在、" + labels[group] + "と確認できた議案はありません。"
             : bills
               ? "該当する議案はありません。"

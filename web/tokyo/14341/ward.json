@@ -293,5 +293,817 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24022.html",
+      "name": "大磯町議会の個人情報の保護に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24022.html",
+      "name": "大磯町町税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24022.html",
+      "name": "大磯町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24022.html",
+      "name": "大磯町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24022.html",
+      "name": "大磯町下水道条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24022.html",
+      "name": "令和8年度大磯町一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24022.html",
+      "name": "令和8年度大磯町介護保険事業特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/25837.html",
+      "name": "大磯町議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/25837.html",
+      "name": "大磯町職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/25837.html",
+      "name": "大磯町立幼稚園の教育職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/25837.html",
+      "name": "大磯町一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/25837.html",
+      "name": "令和8年度大磯町一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/25837.html",
+      "name": "令和8年度大磯町国民健康保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/25837.html",
+      "name": "令和8年度大磯町後期高齢者医療特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/25837.html",
+      "name": "令和8年度大磯町介護保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/25837.html",
+      "name": "令和8年度大磯町下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24023.html",
+      "name": "令和8年度大磯町一般会計補正予算(第3号)",
+      "number": "議案第55号"
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24023.html",
+      "name": "大磯町印鑑条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24023.html",
+      "name": "大磯町認可地縁団体印鑑条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24023.html",
+      "name": "大磯町景観条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24023.html",
+      "name": "大磯町下水道事業の設置等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24023.html",
+      "name": "令和8年度大磯町国民健康保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24023.html",
+      "name": "令和8年度大磯町後期高齢者医療特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24023.html",
+      "name": "令和8年度大磯町介護保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24024.html",
+      "name": "令和8年度大磯町一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24026.html",
+      "name": "令和8年度大磯町一般会計補正予算(第1号)",
+      "number": "議案第41号"
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24026.html",
+      "name": "大磯町消防団員等公務災害補償条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24026.html",
+      "name": "大磯町職員の定数条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24026.html",
+      "name": "大磯町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24027.html",
+      "name": "大磯町特定教育・保育施設及び特定地域型保育事業の利用者負担等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24027.html",
+      "name": "令和8年度大磯町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24027.html",
+      "name": "令和8年度大磯町国民健康保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24027.html",
+      "name": "令和8年度大磯町後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24027.html",
+      "name": "令和8年度大磯町介護保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24027.html",
+      "name": "令和8年度大磯町下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24027.html",
+      "name": "大磯町介護保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24027.html",
+      "name": "大磯町行政手続条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24027.html",
+      "name": "大磯町特別職職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24027.html",
+      "name": "大磯町立の地域会館条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24027.html",
+      "name": "大磯町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24027.html",
+      "name": "大磯町火災予防条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24027.html",
+      "name": "令和7年度大磯町一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24027.html",
+      "name": "令和7年度大磯町国民健康保険事業特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24027.html",
+      "name": "令和7年度大磯町後期高齢者医療特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24027.html",
+      "name": "令和7年度大磯町介護保険事業特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r08_2/24025.html",
+      "name": "令和7年度大磯町一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22487.html",
+      "name": "大磯町職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22487.html",
+      "name": "大磯町立幼稚園の教育職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22487.html",
+      "name": "大磯町一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22487.html",
+      "name": "大磯町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22487.html",
+      "name": "大磯町廃棄物の処理及び清掃に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22487.html",
+      "name": "令和7年度大磯町一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22487.html",
+      "name": "令和7年度大磯町国民健康保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22487.html",
+      "name": "令和7年度大磯町後期高齢者医療特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22487.html",
+      "name": "令和7年度大磯町介護保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22487.html",
+      "name": "令和7年度大磯町下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22488.html",
+      "name": "令和7年度大磯町一般会計補正予算(第4号)",
+      "number": "議案第41号"
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22488.html",
+      "name": "大磯町議会議員及び大磯町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22488.html",
+      "name": "大磯町附属機関の設置に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22488.html",
+      "name": "大磯町個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22488.html",
+      "name": "令和7年度大磯町国民健康保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22488.html",
+      "name": "令和7年度大磯町後期高齢者医療特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22488.html",
+      "name": "令和7年度大磯町介護保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/23317.html",
+      "name": "令和7年度大磯町一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/23190.html",
+      "name": "令和7年度大磯町一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22489.html",
+      "name": "大磯町職員の育児休業等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22489.html",
+      "name": "大磯町特別職職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22489.html",
+      "name": "令和7年度大磯町一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22490.html",
+      "name": "令和7年度大磯町一般会計予算",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22490.html",
+      "name": "大磯町土地埋立て等規制条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22490.html",
+      "name": "令和7年度大磯町国民健康保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22490.html",
+      "name": "令和7年度大磯町後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22490.html",
+      "name": "令和7年度大磯町介護保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22490.html",
+      "name": "令和7年度大磯町下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22490.html",
+      "name": "大磯町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22490.html",
+      "name": "大磯町議会の個人情報の保護に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22490.html",
+      "name": "大磯町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22490.html",
+      "name": "大磯町下水道条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22490.html",
+      "name": "令和6年度大磯町一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22490.html",
+      "name": "令和6年度大磯町国民健康保険事業特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22490.html",
+      "name": "令和6年度大磯町後期高齢者医療特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r07_1/22490.html",
+      "name": "令和6年度大磯町介護保険事業特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20578.html",
+      "name": "大磯町部設置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20578.html",
+      "name": "大磯町個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20578.html",
+      "name": "大磯町職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20578.html",
+      "name": "大磯町立幼稚園の教育職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20578.html",
+      "name": "大磯町一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20578.html",
+      "name": "大磯町職員の給与の控除に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20578.html",
+      "name": "令和6年度大磯町一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20578.html",
+      "name": "令和6年度大磯町国民健康保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20578.html",
+      "name": "令和6年度大磯町後期高齢者医療特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20578.html",
+      "name": "令和6年度大磯町介護保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20578.html",
+      "name": "令和6年度大磯町下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20579.html",
+      "name": "令和6年度大磯町一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20579.html",
+      "name": "大磯町附属機関の設置に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20579.html",
+      "name": "大磯町町税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20579.html",
+      "name": "大磯町国民健康保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20579.html",
+      "name": "令和6年度大磯町一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20579.html",
+      "name": "令和6年度大磯町国民健康保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20579.html",
+      "name": "令和6年度大磯町後期高齢者医療特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20579.html",
+      "name": "令和6年度大磯町介護保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/21105.html",
+      "name": "大磯町職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/21105.html",
+      "name": "大磯町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/21105.html",
+      "name": "令和6年度大磯町一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20583.html",
+      "name": "令和6年度大磯町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20583.html",
+      "name": "令和6年度大磯町国民健康保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20583.html",
+      "name": "令和6年度大磯町後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20583.html",
+      "name": "令和6年度大磯町介護保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20583.html",
+      "name": "令和6年度大磯町下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20583.html",
+      "name": "大磯町指定居宅介護支援等の事業の人員及び運営に関する基準等を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20583.html",
+      "name": "大磯町職員の育児休業等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20583.html",
+      "name": "大磯町手数料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20583.html",
+      "name": "大磯町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20583.html",
+      "name": "大磯町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20583.html",
+      "name": "大磯町介護保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20583.html",
+      "name": "大磯町営住宅管理条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20583.html",
+      "name": "令和5年度大磯町一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20583.html",
+      "name": "令和5年度大磯町国民健康保険事業特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20583.html",
+      "name": "令和5年度大磯町後期高齢者医療特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r06_3/20583.html",
+      "name": "令和5年度大磯町介護保険事業特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18653.html",
+      "name": "令和5年度大磯町一般会計補正予算(第5号)",
+      "number": "議案第58号"
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18653.html",
+      "name": "令和5年度大磯町一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18653.html",
+      "name": "大磯町職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18653.html",
+      "name": "大磯町立幼稚園の教育職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18653.html",
+      "name": "大磯町一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18653.html",
+      "name": "大磯町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18653.html",
+      "name": "大磯町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18653.html",
+      "name": "大磯町下水道事業の設置等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18653.html",
+      "name": "大磯町火災予防条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18653.html",
+      "name": "令和5年度大磯町国民健康保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18653.html",
+      "name": "令和5年度大磯町後期高齢者医療特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18653.html",
+      "name": "令和5年度大磯町介護保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18653.html",
+      "name": "令和5年度大磯町下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18656.html",
+      "name": "令和5年度大磯町一般会計補正予算(第4号)",
+      "number": "議案第41号"
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18656.html",
+      "name": "大磯町町税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18656.html",
+      "name": "大磯町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18656.html",
+      "name": "大磯町印鑑条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18656.html",
+      "name": "大磯町立の中学校等の設置に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18656.html",
+      "name": "令和5年度大磯町国民健康保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18656.html",
+      "name": "令和5年度大磯町後期高齢者医療特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18656.html",
+      "name": "令和5年度大磯町介護保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18658.html",
+      "name": "令和5年度大磯町一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18655.html",
+      "name": "令和5年度大磯町一般会計補正予算(第2号)",
+      "number": "議案第27号"
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18659.html",
+      "name": "令和4年度大磯町一般会計補正予算(第9号)",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18659.html",
+      "name": "令和5年度大磯町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18659.html",
+      "name": "令和5年度大磯町国民健康保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18659.html",
+      "name": "令和5年度大磯町後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18659.html",
+      "name": "令和5年度大磯町介護保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18659.html",
+      "name": "令和5年度大磯町下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18659.html",
+      "name": "大磯町手数料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18659.html",
+      "name": "大磯町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18659.html",
+      "name": "大磯町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18659.html",
+      "name": "大磯町小児の医療費の助成に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18659.html",
+      "name": "大磯町国民健康保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18659.html",
+      "name": "令和4年度大磯町国民健康保険事業特別会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18659.html",
+      "name": "令和4年度大磯町後期高齢者医療特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/shingi_kekka/r05_2/18659.html",
+      "name": "令和4年度大磯町介護保険事業特別会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/gian_shitsugi/gian/r4_2/18322.html",
+      "name": "令和4年度大磯町一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/gian_shitsugi/gian/r4_2/18322.html",
+      "name": "令和4年度大磯町一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/gian_shitsugi/gian/r4_2/18322.html",
+      "name": "令和4年度大磯町国民健康保険事業特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/gian_shitsugi/gian/r4_2/18322.html",
+      "name": "令和4年度大磯町下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oiso.kanagawa.jp/gikai/gian_shitsugi/gian/r4_2/16427.html",
+      "name": "令和4年度大磯町一般会計予算",
+      "number": "議案第15号"
+    }
+  ]
 }

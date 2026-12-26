@@ -247,5 +247,27 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.kounosu.saitama.jp/uploaded/attachment/11363.pdf",
+      "name": "鴻巣市議会委員会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kounosu.saitama.jp/uploaded/attachment/4484.pdf",
+      "name": "鴻巣市議会委員会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kounosu.saitama.jp/uploaded/attachment/4483.pdf",
+      "name": "鴻巣市議会議員定数条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kounosu.saitama.jp/uploaded/attachment/4480.pdf",
+      "name": "鴻巣市議会議員政治倫理条例の一部を改正する条例",
+      "number": ""
+    }
+  ]
 }

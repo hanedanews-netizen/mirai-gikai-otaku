@@ -5,10 +5,26 @@
   "sources": [
     {
       "year": 2026,
+      "title": "令和8年第1回定例会 審議結果",
+      "url": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
       "title": "定例会・臨時会(令和8年)/神奈川県中井町役場",
       "url": "https://www.town.nakai.kanagawa.jp/soshiki/gikaijimukyoku/nakaimachigikai/teireikairinjikai/3792.html",
       "checked": "2026-12-26",
       "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回定例会 審議結果",
+      "url": "https://www.town.nakai.kanagawa.jp/material/files/group/22/73kekka.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
     },
     {
       "year": 2025,
@@ -131,6 +147,14 @@
     },
     {
       "year": 2024,
+      "title": "令和6年第1回定例会 審議結果",
+      "url": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R6_3shingi.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
       "title": "定例会・臨時会(令和6年)/神奈川県中井町役場",
       "url": "https://www.town.nakai.kanagawa.jp/soshiki/gikaijimukyoku/nakaimachigikai/teireikairinjikai/2878.html",
       "checked": "2026-12-26",
@@ -196,6 +220,14 @@
       "year": 2023,
       "title": "採決(令和5年第1回臨時会)",
       "url": "https://www.town.nakai.kanagawa.jp/material/files/group/22/2301kekka2.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回定例会 審議結果",
+      "url": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202303kekka.pdf",
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 30
@@ -313,6 +345,14 @@
     },
     {
       "year": 2022,
+      "title": "令和4年第1回定例会 審議結果",
+      "url": "https://www.town.nakai.kanagawa.jp/material/files/group/22/2203kekka.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
       "title": "定例会・臨時会(令和4年)/神奈川県中井町役場",
       "url": "https://www.town.nakai.kanagawa.jp/soshiki/gikaijimukyoku/nakaimachigikai/teireikairinjikai/2157.html",
       "checked": "2026-12-26",
@@ -320,5 +360,372 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+      "name": "令和7年度中井町一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+      "name": "中井町職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+      "name": "中井町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+      "name": "中井町介護保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+      "name": "中井町水道事業給水条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+      "name": "中井町消防団員等公務災害補償条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+      "name": "令和7年度中井町一般会計補正予算(第9号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+      "name": "令和7年度中井町国民健康保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+      "name": "令和7年度中井町介護保険特別会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+      "name": "令和7年度中井町後期高齢者医療事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+      "name": "令和8年度中井町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+      "name": "令和8年度中井町国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+      "name": "令和8年度中井町介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+      "name": "令和8年度中井町後期高齢者医療事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+      "name": "令和8年度中井町下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202603kekka.pdf",
+      "name": "令和8年度中井町水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/73kekka.pdf",
+      "name": "中井町郷土資料館条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/73kekka.pdf",
+      "name": "中井町職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/73kekka.pdf",
+      "name": "中井町消防団員等公務災害補償条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/73kekka.pdf",
+      "name": "令和6年度中井町一般会計補正予算(第11号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/73kekka.pdf",
+      "name": "令和6年度中井町国民健康保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/73kekka.pdf",
+      "name": "令和6年度中井町介護保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/73kekka.pdf",
+      "name": "令和6年度中井町後期高齢者医療事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/73kekka.pdf",
+      "name": "令和7年度中井町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/73kekka.pdf",
+      "name": "令和7年度中井町国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/73kekka.pdf",
+      "name": "令和7年度中井町介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/73kekka.pdf",
+      "name": "令和7年度中井町後期高齢者医療事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/73kekka.pdf",
+      "name": "令和7年度中井町下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/73kekka.pdf",
+      "name": "令和7年度中井町水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/20240712shingi.pdf",
+      "name": "令和6年度中井町一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R6_3shingi.pdf",
+      "name": "中井町議会委員会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R6_3shingi.pdf",
+      "name": "中井町職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R6_3shingi.pdf",
+      "name": "中井町介護保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R6_3shingi.pdf",
+      "name": "中井町水道事業給水条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R6_3shingi.pdf",
+      "name": "中井町消防団員等公務災害補償条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R6_3shingi.pdf",
+      "name": "令和5年度中井町一般会計補正予算(第10号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R6_3shingi.pdf",
+      "name": "令和5年度中井町国民健康保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R6_3shingi.pdf",
+      "name": "令和5年度中井町介護保険特別会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R6_3shingi.pdf",
+      "name": "令和5年度中井町後期高齢者医療事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R6_3shingi.pdf",
+      "name": "令和6年度中井町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R6_3shingi.pdf",
+      "name": "令和6年度中井町国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R6_3shingi.pdf",
+      "name": "令和6年度中井町介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R6_3shingi.pdf",
+      "name": "令和6年度中井町後期高齢者医療事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R6_3shingi.pdf",
+      "name": "令和6年度中井町下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/R6_3shingi.pdf",
+      "name": "令和6年度中井町水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202303kekka.pdf",
+      "name": "中井町小児医療費の助成に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202303kekka.pdf",
+      "name": "中井町国民健康保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202303kekka.pdf",
+      "name": "令和4年度中井町一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202303kekka.pdf",
+      "name": "令和4年度中井町国民健康保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202303kekka.pdf",
+      "name": "令和4年度中井町介護保険特別会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202303kekka.pdf",
+      "name": "令和4年度中井町後期高齢者医療事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202303kekka.pdf",
+      "name": "令和5年度中井町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202303kekka.pdf",
+      "name": "令和5年度中井町国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202303kekka.pdf",
+      "name": "令和5年度中井町介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202303kekka.pdf",
+      "name": "令和5年度中井町後期高齢者医療事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202303kekka.pdf",
+      "name": "令和5年度中井町下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202303kekka.pdf",
+      "name": "令和5年度中井町水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202212kekka.pdf",
+      "name": "中井町情報公開条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202212kekka.pdf",
+      "name": "中井町税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202212kekka.pdf",
+      "name": "中井町都市公園条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202212kekka.pdf",
+      "name": "令和4年度中井町一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202212kekka.pdf",
+      "name": "令和4年度中井町国民健康保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202212kekka.pdf",
+      "name": "令和4年度中井町下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/202212kekka.pdf",
+      "name": "令和4年度中井町水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/2203kekka.pdf",
+      "name": "中井町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/2203kekka.pdf",
+      "name": "中井町消防団条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/2203kekka.pdf",
+      "name": "中井町消防団員等公務災害補償条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/2203kekka.pdf",
+      "name": "令和4年度中井町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/2203kekka.pdf",
+      "name": "令和4年度中井町国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/2203kekka.pdf",
+      "name": "令和4年度中井町介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/2203kekka.pdf",
+      "name": "令和4年度中井町後期高齢者医療事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/2203kekka.pdf",
+      "name": "令和4年度中井町下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.nakai.kanagawa.jp/material/files/group/22/2203kekka.pdf",
+      "name": "令和4年度中井町水道事業会計予算",
+      "number": ""
+    }
+  ]
 }

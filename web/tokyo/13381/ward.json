@@ -157,5 +157,242 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/MiyakemuraGikaiDayori_No59.pdf",
+      "name": "令和8年度三宅村簡易水道事業会計補正予算(第1号)",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/MiyakemuraGikaiDayori_No59.pdf",
+      "name": "令和8年度三宅村後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/MiyakemuraGikaiDayori_No59.pdf",
+      "name": "令和8年度三宅村一般会計補正予算(第4号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/MiyakemuraGikaiDayori_No59.pdf",
+      "name": "三宅村貸切自動車条例の一部を改正する条例",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/MiyakemuraGikaiDayori_No59.pdf",
+      "name": "令和8年度三宅村国民健康事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/miyakemuragikaidayoridai58gou.pdf",
+      "name": "令和8年度三宅村一般会計補正予算(第1号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/miyakemuragikaidayoridai56gou.pdf",
+      "name": "令和7年度三宅村簡易水道事業会計補正予算(第3号)",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/miyakemuragikaidayoridai56gou.pdf",
+      "name": "令和7年度三宅村後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/miyakemuragikaidayoridai56gou.pdf",
+      "name": "令和7年度三宅村一般会計補正予算(第6号)",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/miyakemuragikaidayoridai56gou.pdf",
+      "name": "三宅村後期高齢者医療に関する条例の一部を改正する条例",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/miyakemuragikaidayoridai56gou.pdf",
+      "name": "三宅村教育委員会教育長の給料及び旅費等に関する条例の一部を改正する条例",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/miyakemuragikaidayoridai56gou.pdf",
+      "name": "三宅村議会議員の報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/miyakemuragikaidayoridai56gou.pdf",
+      "name": "三宅村長等の給料等に関する条例の一部を改正する条例",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/miyakemuragikaidayoridai56gou.pdf",
+      "name": "令和7年度三宅村国民健康事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/gikaidai55gou.pdf",
+      "name": "令和7年度三宅村簡易水道事業会計補正予算(第2号)",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/gikaidai55gou.pdf",
+      "name": "令和7年度三宅村後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/gikaidai55gou.pdf",
+      "name": "令和7年度三宅村一般会計補正予算(第3号)",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/gikaidai55gou.pdf",
+      "name": "三宅村簡易水道事業の設置等に関する条例の一部を改正する条例",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/gikaidai55gou.pdf",
+      "name": "三宅村三七山スポーツ公園の設置及び管理運営に関する条例を廃止する条例",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/gikaidai55gou.pdf",
+      "name": "三宅村職員の育児休業等に関する条例の一部を改正する条例",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/gikai_52.pdf",
+      "name": "令和6年度三宅村簡易水道事業会計補正予算(第2号)",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/gikai_52.pdf",
+      "name": "令和6年度三宅村後期高齢者医療特別会計補正予算(第3号)",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/gikai_52.pdf",
+      "name": "令和6年度三宅村一般会計補正予算(第5号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/gikai_52.pdf",
+      "name": "令和6年度三宅村一般会計補正予算(第7号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/gikai_51.pdf",
+      "name": "令和6年度三宅村後期高齢者医療特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/gikai_51.pdf",
+      "name": "令和6年度三宅村簡易水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/gikai_51.pdf",
+      "name": "三宅村国民健康保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/gikai_51.pdf",
+      "name": "令和6年度三宅村一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/gikai48.pdf",
+      "name": "令和5年度三宅村旅客自動車運送事業会計補正予算(第1号)",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/gikai48.pdf",
+      "name": "令和5年度三宅村簡易水道特別会計補正予算(第3号)",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/gikai48.pdf",
+      "name": "令和5年度三宅村一般会計補正予算(第5号)",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/gikai48.pdf",
+      "name": "三宅村国民健康保険税条例の一部を改正する条例",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/gikai48.pdf",
+      "name": "三宅村長等の給料等に関する条例の一部を改正する条例",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/gikai48.pdf",
+      "name": "三宅村職員の給与に関する条例等の一部を改正する条例",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/2023_12_04.pdf",
+      "name": "令和5年度三宅村後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/2023_12_04.pdf",
+      "name": "令和5年度三宅村簡易水道特別会計補正予算(第2号)",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/2023_12_04.pdf",
+      "name": "令和5年度三宅村一般会計補正予算(第4号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/2023_12_04.pdf",
+      "name": "三宅村火災予防条例の一部を改正する条例",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/0503021.pdf",
+      "name": "令和4年度三宅村簡易水道特別会計補正予算(第2号)",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/0503021.pdf",
+      "name": "令和4年度三宅村一般会計補正予算(第7号)",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/0503021.pdf",
+      "name": "三宅村職員の定年等に関する条例の一部を改正する条例",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/0503021.pdf",
+      "name": "三宅村長等の給料等に関する条例の一部を改正する条例",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/0503021.pdf",
+      "name": "三宅村職員の給与に関する条例等の一部を改正する条例",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/125.pdf",
+      "name": "令和4年度三宅村後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/125.pdf",
+      "name": "令和4年度三宅村簡易水道特別会計補正予算(第1号)",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/125.pdf",
+      "name": "令和4年度三宅村一般会計補正予算(第5号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.vill.miyake.tokyo.jp/kakuka/gikai/news/files/125.pdf",
+      "name": "三宅村職員の育児休業等に関する条例の一部を改正する条例",
+      "number": "議案第1号"
+    }
+  ]
 }

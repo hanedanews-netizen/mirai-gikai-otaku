@@ -16,13 +16,13 @@ export function loadWard(code) {
 
 export function directory(pref) {
   return codes().filter(c => c.startsWith(pref)).map(c => {
-    const { code, name, bills, sources, pdfFocus } = loadWard(c);
+    const { code, name, bills, titleIndex, sources, pdfFocus } = loadWard(c);
     const aliases = Object.entries(districts).filter(([id,n]) =>
       id.startsWith(pref) && name.endsWith("市") && n.startsWith(name)
     );
     const region = pref === "13" ? (code < "13200" ? 1 : code < "13300" ? 2 : code < "13361" ? 3 : 4)
       : name.endsWith("市") ? 1 : name.endsWith("町") ? 2 : 3;
-    const label = pdfFocus ? "PDF中心" : bills.length ? "議案検索" : sources.length ? "議会資料" : "公式サイト";
+    const label = pdfFocus ? "PDF中心" : bills.length ? "議案検索" : titleIndex?.length ? "議案名検索" : "外部検索";
     return { name, code, aliases, region, label };
   });
 }

@@ -36,6 +36,14 @@
       "sequence": 30
     },
     {
+      "year": 2026,
+      "title": "令和8年清川村議会3月定例会 審議結果",
+      "url": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/r0803_2_rinzi.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
       "year": 2025,
       "title": "審議結果(令和7年12月定例会)/清川村",
       "url": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/4104.html",
@@ -124,6 +132,13 @@
       "sequence": 30
     },
     {
+      "year": 2024,
+      "title": "2024年 審議結果",
+      "url": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/10/R6_6_shungikekka_01.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
       "year": 2023,
       "title": "審議結果(令和5年9月定例会)/清川村",
       "url": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3585.html",
@@ -205,5 +220,262 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/r0803_2_rinzi.pdf",
+      "name": "清川村犯罪被害者等支援条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/r0803_2_rinzi.pdf",
+      "name": "清川村議会基本条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/r0803_2_rinzi.pdf",
+      "name": "令和8年度清川村一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/2/r0803_2_rinzi.pdf",
+      "name": "令和8年度清川村簡易水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3896.html",
+      "name": "令和6年度清川村一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3896.html",
+      "name": "清川村長等常勤の特別職の職員の給与に関する条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3896.html",
+      "name": "清川村一般職の職員の給与に関する条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3896.html",
+      "name": "清川村放課後児童クラブ条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3896.html",
+      "name": "令和6年度清川村一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3896.html",
+      "name": "令和6年度清川村国民健康保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3896.html",
+      "name": "令和6年度清川村介護保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3896.html",
+      "name": "令和6年度清川村簡易水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3896.html",
+      "name": "令和6年度清川村公共下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3874.html",
+      "name": "清川村国民健康保険条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3874.html",
+      "name": "令和6年度清川村一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3874.html",
+      "name": "令和6年度清川村国民健康保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3874.html",
+      "name": "令和6年度清川村介護保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3874.html",
+      "name": "令和6年度清川村簡易水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3874.html",
+      "name": "令和6年度清川村公共下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/10/R6_6_shungikekka_01.pdf",
+      "name": "清川村村税条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/material/files/group/10/R6_6_shungikekka_01.pdf",
+      "name": "令和6年度清川村一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3585.html",
+      "name": "清川村課設置条例及び清川村予防接種健康被害事故調査委員会条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3585.html",
+      "name": "清川村印鑑条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3585.html",
+      "name": "清川村簡易水道条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3585.html",
+      "name": "清川村公共下水道条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3585.html",
+      "name": "令和5年度清川村一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3585.html",
+      "name": "令和5年度清川村国民健康保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3585.html",
+      "name": "令和5年度清川村簡易水道事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3585.html",
+      "name": "令和5年度清川村下水道事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3585.html",
+      "name": "令和5年度清川村介護保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3523.html",
+      "name": "清川村村税条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3523.html",
+      "name": "清川村子ども・子育て会議条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3523.html",
+      "name": "清川村特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3523.html",
+      "name": "清川村家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3523.html",
+      "name": "清川村教育・保育給付か係る利用者負担に関する条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3523.html",
+      "name": "令和5年度清川村一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3314.html",
+      "name": "清川村長等常勤の特別職の職員の給与に関する条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3314.html",
+      "name": "清川村一般職員の職員の給与に関する条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3314.html",
+      "name": "清川村村税条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3314.html",
+      "name": "令和4年度清川村一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3314.html",
+      "name": "令和4年度清川村国民健康保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3314.html",
+      "name": "令和4年度清川村下水道事業特別会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3314.html",
+      "name": "令和4年度清川村介護保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3286.html",
+      "name": "清川村議会議員及び清川村長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3286.html",
+      "name": "清川村職員の育児休業等に関する条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3286.html",
+      "name": "令和4年度清川村一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3286.html",
+      "name": "令和4年度清川村国民健康保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3286.html",
+      "name": "令和4年度清川村簡易水道事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3286.html",
+      "name": "令和4年度清川村下水道事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3286.html",
+      "name": "令和4年度清川村介護保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kiyokawa.kanagawa.jp/soshiki/gikaizimukyoku/kakonoshingikekka/3286.html",
+      "name": "令和4年度清川村一般会計補正予算(第4号)",
+      "number": ""
+    }
+  ]
 }

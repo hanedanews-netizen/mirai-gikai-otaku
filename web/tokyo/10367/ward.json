@@ -2,7 +2,36 @@
   "code": "10367",
   "name": "神流町",
   "url": "https://www.town.kanna.gunma.jp/gyouseijouhou/kannatyougikai/index.html",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.town.kanna.gunma.jp/material/files/group/2/R0702kouhoukanna.pdf",
+      "year": 2025,
+      "title": "2025年2月 広報かんな 議会だより",
+      "topics": "",
+      "checked": "2026-12-26"
+    },
+    {
+      "url": "https://www.town.kanna.gunma.jp/material/files/group/2/R0611kouhoukanna.pdf",
+      "year": 2024,
+      "title": "2024年11月 広報かんな 議会だより 11ページ",
+      "topics": "",
+      "checked": "2026-12-26"
+    },
+    {
+      "url": "https://www.town.kanna.gunma.jp/material/files/group/2/155_10.pdf",
+      "year": 2023,
+      "title": "2023年5月 広報かんな 議会だより",
+      "topics": "",
+      "checked": "2026-12-26"
+    },
+    {
+      "url": "https://www.town.kanna.gunma.jp/material/files/group/2/126_08.pdf",
+      "year": 2022,
+      "title": "2022年8月 広報かんな 議会だより",
+      "topics": "",
+      "checked": "2026-12-26"
+    }
+  ],
   "bills": [],
   "guides": [
     {
@@ -10,5 +39,27 @@
       "title": "議会だより/神流町"
     }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "name": "神流町過疎対策のための町税（固定資産税）の課税の特例に関する条例の一部を改正する条例",
+      "number": "",
+      "source": "https://www.town.kanna.gunma.jp/material/files/group/2/R0611kouhoukanna.pdf"
+    },
+    {
+      "name": "神流町福祉医療費支給に関する条例の一部を改正する条例",
+      "number": "",
+      "source": "https://www.town.kanna.gunma.jp/material/files/group/2/R0611kouhoukanna.pdf"
+    },
+    {
+      "name": "神流町国民健康保険条例の一部を改正する条例",
+      "number": "",
+      "source": "https://www.town.kanna.gunma.jp/material/files/group/2/R0611kouhoukanna.pdf"
+    },
+    {
+      "name": "神流町道路線の廃止",
+      "number": "",
+      "source": "https://www.town.kanna.gunma.jp/material/files/group/2/R0611kouhoukanna.pdf"
+    }
+  ]
 }

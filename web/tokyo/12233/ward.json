@@ -125,5 +125,97 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.tomisato.lg.jp/cmsfiles/contents/0000017/17344/tomisatogikai232.pdf",
+      "name": "令和8年度富里市一般会計補正予算(第2号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.tomisato.lg.jp/cmsfiles/contents/0000017/17344/tomisatogikai232.pdf",
+      "name": "富里市税条例の一部改正",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.tomisato.lg.jp/cmsfiles/contents/0000017/17344/tomisatogikai232.pdf",
+      "name": "富里市印鑑条例の一部改正",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.tomisato.lg.jp/cmsfiles/contents/0000017/17344/tomisatogikai232.pdf",
+      "name": "富里市議会委員会条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tomisato.lg.jp/cmsfiles/contents/0000017/17344/tomisatogikai231.pdf",
+      "name": "令和8年度富里市水道事業会計補正予算(第1号)",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.tomisato.lg.jp/cmsfiles/contents/0000017/17344/tomisatogikai231.pdf",
+      "name": "令和8年度富里市一般会計補正予算(第1号)",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.tomisato.lg.jp/cmsfiles/contents/0000017/17344/tomisatogikai231.pdf",
+      "name": "富里市介護保険条例の一部改正",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.tomisato.lg.jp/cmsfiles/contents/0000017/17344/tomisatogikai231.pdf",
+      "name": "富里市景観条例の制定について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.tomisato.lg.jp/cmsfiles/contents/0000017/17344/tomisatogikai231.pdf",
+      "name": "富里市都市計画税条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tomisato.lg.jp/cmsfiles/contents/0000017/17344/tomisatogikai231.pdf",
+      "name": "富里市国民健康保険税条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tomisato.lg.jp/cmsfiles/contents/0000016/16466/tomisatogikai229_d.pdf",
+      "name": "令和7年度富里市一般会計補正予算(第5号)",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.city.tomisato.lg.jp/cmsfiles/contents/0000016/16466/tomisatogikai229_d.pdf",
+      "name": "令和7年度富里市水道事業会計補正予算(第1号)",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.city.tomisato.lg.jp/cmsfiles/contents/0000016/16466/tomisatogikai229_d.pdf",
+      "name": "令和7年度富里市一般会計補正予算(第4号)",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.tomisato.lg.jp/cmsfiles/contents/0000016/16466/tomisatogikai229_d.pdf",
+      "name": "富里市火災予防条例の一部改正",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.tomisato.lg.jp/cmsfiles/contents/0000016/16466/tomisatogikai229_d.pdf",
+      "name": "富里市国民健康保険税条例の一部改正",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.tomisato.lg.jp/cmsfiles/contents/0000016/16466/tomisatogikai229_d.pdf",
+      "name": "富里市火災予防条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tomisato.lg.jp/cmsfiles/contents/0000016/16466/tomisatogikai228.pdf",
+      "name": "令和7年度富里市一般会計補正予算(第3号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.tomisato.lg.jp/cmsfiles/contents/0000016/16466/tomisatogikai228.pdf",
+      "name": "富里市水道事業給水条例の一部改正",
+      "number": "議案第2号"
+    }
+  ]
 }

@@ -236,6 +236,13 @@
     },
     {
       "year": 2026,
+      "title": "2026年 議員提出議案第3号栃木市議会の個人情報の保護に関する条例の一部を改正する条例の制定について",
+      "url": "https://www.city.tochigi.lg.jp/uploaded/attachment/73699.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2026,
       "title": "市議会だより(令和8年)",
       "url": "https://www.city.tochigi.lg.jp/site/gikai/87250.html",
       "checked": "2026-12-26",
@@ -1013,5 +1020,17 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.tochigi.lg.jp/uploaded/attachment/73699.pdf",
+      "name": "栃木市議会の個人情報の保護に関する条例の一部を改正する条例の制定について",
+      "number": "議員提出議案第3号"
+    },
+    {
+      "source": "https://www.city.tochigi.lg.jp/uploaded/attachment/73699.pdf",
+      "name": "栃木市議会の個人情報の保護に関する条例の一部を改正する条例",
+      "number": ""
+    }
+  ]
 }

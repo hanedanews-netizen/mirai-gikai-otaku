@@ -12,6 +12,10 @@ with sync_playwright() as automation:
     page.on("pageerror", lambda error: errors.append(str(error)))
     page.on("response", lambda r: errors.append(r.url) if r.status >= 400 else None)
     page.goto(base, wait_until="networkidle")
+    page.fill("input", "大田区　補正予算")
+    page.get_by_role("button", name="検索", exact=True).click()
+    page.wait_for_selector(".name-hit")
+    assert all("大田区" in t and "補正予算" in t for t in page.locator(".name-hit").all_inner_texts())
     codes = json.loads((Path(__file__).parent / "councils.json").read_text())
     regions = json.loads((Path(__file__).parent / "regions.json").read_text())
     assert len(codes) == 316 and len(regions) == 7
@@ -59,6 +63,15 @@ with sync_playwright() as automation:
         assert page.locator(".years button").first.get_attribute("aria-pressed")=="true"
         end = page.evaluate("window.__NEXT_DATA__.props.pageProps.endYear")
         window = range(end-4,end+1)
+        page.get_by_role("button", name="議案名検索").click()
+        page.fill("input","補正予算")
+        assert "補正予算" in page.locator(".external").evaluate("a=>new URL(a.href).searchParams.get('q')")
+        sources = {s["url"]:s["year"] for s in ward["sources"]}
+        sample = next((b for b in ward.get("titleIndex",[])+ward["bills"] if sources[b["source"]] in window),None)
+        if sample:
+            page.fill("input",sample["name"])
+            assert page.locator(".name-hit").first.get_attribute("href") in sources
+        page.get_by_role("button", name="最新順").click()
         if not ward["sources"]:
             assert "未収録" in page.locator(".notice").inner_text()
             continue

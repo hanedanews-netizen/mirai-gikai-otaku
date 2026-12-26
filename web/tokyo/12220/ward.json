@@ -405,5 +405,247 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R5-4_giketukekka.csv",
+      "name": "令和5年度流山市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R5-4_giketukekka.csv",
+      "name": "流山市職員の給与に関する条例等の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R5-4_giketukekka.csv",
+      "name": "流山市特別職の職員の給与及び旅費に関する条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R5-4_giketukekka.csv",
+      "name": "流山市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R5-4_giketukekka.csv",
+      "name": "令和5年度流山市介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R5-4_giketukekka.csv",
+      "name": "流山市児童育成手当支給条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R5-4_giketukekka.csv",
+      "name": "流山市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R5-4_giketukekka.csv",
+      "name": "流山市都市公園条例及び流山市コミュニティプラザの設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R5-4_giketukekka.csv",
+      "name": "令和5年度流山市国民健康保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R5-4_giketukekka.csv",
+      "name": "流山市国民健康保険条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R5-4_giketukekka.csv",
+      "name": "流山市白みりんミュージアムの設置及び管理に関する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R5-4_giketukekka.csv",
+      "name": "流山市農業振興資金融資及び利子補給条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R5-4_giketukekka.csv",
+      "name": "令和5年度流山市下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R5-4_giketukekka.csv",
+      "name": "流山市営住宅の設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R5-4_giketukekka.csv",
+      "name": "流山市火災予防条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R5-4_giketukekka.csv",
+      "name": "令和5年度流山市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R5-4_giketukekka.csv",
+      "name": "流山市手数料条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2023050900012/",
+      "name": "令和5年度一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-4_teirei_shingikekka_opendata.csv",
+      "name": "令和4年度流山市一般会計補正予算(第9号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-4_teirei_shingikekka_opendata.csv",
+      "name": "流山市個人情報の保護に関する法律施行条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-4_teirei_shingikekka_opendata.csv",
+      "name": "流山市職員の給与に関する条例等の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-4_teirei_shingikekka_opendata.csv",
+      "name": "流山市特別職の職員の給与及び旅費に関する条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-4_teirei_shingikekka_opendata.csv",
+      "name": "流山市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-4_teirei_shingikekka_opendata.csv",
+      "name": "流山市減債基金条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-4_teirei_shingikekka_opendata.csv",
+      "name": "流山市議会議員及び流山市長の選挙におけるビラの作成の公費負担に関する条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-4_teirei_shingikekka_opendata.csv",
+      "name": "令和4年度流山市介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-4_teirei_shingikekka_opendata.csv",
+      "name": "流山市立保育所の設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-4_teirei_shingikekka_opendata.csv",
+      "name": "流山市おおたかの森ホールの設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-4_teirei_shingikekka_opendata.csv",
+      "name": "流山市南流山センターの設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-4_teirei_shingikekka_opendata.csv",
+      "name": "令和4年度流山市国民健康保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-4_teirei_shingikekka_opendata.csv",
+      "name": "令和4年度流山市後期高齢者医療特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-4_teirei_shingikekka_opendata.csv",
+      "name": "令和4年度流山市水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-4_teirei_shingikekka_opendata.csv",
+      "name": "令和4年度流山市下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-4_teirei_shingikekka_opendata.csv",
+      "name": "令和4年度流山市一般会計補正予算(第10号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-4_teirei_shingikekka_opendata.csv",
+      "name": "流山市議会個人情報保護条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-3_teirei_shingikekka_opendata.csv",
+      "name": "令和4年度流山市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-3_teirei_shingikekka_opendata.csv",
+      "name": "流山市職員の定年等に関する条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-3_teirei_shingikekka_opendata.csv",
+      "name": "流山市職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-3_teirei_shingikekka_opendata.csv",
+      "name": "流山市職員の育児休業等に関する条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-3_teirei_shingikekka_opendata.csv",
+      "name": "流山市手数料条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-3_teirei_shingikekka_opendata.csv",
+      "name": "令和4年度流山市介護保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-3_teirei_shingikekka_opendata.csv",
+      "name": "流山市文化財の保護に関する条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-3_teirei_shingikekka_opendata.csv",
+      "name": "令和4年度流山市国民健康保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-3_teirei_shingikekka_opendata.csv",
+      "name": "令和4年度流山市後期高齢者医療特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-3_teirei_shingikekka_opendata.csv",
+      "name": "令和4年度流山市土地区画整理事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-3_teirei_shingikekka_opendata.csv",
+      "name": "令和4年度流山市下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-3_teirei_shingikekka_opendata.csv",
+      "name": "令和4年度流山市一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.nagareyamagikai.jp/doc/2012101100013/file_contents/R4-3_teirei_shingikekka_opendata.csv",
+      "name": "流山市子ども医療費の助成に関する条例の制定について",
+      "number": ""
+    }
+  ]
 }

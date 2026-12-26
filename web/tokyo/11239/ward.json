@@ -141,6 +141,14 @@
     },
     {
       "year": 2023,
+      "title": "2023年 12月定例会議案審議結果",
+      "url": "https://www.city.sakado.lg.jp/uploaded/attachment/25765.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
       "title": "議案審議結果(令和5年9月定例会)",
       "url": "https://www.city.sakado.lg.jp/site/sakadogikai/40224.html",
       "checked": "2026-12-26",
@@ -197,5 +205,42 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.sakado.lg.jp/uploaded/attachment/25765.pdf",
+      "name": "坂戸市職員定数条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.sakado.lg.jp/uploaded/attachment/25765.pdf",
+      "name": "坂戸市手数料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.sakado.lg.jp/uploaded/attachment/25765.pdf",
+      "name": "坂戸市学童保育所設置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.sakado.lg.jp/uploaded/attachment/25765.pdf",
+      "name": "令和5年度坂戸市一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.sakado.lg.jp/uploaded/attachment/25765.pdf",
+      "name": "令和5年度坂戸市介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.sakado.lg.jp/uploaded/attachment/25765.pdf",
+      "name": "坂戸市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.sakado.lg.jp/uploaded/attachment/25765.pdf",
+      "name": "令和5年度坂戸市一般会計補正予算(第4号)",
+      "number": ""
+    }
+  ]
 }

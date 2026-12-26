@@ -423,5 +423,622 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page007021.html",
+      "name": "那須烏山市立図書館の指定管理者の指定について",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page007021.html",
+      "name": "財産の取得について",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page007021.html",
+      "name": "那須烏山市廃棄物の処理及び清掃に関する条例の一部改正について",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page007021.html",
+      "name": "那須烏山市家庭的保育事業等の設備及び運営に関する基準を定める条例及び那須烏山市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page007021.html",
+      "name": "那須烏山市職員給与条例等の一部改正について",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page007021.html",
+      "name": "那須烏山市長、副市長及び教育長の給与及び旅費に関する条例の一部改正について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page007021.html",
+      "name": "令和8年度那須烏山市下水道事業会計補正予算(第2号)について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page007021.html",
+      "name": "令和8年度那須烏山市水道事業会計補正予算(第2号)について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page007021.html",
+      "name": "令和8年度那須烏山市介護保険特別会計補正予算(第2号)について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page007021.html",
+      "name": "令和8年度那須烏山市熊田診療所特別会計補正予算(第1号)について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page007021.html",
+      "name": "令和8年度那須烏山市国民健康保険特別会計補正予算(第1号)について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page007021.html",
+      "name": "令和8年度那須烏山市一般会計補正予算(第3号)について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page007021.html",
+      "name": "那須烏山市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page007021.html",
+      "name": "那須烏山市議会個人情報保護条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006873.html",
+      "name": "令和7年度那須烏山市下水道事業会計未処分利益剰余金の処分について",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006873.html",
+      "name": "令和7年度那須烏山市水道事業会計未処分利益剰余金の処分について",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006873.html",
+      "name": "防災重点農業用ため池の防災工事の施工について",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006873.html",
+      "name": "那須烏山市固定資産評価審査委員会委員の選任同意について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006873.html",
+      "name": "那須烏山市教育委員会委員の任命同意について",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006873.html",
+      "name": "那須烏山市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006873.html",
+      "name": "那須烏山市印鑑の登録及び証明に関する条例の一部改正について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006873.html",
+      "name": "那須烏山市個人番号の利用及び特定個人情報の提供に関する条例の一部改正について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006873.html",
+      "name": "令和8年度那須烏山市下水道事業会計補正予算(第1号)について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006873.html",
+      "name": "令和8年度那須烏山市水道事業会計補正予算(第1号)について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006873.html",
+      "name": "令和8年度那須烏山市介護保険特別会計補正予算(第1号)について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006873.html",
+      "name": "令和8年度那須烏山市一般会計補正予算(第2号)について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006756.html",
+      "name": "人権擁護委員候補者の推薦について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006756.html",
+      "name": "那須烏山市税条例の一部改正について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006756.html",
+      "name": "令和8年度那須烏山市境財産区特別会計補正予算(第1号)について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006756.html",
+      "name": "令和8年度那須烏山市一般会計補正予算(第1号)について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006756.html",
+      "name": "令和7年度那須烏山市水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006756.html",
+      "name": "令和7年度那須烏山市下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006717.html",
+      "name": "那須烏山市監査委員の選任同意について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "那須烏山市過疎地域持続的発展計画の変更について",
+      "number": "議案第28号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "那須烏山市副市長の選任同意について",
+      "number": "議案第26号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "那須烏山市火入れに関する条例の一部改正について",
+      "number": "議案第25号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "那須烏山市立認定こども園設置及び管理条例の一部改正について",
+      "number": "議案第24号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "那須烏山市国民健康保険税条例の一部改正について",
+      "number": "議案第23号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "那須烏山市収入印紙等購買基金設置及び管理条例の一部改正について",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "地方自治法の一部を改正する法律等の施行に伴う関係条例の整理について",
+      "number": "議案第20号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "那須烏山市行政手続条例の一部改正について",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "那須烏山市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "那須烏山市特殊勤務手当条例の制定について",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "令和7年度那須烏山市下水道事業会計補正予算(第4号)について",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "令和7年度那須烏山市水道事業会計補正予算(第3号)について",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "令和7年度那須烏山市境財産区特別会計補正予算(第1号)について",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "令和7年度那須烏山市介護保険特別会計補正予算(第4号)について",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "令和7年度那須烏山市後期高齢者医療特別会計補正予算(第2号)について",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "令和7年度那須烏山市熊田診療所特別会計補正予算(第3号)について",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "令和7年度那須烏山市国民健康保険特別会計補正予算(第4号)について",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "令和7年度那須烏山市一般会計補正予算(第9号)について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "令和8年度那須烏山市下水道事業会計予算について",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "令和8年度那須烏山市水道事業会計予算について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "令和8年度那須烏山市境財産区特別会計予算について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "令和8年度那須烏山市介護保険特別会計予算について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "令和8年度那須烏山市後期高齢者医療特別会計予算について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "令和8年度那須烏山市熊田診療所特別会計予算について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "令和8年度那須烏山市国民健康保険特別会計予算について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "令和8年度那須烏山市一般会計予算について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "令和7年度那須烏山市一般会計補正予算(第10号)について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "那須烏山市議会議員倫理条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006536.html",
+      "name": "令和8年度那須烏山市一般会計・特別会計・水道事業会計・下水道事業会計予算について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006485.html",
+      "name": "令和7年度那須烏山市下水道事業会計補正予算(第3号)について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006485.html",
+      "name": "令和7年度那須烏山市水道事業会計補正予算(第2号)について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006485.html",
+      "name": "令和7年度那須烏山市介護保険特別会計補正予算(第3号)について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006485.html",
+      "name": "令和7年度那須烏山市熊田診療所特別会計補正予算(第2号)について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006485.html",
+      "name": "令和7年度那須烏山市国民健康保険特別会計補正予算(第3号)について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/city-council/bills/page006485.html",
+      "name": "令和7年度那須烏山市一般会計補正予算(第8号)について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1765346455_doc_40_0.pdf",
+      "name": "那須烏山市印鑑の登録及び証明に関する条例の一部改正について",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1765346455_doc_40_0.pdf",
+      "name": "那須烏山市境財産区運営基金設置及び管理条例の一部改正について",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1765346455_doc_40_0.pdf",
+      "name": "那須烏山市行政組織及び事務分掌条例の一部改正について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1765346455_doc_40_0.pdf",
+      "name": "令和7年度那須烏山市下水道事業会計補正予算(第2号)について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1765346455_doc_40_0.pdf",
+      "name": "令和7年度那須烏山市水道事業会計補正予算(第1号)について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1765346455_doc_40_0.pdf",
+      "name": "令和7年度那須烏山市介護保険特別会計補正予算(第2号)について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1765346455_doc_40_0.pdf",
+      "name": "令和7年度那須烏山市熊田診療所特別会計補正予算(第1号)について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1765346455_doc_40_0.pdf",
+      "name": "令和7年度那須烏山市一般会計補正予算(第5号)について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1765346455_doc_40_0.pdf",
+      "name": "那須烏山市水道事業給水条例及び那須烏山市下水道条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1765346455_doc_40_0.pdf",
+      "name": "令和7年度那須烏山市国民健康保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1765346455_doc_40_0.pdf",
+      "name": "令和7年度那須烏山市一般会計補正予算(第6号)について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1733474303_doc_40_0.pdf",
+      "name": "令和6年度那須烏山市下水道事業会計補正予算(第2号)について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1733474303_doc_40_0.pdf",
+      "name": "令和6年度那須烏山市水道事業会計補正予算(第1号)について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1733474303_doc_40_0.pdf",
+      "name": "令和6年度那須烏山市介護保険特別会計補正予算(第2号)について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1733474303_doc_40_0.pdf",
+      "name": "令和6年度那須烏山市熊田診療所特別会計補正予算(第3号)について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1733474303_doc_40_0.pdf",
+      "name": "令和6年度那須烏山市一般会計補正予算(第7号)について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1733474303_doc_40_0.pdf",
+      "name": "令和6年度那須烏山市国民健康保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1733474303_doc_40_0.pdf",
+      "name": "令和6年度那須烏山市後期高齢者医療特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1733474303_doc_40_0.pdf",
+      "name": "那須烏山市議会議員定数条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1726640674_doc_40_0.pdf",
+      "name": "那須烏山市国民健康保険条例の一部改正について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1726640674_doc_40_0.pdf",
+      "name": "令和6年度那須烏山市下水道事業会計補正予算(第1号)について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1726640674_doc_40_0.pdf",
+      "name": "令和6年度那須烏山市介護保険特別会計補正予算(第1号)について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1726640674_doc_40_0.pdf",
+      "name": "令和6年度那須烏山市熊田診療所特別会計補正予算(第2号)について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1726640674_doc_40_0.pdf",
+      "name": "令和6年度那須烏山市国民健康保険特別会計補正予算(第2号)について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1726640674_doc_40_0.pdf",
+      "name": "令和6年度那須烏山市一般会計補正予算(第5号)について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1726640674_doc_40_0.pdf",
+      "name": "那須烏山市議会基本条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1701741789_doc_40_0.pdf",
+      "name": "那須烏山市印鑑の登録及び証明に関する条例の一部改正について",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1701741789_doc_40_0.pdf",
+      "name": "那須烏山市手数料条例の一部改正について",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1701741789_doc_40_0.pdf",
+      "name": "那須烏山市職員給与条例等の一部改正について",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1701741789_doc_40_0.pdf",
+      "name": "那須烏山市災害危険区域の指定に関する条例の制定について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1701741789_doc_40_0.pdf",
+      "name": "令和5年度那須烏山市下水道事業会計補正予算(第3号)について",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1701741789_doc_40_0.pdf",
+      "name": "令和5年度那須烏山市水道事業会計補正予算(第2号)について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1701741789_doc_40_0.pdf",
+      "name": "令和5年度那須烏山市境財産区特別会計補正予算(第1号)について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1701741789_doc_40_0.pdf",
+      "name": "令和5年度那須烏山市介護保険特別会計補正予算(第2号)について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1701741789_doc_40_0.pdf",
+      "name": "令和5年度那須烏山市熊田診療所特別会計補正予算(第1号)について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1701741789_doc_40_0.pdf",
+      "name": "令和5年度那須烏山市国民健康保険特別会計補正予算(第3号)について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1701741789_doc_40_0.pdf",
+      "name": "令和5年度那須烏山市一般会計補正予算(第4号)について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1701741789_doc_40_0.pdf",
+      "name": "令和5年度那須烏山市後期高齢者医療特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1701741789_doc_40_0.pdf",
+      "name": "那須烏山市国民健康保険税条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1701741789_doc_40_0.pdf",
+      "name": "令和5年度那須烏山市一般会計補正予算(第5号)について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1693273707_doc_40_0.pdf",
+      "name": "令和5年度那須烏山市下水道事業会計補正予算(第2号)について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1693273707_doc_40_0.pdf",
+      "name": "令和5年度那須烏山市水道事業会計補正予算(第1号)について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1693273707_doc_40_0.pdf",
+      "name": "令和5年度那須烏山市介護保険特別会計補正予算(第1号)について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1693273707_doc_40_0.pdf",
+      "name": "令和5年度那須烏山市国民健康保険特別会計補正予算(第2号)について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1693273707_doc_40_0.pdf",
+      "name": "令和5年度那須烏山市一般会計補正予算(第3号)について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1669086555_doc_40_0.pdf",
+      "name": "那須烏山市職員給与条例等の一部改正について",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1669086555_doc_40_0.pdf",
+      "name": "那須烏山市職員の定年等に関する条例の一部改正について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1669086555_doc_40_0.pdf",
+      "name": "令和4年度那須烏山市水道事業会計補正予算(第3号)について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1669086555_doc_40_0.pdf",
+      "name": "令和4年度那須烏山市下水道事業特別会計補正予算(第3号)について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1669086555_doc_40_0.pdf",
+      "name": "令和4年度那須烏山市介護保険特別会計補正予算(第2号)について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1669086555_doc_40_0.pdf",
+      "name": "令和4年度那須烏山市熊田診療所特別会計補正予算(第2号)について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1669086555_doc_40_0.pdf",
+      "name": "令和4年度那須烏山市国民健康保険特別会計補正予算(第3号)について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1669086555_doc_40_0.pdf",
+      "name": "令和4年度那須烏山市一般会計補正予算(第5号)について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1669086555_doc_40_0.pdf",
+      "name": "令和4年度那須烏山市農業集落排水事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nasukarasuyama.lg.jp/data/doc/1661850626_doc_40_0.pdf",
+      "name": "令和4年度那須烏山市一般会計補正予算(第2号)",
+      "number": ""
+    }
+  ]
 }

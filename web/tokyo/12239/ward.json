@@ -285,5 +285,812 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015764.html",
+      "name": "大網白里市監査委員の選任につき同意を求めることについて",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015764.html",
+      "name": "令和8年度大網白里市一般会計補正予算(第5号)",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015764.html",
+      "name": "大網白里市教育委員会委員の任命につき同意を求めることについて",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015764.html",
+      "name": "千葉県市町村総合事務組合を組織する地方公共団体の数の減少及び千葉県市町村総合事務組合規約の一部を改正する規約の制定に関する協議について",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015764.html",
+      "name": "大網白里市個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例の制定について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015764.html",
+      "name": "大網白里市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015764.html",
+      "name": "大網白里市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015764.html",
+      "name": "大網白里市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015764.html",
+      "name": "大網白里市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例の制定について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000015/15592/R8.04GIANKEKKA.pdf",
+      "name": "令和8年度大網白里市ガス事業会計補正予算(第1号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000015/15592/R8.04GIANKEKKA.pdf",
+      "name": "令和8年度大網白里市一般会計補正予算(第4号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000015/15664/R8.03GIANKEKKA.pdf",
+      "name": "大網白里市課設置条例の一部を改正する条例の制定について",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000015/15664/R8.03GIANKEKKA.pdf",
+      "name": "令和8年度大網白里市下水道事業会計補正予算(第1号)",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000015/15664/R8.03GIANKEKKA.pdf",
+      "name": "令和8年度大網白里市一般会計補正予算(第3号)",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015533.html",
+      "name": "財産の取得について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015533.html",
+      "name": "大網白里市認可地縁団体印鑑条例の一部を改正する条例の制定について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000015/15664/R8.03GIANKEKKA.pdf",
+      "name": "大網白里市印鑑条例の一部を改正する条例の制定について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015533.html",
+      "name": "大網白里市ガス事業の設置等に関する条例等の一部を改正する条例の制定について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000015/15664/R8.03GIANKEKKA.pdf",
+      "name": "令和8年度大網白里市介護保険特別会計補正予算(第1号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015664.html",
+      "name": "大網白里市議会委員会条例の一部を改正する条例の制定について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000015/15664/R8.03GIANKEKKA.pdf",
+      "name": "令和8年度大網白里市一般会計補正予算(第2号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000015/15664/R8.03GIANKEKKA.pdf",
+      "name": "大網白里市ガス事業の設置等に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015319.html",
+      "name": "損害賠償額の決定及び和解について",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015319.html",
+      "name": "協定の締結について",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015319.html",
+      "name": "契約の締結について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015319.html",
+      "name": "大網白里市再生資源物の屋外保管に関する条例の制定について",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015319.html",
+      "name": "大網白里市行政手続条例の一部を改正する条例の制定について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015319.html",
+      "name": "大網白里市特別職の報酬等審議会条例の一部を改正する条例の制定について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015319.html",
+      "name": "大網白里市国民健康保険税条例の一部を改正する条例の制定について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015319.html",
+      "name": "大網白里市職員定数条例の一部を改正する条例の制定について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "大網白里市固定資産評価審査委員会委員の選任につき同意を求めることについて",
+      "number": "議案第33号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "大網白里市病院事業会計資本金の額の減少について",
+      "number": "議案第32号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "大網白里市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "number": "議案第30号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "大網白里市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び大網白里市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議案第28号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "大網白里市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議案第27号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "大網白里市子ども・子育て支援推進会議条例の一部を改正する条例の制定について",
+      "number": "議案第26号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "大網白里市消防団条例の一部を改正する条例の制定について",
+      "number": "議案第25号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "大網白里市介護保険条例の一部を改正する条例の制定について",
+      "number": "議案第24号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "大網白里市下水道条例等の一部を改正する条例の制定について",
+      "number": "議案第23号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "大網白里市市営住宅設置管理条例の一部を改正する条例の制定について",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "大網白里市社会教育委員に関する条例の一部を改正する条例の制定について",
+      "number": "議案第21号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "大網白里市使用料及び手数料条例の一部を改正する条例の制定について",
+      "number": "議案第20号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "職員の特殊勤務手当に関する条例の一部を改正する条例の制定について",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "職員の旅費に関する条例等の一部を改正する条例の制定について",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "一般職の職員の給与に関する条例等の一部を改正する条例の制定について",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "令和8年度大網白里市下水道事業会計予算",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "令和8年度大網白里市病院事業会計予算",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "令和8年度大網白里市ガス事業会計予算",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "令和8年度大網白里市介護保険特別会計予算",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "令和8年度大網白里市後期高齢者医療特別会計予算",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "令和8年度大網白里市国民健康保険特別会計予算",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "令和8年度大網白里市一般会計予算",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "令和7年度大網白里市下水道事業会計補正予算(第2号)",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "令和7年度大網白里市病院事業会計補正予算(第2号)",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "令和7年度大網白里市ガス事業会計補正予算(第1号)",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "令和7年度大網白里市介護保険特別会計補正予算(第2号)",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "令和7年度大網白里市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "令和7年度大網白里市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000015090.html",
+      "name": "令和7年度大網白里市一般会計補正予算(第6号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000014136.html",
+      "name": "大網白里市教育委員会委員の任命につき同意を求めることについて",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000014136.html",
+      "name": "市道の認定について",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000014136.html",
+      "name": "千葉県市町村総合事務組合を組織する地方公共団体の数の減少及び千葉県市町村総合事務組合規約の一部を改正する規約の制定に関する協議について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000014136.html",
+      "name": "指定管理者の指定について",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000014136.html",
+      "name": "大網白里市使用料及び手数料条例の一部を改正する条例の制定について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000014136.html",
+      "name": "一般職の職員の給与に関する条例等の一部を改正する条例の制定について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000014/14191/r6.4.pdf",
+      "name": "令和6年度大網白里市病院事業会計補正予算(第1号)",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000014/14191/r6.4.pdf",
+      "name": "令和6年度大網白里市介護保険特別会計補正予算(第2号)",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000014/14191/r6.4.pdf",
+      "name": "令和6年度大網白里市国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000014/14191/r6.4.pdf",
+      "name": "令和6年度大網白里市一般会計補正予算(第4号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013967.html",
+      "name": "千葉県後期高齢者医療広域連合規約の一部を改正する規約の制定に関する協議について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013967.html",
+      "name": "大網白里市準用河川管理条例及び大網白里市道路占用料等条例の一部を改正する条例の制定について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000014/14027/R6.3.pdf",
+      "name": "大網白里市印鑑条例の一部を改正する条例の制定について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013967.html",
+      "name": "大網白里市老人福祉センターの設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000014/14027/R6.3.pdf",
+      "name": "大網白里市国民健康保険条例の一部を改正する条例の制定について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000014/14027/R6.3.pdf",
+      "name": "令和6年度大網白里市ガス事業会計補正予算(第1号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000014/14027/R6.3.pdf",
+      "name": "令和6年度大網白里市介護保険特別会計補正予算(第1号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000014/14027/R6.3.pdf",
+      "name": "令和6年度大網白里市一般会計補正予算(第3号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013758.html",
+      "name": "損害賠償額の決定について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013758.html",
+      "name": "大網白里市立認定こども園の設置及び管理に関する条例の制定について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013758.html",
+      "name": "大網白里市個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例の制定について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013758.html",
+      "name": "大網白里市国民健康保険税条例の一部を改正する条例の制定について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013758.html",
+      "name": "令和6年度大網白里市一般会計補正予算(第2号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013758.html",
+      "name": "令和6年度大網白里市一般会計補正予算(第1号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "財産の取得について",
+      "number": "議案第33号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "大網白里市固定資産評価審査委員会委員の選任につき同意を求めることについて",
+      "number": "議案第31号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "大網白里市学童保育室の設置及び管理に関する条例の制定について",
+      "number": "議案第30号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "大網白里市企業版ふるさと納税基金条例の制定について",
+      "number": "議案第29号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "大網白里市東日本大震災復興基金条例を廃止する条例の制定について",
+      "number": "議案第28号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "大網白里市東日本大震災復興基金条例を廃止する条例",
+      "number": "議案第28号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "大網白里市土地区画整理事業特別会計条例を廃止する条例の制定について",
+      "number": "議案第27号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "大網白里市土地区画整理事業特別会計条例を廃止する条例",
+      "number": "議案第27号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "大網白里市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議案第25号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "大網白里市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議案第24号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "大網白里市介護保険条例の一部を改正する条例の制定について",
+      "number": "議案第23号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "大網白里市ひとり親家庭等医療費等の助成に関する条例の一部を改正する条例の制定について",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "大網白里市都市公園設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "議案第21号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "大網白里市企業等誘致条例の一部を改正する条例の制定について",
+      "number": "議案第20号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "大網白里市監査委員に関する条例等の一部を改正する条例の制定について",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "大網白里市ガス事業の設置等に関する条例の一部を改正する条例の制定について",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "職員の特殊勤務手当に関する条例の一部を改正する条例の制定について",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "令和6年度大網白里市下水道事業会計予算",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "令和6年度大網白里市病院事業会計予算",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "令和6年度大網白里市ガス事業会計予算",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "令和6年度大網白里市介護保険特別会計予算",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "令和6年度大網白里市後期高齢者医療特別会計予算",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "令和6年度大網白里市国民健康保険特別会計予算",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "令和6年度大網白里市一般会計予算",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "令和5年度大網白里市下水道事業会計補正予算(第1号)",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "令和5年度大網白里市病院事業会計補正予算(第2号)",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "令和5年度大網白里市ガス事業会計補正予算(第2号)",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "令和5年度大網白里市土地区画整理事業特別会計補正予算(第1号)",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "令和5年度大網白里市介護保険特別会計補正予算(第2号)",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "令和5年度大網白里市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "令和5年度大網白里市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013516.html",
+      "name": "令和5年度大網白里市一般会計補正予算(第8号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000013/13260/R5.3.pdf",
+      "name": "令和5年度大網白里市一般会計補正予算(第5号)",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000013/13260/R5.3.pdf",
+      "name": "令和5年度大網白里市一般会計補正予算(第4号)",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000013/13260/R5.3.pdf",
+      "name": "大網白里市道の駅整備検討委員会条例の制定について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013173.html",
+      "name": "職員の特殊勤務手当に関する条例の一部を改正する条例の制定について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000013/13260/R5.3.pdf",
+      "name": "令和5年度大網白里市介護保険特別会計補正予算(第1号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000013/13260/R5.3.pdf",
+      "name": "令和5年度大網白里市一般会計補正予算(第3号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000012969.html",
+      "name": "市長等の給料の特例に関する条例の制定について",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000012969.html",
+      "name": "損害賠償額の決定について",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000012969.html",
+      "name": "令和5年度大網白里市一般会計補正予算(第2号)",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000012969.html",
+      "name": "財産の取得について",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000012969.html",
+      "name": "契約の締結について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000012969.html",
+      "name": "大網白里市個人番号の利用に関する条例の一部を改正する条例の制定について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000013/13014/R5.2.pdf",
+      "name": "大網白里市立幼稚園設置条例の一部を改正する条例の制定について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000013/13014/R5.2.pdf",
+      "name": "大網白里市国民健康保険税条例の一部を改正する条例の制定について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000012969.html",
+      "name": "令和5年度大網白里市一般会計補正予算(第1号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000013/13014/R5.2.pdf",
+      "name": "大網白里市市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "大網白里市固定資産評価審査委員会委員の選任につき同意を求めることについて",
+      "number": "議案第31号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "市道の認定について",
+      "number": "議案第30号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "大網白里市土砂等の埋立て等による土壌の汚染及び災害の発生の防止に関する条例の制定について",
+      "number": "議案第29号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "大網白里市学校のあり方検討審議会設置条例の制定について",
+      "number": "議案第28号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "大網白里市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議案第27号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "大網白里市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議案第26号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "大網白里市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議案第25号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "大網白里市子ども・子育て支援推進会議条例の一部を改正する条例の制定について",
+      "number": "議案第24号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "大網白里市都市公園設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "議案第23号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "大網白里市表彰条例の一部を改正する条例の制定について",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "大網白里市国民健康保険条例の一部を改正する条例の制定について",
+      "number": "議案第20号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "大網白里市立保育所及び小規模保育事業所の設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "一般職の職員の給与に関する条例等の一部を改正する条例の制定について",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "職員の分限に関する手続及び効果に関する条例の一部を改正する条例の制定について",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "令和5年度大網白里市下水道事業会計予算",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "令和5年度大網白里市病院事業会計予算",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "令和5年度大網白里市ガス事業会計予算",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "令和5年度大網白里市土地区画整理事業特別会計予算",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "令和5年度大網白里市介護保険特別会計予算",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "令和5年度大網白里市後期高齢者医療特別会計予算",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "令和5年度大網白里市国民健康保険特別会計予算",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "令和5年度大網白里市一般会計予算",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "令和4年度大網白里市下水道事業会計補正予算(第2号)",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "令和4年度大網白里市病院事業会計補正予算(第2号)",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "令和4年度大網白里市ガス事業会計補正予算(第1号)",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "令和4年度大網白里市土地区画整理事業特別会計補正予算(第1号)",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "令和4年度大網白里市介護保険特別会計補正予算(第2号)",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "令和4年度大網白里市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "令和4年度大網白里市国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.oamishirasato.lg.jp/0000013181.html",
+      "name": "令和4年度大網白里市一般会計補正予算(第6号)",
+      "number": "議案第1号"
+    }
+  ]
 }

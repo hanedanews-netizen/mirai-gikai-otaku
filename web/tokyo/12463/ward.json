@@ -334,5 +334,37 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.kyonan.chiba.jp/uploaded/attachment/7055.pdf",
+      "name": "令和7年度鋸南町一般会計補正予算(第2号)について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.town.kyonan.chiba.jp/uploaded/attachment/5855.pdf",
+      "name": "令和5年度鋸南町一般会計補正予算(第7号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.town.kyonan.chiba.jp/uploaded/attachment/5855.pdf",
+      "name": "鋸南町税条例の一部を改正する条例の制定",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.town.kyonan.chiba.jp/uploaded/attachment/5855.pdf",
+      "name": "令和6年度鋸南町一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kyonan.chiba.jp/uploaded/attachment/4314.pdf",
+      "name": "鋸南町国民健康保険条例の一部改正",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.town.kyonan.chiba.jp/uploaded/attachment/4314.pdf",
+      "name": "鋸南町税条例等の一部改正",
+      "number": "議案第2号"
+    }
+  ]
 }

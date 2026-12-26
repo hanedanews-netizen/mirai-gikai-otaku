@@ -467,5 +467,272 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.hidaka.lg.jp/hidakacity_parliament/meeting/gian_ichiran/36383.html",
+      "name": "日高市議会の個人情報の保護に関する条例の一部を改正する条例",
+      "number": "議員提出議案第3号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/tuika.pdf",
+      "name": "令和8年度日高市一般会計補正予算(第4号)",
+      "number": "議案第72号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/0812gian-1.pdf",
+      "name": "日高市子ども医療費支給に関する条例等の一部を改正する条例",
+      "number": "議案第67号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/0812gian-1.pdf",
+      "name": "日高市職員の給与に関する条例及び日高市一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+      "number": "議案第66号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/0812gian-1.pdf",
+      "name": "令和8年度日高市下水道事業会計補正予算(第1号)",
+      "number": "議案第62号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/0812gian-1.pdf",
+      "name": "令和8年度日高市水道事業会計補正予算(第1号)",
+      "number": "議案第61号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/0812gian-1.pdf",
+      "name": "令和8年度日高市国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第60号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/0812gian-1.pdf",
+      "name": "令和8年度日高市一般会計補正予算(第3号)",
+      "number": "議案第59号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/hidakacity_parliament/meeting/gian_ichiran/35932.html",
+      "name": "令和8年度日高市介護保険特別会計補正予算(第1号)",
+      "number": "議案第46号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/hidakacity_parliament/meeting/gian_ichiran/35932.html",
+      "name": "令和8年度日高市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第45号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/hidakacity_parliament/meeting/gian_ichiran/35932.html",
+      "name": "令和8年度日高市一般会計補正予算(第2号)",
+      "number": "議案第44号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/0812gian-1.pdf",
+      "name": "日高市職員の給与に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/0812gian-1.pdf",
+      "name": "日高市一般職の任期付職員の採用等に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/0812gian-1.pdf",
+      "name": "日高市子ども医療費支給に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/0812gian-1.pdf",
+      "name": "日高市重度心身障害者医療費助成金の支給に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/0812gian-1.pdf",
+      "name": "日高市ひとり親家庭等の医療費の支給に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/hidakacity_parliament/meeting/gian_ichiran/35286.html",
+      "name": "令和8年度日高市一般会計補正予算(第1号)",
+      "number": "議案第29号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/hidakacity_parliament/meeting/gian_ichiran/34536.html",
+      "name": "令和8年度日高市下水道事業会計予算",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/hidakacity_parliament/meeting/gian_ichiran/34536.html",
+      "name": "令和8年度日高市水道事業会計予算",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/hidakacity_parliament/meeting/gian_ichiran/34536.html",
+      "name": "令和8年度日高市武蔵高萩駅北土地区画整理事業特別会計予算",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/hidakacity_parliament/meeting/gian_ichiran/34536.html",
+      "name": "令和8年度日高市介護保険特別会計予算",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/hidakacity_parliament/meeting/gian_ichiran/34536.html",
+      "name": "令和8年度日高市後期高齢者医療特別会計予算",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/hidakacity_parliament/meeting/gian_ichiran/34536.html",
+      "name": "令和8年度日高市国民健康保険特別会計予算",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/hidakacity_parliament/meeting/gian_ichiran/34536.html",
+      "name": "令和8年度日高市一般会計予算",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/hidakacity_parliament/meeting/gian_ichiran/34536.html",
+      "name": "令和7年度日高市武蔵高萩駅北土地区画整理事業特別会計補正予算(第2号)",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/hidakacity_parliament/meeting/gian_ichiran/34536.html",
+      "name": "令和7年度日高市介護保険特別会計補正予算(第2号)",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/hidakacity_parliament/meeting/gian_ichiran/34536.html",
+      "name": "令和7年度日高市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/hidakacity_parliament/meeting/gian_ichiran/34536.html",
+      "name": "令和7年度日高市一般会計補正予算(第9号)",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R7dai4kai.pdf",
+      "name": "日高市水道事業給水条例の一部を改正する条例",
+      "number": "議案第86号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R7dai4kai.pdf",
+      "name": "日高市下水道条例の一部を改正する条例",
+      "number": "議案第84号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R7dai4kai.pdf",
+      "name": "日高市環境保全条例の一部を改正する条例",
+      "number": "議案第82号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R7dai4kai.pdf",
+      "name": "令和7年度日高市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R0709shingikekka.pdf",
+      "name": "令和7年度日高市一般会計補正予算(第4号)",
+      "number": "議案第58号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R612singikekka.pdf",
+      "name": "令和6年度日高市水道事業会計補正予算(第1号)",
+      "number": "議案第58号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R612singikekka.pdf",
+      "name": "令和6年度日高市一般会計補正予算(第6号)",
+      "number": "議案第55号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R612singikekka.pdf",
+      "name": "日高市議会基本条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R612singikekka.pdf",
+      "name": "日高市議会委員会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R6.pdf",
+      "name": "日高市国民健康保険条例の一部を改正する条例",
+      "number": "議案第51号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R6.pdf",
+      "name": "令和6年度日高市一般会計補正予算(第4号)",
+      "number": "議案第47号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R512shingikekka.pdf",
+      "name": "令和5年度日高市水道事業会計補正予算(第3号)",
+      "number": "議案第69号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R512shingikekka.pdf",
+      "name": "令和5年度日高市一般会計補正予算(第6号)",
+      "number": "議案第68号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R512shingikekka.pdf",
+      "name": "日高市国民健康保険税条例の一部を改正する条例",
+      "number": "議案第63号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R512shingikekka.pdf",
+      "name": "令和5年度日高市下水道事業会計補正予算(第1号)",
+      "number": "議案第50号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R512shingikekka.pdf",
+      "name": "令和5年度日高市水道事業会計補正予算(第2号)",
+      "number": "議案第49号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R512shingikekka.pdf",
+      "name": "令和5年度日高市一般会計補正予算(第5号)",
+      "number": "議案第47号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R509shingikekka.pdf",
+      "name": "令和5年度日高市一般会計補正予算(第4号)",
+      "number": "議案第41号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R412shingikekka.pdf",
+      "name": "日高市手数料条例の一部を改正する条例",
+      "number": "議案第74号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R412shingikekka.pdf",
+      "name": "日高市情報公開条例の一部を改正する条例",
+      "number": "議案第67号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R412shingikekka.pdf",
+      "name": "令和4年度日高市下水道事業会計補正予算(第2号)",
+      "number": "議案第65号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R412shingikekka.pdf",
+      "name": "令和4年度日高市水道事業会計補正予算(第2号)",
+      "number": "議案第64号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R412shingikekka.pdf",
+      "name": "令和4年度日高市一般会計補正予算(第7号)",
+      "number": "議案第62号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R409singikekka.pdf",
+      "name": "日高市学校設置条例の一部を改正する条例",
+      "number": "議案第58号"
+    },
+    {
+      "source": "https://www.city.hidaka.lg.jp/material/files/group/30/R409singikekka.pdf",
+      "name": "令和4年度日高市一般会計補正予算(第4号)",
+      "number": "議案第49号"
+    }
+  ]
 }

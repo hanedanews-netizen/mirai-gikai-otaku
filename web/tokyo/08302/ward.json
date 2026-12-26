@@ -109,6 +109,14 @@
     },
     {
       "year": 2025,
+      "title": "議会だより 令和7年11月号(NO.238)(pdf3.81MB)",
+      "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/68f7117b81b57.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2025,
       "title": "令和7年第3回定例会(pdf73KB)",
       "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/68896618be659.pdf",
       "checked": "2026-12-26",
@@ -237,5 +245,22 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "name": "R7茨城町文化交流会館太陽光発電設備工事の請負契約の締結について",
+      "number": "議案第59号",
+      "source": "https://www.town.ibaraki.lg.jp/manage/contents/upload/68f7117b81b57.pdf"
+    },
+    {
+      "name": "茨城町乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について",
+      "number": "議案第58号",
+      "source": "https://www.town.ibaraki.lg.jp/manage/contents/upload/68f7117b81b57.pdf"
+    },
+    {
+      "name": "茨城町職員の育児休業等に関する条例及び茨城町職員の勤務時間、休暇等に関する条例の一部を改正する条例について",
+      "number": "議案第57号",
+      "source": "https://www.town.ibaraki.lg.jp/manage/contents/upload/68f7117b81b57.pdf"
+    }
+  ]
 }

@@ -13,10 +13,26 @@
     },
     {
       "year": 2026,
+      "title": "令和8年第1回定例会 賛否結果一覧表",
+      "url": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R081.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
       "title": "令和8年たてばやし市議会だより",
       "url": "https://www.city.tatebayashi.gunma.jp/s077/gikai/060/165/20241226105612.html",
       "checked": "2026-12-26",
       "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回定例会 賛否結果一覧表",
+      "url": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0701.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
     },
     {
       "year": 2025,
@@ -27,10 +43,26 @@
     },
     {
       "year": 2024,
+      "title": "令和6年第1回臨時会 賛否結果一覧表",
+      "url": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R06001.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
       "title": "令和6年たてばやし市議会だより",
       "url": "https://www.city.tatebayashi.gunma.jp/s077/gikai/060/150/20231226113127.html",
       "checked": "2026-12-26",
       "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回定例会 賛否結果一覧表",
+      "url": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0501.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
     },
     {
       "year": 2023,
@@ -41,6 +73,14 @@
     },
     {
       "year": 2022,
+      "title": "令和4年第1回定例会 賛否結果一覧表",
+      "url": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0401.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
       "title": "令和4年たてばやし市議会だより",
       "url": "https://www.city.tatebayashi.gunma.jp/s077/gikai/060/130/20211224170522.html",
       "checked": "2026-12-26",
@@ -48,5 +88,267 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R081.pdf",
+      "name": "館林市防災会議条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R081.pdf",
+      "name": "館林市行政手続条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R081.pdf",
+      "name": "館林市手数料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R081.pdf",
+      "name": "館林市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R081.pdf",
+      "name": "令和7年度館林市一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R081.pdf",
+      "name": "令和7年度館林市介護保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R081.pdf",
+      "name": "令和8年度館林市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R081.pdf",
+      "name": "令和8年度館林市国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R081.pdf",
+      "name": "令和8年度館林市介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R081.pdf",
+      "name": "令和8年度館林市後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R081.pdf",
+      "name": "令和8年度館林市下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R081.pdf",
+      "name": "令和7年度館林市一般会計補正予算(第9号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/060/165/20241226105612.html",
+      "name": "館林市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/060/165/20241226105612.html",
+      "name": "館林市事務分掌条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0701.pdf",
+      "name": "館林市事務分掌条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0701.pdf",
+      "name": "館林市附属機関設置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0701.pdf",
+      "name": "館林市手数料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0701.pdf",
+      "name": "令和6年度館林市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0701.pdf",
+      "name": "令和7年度館林市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0701.pdf",
+      "name": "令和7年度館林市国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0701.pdf",
+      "name": "令和7年度館林市介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0701.pdf",
+      "name": "令和7年度館林市後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0701.pdf",
+      "name": "令和7年度館林市下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0701.pdf",
+      "name": "令和6年度館林市一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0701.pdf",
+      "name": "館林市議会委員会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R06001.pdf",
+      "name": "館林市手数料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/060/150/20231226113127.html",
+      "name": "館林市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/060/150/20231226113127.html",
+      "name": "令和6年度館林市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0501.pdf",
+      "name": "館林市子ども・子育て会議条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0501.pdf",
+      "name": "館林市国民健康保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0501.pdf",
+      "name": "館林市手数料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0501.pdf",
+      "name": "館林市公園条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0501.pdf",
+      "name": "令和4年度館林市一般会計補正予算(第10号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0501.pdf",
+      "name": "令和4年度館林市介護保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0501.pdf",
+      "name": "令和5年度館林市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0501.pdf",
+      "name": "令和5年度館林市国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0501.pdf",
+      "name": "令和5年度館林市介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0501.pdf",
+      "name": "令和5年度館林市後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0501.pdf",
+      "name": "令和5年度館林市下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0501.pdf",
+      "name": "令和4年度館林市一般会計補正予算(第11号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/060/140/20221202182057.html",
+      "name": "館林市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/060/140/20221202182057.html",
+      "name": "令和5年度館林市館林市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0401.pdf",
+      "name": "館林市公平委員会設置条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0401.pdf",
+      "name": "館林市子ども・子育て会議条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0401.pdf",
+      "name": "館林市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0401.pdf",
+      "name": "館林市手数料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0401.pdf",
+      "name": "令和4年度館林市国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0401.pdf",
+      "name": "令和4年度館林市介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0401.pdf",
+      "name": "令和4年度館林市後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/040/030/010/sanpi_R0401.pdf",
+      "name": "令和4年度館林市下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/060/130/20211224170522.html",
+      "name": "令和4年度館林市一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tatebayashi.gunma.jp/s077/gikai/060/130/20211224170522.html",
+      "name": "令和4年度館林市一般会計予算",
+      "number": ""
+    }
+  ]
 }

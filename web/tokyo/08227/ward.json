@@ -34,6 +34,13 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "令和7年度筑西市歳入歳出決算書（議案）",
+      "url": "https://www.city.chikusei.lg.jp/data/doc/1787637531_doc_282_0.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
     }
   ],
   "bills": [
@@ -908,5 +915,82 @@
       "tags": []
     }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.chikusei.lg.jp/gyousei/gikai/gikai-news/page013985.html",
+      "name": "令和8年度筑西市一般会計補正予算(第5号)",
+      "number": "議案第73号"
+    },
+    {
+      "source": "https://www.city.chikusei.lg.jp/gyousei/gikai/gikai-news/page013985.html",
+      "name": "人権擁護委員の推薦につき意見を求めることについて",
+      "number": "議案第59号"
+    },
+    {
+      "source": "https://www.city.chikusei.lg.jp/gyousei/gikai/gikai-news/page013700.html",
+      "name": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
+      "number": "議案第48号"
+    },
+    {
+      "source": "https://www.city.chikusei.lg.jp/gyousei/gikai/gikai-news/page013700.html",
+      "name": "固定資産評価員の選任につき同意を求めることについて",
+      "number": "議案第47号"
+    },
+    {
+      "source": "https://www.city.chikusei.lg.jp/gyousei/gikai/gikai-news/page013700.html",
+      "name": "教育委員会委員の任命につき同意を求めることについて",
+      "number": "議案第46号"
+    },
+    {
+      "source": "https://www.city.chikusei.lg.jp/gyousei/gikai/gikai-news/page013440.html",
+      "name": "監査委員の選任につき同意を求めることについて",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.city.chikusei.lg.jp/data/doc/1787637531_doc_282_0.pdf",
+      "name": "令和7年度筑西市農業集落排水事業会計補正予算(第1号)",
+      "number": "議案第98号"
+    },
+    {
+      "source": "https://www.city.chikusei.lg.jp/data/doc/1787637531_doc_282_0.pdf",
+      "name": "令和7年度筑西市下水道事業会計補正予算(第2号)",
+      "number": "議案第97号"
+    },
+    {
+      "source": "https://www.city.chikusei.lg.jp/data/doc/1787637531_doc_282_0.pdf",
+      "name": "令和7年度筑西市水道事業会計補正予算(第3号)",
+      "number": "議案第96号"
+    },
+    {
+      "source": "https://www.city.chikusei.lg.jp/data/doc/1787637531_doc_282_0.pdf",
+      "name": "令和7年度筑西市下水道事業会計補正予算(第1号)",
+      "number": "議案第75号"
+    },
+    {
+      "source": "https://www.city.chikusei.lg.jp/data/doc/1787637531_doc_282_0.pdf",
+      "name": "令和7年度筑西市水道事業会計補正予算(第2号)",
+      "number": "議案第74号"
+    },
+    {
+      "source": "https://www.city.chikusei.lg.jp/data/doc/1787637531_doc_282_0.pdf",
+      "name": "令和7年度筑西市水道事業会計補正予算(第1号)",
+      "number": "議案第55号"
+    },
+    {
+      "source": "https://www.city.chikusei.lg.jp/data/doc/1787637531_doc_282_0.pdf",
+      "name": "令和7年度筑西市農業集落排水事業会計補正予算(第2号)",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.chikusei.lg.jp/data/doc/1787637531_doc_282_0.pdf",
+      "name": "令和7年度筑西市下水道事業会計補正予算(第3号)",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.chikusei.lg.jp/data/doc/1787637531_doc_282_0.pdf",
+      "name": "令和7年度筑西市水道事業会計補正予算(第4号)",
+      "number": "議案第7号"
+    }
+  ]
 }

@@ -65,6 +65,11 @@ def sort_ward(w):
         return year, period, day, number(b["number"])
     w["sources"].sort(key=key,reverse=True)
     w["bills"].sort(key=billkey,reverse=True)
+    if "titleIndex" in w:
+        for t in w["titleIndex"]:
+            if not t["name"].strip() or t["source"] not in sources or "status" in t:
+                raise ValueError(t)
+        w["titleIndex"].sort(key=lambda t: (*key(sources[t["source"]]), number(t["number"])),reverse=True)
     return w
 
 

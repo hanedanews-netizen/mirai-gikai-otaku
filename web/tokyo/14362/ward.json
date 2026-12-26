@@ -72,5 +72,132 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+      "name": "大井町印鑑条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+      "name": "大井町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+      "name": "大井町特定乳児等通園支援事業の運営に関する基準を定める条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+      "name": "大井町消防団員等公務災害補償条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+      "name": "令和8年度大井町一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+      "name": "令和8年度大井町介護保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+      "name": "令和8年度大井町水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-6gian.html",
+      "name": "令和8年度大井町公共下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-1rinjigian.html",
+      "name": "令和7年度大井町一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+      "name": "大井町課等設置条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+      "name": "大井町職員定数条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+      "name": "大井町国民健康保険税条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+      "name": "大井町介護保険条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+      "name": "令和7年度大井町一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+      "name": "令和7年度大井町国民健康保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+      "name": "令和7年度大井町後期高齢者医療特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+      "name": "令和7年度大井町介護保険特別会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+      "name": "令和7年度大井町水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+      "name": "令和8年度大井町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+      "name": "令和8年度大井町国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+      "name": "令和8年度大井町後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+      "name": "令和8年度大井町介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+      "name": "令和8年度大井町水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+      "name": "令和8年度大井町公共下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.oi.kanagawa.jp/soshiki/13/r8-3gian.html",
+      "name": "大井町議会委員会条例の一部を改正する条例について",
+      "number": ""
+    }
+  ]
 }
