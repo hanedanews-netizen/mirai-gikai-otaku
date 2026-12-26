@@ -64,6 +64,20 @@
       "topics": ""
     },
     {
+      "year": 2025,
+      "title": "新島村議会だより 第113号 6月議会定例会",
+      "url": "https://www.niijima.com/gikai/gikaidayori/2025/files/06/gikai113_web.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "新島村議会だより 第114号 議会定例会トピック",
+      "url": "https://www.niijima.com/gikai/gikaidayori/2025/files/06/114web.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
       "year": 2024,
       "title": "2024年度議会だより第108号",
       "url": "https://www.niijima.com/gikai/gikaidayori/2024/2024-108.html",
@@ -106,6 +120,13 @@
       "topics": ""
     },
     {
+      "year": 2024,
+      "title": "新島村議会だより 第111号 12月議会定例会トピック",
+      "url": "https://www.niijima.com/gikai/gikaidayori/2024/files/06/3_web_s.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
       "year": 2023,
       "title": "2023年度議会だより第104号",
       "url": "https://www.niijima.com/gikai/gikaidayori/2023/2023-104.html",
@@ -130,6 +151,13 @@
       "year": 2023,
       "title": "2023年度議会だより第107号",
       "url": "https://www.niijima.com/gikai/gikaidayori/2023/2024-107.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "新島村議会だより 第106号 決算委員会特集",
+      "url": "https://www.niijima.com/gikai/gikaidayori/2023/files/06/106.pdf",
       "checked": "2026-12-26",
       "topics": ""
     },
@@ -176,6 +204,13 @@
       "url": "https://www.niijima.com/gikai/gikaidayori/2022/reiwa4-gikai100gou.html",
       "checked": "2026-12-26",
       "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "新島村議会だより 第102号 決算特別委員会特集",
+      "url": "https://www.niijima.com/gikai/gikaidayori/2022/files/09/kessann_4.9.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -184,6 +219,36 @@
     {
       "source": "https://www.niijima.com/soshiki/gikaijimukyoku/news/2026-1019-1006-28.html",
       "name": "令和8年度一般会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.niijima.com/gikai/gikaidayori/2025/files/06/gikai113_web.pdf",
+      "name": "式根島下水道事業の業務委託請負契約",
+      "number": ""
+    },
+    {
+      "source": "https://www.niijima.com/gikai/gikaidayori/2025/files/06/114web.pdf",
+      "name": "一般会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.niijima.com/gikai/gikaidayori/2025/files/06/114web.pdf",
+      "name": "簡易水道事業決算",
+      "number": ""
+    },
+    {
+      "source": "https://www.niijima.com/gikai/gikaidayori/2024/files/06/3_web_s.pdf",
+      "name": "新島村育英資金貸付条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.niijima.com/gikai/gikaidayori/2023/files/06/106.pdf",
+      "name": "令和4年度新島村歳入歳出決算一般会計",
+      "number": ""
+    },
+    {
+      "source": "https://www.niijima.com/gikai/gikaidayori/2022/files/09/kessann_4.9.pdf",
+      "name": "令和3年度新島村歳入歳出決算",
       "number": ""
     }
   ]

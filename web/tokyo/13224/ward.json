@@ -258,6 +258,13 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会 審議結果（たま市議会だより第236号12面、2023年2月発行）",
+      "url": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
     }
   ],
   "bills": [
@@ -5197,6 +5204,91 @@
     {
       "source": "https://www.city.tama.lg.jp/shigikai/kaigi/yotei/1010508/1010509.html",
       "name": "令和5年度特別会計・下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "多摩市一般職の職員の給与に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "令和4年度多摩市一般会計補正予算(第10号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "令和4年度多摩市一般会計補正予算(第9号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "令和4年度多摩市国民健康保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "令和4年度多摩市介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "令和4年度多摩市介護保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "令和4年度多摩市後期高齢者医療特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "令和4年度多摩市後期高齢者医療特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "令和4年度多摩市下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "令和4年度多摩市下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "諏訪北公園整備工事の請負契約の締結",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "令和4年度多摩市一般会計補正予算(第11号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "多摩市個人情報保護条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "多摩市議会個人情報保護条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "多摩市立公園条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "多摩市図書館条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "令和4年度多摩市一般会計補正予算(第8号)",
       "number": ""
     }
   ]
