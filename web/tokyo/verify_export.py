@@ -35,8 +35,22 @@ def verify():
             props = json.loads(detail.select_one("#__NEXT_DATA__").string)["props"]["pageProps"]
             assert props["ward"]["sources"] == w["sources"]
             assert len(props["entries"]) == len(w["bills"])
-            if w["bills"] and w["bills"][0]["year"]==w["sources"][0]["year"]:
-                assert w["bills"][0]["name"] in detail.summary.text,code
+            end = props["endYear"]
+            years = list(range(end, end-5, -1))
+            buttons = detail.select(".years button")
+            assert buttons[0].text == "直近5年分" and buttons[0]["aria-pressed"] == "true", code
+            assert all(str(y) in {b.text[:4] for b in buttons} for y in years), code
+            docs = [s for s in w["sources"] if s["year"] in years]
+            bills = [b for b in w["bills"] if b["year"] in years]
+            if bills and bills[0]["year"] == docs[0]["year"]:
+                shown = detail.select("details summary")
+                assert len(shown)==min(20,len(bills)), code
+                assert all(b["name"] in tag.text and str(b["year"]) in tag.small.text for b,tag in zip(bills,shown)),code
+                assert detail.select_one(".record")["href"] == docs[0]["url"],code
+            elif docs:
+                assert [a["href"] for a in detail.select(".record")] == [s["url"] for s in docs],code
+            assert [s["year"] for s in docs]==sorted((s["year"] for s in docs), reverse=True), code
+            assert [b["year"] for b in bills]==sorted((b["year"] for b in bills), reverse=True), code
             if not w["sources"]:assert "未収録" in detail.select_one(".notice").text
             seen.add(code)
     assert seen == set(codes) and len(seen)==316

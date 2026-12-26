@@ -39,7 +39,7 @@ with sync_playwright() as automation:
     page.locator(".grid a").click()
     page.wait_for_url(base + "13111/")
     page.wait_for_selector(".years")
-    page.get_by_role("button",name="年分").click()
+    assert page.get_by_role("button",name="直近5年分").get_attribute("aria-pressed")=="true"
     page.fill("input", "補正予算")
     page.locator("summary").first.click()
     assert page.locator("details[open] a").count() > 0
@@ -55,10 +55,14 @@ with sync_playwright() as automation:
         print(code, flush=True)
         assert page.locator("header a").last.evaluate("a=>a.href") == base+code[:2]+"/"
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"),code
+        assert page.locator(".years button").first.inner_text()=="直近5年分"
+        assert page.locator(".years button").first.get_attribute("aria-pressed")=="true"
+        end = page.evaluate("window.__NEXT_DATA__.props.pageProps.endYear")
+        window = range(end-4,end+1)
         if not ward["sources"]:
             assert "未収録" in page.locator(".notice").inner_text()
             continue
-        latest = ward["sources"][0]["year"] if ward["sources"] else None
+        latest = next((s["year"] for s in ward["sources"] if s["year"] in window),None)
         current = [b for b in ward["bills"] if b["year"] == latest]
         if current:
             page.wait_for_selector("summary")
@@ -69,12 +73,16 @@ with sync_playwright() as automation:
             page.get_by_role("button", name=label).click()
             assert page.locator("details").count()==min(20,sum(x["status"]==status for x in ward["bills"]))
         page.get_by_role("button", name="最新順").click()
+        assert page.locator(".years button").first.get_attribute("aria-pressed")=="true"
         page.get_by_role("button", name="議会資料").click()
+        assert page.locator(".record").evaluate_all("els=>els.map(el=>el.getAttribute('href'))") == [s["url"] for s in ward["sources"] if s["year"] in window],code
         for y in sorted({s["year"] for s in ward["sources"]}, reverse=True):
             page.locator(".years button").filter(has_text=str(y)).click()
             expected = [s["url"] for s in ward["sources"] if s["year"] == y]
             assert expected and page.locator(".record").evaluate_all("els=>els.map(el=>el.getAttribute('href'))") == expected, (code,y)
-        if len(ward["bills"])>40:
+        page.get_by_role("button", name="最新順").click()
+        assert page.locator(".years button").first.get_attribute("aria-pressed")=="true"
+        if sum(b["year"] in window for b in ward["bills"])>40:
             page.get_by_role("button", name="議案一覧").click()
             page.get_by_role("button", name="年分").click()
             assert page.locator("details").count() == 20

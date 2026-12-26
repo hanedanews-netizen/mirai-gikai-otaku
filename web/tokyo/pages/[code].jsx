@@ -31,7 +31,10 @@ export function getStaticProps({ params }) {
     b.evidence || "",
     b.verified || "",
   ]);
-  return { props: { ward, entries } };
+  const fiscal = ["13107", "13118"].includes(ward.code);
+  const jst = new Date(Date.now() + 9 * 3600000);
+  const endYear = jst.getUTCFullYear() - Number(fiscal && jst.getUTCMonth() < 3);
+  return { props: { ward, entries, endYear, fiscal } };
 }
 const labels = {
   ...BILL_STATUS_GROUP_LABELS,
@@ -41,7 +44,7 @@ const labels = {
 export default function Page(props) {
   return props.pref ? <Directory key={props.pref} {...props} /> : <Council key={props.ward.code} {...props} />;
 }
-function Council({ ward, entries }) {
+function Council({ ward, entries, endYear, fiscal }) {
   const records = useMemo(
     () =>
       entries.map(
@@ -65,14 +68,20 @@ function Council({ ward, entries }) {
   );
   const [q, set] = useState("");
   const [group, select] = useState("all");
-  const years = [...new Set(ward.sources.map((s) => s.year))];
-  const [year, choose] = useState(years[0]);
+  const recentYears = Array.from({ length: 5 }, (_, i) => endYear - i);
+  const available = new Set(ward.sources.map(s => s.year));
+  const years = [...new Set([...recentYears, ...available])].sort((a,b) => b-a);
+  const suffix = fiscal ? "年度" : "年";
+  const [year, choose] = useState(0);
   const [limit, expand] = useState(20);
-  const latestBills = records.some(b => b.year === years[0]);
-  const [view, show] = useState(latestBills ? "bills" : "sources");
-  const bills = view === "bills";
-  const inYear = (x) => !year || x.year === year;
+  const inYear = (x) => year ? x.year === year : recentYears.includes(x.year);
   const docs = ward.sources.filter(inYear);
+  const latest = ward.sources.find(s => recentYears.includes(s.year));
+  const defaultView = records.some(b => b.year === latest?.year) ? "bills" : "sources";
+  const [view, show] = useState(defaultView);
+  const bills = view === "bills";
+  const covered = new Set((bills ? records : ward.sources).map(x => x.year));
+  const gaps = recentYears.filter(y => !covered.has(y));
   const active = group === "deliberating" || group === "waiting";
   const inProgress = records.filter((b) =>
     ["introduced", "preparing"].includes(b.status),
@@ -103,7 +112,7 @@ function Council({ ward, entries }) {
               type="button"
               aria-pressed={bills}
               onClick={() => {
-                if (!records.some(inYear)) choose(0);
+                if (!records.some(inYear)) choose(records.some(b => recentYears.includes(b.year)) ? 0 : records[0].year);
                 show("bills");
                 reset();
               }}
@@ -126,11 +135,11 @@ function Council({ ward, entries }) {
       <nav aria-label="最新の状況" className="current">
         <button
           type="button"
-          aria-pressed={!active}
+          aria-pressed={!active && !year}
           onClick={() => {
             reset();
-            show(latestBills ? "bills" : "sources");
-            choose(years[0]);
+            show(defaultView);
+            choose(0);
           }}
         >
           最新順
@@ -146,30 +155,39 @@ function Council({ ward, entries }) {
           </button>
         ))}
       </nav>
-      {!active && years.length > 0 && (
+      {!active && (
         <nav aria-label="対象年" className="years">
-          {[...years, 0].map((y) => (
+          {[0, ...years].map((y) => (
             <button
               key={y}
               type="button"
               aria-pressed={year === y}
+              disabled={y !== 0 && !available.has(y)}
+              title={y && !available.has(y) ? "資料未収録" : undefined}
               onClick={() => {
+                if (bills && !records.some(b => y ? b.year === y : recentYears.includes(b.year))) show("sources");
                 choose(y);
                 reset();
               }}
             >
-              {y
-                ? y +
-                  ([7, 18].includes(Number(ward.code) - 13100) ? "年度" : "年")
-                : years.length + "年分"}
+              {y ? y + suffix : "直近5年分"}
             </button>
           ))}
         </nav>
       )}
       <p className="notice">
-        {!years.length ? "年別の議会資料は未収録です。公式サイトをご確認ください。" : active
+        {!active && !year && (
+          <>
+            <strong>{endYear - 4}〜{endYear}{suffix}の収録分を新しい順に表示</strong>
+            <br />
+            {available.size > 0 && gaps.length > 0 && (
+              <>{bills ? "議案単位で未収録" : "資料未収録"}　{gaps.join("・")}{suffix}。{bills && "「議会資料」もご確認ください。"}<br /></>
+            )}
+          </>
+        )}
+        {!available.size ? "年別の議会資料は未収録です。公式サイトをご確認ください。" : active
           ? "公式資料で状況を確認できた議案を、会期をまたいで表示します。"
-          : "新しい会期から表示しています。件数は収録分です。議案ごとの掲載がない会期もあります。PDFなどのリンクは各議会の掲載情報に基づきます。"}
+          : "件数は収録分です。議案ごとの掲載がない会期もあります。PDFなどのリンクは各議会の掲載情報に基づきます。"}
         {ward.pdfFocus && " 議案一覧はPDFから確認できた一部です。全体は「議会資料」でご覧ください。"}
         {ward.checked && (
           <>
@@ -180,11 +198,11 @@ function Council({ ward, entries }) {
       </p>
       {bills && !active && docs.length > 0 && (
         <a className="record" href={docs[0].url}>
-          <small>選択した期間の最新資料</small>
+          <small>{docs[0].year}{suffix}　選択した期間の最新資料</small>
           <strong>{docs[0].title} ↗</strong>
         </a>
       )}
-      {!years.length && !active && ward.guides?.length > 0 && (
+      {!available.size && !active && ward.guides?.length > 0 && (
         <section>
           <h2>公式サイトの資料案内</h2>
           {ward.guides.map(g => <a key={g.url} className="record" href={g.url}>{g.title} ↗</a>)}
@@ -232,7 +250,7 @@ function Council({ ward, entries }) {
           <details key={[year, group, q, i].join("/")}>
             <summary>
               <small>
-                {b.session}　{labels[toBillStatusGroup(b.status)]}
+                {b.year}{suffix}　{b.session}　{labels[toBillStatusGroup(b.status)]}
               </small>
               <br />
               {b.number} {b.name}
@@ -261,7 +279,7 @@ function Council({ ward, entries }) {
         sources.map((s) => (
           <a className="record" href={s.url} key={s.url}>
             <small>
-              {s.year}　{/[.]pdf/i.test(s.url) ? "PDF" : "HTML"}
+              {s.year}{suffix}　{/[.]pdf/i.test(s.url) ? "PDF" : "HTML"}
             </small>
             <strong>{s.title} ↗</strong>
             {s.topics && <span>資料中の語句　{s.topics}</span>}

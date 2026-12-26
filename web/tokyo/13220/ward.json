@@ -5,14 +5,6 @@
   "sources": [
     {
       "year": 2026,
-      "title": "令和8年第4回(12月)定例会議案等一覧",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1011982/1012673.html",
-      "checked": "2026-12-26",
-      "topics": "",
-      "sequence": 120
-    },
-    {
-      "year": 2026,
       "title": "令和8年第4回定例会(令和8年11月30日~12月17日)議案等審議結果",
       "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005679/1011960/1012646.html",
       "checked": "2026-12-26",
@@ -21,11 +13,11 @@
     },
     {
       "year": 2026,
-      "title": "令和8年第3回(9月)定例会議案等一覧",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1011982/1012448.html",
+      "title": "令和8年第4回(12月)定例会議案等一覧",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1011982/1012673.html",
       "checked": "2026-12-26",
       "topics": "",
-      "sequence": 90
+      "sequence": 120
     },
     {
       "year": 2026,
@@ -37,11 +29,11 @@
     },
     {
       "year": 2026,
-      "title": "令和8年第2回(6月)定例会議案等一覧",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1011982/1012289.html",
+      "title": "令和8年第3回(9月)定例会議案等一覧",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1011982/1012448.html",
       "checked": "2026-12-26",
       "topics": "",
-      "sequence": 60
+      "sequence": 90
     },
     {
       "year": 2026,
@@ -53,16 +45,24 @@
     },
     {
       "year": 2026,
-      "title": "令和8年第1回(3月)定例会議案等一覧",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1011982/1011987.html",
+      "title": "令和8年第2回(6月)定例会議案等一覧",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1011982/1012289.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回定例会(令和8年2月20日~3月23日)議案等審議結果",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005679/1011960/1011965.html",
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 30
     },
     {
       "year": 2026,
-      "title": "令和8年第1回定例会(令和8年2月20日~3月23日)議案等審議結果",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005679/1011960/1011965.html",
+      "title": "令和8年第1回(3月)定例会議案等一覧",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1011982/1011987.html",
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 30
@@ -76,14 +76,6 @@
     },
     {
       "year": 2025,
-      "title": "令和7年第4回(12月)定例会議案等一覧",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1010633/1011722.html",
-      "checked": "2026-12-26",
-      "topics": "",
-      "sequence": 120
-    },
-    {
-      "year": 2025,
       "title": "令和7年第4回定例会(令和7年11月28日~12月24日)議案等審議結果",
       "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005679/1010607/1011703.html",
       "checked": "2026-12-26",
@@ -92,11 +84,11 @@
     },
     {
       "year": 2025,
-      "title": "令和7年第3回(9月)定例会議案等一覧",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1010633/1011335.html",
+      "title": "令和7年第4回(12月)定例会議案等一覧",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1010633/1011722.html",
       "checked": "2026-12-26",
       "topics": "",
-      "sequence": 90
+      "sequence": 120
     },
     {
       "year": 2025,
@@ -108,11 +100,11 @@
     },
     {
       "year": 2025,
-      "title": "令和7年第2回(6月)定例会議案等一覧",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1010633/1010972.html",
+      "title": "令和7年第3回(9月)定例会議案等一覧",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1010633/1011335.html",
       "checked": "2026-12-26",
       "topics": "",
-      "sequence": 60
+      "sequence": 90
     },
     {
       "year": 2025,
@@ -121,6 +113,30 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回(6月)定例会議案等一覧",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1010633/1010972.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回臨時会(令和7年5月23日)議案等審議結果",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005679/1010607/1010952.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回定例会(令和7年2月20日~3月21日)議案等審議結果",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005679/1010607/1010611.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
     },
     {
       "year": 2025,
@@ -140,34 +156,10 @@
     },
     {
       "year": 2025,
-      "title": "令和7年第1回定例会(令和7年2月20日~3月21日)議案等審議結果",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005679/1010607/1010611.html",
-      "checked": "2026-12-26",
-      "topics": "",
-      "sequence": 30
-    },
-    {
-      "year": 2025,
-      "title": "令和7年第1回臨時会(令和7年5月23日)議案等審議結果",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005679/1010607/1010952.html",
-      "checked": "2026-12-26",
-      "topics": "",
-      "sequence": 30
-    },
-    {
-      "year": 2025,
       "title": "令和7年審議結果",
       "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005679/1010607/index.html",
       "checked": "2026-12-26",
       "topics": ""
-    },
-    {
-      "year": 2024,
-      "title": "令和6年第4回(12月)定例会議案等一覧",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1009341/1010351.html",
-      "checked": "2026-12-26",
-      "topics": "",
-      "sequence": 120
     },
     {
       "year": 2024,
@@ -179,11 +171,11 @@
     },
     {
       "year": 2024,
-      "title": "令和6年第3回(9月)定例会議案等一覧",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1009341/1010161.html",
+      "title": "令和6年第4回(12月)定例会議案等一覧",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1009341/1010351.html",
       "checked": "2026-12-26",
       "topics": "",
-      "sequence": 90
+      "sequence": 120
     },
     {
       "year": 2024,
@@ -195,11 +187,11 @@
     },
     {
       "year": 2024,
-      "title": "令和6年第2回(6月)定例会議案等一覧",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1009341/1009922.html",
+      "title": "令和6年第3回(9月)定例会議案等一覧",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1009341/1010161.html",
       "checked": "2026-12-26",
       "topics": "",
-      "sequence": 60
+      "sequence": 90
     },
     {
       "year": 2024,
@@ -211,16 +203,24 @@
     },
     {
       "year": 2024,
-      "title": "令和6年第1回(3月)定例会議案等一覧",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1009341/1009346.html",
+      "title": "令和6年第2回(6月)定例会議案等一覧",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1009341/1009922.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回定例会(令和6年2月21日~3月21日)議案等審議結果",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005679/1009527/1009533.html",
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 30
     },
     {
       "year": 2024,
-      "title": "令和6年第1回定例会(令和6年2月21日~3月21日)議案等審議結果",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005679/1009527/1009533.html",
+      "title": "令和6年第1回(3月)定例会議案等一覧",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1009341/1009346.html",
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 30
@@ -234,14 +234,6 @@
     },
     {
       "year": 2023,
-      "title": "令和5年第4回(12月)定例会議案等一覧",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1007690/1009045.html",
-      "checked": "2026-12-26",
-      "topics": "",
-      "sequence": 120
-    },
-    {
-      "year": 2023,
       "title": "令和5年第4回定例会(令和5年11月30日~12月18日)議案等審議結果",
       "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005679/1007780/1009082.html",
       "checked": "2026-12-26",
@@ -250,11 +242,11 @@
     },
     {
       "year": 2023,
-      "title": "令和5年第3回(9月)定例会議案等一覧",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1007690/1008266.html",
+      "title": "令和5年第4回(12月)定例会議案等一覧",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1007690/1009045.html",
       "checked": "2026-12-26",
       "topics": "",
-      "sequence": 90
+      "sequence": 120
     },
     {
       "year": 2023,
@@ -266,8 +258,16 @@
     },
     {
       "year": 2023,
-      "title": "令和5年第2回(6月)定例会議案等一覧",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1007690/1007908.html",
+      "title": "令和5年第3回(9月)定例会議案等一覧",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1007690/1008266.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第2回臨時会(令和5年7月27日)議案等審議結果",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005679/1007780/1008170.html",
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 60
@@ -282,11 +282,27 @@
     },
     {
       "year": 2023,
-      "title": "令和5年第2回臨時会(令和5年7月27日)議案等審議結果",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005679/1007780/1008170.html",
+      "title": "令和5年第2回(6月)定例会議案等一覧",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1007690/1007908.html",
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回臨時会(令和5年5月23日)議案等審議結果",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005679/1007780/1007928.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回定例会(令和5年2月22日~3月20日)議案等審議結果",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005679/1007780/1007785.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
     },
     {
       "year": 2023,
@@ -306,34 +322,10 @@
     },
     {
       "year": 2023,
-      "title": "令和5年第1回定例会(令和5年2月22日~3月20日)議案等審議結果",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005679/1007780/1007785.html",
-      "checked": "2026-12-26",
-      "topics": "",
-      "sequence": 30
-    },
-    {
-      "year": 2023,
-      "title": "令和5年第1回臨時会(令和5年5月23日)議案等審議結果",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005679/1007780/1007928.html",
-      "checked": "2026-12-26",
-      "topics": "",
-      "sequence": 30
-    },
-    {
-      "year": 2023,
       "title": "令和5年審議結果",
       "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005679/1007780/index.html",
       "checked": "2026-12-26",
       "topics": ""
-    },
-    {
-      "year": 2022,
-      "title": "令和4年第4回(12月)定例会議案等一覧",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1007119/1007283.html",
-      "checked": "2026-12-26",
-      "topics": "",
-      "sequence": 120
     },
     {
       "year": 2022,
@@ -345,11 +337,11 @@
     },
     {
       "year": 2022,
-      "title": "令和4年第3回(9月)定例会議案等一覧",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1007119/1006761.html",
+      "title": "令和4年第4回(12月)定例会議案等一覧",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1007119/1007283.html",
       "checked": "2026-12-26",
       "topics": "",
-      "sequence": 90
+      "sequence": 120
     },
     {
       "year": 2022,
@@ -361,11 +353,11 @@
     },
     {
       "year": 2022,
-      "title": "令和4年第2回(6月)定例会議案等一覧",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1007119/1006612.html",
+      "title": "令和4年第3回(9月)定例会議案等一覧",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1007119/1006761.html",
       "checked": "2026-12-26",
       "topics": "",
-      "sequence": 60
+      "sequence": 90
     },
     {
       "year": 2022,
@@ -377,16 +369,16 @@
     },
     {
       "year": 2022,
-      "title": "令和4年第1回(3月)定例会議案等一覧",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1007119/1005568.html",
+      "title": "令和4年第2回(6月)定例会議案等一覧",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1007119/1006612.html",
       "checked": "2026-12-26",
       "topics": "",
-      "sequence": 30
+      "sequence": 60
     },
     {
       "year": 2022,
-      "title": "令和4年第1回(10月)臨時会議案等一覧",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1007119/1007285.html",
+      "title": "令和4年第1回臨時会(令和4年10月31日)議案等審議結果",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005679/1005681/1007247.html",
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 30
@@ -401,8 +393,16 @@
     },
     {
       "year": 2022,
-      "title": "令和4年第1回臨時会(令和4年10月31日)議案等審議結果",
-      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005679/1005681/1007247.html",
+      "title": "令和4年第1回(3月)定例会議案等一覧",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1007119/1005568.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回(10月)臨時会議案等一覧",
+      "url": "https://www.city.higashiyamato.lg.jp/shisei/gikai/1008119/1005564/1007119/1007285.html",
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 30

@@ -44,7 +44,10 @@ def sort_ward(w):
         if code=="13112" and s["year"]==2026 and "第3回区議会臨時会" in s["title"]:
             s["sequence"]=9 # 12月22日、第4回定例会より後
     def key(s):
-        return s["year"],sequence(s,code)
+        # Preserve council-specific chronology. Within a period prefer the later dated item.
+        date = re.search(r"(\d{1,2})月(\d{1,2})日",s["title"])
+        day = int(date[1])*100 + int(date[2]) if date else 0
+        return s["year"],sequence(s,code),day
     def billkey(b):
         s=sources[b["source"]]
         if b["year"]!=s["year"] or b["status"] not in ACTIVE|FINAL:raise ValueError(b)
@@ -53,7 +56,13 @@ def sort_ward(w):
             if not b.get("verified") or evidence.scheme!="https" or evidence.netloc not in approved:
                 raise ValueError("unverified status")
         date=re.search(r"(\d+)月(\d+)日",b["result"])
-        return (*key(s),int(date[1])*100+int(date[2]) if date else 0,number(b["number"]))
+        year, period, day = key(s)
+        if date:
+            month = int(date[1])
+            if code in ("13107","13118") and month < 4:
+                month += 12
+            day = month*100 + int(date[2])
+        return year, period, day, number(b["number"])
     w["sources"].sort(key=key,reverse=True)
     w["bills"].sort(key=billkey,reverse=True)
     return w

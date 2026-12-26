@@ -35,6 +35,15 @@ class DailyTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             sort_ward(w)
 
+    def test_dates_within_a_session(self):
+        w = json.loads((ROOT/"14100/ward.json").read_text())
+        w["bills"] = []
+        w["sources"] = [dict(year=year,title=f"第4回定例会(12月{day}日議決)",
+                             sequence=120,url=w["url"]+str(year)+str(day))
+                        for year,day in [(2025,22),(2026,4),(2026,15)]]
+        self.assertEqual([s["title"] for s in sort_ward(w)["sources"]],
+                         [f"第4回定例会(12月{day}日議決)" for day in [15,4,22]])
+
     def test_archive_is_stable(self):
         files = list(ROOT.glob("[0-9][0-9][0-9][0-9][0-9]/ward.json"))
         self.assertEqual(len(files),316)

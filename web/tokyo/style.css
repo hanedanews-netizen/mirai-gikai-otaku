@@ -299,3 +299,14 @@ summary {
   .prefectures b { padding:3px 6px; }
   .prefectures span { font-size:13px; }
 }
+
+.years button:disabled {
+  color: #667389;
+  border-style: dashed;
+  background: transparent;
+  cursor: default;
+}
+.notice strong { color: #183e87; }
+@media (max-width: 440px) {
+  .years button { padding: 10px 2px; font-size: 13px; }
+}
