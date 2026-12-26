@@ -1,0 +1,890 @@
+{
+  "code": "26206",
+  "name": "亀岡市",
+  "url": "https://www.city.kameoka.kyoto.jp/site/gikai/",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年亀岡市議会定例会12月議会会議結果-亀岡市公式ホームページ",
+      "url": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年市議会定例会12月議会提出議案-亀岡市公式ホームページ",
+      "url": "https://www.city.kameoka.kyoto.jp/soshiki/14/94992.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年亀岡市議会定例会9月議会会議結果-亀岡市公式ホームページ",
+      "url": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年市議会定例会9月議会提出議案-亀岡市公式ホームページ",
+      "url": "https://www.city.kameoka.kyoto.jp/soshiki/14/91957.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年市議会定例会9月議会提出議案-亀岡市公式ホームページ 提出議案の概要[PDFファイル/336KB]",
+      "url": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/48459.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年市議会定例会6月議会提出議案-亀岡市公式ホームページ",
+      "url": "https://www.city.kameoka.kyoto.jp/soshiki/14/88607.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年市議会定例会12月議会提出議案-亀岡市公式ホームページ 議案の送付について[PDFファイル/76KB]",
+      "url": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/44082.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年市議会定例会12月議会提出議案-亀岡市公式ホームページ",
+      "url": "https://www.city.kameoka.kyoto.jp/soshiki/14/81890.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年市議会定例会9月議会提出議案-亀岡市公式ホームページ",
+      "url": "https://www.city.kameoka.kyoto.jp/soshiki/14/79895.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年市議会定例会6月議会提出議案-亀岡市公式ホームページ",
+      "url": "https://www.city.kameoka.kyoto.jp/soshiki/14/77207.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年市議会定例会12月議会提出議案-亀岡市公式ホームページ 議案の送付について(その3)[PDFファイル/58KB]",
+      "url": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/39593.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年市議会定例会12月議会提出議案-亀岡市公式ホームページ 議案の送付について[PDFファイル/70KB]",
+      "url": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/39129.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年市議会定例会12月議会提出議案-亀岡市公式ホームページ",
+      "url": "https://www.city.kameoka.kyoto.jp/soshiki/14/70685.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年市議会定例会12月議会提出議案-亀岡市公式ホームページ 議案の送付について(その4)[PDFファイル/89KB]",
+      "url": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/39609.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年市議会定例会9月議会提出議案-亀岡市公式ホームページ",
+      "url": "https://www.city.kameoka.kyoto.jp/soshiki/14/67907.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年市議会定例会6月議会提出議案-亀岡市公式ホームページ",
+      "url": "https://www.city.kameoka.kyoto.jp/soshiki/14/65024.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年市議会定例会3月議会提出議案-亀岡市公式ホームページ",
+      "url": "https://www.city.kameoka.kyoto.jp/soshiki/14/60773.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年市議会定例会3月議会提出議案-亀岡市公式ホームページ 議案の送付について[PDFファイル/238KB]",
+      "url": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/34950.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第2回市議会定例会12月議会提出議案-亀岡市公式ホームページ",
+      "url": "https://www.city.kameoka.kyoto.jp/soshiki/14/56436.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第2回市議会定例会12月議会提出議案-亀岡市公式ホームページ 議案の送付について(その2)[PDFファイル/93KB]",
+      "url": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/34093.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第2回市議会定例会12月議会提出議案-亀岡市公式ホームページ 議案の送付について[PDFファイル/136KB]",
+      "url": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/33864.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第2回市議会定例会12月議会提出議案-亀岡市公式ホームページ 議案の送付について(その3)[PDFファイル/103KB]",
+      "url": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/34178.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第2回市議会定例会9月議会提出議案-亀岡市公式ホームページ",
+      "url": "https://www.city.kameoka.kyoto.jp/soshiki/14/54311.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第2回市議会定例会6月議会提出議案-亀岡市公式ホームページ",
+      "url": "https://www.city.kameoka.kyoto.jp/soshiki/14/51737.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "令和5年市議会定例会3月議会提出議案-亀岡市公式ホームページ 議案の送付について(その3)[PDFファイル/91KB]",
+      "url": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/30604.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年市議会定例会3月議会提出議案-亀岡市公式ホームページ 議案の送付について(その2)[PDFファイル/104KB]",
+      "url": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/30504.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年市議会定例会3月議会提出議案-亀岡市公式ホームページ",
+      "url": "https://www.city.kameoka.kyoto.jp/soshiki/14/47189.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年定例会12月議会提出議案-亀岡市公式ホームページ 議案の送付について[PDFファイル/133KB]",
+      "url": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/28941.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年定例会12月議会提出議案-亀岡市公式ホームページ",
+      "url": "https://www.city.kameoka.kyoto.jp/soshiki/14/42570.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年市議会定例会9月議会提出議案-亀岡市公式ホームページ",
+      "url": "https://www.city.kameoka.kyoto.jp/soshiki/14/39992.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年市議会定例会9月議会提出議案-亀岡市公式ホームページ 議案の送付について(その2)[PDFファイル/29KB]",
+      "url": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/27972.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年市議会定例会9月議会提出議案-亀岡市公式ホームページ 議案の送付について[PDFファイル/77KB]",
+      "url": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/27558.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年市議会定例会令和4年6月議会提出議案-亀岡市公式ホームページ",
+      "url": "https://www.city.kameoka.kyoto.jp/soshiki/14/35246.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    }
+  ],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会12月議会会議結果-亀岡市公式ホームページ",
+      "name": "亀岡市都市公園(亀岡駅北1号公園ほか3公園)に係る指定管理者の指定について",
+      "number": "15",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会12月議会会議結果-亀岡市公式ホームページ",
+      "name": "東別院グラウンドに係る指定管理者の指定について",
+      "number": "14",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会12月議会会議結果-亀岡市公式ホームページ",
+      "name": "育親学園新校舎建設工事(I期)請負契約の変更について",
+      "number": "13",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会12月議会会議結果-亀岡市公式ホームページ",
+      "name": "亀岡市湯の花温泉供給条例の一部を改正する条例の制定について",
+      "number": "12",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会12月議会会議結果-亀岡市公式ホームページ",
+      "name": "亀岡市児童館条例及び亀岡市立文化センター条例の一部を改正する条例の制定について",
+      "number": "11",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会12月議会会議結果-亀岡市公式ホームページ",
+      "name": "亀岡市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
+      "number": "10",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会12月議会会議結果-亀岡市公式ホームページ",
+      "name": "亀岡市一般職員の給与に関する条例及び亀岡市職員の勤務時間、休暇等に関する条例の一部を改正する条例の制定について",
+      "number": "9",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会12月議会会議結果-亀岡市公式ホームページ",
+      "name": "特別職の職員で常勤のものの給与に関する条例の一部を改正する条例の制定について",
+      "number": "8",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会12月議会会議結果-亀岡市公式ホームページ",
+      "name": "令和8年度亀岡市病院事業会計補正予算(第1号)",
+      "number": "7",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会12月議会会議結果-亀岡市公式ホームページ",
+      "name": "令和8年度亀岡市下水道事業会計補正予算(第1号)",
+      "number": "6",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会12月議会会議結果-亀岡市公式ホームページ",
+      "name": "令和8年度亀岡市水道事業会計補正予算(第1号)",
+      "number": "5",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会12月議会会議結果-亀岡市公式ホームページ",
+      "name": "令和8年度亀岡市後期高齢者医療事業特別会計補正予算(第1号)",
+      "number": "4",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会12月議会会議結果-亀岡市公式ホームページ",
+      "name": "亀岡市議会傍聴規則の一部を改正する規則の制定について",
+      "number": "議4",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会12月議会会議結果-亀岡市公式ホームページ",
+      "name": "令和8年度亀岡市介護保険事業特別会計補正予算(第2号)",
+      "number": "3",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会12月議会会議結果-亀岡市公式ホームページ",
+      "name": "亀岡市議会会議規則の一部を改正する規則の制定について",
+      "number": "議3",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会12月議会会議結果-亀岡市公式ホームページ",
+      "name": "令和8年度亀岡市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "2",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会12月議会会議結果-亀岡市公式ホームページ",
+      "name": "亀岡市議会個人情報保護条例の一部を改正する条例について",
+      "number": "議2",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会12月議会会議結果-亀岡市公式ホームページ",
+      "name": "令和8年度亀岡市一般会計補正予算(第3号)",
+      "number": "1",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会12月議会会議結果-亀岡市公式ホームページ",
+      "name": "議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "number": "議1",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会9月議会会議結果-亀岡市公式ホームページ",
+      "name": "亀岡市学校給食センター整備運営等事業設計・建設業務請負契約の締結について",
+      "number": "55",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会9月議会会議結果-亀岡市公式ホームページ",
+      "name": "準用河川牧田川河川改修工事請負契約の締結について",
+      "number": "54",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会9月議会会議結果-亀岡市公式ホームページ",
+      "name": "令和7年度亀岡市下水道事業会計未処分利益剰余金の処分について",
+      "number": "53",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会9月議会会議結果-亀岡市公式ホームページ",
+      "name": "令和7年度亀岡市水道事業会計未処分利益剰余金の処分について",
+      "number": "52",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会9月議会会議結果-亀岡市公式ホームページ",
+      "name": "市道路線の認定について",
+      "number": "51",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会9月議会会議結果-亀岡市公式ホームページ",
+      "name": "財産の無償譲渡について",
+      "number": "50",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会9月議会会議結果-亀岡市公式ホームページ",
+      "name": "財産の取得について",
+      "number": "49",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会9月議会会議結果-亀岡市公式ホームページ",
+      "name": "亀岡市福祉医療費支給条例及び亀岡市老人医療費支給条例の一部を改正する条例の制定について",
+      "number": "8",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会9月議会会議結果-亀岡市公式ホームページ",
+      "name": "亀岡市手数料徴収条例及び亀岡市印鑑条例の一部を改正する条例の制定について",
+      "number": "7",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会9月議会会議結果-亀岡市公式ホームページ",
+      "name": "亀岡市循環型社会推進条例の一部を改正する条例の制定について",
+      "number": "6",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "result": "否決",
+      "status": "rejected",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会9月議会会議結果-亀岡市公式ホームページ",
+      "name": "亀岡市認可地縁団体印鑑条例の一部を改正する条例の制定について",
+      "number": "5",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会9月議会会議結果-亀岡市公式ホームページ",
+      "name": "令和8年度亀岡市西加舎財産区特別会計補正予算(第1号)",
+      "number": "4",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会9月議会会議結果-亀岡市公式ホームページ",
+      "name": "令和8年度亀岡市介護保険事業特別会計補正予算(第1号)",
+      "number": "3",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会9月議会会議結果-亀岡市公式ホームページ",
+      "name": "令和8年度亀岡市国民健康保険事業特別会計補正予算(第1号)",
+      "number": "2",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年亀岡市議会定例会9月議会会議結果-亀岡市公式ホームページ",
+      "name": "令和8年度亀岡市一般会計補正予算(第2号)",
+      "number": "1",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html",
+      "verified": "2026-12-27"
+    }
+  ],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "農業委員会委員の任命について",
+      "number": "16",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/95844.html"
+    },
+    {
+      "name": "令和7年度亀岡市小口出雲財産区特別会計決算認定について",
+      "number": "48",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市国分財産区特別会計決算認定について",
+      "number": "47",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市元千歳国分財産区特別会計決算認定について",
+      "number": "46",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市河原尻財産区特別会計決算認定について",
+      "number": "45",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市印地財産区特別会計決算認定について",
+      "number": "44",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市山階財産区特別会計決算認定について",
+      "number": "43",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市杉財産区特別会計決算認定について",
+      "number": "42",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市美濃田財産区特別会計決算認定について",
+      "number": "41",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市千原財産区特別会計決算認定について",
+      "number": "40",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市川関財産区特別会計決算認定について",
+      "number": "39",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市北ノ庄財産区特別会計決算認定について",
+      "number": "38",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市神前財産区特別会計決算認定について",
+      "number": "37",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市宮川財産区特別会計決算認定について",
+      "number": "36",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市東加舎財産区特別会計決算認定について",
+      "number": "35",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市西加舎財産区特別会計決算認定について",
+      "number": "34",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市中野平松井手財産区特別会計決算認定について",
+      "number": "33",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "特別会計決算認定について",
+      "number": "32",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市平松財産区特別会計決算認定について",
+      "number": "31",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市中野財産区特別会計決算認定について",
+      "number": "30",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市篠財産区特別会計決算認定について",
+      "number": "29",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市保津財産区特別会計決算認定について",
+      "number": "28",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市千歳財産区特別会計決算認定について",
+      "number": "27",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市旭財産区特別会計決算認定について",
+      "number": "26",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市馬路財産区特別会計決算認定について",
+      "number": "25",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市畑野財産区特別会計決算認定について",
+      "number": "24",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市本梅財産区特別会計決算認定について",
+      "number": "23",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市薭田野財産区特別会計決算認定について",
+      "number": "22",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市西別院財産区特別会計決算認定について",
+      "number": "21",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市東別院財産区特別会計決算認定について",
+      "number": "20",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市亀岡財産区特別会計決算認定について",
+      "number": "19",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市病院事業会計決算認定について",
+      "number": "18",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市下水道事業会計決算認定について",
+      "number": "17",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市水道事業会計決算認定について",
+      "number": "16",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市曽我部山林事業特別会計決算認定について",
+      "number": "15",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市土地取得事業特別会計決算認定について",
+      "number": "14",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市後期高齢者医療事業特別会計決算認定について",
+      "number": "13",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市介護保険事業特別会計決算認定について",
+      "number": "12",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市休日診療事業特別会計決算認定について",
+      "number": "11",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市国民健康保険事業特別会計決算認定について",
+      "number": "10",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市一般会計決算認定について",
+      "number": "9",
+      "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    }
+  ]
+}

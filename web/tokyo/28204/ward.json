@@ -1,0 +1,477 @@
+{
+  "code": "28204",
+  "name": "西宮市",
+  "url": "https://www.nishi.or.jp/nishinomiyashigikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年12月定例会議案等審議結果一覧表(PDF:237KB)",
+      "url": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202612kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年12月定例会議案等審議結果一覧表(PDF:228KB)",
+      "url": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202512kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年12月定例会議案等審議結果一覧表(PDF:232KB)",
+      "url": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202412kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年12月定例会議案等審議結果一覧表(PDF:212KB)",
+      "url": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202312kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年12月定例会議案等審議結果一覧表(PDF:229KB)",
+      "url": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8年度西宮市一般会計補正予算(第7号)",
+      "number": "議案第618号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202612kekka.pdf"
+    },
+    {
+      "name": "令和8年度西宮市下水道事業会計補正予算(第3号)",
+      "number": "議案第616号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202612kekka.pdf"
+    },
+    {
+      "name": "令和8年度西宮市工業用水道事業会計補正予算(第2号)",
+      "number": "議案第615号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202612kekka.pdf"
+    },
+    {
+      "name": "令和8年度西宮市水道事業会計補正予算(第3号)",
+      "number": "議案第614号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202612kekka.pdf"
+    },
+    {
+      "name": "令和8年度西宮市後期高齢者医療事業特別会計補正予算(第2号)",
+      "number": "議案第613号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202612kekka.pdf"
+    },
+    {
+      "name": "令和8年度西宮市介護保険特別会計補正予算(第3号)",
+      "number": "議案第612号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202612kekka.pdf"
+    },
+    {
+      "name": "令和8年度西宮市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第611号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202612kekka.pdf"
+    },
+    {
+      "name": "令和8年度西宮市一般会計補正予算(第6号)",
+      "number": "議案第610号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202612kekka.pdf"
+    },
+    {
+      "name": "令和8年度西宮市下水道事業会計補正予算(第2号)",
+      "number": "議案第593号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202612kekka.pdf"
+    },
+    {
+      "name": "令和8年度西宮市工業用水道事業会計補正予算(第1号)",
+      "number": "議案第592号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202612kekka.pdf"
+    },
+    {
+      "name": "令和8年度西宮市水道事業会計補正予算(第2号)",
+      "number": "議案第591号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202612kekka.pdf"
+    },
+    {
+      "name": "令和8年度西宮市集合支払費特別会計補正予算(第1号)",
+      "number": "議案第590号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202612kekka.pdf"
+    },
+    {
+      "name": "令和8年度西宮市後期高齢者医療事業特別会計補正予算(第1号)",
+      "number": "議案第589号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202612kekka.pdf"
+    },
+    {
+      "name": "令和8年度西宮市介護保険特別会計補正予算(第2号)",
+      "number": "議案第588号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202612kekka.pdf"
+    },
+    {
+      "name": "令和8年度西宮市公共用地買収事業特別会計補正予算(第1号)",
+      "number": "議案第587号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202612kekka.pdf"
+    },
+    {
+      "name": "令和8年度西宮市国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第586号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202612kekka.pdf"
+    },
+    {
+      "name": "令和8年度西宮市一般会計補正予算(第5号)",
+      "number": "議案第585号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202612kekka.pdf"
+    },
+    {
+      "name": "令和7年度西宮市水道事業会計補正予算(第4号)",
+      "number": "議案第469号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度西宮市一般会計補正予算(第9号)",
+      "number": "議案第468号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度西宮市病院事業会計補正予算(第3号)",
+      "number": "議案第464号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度西宮市下水道事業会計補正予算(第3号)",
+      "number": "議案第463号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度西宮市工業用水道事業会計補正予算(第3号)",
+      "number": "議案第462号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度西宮市水道事業会計補正予算(第3号)",
+      "number": "議案第461号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度西宮市後期高齢者医療事業特別会計補正予算(第4号)",
+      "number": "議案第460号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度西宮市介護保険特別会計補正予算(第3号)",
+      "number": "議案第459号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度西宮市国民健康保険特別会計補正予算(第3号)",
+      "number": "議案第458号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度西宮市一般会計補正予算(第8号)",
+      "number": "議案第457号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度西宮市病院事業会計補正予算(第2号)",
+      "number": "議案第432号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度西宮市下水道事業会計補正予算(第2号)",
+      "number": "議案第431号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度西宮市工業用水道事業会計補正予算(第2号)",
+      "number": "議案第430号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度西宮市水道事業会計補正予算(第2号)",
+      "number": "議案第429号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度西宮市集合支払費特別会計補正予算(第1号)",
+      "number": "議案第428号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度西宮市後期高齢者医療事業特別会計補正予算(第3号)",
+      "number": "議案第427号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度西宮市介護保険特別会計補正予算(第2号)",
+      "number": "議案第426号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度西宮市公共用地買収事業特別会計補正予算(第1号)",
+      "number": "議案第425号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度西宮市食肉センター特別会計補正予算(第1号)",
+      "number": "議案第424号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度西宮市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第423号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度西宮市一般会計補正予算(第7号)",
+      "number": "議案第422号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度西宮市一般会計補正予算(第6号)",
+      "number": "",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202512kekka.pdf"
+    },
+    {
+      "name": "令和6年度西宮市病院事業会計補正予算(第2号)",
+      "number": "議案第266号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202412kekka.pdf"
+    },
+    {
+      "name": "令和6年度西宮市下水道事業会計補正予算(第2号)",
+      "number": "議案第265号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202412kekka.pdf"
+    },
+    {
+      "name": "令和6年度西宮市工業用水道事業会計補正予算(第3号)",
+      "number": "議案第264号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202412kekka.pdf"
+    },
+    {
+      "name": "令和6年度西宮市水道事業会計補正予算(第2号)",
+      "number": "議案第263号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202412kekka.pdf"
+    },
+    {
+      "name": "令和6年度西宮市集合支払費特別会計補正予算(第1号)",
+      "number": "議案第262号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202412kekka.pdf"
+    },
+    {
+      "name": "令和6年度西宮市鳴尾外財産区特別会計補正予算(第1号)",
+      "number": "議案第261号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202412kekka.pdf"
+    },
+    {
+      "name": "令和6年度西宮市後期高齢者医療事業特別会計補正予算(第2号)",
+      "number": "議案第260号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202412kekka.pdf"
+    },
+    {
+      "name": "令和6年度西宮市介護保険特別会計補正予算(第3号)",
+      "number": "議案第259号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202412kekka.pdf"
+    },
+    {
+      "name": "令和6年度西宮市食肉センター特別会計補正予算(第1号)",
+      "number": "議案第258号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202412kekka.pdf"
+    },
+    {
+      "name": "令和6年度西宮市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第257号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202412kekka.pdf"
+    },
+    {
+      "name": "令和6年度西宮市一般会計補正予算(第9号)",
+      "number": "議案第256号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202412kekka.pdf"
+    },
+    {
+      "name": "令和6年度西宮市一般会計補正予算(第8号)",
+      "number": "",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202412kekka.pdf"
+    },
+    {
+      "name": "令和5年度西宮市一般会計補正予算(第6号)",
+      "number": "議案第84号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202312kekka.pdf"
+    },
+    {
+      "name": "令和5年度西宮市病院事業会計補正予算(第1号)",
+      "number": "議案第54号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202312kekka.pdf"
+    },
+    {
+      "name": "令和5年度西宮市下水道事業会計補正予算(第1号)",
+      "number": "議案第53号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202312kekka.pdf"
+    },
+    {
+      "name": "令和5年度西宮市工業用水道事業会計補正予算(第1号)",
+      "number": "議案第52号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202312kekka.pdf"
+    },
+    {
+      "name": "令和5年度西宮市水道事業会計補正予算(第1号)",
+      "number": "議案第51号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202312kekka.pdf"
+    },
+    {
+      "name": "令和5年度西宮市集合支払費特別会計補正予算(第1号)",
+      "number": "議案第50号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202312kekka.pdf"
+    },
+    {
+      "name": "令和5年度西宮市後期高齢者医療事業特別会計補正予算(第1号)",
+      "number": "議案第49号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202312kekka.pdf"
+    },
+    {
+      "name": "令和5年度西宮市介護保険特別会計補正予算(第1号)",
+      "number": "議案第48号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202312kekka.pdf"
+    },
+    {
+      "name": "令和5年度西宮市食肉センター特別会計補正予算(第1号)",
+      "number": "議案第47号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202312kekka.pdf"
+    },
+    {
+      "name": "令和5年度西宮市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第46号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202312kekka.pdf"
+    },
+    {
+      "name": "令和5年度西宮市一般会計補正予算(第5号)",
+      "number": "議案第45号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202312kekka.pdf"
+    },
+    {
+      "name": "令和4年度西宮市一般会計補正予算(第10号)",
+      "number": "議案第576号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf"
+    },
+    {
+      "name": "令和4年度西宮市病院事業会計補正予算(第2号)",
+      "number": "議案第575号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf"
+    },
+    {
+      "name": "令和4年度西宮市下水道事業会計補正予算(第2号)",
+      "number": "議案第574号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf"
+    },
+    {
+      "name": "令和4年度西宮市工業用水道事業会計補正予算(第2号)",
+      "number": "議案第573号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf"
+    },
+    {
+      "name": "令和4年度西宮市水道事業会計補正予算(第2号)",
+      "number": "議案第572号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf"
+    },
+    {
+      "name": "令和4年度西宮市後期高齢者医療事業特別会計補正予算(第3号)",
+      "number": "議案第571号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf"
+    },
+    {
+      "name": "令和4年度西宮市介護保険特別会計補正予算(第3号)",
+      "number": "議案第570号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf"
+    },
+    {
+      "name": "令和4年度西宮市中小企業勤労者福祉共済事業特別会計補正予算(第2号)",
+      "number": "議案第569号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf"
+    },
+    {
+      "name": "令和4年度西宮市国民健康保険特別会計補正予算(第3号)",
+      "number": "議案第568号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf"
+    },
+    {
+      "name": "令和4年度西宮市病院事業会計補正予算(第1号)",
+      "number": "議案第537号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf"
+    },
+    {
+      "name": "令和4年度西宮市下水道事業会計補正予算(第1号)",
+      "number": "議案第536号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf"
+    },
+    {
+      "name": "令和4年度西宮市工業用水道事業会計補正予算(第1号)",
+      "number": "議案第535号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf"
+    },
+    {
+      "name": "令和4年度西宮市水道事業会計補正予算(第1号)",
+      "number": "議案第534号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf"
+    },
+    {
+      "name": "令和4年度西宮市集合支払費特別会計補正予算(第1号)",
+      "number": "議案第533号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf"
+    },
+    {
+      "name": "令和4年度西宮市鳴尾外財産区特別会計補正予算(第1号)",
+      "number": "議案第532号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf"
+    },
+    {
+      "name": "令和4年度西宮市後期高齢者医療事業特別会計補正予算(第2号)",
+      "number": "議案第531号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf"
+    },
+    {
+      "name": "令和4年度西宮市介護保険特別会計補正予算(第2号)",
+      "number": "議案第530号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf"
+    },
+    {
+      "name": "令和4年度西宮市公共用地買収事業特別会計補正予算(第1号)",
+      "number": "議案第529号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf"
+    },
+    {
+      "name": "令和4年度西宮市中小企業勤労者福祉共済事業特別会計補正予算(第1号)",
+      "number": "議案第528号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf"
+    },
+    {
+      "name": "令和4年度西宮市食肉センター特別会計補正予算(第1号)",
+      "number": "議案第527号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf"
+    },
+    {
+      "name": "令和4年度西宮市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第526号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf"
+    },
+    {
+      "name": "令和4年度西宮市一般会計補正予算(第8号)",
+      "number": "議案第525号",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf"
+    },
+    {
+      "name": "令和4年度西宮市一般会計補正予算(第9号)",
+      "number": "",
+      "source": "https://www.nishi.or.jp/nishinomiyashigikai/session1/gian-list.files/202212kekka.pdf"
+    }
+  ]
+}

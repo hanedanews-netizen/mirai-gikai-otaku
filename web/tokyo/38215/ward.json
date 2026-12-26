@@ -1,0 +1,1277 @@
+{
+  "code": "38215",
+  "name": "東温市",
+  "url": "https://www.city.toon.ehime.jp/site/120/",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年第5回東温市議会臨時会(11月)議決結果一覧表[PDFファイル/88KB]",
+      "url": "https://www.city.toon.ehime.jp/uploaded/attachment/23825.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第4回東温市議会定例会(9月)議決結果一覧表[PDFファイル/111KB]",
+      "url": "https://www.city.toon.ehime.jp/uploaded/attachment/23226.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第3回東温市議会定例会(6月)議決結果一覧表[PDFファイル/165KB]",
+      "url": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第2回東温市議会定例会(3月)議決結果一覧表[PDFファイル/128KB]",
+      "url": "https://www.city.toon.ehime.jp/uploaded/attachment/21759.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回東温市議会臨時会(2月)議決結果一覧表[PDFファイル/41KB]",
+      "url": "https://www.city.toon.ehime.jp/uploaded/attachment/21381.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第5回東温市議会定例会(12月)議決結果一覧表[PDFファイル/135KB]",
+      "url": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第4回東温市議会定例会(9月)議決結果一覧表[PDFファイル/124KB]",
+      "url": "https://www.city.toon.ehime.jp/uploaded/attachment/20431.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回東温市議会定例会(3月)議決結果一覧表[PDFファイル/145KB]",
+      "url": "https://www.city.toon.ehime.jp/uploaded/attachment/18547.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第6回東温市議会定例会(12月)議決結果一覧表[PDFファイル/133KB]",
+      "url": "https://www.city.toon.ehime.jp/uploaded/attachment/18195.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第4回東温市議会定例会(9月)議決結果一覧表[PDFファイル/111KB]",
+      "url": "https://www.city.toon.ehime.jp/uploaded/attachment/17717.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回東温市議会定例会(3月)議決結果一覧表[PDFファイル/151KB]",
+      "url": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第4回東温市議会定例会(12月)議決結果一覧表[PDFファイル/104KB]",
+      "url": "https://www.city.toon.ehime.jp/uploaded/attachment/17033.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回東温市議会定例会(3月)結果報告・議決結果一覧表[PDFファイル/581KB]",
+      "url": "https://www.city.toon.ehime.jp/uploaded/attachment/14150.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第6回東温市議会臨時会(11月)第7回定例会(12月)結果報告・議決結果一覧表[PDFファイル/755KB]",
+      "url": "https://www.city.toon.ehime.jp/uploaded/attachment/13009.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回東温市議会臨時会(8月)第5回定例会(9月)結果報告・議決結果一覧表[PDFファイル/652KB]",
+      "url": "https://www.city.toon.ehime.jp/uploaded/attachment/12452.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 80
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "東温市監査委員の選任について",
+      "number": "議案第80号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/23825.pdf"
+    },
+    {
+      "name": "東温市教育委員会委員の任命について",
+      "number": "議案第79号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/23825.pdf"
+    },
+    {
+      "name": "愛媛県後期高齢者医療広域連合規約の変更について",
+      "number": "議案第78号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/23226.pdf"
+    },
+    {
+      "name": "愛媛地方税滞納整理機構の共同処理する事務の変更及び規約の変更について",
+      "number": "議案第77号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/23226.pdf"
+    },
+    {
+      "name": "東温市都市公園条例の一部改正について",
+      "number": "議案第76号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/23226.pdf"
+    },
+    {
+      "name": "東温市食育推進会議条例の一部改正について",
+      "number": "議案第75号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/23226.pdf"
+    },
+    {
+      "name": "東温市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "number": "議案第74号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/23226.pdf"
+    },
+    {
+      "name": "東温市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+      "number": "議案第73号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/23226.pdf"
+    },
+    {
+      "name": "東温市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "number": "議案第72号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/23226.pdf"
+    },
+    {
+      "name": "東温市印鑑の登録及び証明に関する条例の一部改正について",
+      "number": "議案第71号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/23226.pdf"
+    },
+    {
+      "name": "東温市部設置条例の一部改正について",
+      "number": "議案第70号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/23226.pdf"
+    },
+    {
+      "name": "令和8年度東温市下水道事業会計補正予算(第2号)",
+      "number": "議案第69号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/23226.pdf"
+    },
+    {
+      "name": "令和8年度東温市水道事業会計補正予算(第1号)",
+      "number": "議案第68号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/23226.pdf"
+    },
+    {
+      "name": "令和8年度東温市一般会計補正予算(第3号)",
+      "number": "議案第67号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/23226.pdf"
+    },
+    {
+      "name": "東温市農業委員会委員の任命について",
+      "number": "議案第66号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市農業委員会委員の任命について",
+      "number": "議案第65号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市農業委員会委員の任命について",
+      "number": "議案第64号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市農業委員会委員の任命について",
+      "number": "議案第63号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市農業委員会委員の任命について",
+      "number": "議案第62号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市農業委員会委員の任命について",
+      "number": "議案第61号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市農業委員会委員の任命について",
+      "number": "議案第60号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市農業委員会委員の任命について",
+      "number": "議案第59号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市農業委員会委員の任命について",
+      "number": "議案第58号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市農業委員会委員の任命について",
+      "number": "議案第57号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市農業委員会委員の任命について",
+      "number": "議案第56号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市農業委員会委員の任命について",
+      "number": "議案第55号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市農業委員会委員の任命について",
+      "number": "議案第54号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市農業委員会委員の任命について",
+      "number": "議案第53号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市農業委員会委員の任命について",
+      "number": "議案第52号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市農業委員会委員の任命について",
+      "number": "議案第51号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市農業委員会委員の任命について",
+      "number": "議案第50号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市農業委員会委員の任命について",
+      "number": "議案第49号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市農業委員会委員の任命について",
+      "number": "議案第48号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "令和8年度東温市一般会計補正予算(第3号)",
+      "number": "議案第47号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市立上林小学校屋内運動場長寿命化改修建築主体工事請負契約の締結について",
+      "number": "議案第46号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "令和8年度東温市一般会計補正予算(第2号)",
+      "number": "議案第45号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市スポーツ交流拠点施設新築工事請負契約の締結について",
+      "number": "議案第44号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市学校給食センター厨房機器購入契約の締結について",
+      "number": "議案第43号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市ふるさと交流館条例の一部改正について",
+      "number": "議案第42号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市ツインドーム重信条例の一部改正について",
+      "number": "議案第41号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市都市公園条例の一部改正について",
+      "number": "議案第40号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市農林業者トレーニングセンター条例の一部改正について",
+      "number": "議案第39号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市農村環境改善センター条例の一部改正について",
+      "number": "議案第38号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市斎場条例の一部改正について",
+      "number": "議案第37号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市福祉館条例の一部改正について",
+      "number": "議案第36号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市滑川生活改善センター条例の一部改正について",
+      "number": "議案第35号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市老人福祉センター条例の一部改正について",
+      "number": "議案第34号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市川内体育センター条例の一部改正について",
+      "number": "議案第33号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市川内運動場条例の一部改正について",
+      "number": "議案第32号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市滑川野外活動研修施設条例の一部改正について",
+      "number": "議案第31号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市公民館条例の一部改正について",
+      "number": "議案第30号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市教育施設使用料条例の一部改正について",
+      "number": "議案第29号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市手数料徴収条例の一部改正について",
+      "number": "議案第28号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市税条例の一部改正について",
+      "number": "議案第27号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市多世代交流拠点施設条例の一部改正について",
+      "number": "議案第26号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "東温市長等の損害賠償責任の一部免責に関する条例等の一部改正について",
+      "number": "議案第25号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "令和8年度東温市介護保険特別会計補正予算(第1号)",
+      "number": "議案第24号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "令和8年度東温市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第23号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "令和8年度東温市一般会計補正予算(第1号)",
+      "number": "議案第22号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/22743.pdf"
+    },
+    {
+      "name": "令和7年度東温市一般会計補正予算(第9号)",
+      "number": "議案第21号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21759.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第20号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21759.pdf"
+    },
+    {
+      "name": "東温市のごみ処理に係る事務の委託について",
+      "number": "議案第19号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21759.pdf"
+    },
+    {
+      "name": "松山市及び東温市における連携中枢都市圏形成に係る連携協約の一部を変更する連携協約の締結について",
+      "number": "議案第18号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21759.pdf"
+    },
+    {
+      "name": "東温市教育施設使用料条例の一部改正について",
+      "number": "議案第17号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21759.pdf"
+    },
+    {
+      "name": "東温市火災予防条例の一部改正について",
+      "number": "議案第16号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21759.pdf"
+    },
+    {
+      "name": "東温市自転車等の放置防止に関する条例の制定について",
+      "number": "議案第15号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21759.pdf"
+    },
+    {
+      "name": "東温市職員定数条例の一部改正について",
+      "number": "議案第14号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21759.pdf"
+    },
+    {
+      "name": "令和8年度東温市下水道事業会計予算",
+      "number": "議案第13号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21759.pdf"
+    },
+    {
+      "name": "令和8年度東温市水道事業会計予算",
+      "number": "議案第12号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21759.pdf"
+    },
+    {
+      "name": "令和8年度東温市吉久工業団地特別会計予算",
+      "number": "議案第11号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21759.pdf"
+    },
+    {
+      "name": "令和8年度東温市介護保険特別会計予算",
+      "number": "議案第10号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21759.pdf"
+    },
+    {
+      "name": "令和8年度東温市後期高齢者医療特別会計予算",
+      "number": "議案第9号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21759.pdf"
+    },
+    {
+      "name": "令和8年度東温市国民健康保険特別会計予算",
+      "number": "議案第8号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21759.pdf"
+    },
+    {
+      "name": "令和8年度東温市一般会計予算",
+      "number": "議案第7号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21759.pdf"
+    },
+    {
+      "name": "令和7年度東温市水道事業会計補正予算(第2号)",
+      "number": "議案第6号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21759.pdf"
+    },
+    {
+      "name": "令和7年度東温市吉久工業団地特別会計補正予算(第1号)",
+      "number": "議案第5号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21759.pdf"
+    },
+    {
+      "name": "令和7年度東温市介護保険特別会計補正予算(第2号)",
+      "number": "議案第4号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21759.pdf"
+    },
+    {
+      "name": "令和7年度東温市後期高齢者医療特別会計補正予算(第3号)",
+      "number": "議案第3号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21759.pdf"
+    },
+    {
+      "name": "令和7年度東温市一般会計補正予算(第8号)",
+      "number": "議案第2号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21759.pdf"
+    },
+    {
+      "name": "令和7年度東温市一般会計補正予算(第7号)",
+      "number": "議案第1号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21381.pdf"
+    },
+    {
+      "name": "松山市,東温市共有山林組合の議会の議員の選任について",
+      "number": "議案第75号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf"
+    },
+    {
+      "name": "松山市,東温市共有山林組合の議会の議員の選任について",
+      "number": "議案第74号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf"
+    },
+    {
+      "name": "令和7年度東温市一般会計補正予算(第5号)",
+      "number": "議案第73号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf"
+    },
+    {
+      "name": "東温市立東谷小学校屋内運動場改築建築主体工事変更請負契約の締結について",
+      "number": "議案第72号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf"
+    },
+    {
+      "name": "東温市立南吉井小学校中校舎教室棟長寿命化改修建築主体工事変更請負契約の締結について",
+      "number": "議案第71号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf"
+    },
+    {
+      "name": "東温市水道給水条例の一部改正について",
+      "number": "議案第70号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf"
+    },
+    {
+      "name": "東温市公共下水道条例の一部改正について",
+      "number": "議案第69号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf"
+    },
+    {
+      "name": "東温市火災予防条例の一部改正について",
+      "number": "議案第68号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf"
+    },
+    {
+      "name": "東温市火入れに関する条例の一部改正について",
+      "number": "議案第67号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf"
+    },
+    {
+      "name": "東温市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "number": "議案第66号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf"
+    },
+    {
+      "name": "東温市乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について",
+      "number": "議案第65号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf"
+    },
+    {
+      "name": "東温市税条例の一部を改正する条例の一部改正について",
+      "number": "議案第64号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf"
+    },
+    {
+      "name": "東温市固定資産評価審査委員会条例等の一部改正について",
+      "number": "議案第63号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf"
+    },
+    {
+      "name": "東温市職員の旅費に関する条例の全部改正について",
+      "number": "議案第62号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf"
+    },
+    {
+      "name": "東温市職員の給与に関する条例の一部改正について",
+      "number": "議案第61号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf"
+    },
+    {
+      "name": "東温市特別職の職員の給与及び旅費に関する条例の一部改正について",
+      "number": "議案第60号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf"
+    },
+    {
+      "name": "東温市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "number": "議案第59号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf"
+    },
+    {
+      "name": "令和7年度東温市下水道事業会計補正予算(第1号)",
+      "number": "議案第58号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf"
+    },
+    {
+      "name": "令和7年度東温市水道事業会計補正予算(第1号)",
+      "number": "議案第57号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf"
+    },
+    {
+      "name": "令和7年度東温市介護保険特別会計補正予算(第1号)",
+      "number": "議案第56号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf"
+    },
+    {
+      "name": "令和7年度東温市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第55号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf"
+    },
+    {
+      "name": "令和7年度東温市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第54号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf"
+    },
+    {
+      "name": "令和7年度東温市一般会計補正予算(第4号)",
+      "number": "議案第53号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/21383.pdf"
+    },
+    {
+      "name": "東温市固定資産評価審査委員会委員の選任について",
+      "number": "議案第52号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/20431.pdf"
+    },
+    {
+      "name": "東温市固定資産評価審査委員会委員の選任について",
+      "number": "議案第51号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/20431.pdf"
+    },
+    {
+      "name": "東温市固定資産評価審査委員会委員の選任について",
+      "number": "議案第50号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/20431.pdf"
+    },
+    {
+      "name": "東温市教育委員会委員の任命について",
+      "number": "議案第49号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/20431.pdf"
+    },
+    {
+      "name": "第3次東温市総合計画基本構想の策定について",
+      "number": "議案第48号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/20431.pdf"
+    },
+    {
+      "name": "東温市有林野条例の一部改正について",
+      "number": "議案第47号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/20431.pdf"
+    },
+    {
+      "name": "東温市印鑑の登録及び証明に関する条例の一部改正について",
+      "number": "議案第46号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/20431.pdf"
+    },
+    {
+      "name": "東温市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部改正について",
+      "number": "議案第45号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/20431.pdf"
+    },
+    {
+      "name": "令和7年度東温市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第44号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/20431.pdf"
+    },
+    {
+      "name": "令和7年度東温市国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第43号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/20431.pdf"
+    },
+    {
+      "name": "令和7年度東温市一般会計補正予算(第3号)",
+      "number": "議案第42号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/20431.pdf"
+    },
+    {
+      "name": "東温市公共下水道条例の一部改正について",
+      "number": "議案第27号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18547.pdf"
+    },
+    {
+      "name": "東温市都市公園条例の一部改正について",
+      "number": "議案第26号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18547.pdf"
+    },
+    {
+      "name": "東温市指定地域密着型サービスの事業の人員、設備及び運営に関する基準を定める条例の一部改正について",
+      "number": "議案第25号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18547.pdf"
+    },
+    {
+      "name": "東温市国民健康保険条例の一部改正について",
+      "number": "議案第24号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18547.pdf"
+    },
+    {
+      "name": "東温市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+      "number": "議案第23号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18547.pdf"
+    },
+    {
+      "name": "東温市福祉基金条例の制定について",
+      "number": "議案第21号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18547.pdf"
+    },
+    {
+      "name": "東温市国民健康保険税条例の一部改正について",
+      "number": "議案第20号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18547.pdf"
+    },
+    {
+      "name": "東温市特別会計条例の一部改正について",
+      "number": "議案第19号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18547.pdf"
+    },
+    {
+      "name": "東温市職員の給与に関する条例の一部改正について",
+      "number": "議案第18号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18547.pdf"
+    },
+    {
+      "name": "東温市職員の勤務時間、休暇等に関する条例及び東温市職員の育児休業等に関する条例の一部改正について",
+      "number": "議案第17号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18547.pdf"
+    },
+    {
+      "name": "令和7年度東温市下水道事業会計予算",
+      "number": "議案第13号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18547.pdf"
+    },
+    {
+      "name": "令和7年度東温市水道事業会計予算",
+      "number": "議案第12号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18547.pdf"
+    },
+    {
+      "name": "令和7年度東温市吉久工業団地特別会計予算",
+      "number": "議案第11号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18547.pdf"
+    },
+    {
+      "name": "令和7年度東温市介護保険特別会計予算",
+      "number": "議案第10号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18547.pdf"
+    },
+    {
+      "name": "令和7年度東温市後期高齢者医療特別会計予算",
+      "number": "議案第9号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18547.pdf"
+    },
+    {
+      "name": "令和7年度東温市国民健康保険特別会計予算",
+      "number": "議案第8号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18547.pdf"
+    },
+    {
+      "name": "令和7年度東温市一般会計予算",
+      "number": "議案第7号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18547.pdf"
+    },
+    {
+      "name": "令和6年度東温市吉久工業団地特別会計補正予算(第2号)",
+      "number": "議案第6号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18547.pdf"
+    },
+    {
+      "name": "令和6年度東温市田窪第2工業団地特別会計補正予算(第2号)",
+      "number": "議案第5号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18547.pdf"
+    },
+    {
+      "name": "令和6年度東温市介護保険特別会計補正予算(第3号)",
+      "number": "議案第4号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18547.pdf"
+    },
+    {
+      "name": "令和6年度東温市一般会計補正予算(第9号)",
+      "number": "議案第3号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18547.pdf"
+    },
+    {
+      "name": "愛媛県市町総合事務組合からの構成団体の脱退に伴う財産処分について",
+      "number": "議案第68号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18195.pdf"
+    },
+    {
+      "name": "愛媛県市町総合事務組合を組織する地方公共団体の数の減少及び組合規約の変更について",
+      "number": "議案第67号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18195.pdf"
+    },
+    {
+      "name": "財産の処分について",
+      "number": "議案第66号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18195.pdf"
+    },
+    {
+      "name": "東温市立川内中学校特別教室棟大規模改修建築主体工事変更請負契約の締結について",
+      "number": "議案第65号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18195.pdf"
+    },
+    {
+      "name": "東温市立拝志小学校屋内運動場長寿命化改修建築主体工事変更請負契約の締結について",
+      "number": "議案第64号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18195.pdf"
+    },
+    {
+      "name": "東温市立南吉井小学校屋内運動場長寿命化改修建築主体工事変更請負契約の締結について",
+      "number": "議案第63号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18195.pdf"
+    },
+    {
+      "name": "東温市川内体育センター条例の一部改正について",
+      "number": "議案第62号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18195.pdf"
+    },
+    {
+      "name": "東温市川内庭球場条例の廃止について",
+      "number": "議案第61号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18195.pdf"
+    },
+    {
+      "name": "東温市職員の給与に関する条例の一部改正について",
+      "number": "議案第60号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18195.pdf"
+    },
+    {
+      "name": "東温市特別職の職員の給与及び旅費に関する条例の一部改正について",
+      "number": "議案第59号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18195.pdf"
+    },
+    {
+      "name": "東温市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "number": "議案第58号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18195.pdf"
+    },
+    {
+      "name": "東温市附属機関設置条例の一部改正について",
+      "number": "議案第57号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18195.pdf"
+    },
+    {
+      "name": "令和6年度東温市下水道事業会計補正予算(第1号)",
+      "number": "議案第56号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18195.pdf"
+    },
+    {
+      "name": "令和6年度東温市水道事業会計補正予算(第1号)",
+      "number": "議案第55号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18195.pdf"
+    },
+    {
+      "name": "令和6年度東温市吉久工業団地特別会計補正予算(第1号)",
+      "number": "議案第54号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18195.pdf"
+    },
+    {
+      "name": "令和6年度東温市田窪第2工業団地特別会計補正予算(第1号)",
+      "number": "議案第53号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18195.pdf"
+    },
+    {
+      "name": "令和6年度東温市介護保険特別会計補正予算(第2号)",
+      "number": "議案第52号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18195.pdf"
+    },
+    {
+      "name": "令和6年度東温市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第51号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18195.pdf"
+    },
+    {
+      "name": "令和6年度東温市国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第50号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18195.pdf"
+    },
+    {
+      "name": "令和6年度東温市一般会計補正予算(第7号)",
+      "number": "議案第49号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/18195.pdf"
+    },
+    {
+      "name": "東温市立重信中学校中校舎長寿命化改修建築主体工事変更請負契約の締結について",
+      "number": "議案第43号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17717.pdf"
+    },
+    {
+      "name": "愛媛県後期高齢者医療広域連合規約の変更について",
+      "number": "議案第42号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17717.pdf"
+    },
+    {
+      "name": "愛媛地方税滞納整理機構の共同処理する事務の変更及び規約の変更について",
+      "number": "議案第41号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17717.pdf"
+    },
+    {
+      "name": "東温市国民健康保険条例の一部改正について",
+      "number": "議案第40号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17717.pdf"
+    },
+    {
+      "name": "令和6年度東温市介護保険特別会計補正予算(第1号)",
+      "number": "議案第39号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17717.pdf"
+    },
+    {
+      "name": "令和6年度東温市一般会計補正予算(第5号)",
+      "number": "議案第38号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17717.pdf"
+    },
+    {
+      "name": "令和6年度東温市一般会計補正予算(第4号)",
+      "number": "議案第37号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17717.pdf"
+    },
+    {
+      "name": "東温市教育委員会教育長の任命について",
+      "number": "議案第26号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "東温市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "number": "議案第25号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "東温市附属機関設置条例の一部改正について",
+      "number": "議案第23号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "東温市消防手数料条例の一部改正について",
+      "number": "議案第22号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "東温市水道給水条例の一部改正について",
+      "number": "議案第21号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "東温市地区計画の区域内における建築物の制限に関する条例の一部改正について",
+      "number": "議案第20号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "東温市介護保険条例の一部改正について",
+      "number": "議案第19号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "東温市国民健康保険税条例の一部改正について",
+      "number": "議案第18号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "東温市税条例の一部改正について",
+      "number": "議案第17号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "東温市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部改正について",
+      "number": "議案第16号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "令和6年度東温市下水道事業会計予算",
+      "number": "議案第14号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "令和6年度東温市水道事業会計予算",
+      "number": "議案第13号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "令和6年度東温市吉久工業団地特別会計予算",
+      "number": "議案第12号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "令和6年度東温市田窪第2工業団地特別会計予算",
+      "number": "議案第11号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "令和6年度東温市介護保険特別会計予算",
+      "number": "議案第10号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "令和6年度東温市後期高齢者医療特別会計予算",
+      "number": "議案第9号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "令和6年度東温市国民健康保険特別会計予算",
+      "number": "議案第8号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "令和6年度東温市一般会計予算",
+      "number": "議案第7号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "令和5年度東温市下水道事業会計補正予算(第2号)",
+      "number": "議案第6号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "令和5年度東温市吉久工業団地特別会計補正予算(第1号)",
+      "number": "議案第5号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "令和5年度東温市田窪第2工業団地特別会計補正予算(第1号)",
+      "number": "議案第4号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "令和5年度東温市介護保険特別会計補正予算(第2号)",
+      "number": "議案第3号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "令和5年度東温市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第2号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "令和5年度東温市一般会計補正予算(第9号)",
+      "number": "議案第1号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17034.pdf"
+    },
+    {
+      "name": "東温市農業委員会委員の任命について",
+      "number": "議案第75号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17033.pdf"
+    },
+    {
+      "name": "令和5年度東温市一般会計補正予算(第7号)",
+      "number": "議案第74号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17033.pdf"
+    },
+    {
+      "name": "令和5年度東温市一般会計補正予算(第5号)",
+      "number": "議案第73号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17033.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第72号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17033.pdf"
+    },
+    {
+      "name": "東温市火災予防条例の一部改正について",
+      "number": "議案第71号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17033.pdf"
+    },
+    {
+      "name": "東温市水道給水条例の一部改正について",
+      "number": "議案第70号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17033.pdf"
+    },
+    {
+      "name": "東温市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "number": "議案第69号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17033.pdf"
+    },
+    {
+      "name": "東温市国民健康保険税条例の一部改正について",
+      "number": "議案第68号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17033.pdf"
+    },
+    {
+      "name": "東温市職員の特殊勤務手当に関する条例の一部改正について",
+      "number": "議案第67号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17033.pdf"
+    },
+    {
+      "name": "東温市職員の給与に関する条例の一部改正について",
+      "number": "議案第66号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17033.pdf"
+    },
+    {
+      "name": "東温市特別職の職員の給与及び旅費に関する条例の一部改正について",
+      "number": "議案第65号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17033.pdf"
+    },
+    {
+      "name": "東温市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "number": "議案第64号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17033.pdf"
+    },
+    {
+      "name": "令和5年度東温市下水道事業会計補正予算(第1号)",
+      "number": "議案第63号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17033.pdf"
+    },
+    {
+      "name": "令和5年度東温市水道事業会計補正予算(第2号)",
+      "number": "議案第62号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17033.pdf"
+    },
+    {
+      "name": "令和5年度東温市介護保険特別会計補正予算(第1号)",
+      "number": "議案第61号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17033.pdf"
+    },
+    {
+      "name": "令和5年度東温市国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第60号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17033.pdf"
+    },
+    {
+      "name": "令和5年度東温市一般会計補正予算(第6号)",
+      "number": "議案第59号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/17033.pdf"
+    },
+    {
+      "name": "令和5年度東温市介護保険特別会計予算",
+      "number": "議案第9号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/14150.pdf"
+    },
+    {
+      "name": "令和4年度東温市一般会計補正予算(第10号)",
+      "number": "議案第1号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/14150.pdf"
+    },
+    {
+      "name": "令和4年度東温市水道事業会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/14150.pdf"
+    },
+    {
+      "name": "令和4年度東温市下水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/14150.pdf"
+    },
+    {
+      "name": "令和5年度東温市一般会計予算",
+      "number": "",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/14150.pdf"
+    },
+    {
+      "name": "令和5年度東温市国民健康保険特別会計予算",
+      "number": "",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/14150.pdf"
+    },
+    {
+      "name": "令和5年度東温市後期高齢者医療特別会計予算",
+      "number": "",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/14150.pdf"
+    },
+    {
+      "name": "令和5年度東温市水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/14150.pdf"
+    },
+    {
+      "name": "令和5年度東温市下水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/14150.pdf"
+    },
+    {
+      "name": "東温市監査委員の選任について",
+      "number": "議案第43号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/13009.pdf"
+    },
+    {
+      "name": "東温市固定資産評価審査委員会委員の選任について",
+      "number": "議案第42号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/13009.pdf"
+    },
+    {
+      "name": "東温市固定資産評価審査委員会委員の選任について",
+      "number": "議案第41号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/13009.pdf"
+    },
+    {
+      "name": "東温市固定資産評価審査委員会委員の選任について",
+      "number": "議案第40号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/13009.pdf"
+    },
+    {
+      "name": "東温市教育委員会委員の任命について",
+      "number": "議案第39号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/13009.pdf"
+    },
+    {
+      "name": "東温市一般会計補正予算(第7号)",
+      "number": "議案第38号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/13009.pdf"
+    },
+    {
+      "name": "令和4年度東温市一般会計補正予算(第7号)",
+      "number": "",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/13009.pdf"
+    },
+    {
+      "name": "令和4年度東温市一般会計補正予算(第8号)",
+      "number": "",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/13009.pdf"
+    },
+    {
+      "name": "令和4年度東温市国民健康保険特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/13009.pdf"
+    },
+    {
+      "name": "令和4年度東温市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/13009.pdf"
+    },
+    {
+      "name": "令和4年度東温市介護保険特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/13009.pdf"
+    },
+    {
+      "name": "令和4年度東温市水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/13009.pdf"
+    },
+    {
+      "name": "令和4年度東温市下水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/13009.pdf"
+    },
+    {
+      "name": "令和4年度東温市一般会計補正予算(第9号)",
+      "number": "",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/13009.pdf"
+    },
+    {
+      "name": "令和4年度東温市水道事業会計補正予算(第1号)",
+      "number": "議案第35号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/12452.pdf"
+    },
+    {
+      "name": "令和4年度東温市一般会計補正予算(第4号)",
+      "number": "議案第34号",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/12452.pdf"
+    },
+    {
+      "name": "令和4年度東温市一般会計補正予算(第5号)",
+      "number": "",
+      "source": "https://www.city.toon.ehime.jp/uploaded/attachment/12452.pdf"
+    }
+  ]
+}

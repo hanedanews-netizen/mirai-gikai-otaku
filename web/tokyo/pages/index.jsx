@@ -14,6 +14,9 @@ export function getStaticProps() {
     { name: "北海道・東北", items: prefs.filter(p => p.id < "08") },
     { name: "関東", items: prefs.filter(p => p.id >= "08" && p.id <= "14") },
     { name: "中部・北陸・信越・三重", items: prefs.filter(p => p.id >= "15" && p.id <= "24") },
+    { name: "関西", items: prefs.filter(p => p.id >= "25" && p.id <= "30") },
+    { name: "中国", items: prefs.filter(p => p.id >= "31" && p.id <= "35") },
+    { name: "四国", items: prefs.filter(p => p.id >= "36" && p.id <= "39") },
   ];
   const end = new Date(Date.now()+9*3600000).getUTCFullYear();
   return { props: { areas, total: all.length, end } };

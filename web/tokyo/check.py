@@ -24,8 +24,8 @@ with sync_playwright() as automation:
         page.locator(".name-hit small").filter(has_text=area).first.wait_for(timeout=8000)
         hits = page.locator(".name-hit").all_inner_texts()
         assert hits and all(area in t and "補正予算" in t for t in hits)
-    assert len(codes) == 1067 and len(regions) == 24
-    assert page.locator(".prefectures a").count() == 24
+    assert len(codes) == 1467 and len(regions) == 39
+    assert page.locator(".prefectures a").count() == 39
     for pref in sorted(regions):
         link = page.locator(".prefectures a").filter(has_text=regions[pref])
         assert link.evaluate("a => a.href") == f"{base}{pref}/"
@@ -39,6 +39,11 @@ with sync_playwright() as automation:
             "15": [("新潟市中央区", "１５１０３", "15100")],
             "22": [("静岡市葵区", "２２１０１", "22100"), ("浜松市浜名区", "２２１３９", "22130")],
             "23": [("名古屋市中区", "２３１０６", "23100")],
+            "26": [("京都市伏見区", "２６１０９", "26100")],
+            "27": [("大阪市中央区", "２７１２８", "27100"), ("堺市美原区", "２７１４７", "27140")],
+            "28": [("神戸市灘区", "２８１０２", "28100")],
+            "33": [("岡山市北区", "３３１０１", "33100")],
+            "34": [("広島市安佐南区", "３４１０５", "34100")],
         }.get(pref, []):
             for query in (district, district_code):
                 page.fill("input", query)

@@ -1,0 +1,1944 @@
+{
+  "code": "28212",
+  "name": "赤穂市",
+  "url": "https://www.city.ako.lg.jp/shise/gikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "赤穂市/令和8年第4回定例会議案一覧",
+      "url": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "赤穂市/令和8年第3回定例会議案一覧",
+      "url": "https://www.city.ako.lg.jp/gikai/gian/2026teirei03.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "赤穂市/令和8年第2回定例会議案一覧",
+      "url": "https://www.city.ako.lg.jp/gikai/gian/2026teirei02.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "赤穂市/令和8年第1回定例会議案一覧",
+      "url": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "赤穂市/令和8年第3回臨時会議案一覧",
+      "url": "https://www.city.ako.lg.jp/gikai/gian/2026rinji03.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "赤穂市/令和8年第2回臨時会議案一覧",
+      "url": "https://www.city.ako.lg.jp/gikai/gian/2026rinji02.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "赤穂市/令和8年第1回臨時会議案一覧",
+      "url": "https://www.city.ako.lg.jp/gikai/gian/2026rinji01.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "赤穂市/令和8年(2026年)議案及び審議結果",
+      "url": "https://www.city.ako.lg.jp/gikai/gian/2026gian.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "赤穂市/令和7年第4回定例会議案一覧",
+      "url": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "赤穂市/令和7年第3回定例会議案一覧",
+      "url": "https://www.city.ako.lg.jp/gikai/gian/2025teirei03.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "赤穂市/令和7年第2回定例会議案一覧",
+      "url": "https://www.city.ako.lg.jp/gikai/gian/2025teirei02.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "赤穂市/令和7年第1回定例会議案一覧",
+      "url": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "赤穂市/令和7年第1回臨時会議案一覧",
+      "url": "https://www.city.ako.lg.jp/gikai/gian/2025rinji01.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "赤穂市/令和7年(2025年)議案及び審議結果",
+      "url": "https://www.city.ako.lg.jp/gikai/gian/2025gian.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "赤穂市/令和6年第1回定例会議案一覧",
+      "url": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "赤穂市/令和6年第1回臨時会議案一覧",
+      "url": "https://www.city.ako.lg.jp/gikai/gian/2024rinji01.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "赤穂市/令和6年(2024年)議案及び審議結果",
+      "url": "https://www.city.ako.lg.jp/gikai/gian/2024gian.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "赤穂市/令和5年第1回定例会議案一覧",
+      "url": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "赤穂市/令和5年第1回臨時会議案一覧",
+      "url": "https://www.city.ako.lg.jp/gikai/gian/2023rinji01.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "赤穂市/令和5年(2023年)議案及び審議結果",
+      "url": "https://www.city.ako.lg.jp/gikai/gian/2023gian.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "赤穂市/令和4年第1回定例会議案一覧",
+      "url": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "赤穂市/令和4年第1回臨時会議案一覧",
+      "url": "https://www.city.ako.lg.jp/gikai/gian/2022rinji01.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "赤穂市/令和4年(2022年)議案及び審議結果",
+      "url": "https://www.city.ako.lg.jp/gikai/gian/2022gian.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "赤穂市病院事業使用料及び手数料条例の一部を改正する条例の制定について",
+      "number": "第97号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "財産の無償譲渡について",
+      "number": "第96号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "赤穂市下水道条例の一部を改正する条例の制定について",
+      "number": "第95号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "赤穂市福祉医療費助成条例の一部を改正する条例の制定について",
+      "number": "第94号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "赤穂市立有年考古館条例の一部を改正する条例の制定について",
+      "number": "第93号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "赤穂市立美術工芸館条例の一部を改正する条例の制定について",
+      "number": "第92号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "赤穂市立海洋科学館条例の一部を改正する条例の制定について",
+      "number": "第91号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "赤穂市立民俗資料館条例の一部を改正する条例の制定について",
+      "number": "第90号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "赤穂市立歴史博物館条例の一部を改正する条例の制定について",
+      "number": "第89号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "市長の退職手当の特例に関する条例の制定について",
+      "number": "第88号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "赤穂市学校給食調理員の給与の特例に関する条例の一部を改正する条例の制定について",
+      "number": "第87号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "第86号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "特別職の職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "第85号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "number": "第84号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "赤穂市長等の損害賠償責任の一部免責に関する条例の一部を改正する条例の制定について",
+      "number": "第83号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "赤穂市情報公開条例等の一部を改正する条例の制定について",
+      "number": "第82号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "令和8年度赤穂市下水道事業会計補正予算",
+      "number": "第81号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "令和8年度赤穂市水道事業会計補正予算",
+      "number": "第80号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "令和8年度赤穂市赤穂市介護老人保健施設事業会計補正予算",
+      "number": "第79号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "令和8年度赤穂市病院事業会計補正予算",
+      "number": "第78号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "令和8年度赤穂市介護保険特別会計補正予算",
+      "number": "第77号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "令和8年度赤穂市職員退職手当管理特別会計補正予算",
+      "number": "第76号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "令和8年度赤穂市国民健康保険事業特別会計補正予算",
+      "number": "第75号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "令和8年度赤穂市一般会計補正予算",
+      "number": "第74号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei04.html"
+    },
+    {
+      "name": "赤穂市教育委員会委員の任命について",
+      "number": "第73号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei03.html"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "第72号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei03.html"
+    },
+    {
+      "name": "職員の退職手当に関する条例の一部を改正する条例の制定について",
+      "number": "第71号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei03.html"
+    },
+    {
+      "name": "廃棄物の処理及び清掃に関する法律の一部改正に伴う関係条例の整理に関する条例の制定について",
+      "number": "第70号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei03.html"
+    },
+    {
+      "name": "令和8年度赤穂市介護老人保健施設事業会計補正予算",
+      "number": "第69号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei03.html"
+    },
+    {
+      "name": "令和8年度赤穂市後期高齢者医療保険特別会計補正予算",
+      "number": "第68号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei03.html"
+    },
+    {
+      "name": "令和8年度赤穂市国民健康保険事業特別会計補正予算",
+      "number": "第67号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei03.html"
+    },
+    {
+      "name": "令和8年度赤穂市一般会計補正予算",
+      "number": "第66号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei03.html"
+    },
+    {
+      "name": "消防ポンプ自動車の取得について",
+      "number": "第62号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei02.html"
+    },
+    {
+      "name": "不燃物最終処分場浸出液処理施設延命化工事請負契約の締結について",
+      "number": "第61号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei02.html"
+    },
+    {
+      "name": "赤穂市農業委員会委員の任命について",
+      "number": "第60号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei02.html"
+    },
+    {
+      "name": "赤穂市固定資産評価審査委員会委員の選任について",
+      "number": "第59号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei02.html"
+    },
+    {
+      "name": "不燃物最終処分場管理道路整備工事請負契約の締結に係る議決変更について",
+      "number": "第58号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei02.html"
+    },
+    {
+      "name": "赤穂市介護保険条例の一部を改正する条例の制定について",
+      "number": "第57号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei02.html"
+    },
+    {
+      "name": "赤穂市消防団員等公務災害補償条例の一部を改正する条例の制定について",
+      "number": "第56号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei02.html"
+    },
+    {
+      "name": "赤穂市福祉医療費助成条例の一部を改正する条例の制定について",
+      "number": "第55号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei02.html"
+    },
+    {
+      "name": "赤穂市特定教育・保育施設及び特定地域型保育事業の利用者負担に関する条例の一部を改正する条例の制定について",
+      "number": "第54号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei02.html"
+    },
+    {
+      "name": "職員の特殊勤務手当に関する条例の一部を改正する条例の制定について",
+      "number": "第53号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei02.html"
+    },
+    {
+      "name": "赤穂市地方活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例の制定について",
+      "number": "第52号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei02.html"
+    },
+    {
+      "name": "赤穂市税条例の一部を改正する条例の制定について",
+      "number": "第51号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei02.html"
+    },
+    {
+      "name": "地方自治法の一部を改正する法律等の施行に伴う関係条例の整理に関する条例の制定について",
+      "number": "第50号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei02.html"
+    },
+    {
+      "name": "赤穂市印鑑の登録及び証明に関する条例の一部を改正する条例の制定について",
+      "number": "第49号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei02.html"
+    },
+    {
+      "name": "令和8年度赤穂市一般会計補正予算",
+      "number": "第48号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei02.html"
+    },
+    {
+      "name": "赤穂市教育長の任命について",
+      "number": "第45号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "赤穂市新学校給食センター整備事業請負契約の締結に係る議決変更について",
+      "number": "第44号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "令和8年度赤穂市一般会計補正予算",
+      "number": "第43号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "令和7年度赤穂市一般会計補正予算",
+      "number": "第42号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "赤穂市新学校給食センター整備事業請負契約の締結に係る議決変更について",
+      "number": "第41号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "令和7年度赤穂市一般会計補正予算",
+      "number": "第40号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "水道事業施設の利用に関する議決変更について",
+      "number": "第39号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "赤穂市下水道事業基金条例の制定について",
+      "number": "第38号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "赤穂市下水道事業受益者負担金条例の一部を改正する条例の制定について",
+      "number": "第37号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "赤穂市企業職員の給与の種類及び基準に関する条例の一部を改正する条例の制定について",
+      "number": "第36号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "赤穂市国民健康保険条例の一部を改正する条例の制定について",
+      "number": "第35号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "赤穂市国民健康保険税条例の一部を改正する条例の制定について",
+      "number": "第34号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "赤穂市火災予防条例の一部を改正する条例の制定について",
+      "number": "第33号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "赤穂市消防団員等公務災害補償条例の一部を改正する条例の制定について",
+      "number": "第32号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "赤穂市福祉医療費助成条例の一部を改正する条例の制定について",
+      "number": "第31号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "赤穂市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "第30号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "第29号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "特別職の職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "第28号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "number": "第27号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "赤穂市印鑑の登録及び証明に関する条例の一部を改正する条例の制定について",
+      "number": "第26号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "赤穂市行政手続条例の一部を改正する条例の制定について",
+      "number": "第25号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "令和8年度赤穂市下水道事業会計予算",
+      "number": "第24号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "令和8年度赤穂市水道事業会計予算",
+      "number": "第23号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "令和8年度赤穂市介護老人保健施設事業会計予算",
+      "number": "第22号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "令和8年度赤穂市病院事業会計予算",
+      "number": "第21号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "令和8年度赤穂市後期高齢者医療保険特別会計予算",
+      "number": "第20号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "令和8年度赤穂市介護保険特別会計予算",
+      "number": "第19号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "令和8年度赤穂市墓地公園整備事業特別会計予算",
+      "number": "第18号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "令和8年度赤穂市職員退職手当管理特別会計予算",
+      "number": "第17号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "令和8年度赤穂市国民健康保険事業特別会計予算",
+      "number": "第16号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "令和8年度赤穂市一般会計予算",
+      "number": "第15号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "訴えの提起について",
+      "number": "第14号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "市道の廃止について",
+      "number": "第13号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "令和7年度赤穂市病院事業会計補正予算",
+      "number": "第12号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "令和7年度赤穂市後期高齢者医療保険特別会計補正予算",
+      "number": "第11号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "令和7年度赤穂市介護保険特別会計補正予算",
+      "number": "第10号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "令和7年度赤穂市墓地公園整備事業特別会計補正予算",
+      "number": "第9号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "令和7年度赤穂市国民健康保険事業特別会計補正予算",
+      "number": "第8号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "令和7年度赤穂市一般会計補正予算",
+      "number": "第7号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026teirei01.html"
+    },
+    {
+      "name": "令和8年度赤穂市病院事業会計補正予算",
+      "number": "第65号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026rinji03.html"
+    },
+    {
+      "name": "公立赤穂中央市民病院等の指定管理者の指定について",
+      "number": "第64号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026rinji03.html"
+    },
+    {
+      "name": "赤穂市病院事業の設置等に関する条例の一部を改正する条例の制定について",
+      "number": "第63号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026rinji03.html"
+    },
+    {
+      "name": "赤穂市監査委員の選任について",
+      "number": "第47号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026rinji02.html"
+    },
+    {
+      "name": "GIGAスクール用コンピュータの取得について",
+      "number": "第46号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026rinji02.html"
+    },
+    {
+      "name": "令和7年度赤穂市下水道事業会計補正予算",
+      "number": "第6号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026rinji01.html"
+    },
+    {
+      "name": "令和7年度赤穂市水道事業会計補正予算",
+      "number": "第5号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026rinji01.html"
+    },
+    {
+      "name": "令和7年度赤穂市一般会計補正予算",
+      "number": "第4号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026rinji01.html"
+    },
+    {
+      "name": "赤穂市公平委員会委員の選任について",
+      "number": "第3号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026rinji01.html"
+    },
+    {
+      "name": "赤穂市固定資産評価審査委員会委員の選任について",
+      "number": "第2号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026rinji01.html"
+    },
+    {
+      "name": "赤穂市火入れに関する条例の一部を改正する条例の制定について",
+      "number": "第1号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2026rinji01.html"
+    },
+    {
+      "name": "赤穂市学校給食調理員の給与の特例に関する条例の一部を改正する条例の制定について",
+      "number": "第114号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "第113号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "特別職の職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "第112号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "number": "第111号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "令和7年度赤穂市下水道事業会計補正予算",
+      "number": "第110号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "令和7年度赤穂市水道事業会計補正予算",
+      "number": "第109号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "令和7年度赤穂市介護老人保健施設事業会計補正予算",
+      "number": "第108号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "令和7年度赤穂市病院事業会計補正予算",
+      "number": "第107号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "令和7年度赤穂市介護保険特別会計補正予算",
+      "number": "第106号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "令和7年度赤穂市職員退職手当管理特別会計補正予算",
+      "number": "第105号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "令和7年度赤穂市国民健康保険事業特別会計補正予算",
+      "number": "第104号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "令和7年度赤穂市一般会計補正予算",
+      "number": "第103号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "赤穂市病院事業の設置等に関する条例の一部を改正する条例の制定について",
+      "number": "第102号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "赤穂市水道事業基金条例の制定について",
+      "number": "第101号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "赤穂市火災予防条例の一部を改正する条例の制定について",
+      "number": "第100号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "赤穂市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の制定について",
+      "number": "第99号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "赤穂市家庭的保育事業等及び乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について",
+      "number": "第98号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "赤穂市民会館条例及び赤穂市民総合体育館条例の一部を改正する条例の制定について",
+      "number": "第97号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "赤穂市斎場及び葬祭事業に関する条例の一部を改正する条例の制定について",
+      "number": "第96号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "赤穂市立まちづくり会館の設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "第95号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "赤穂海浜スポーツセンター使用条例の一部を改正する条例の制定について",
+      "number": "第94号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "赤穂城南緑地運動施設の使用条例の一部を改正する条例の制定について",
+      "number": "第93号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "赤穂市民総合体育館条例の一部を改正する条例の制定について",
+      "number": "第92号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "赤穂市文化会館条例の一部を改正する条例の制定について",
+      "number": "第91号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "令和7年度赤穂市下水道事業会計補正予算",
+      "number": "第90号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "令和7年度赤穂市水道事業会計補正予算",
+      "number": "第89号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "令和7年度赤穂市介護老人保健施設事業会計補正予算",
+      "number": "第88号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "令和7年度赤穂市病院事業会計補正予算",
+      "number": "第87号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "令和7年度赤穂市介護保険特別会計補正予算",
+      "number": "第86号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "令和7年度赤穂市職員退職手当管理特別会計補正予算",
+      "number": "第85号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "令和7年度赤穂市国民健康保険事業特別会計補正予算",
+      "number": "第84号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "令和7年度赤穂市一般会計補正予算",
+      "number": "第83号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei04.html"
+    },
+    {
+      "name": "不燃物最終処分場管理道路整備工事請負契約の締結について",
+      "number": "第82号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei03.html"
+    },
+    {
+      "name": "児童福祉法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について",
+      "number": "第81号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei03.html"
+    },
+    {
+      "name": "赤穂市総合計画基本構想及び基本計画の変更について",
+      "number": "第80号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei03.html"
+    },
+    {
+      "name": "人権擁護委員の推薦について",
+      "number": "第79号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei03.html"
+    },
+    {
+      "name": "赤穂市教育委員会委員の任命について",
+      "number": "第78号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei03.html"
+    },
+    {
+      "name": "赤穂市立障害福祉サービス事業所条例の一部を改正する条例の制定について",
+      "number": "第77号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei03.html"
+    },
+    {
+      "name": "赤穂市企業職員の給与の種類及び基準に関する条例の一部を改正する条例の制定について",
+      "number": "第76号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei03.html"
+    },
+    {
+      "name": "職員の育児休業等に関する条例の一部を改正する条例の制定について",
+      "number": "第75号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei03.html"
+    },
+    {
+      "name": "赤穂市職員の勤務時間その他の勤務条件に関する条例の一部を改正する条例の制定について",
+      "number": "第74号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei03.html"
+    },
+    {
+      "name": "公職選挙法施行令の一部を改正する政令の施行に伴う関係条例の整理に関する条例の制定について",
+      "number": "第73号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei03.html"
+    },
+    {
+      "name": "令和7年度赤穂市国民健康保険事業特別会計補正予算",
+      "number": "第72号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei03.html"
+    },
+    {
+      "name": "令和7年度赤穂市一般会計補正予算",
+      "number": "第71号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei03.html"
+    },
+    {
+      "name": "赤穂市斎場火葬炉更新工事請負契約の締結について",
+      "number": "第70号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei02.html"
+    },
+    {
+      "name": "特別職の職員で非常勤の者の報酬及び費用弁償に関する条例の一部を改正する条例の制定について",
+      "number": "第69号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei02.html"
+    },
+    {
+      "name": "令和7年度赤穂市一般会計補正予算",
+      "number": "第68号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei02.html"
+    },
+    {
+      "name": "高規格救急自動車及び高度救命処置用資器材の取得について",
+      "number": "第67号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei02.html"
+    },
+    {
+      "name": "文化会館舞台照明設備改修工事請負契約の締結について",
+      "number": "第66号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei02.html"
+    },
+    {
+      "name": "赤穂市下水道条例の一部を改正する条例の制定について",
+      "number": "第65号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei02.html"
+    },
+    {
+      "name": "赤穂市水道事業給水条例の一部を改正する条例の制定について",
+      "number": "第64号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei02.html"
+    },
+    {
+      "name": "赤穂市立学校給食センター設置条例の一部を改正する条例の制定について",
+      "number": "第63号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei02.html"
+    },
+    {
+      "name": "赤穂市福祉医療費助成条例の一部を改正する条例の制定について",
+      "number": "第62号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei02.html"
+    },
+    {
+      "name": "赤穂市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例の制定について",
+      "number": "第61号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei02.html"
+    },
+    {
+      "name": "赤穂市税条例の一部を改正する条例の制定について",
+      "number": "第60号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei02.html"
+    },
+    {
+      "name": "令和7年度赤穂市下水道事業会計補正予算",
+      "number": "第59号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei02.html"
+    },
+    {
+      "name": "令和7年度赤穂市一般会計補正予算",
+      "number": "第58号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei02.html"
+    },
+    {
+      "name": "赤穂市議会議員の請負の状況の公表に関する条例の制定について",
+      "number": "第56号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "赤穂市議会の個人情報の保護に関する条例の一部を改正する条例の制定について",
+      "number": "第55号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "赤穂市議会委員会条例の一部を改正する条例の制定について",
+      "number": "第54号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "赤穂市教育委員会委員の任命について",
+      "number": "第53号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "子ども・子育て支援法施行規則等の一部を改正する内閣府令の施行に伴う関係条例の整理に関する条例の制定について",
+      "number": "第52号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "令和7年度赤穂市一般会計補正予算",
+      "number": "第51号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "令和6年度赤穂市一般会計補正予算",
+      "number": "第50号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "赤穂市在宅介護支援センターの指定管理者の指定に係る議決変更について",
+      "number": "第49号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "赤穂市デイサービスセンターの指定管理者の指定に係る議決変更について",
+      "number": "第48号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "備前市及び赤穂市における東備西播定住自立圏の形成に関する協定の一部を変更する協定を締結することについて",
+      "number": "第47号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "赤穂市農業集落排水処理施設条例の一部を改正する条例の制定について",
+      "number": "第46号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "赤穂市下水道条例の一部を改正する条例の制定について",
+      "number": "第45号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "赤穂市企業職員の給与の種類及び基準に関する条例の一部を改正する条例の制定について",
+      "number": "第44号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "赤穂市国民健康保険税条例の一部を改正する条例の制定について",
+      "number": "第43号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "赤穂市非常勤消防団員に係る退職報償金の支給に関する条例の一部を改正する条例の制定について",
+      "number": "第42号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "赤穂市消防団員等公務災害補償条例の一部を改正する条例の制定について",
+      "number": "第41号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "赤穂市在宅介護支援センター条例の一部を改正する条例の制定について",
+      "number": "第40号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "赤穂市デイサービスセンター条例の一部を改正する条例の制定について",
+      "number": "第39号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "赤穂市福祉医療費助成条例の一部を改正する条例の制定について",
+      "number": "第38号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "赤穂市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "第37号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "職員の退職手当に関する条例の一部を改正する条例の制定について",
+      "number": "第36号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "赤穂市職員の旅費に関する条例の一部を改正する条例の制定について",
+      "number": "第35号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "地方公務員法の一部を改正する法律の施行に伴う関係条例の整備に関する条例の一部を改正する条例の制定について",
+      "number": "第34号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "赤穂市学校給食調理員の給与の特例に関する条例の一部を改正する条例の制定について",
+      "number": "第33号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "第32号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "特別職の職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "第31号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "number": "第30号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "職員の育児休業等に関する条例の一部を改正する条例の制定について",
+      "number": "第29号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "赤穂市職員の勤務時間その他の勤務条件に関する条例の一部を改正する条例の制定について",
+      "number": "第28号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について",
+      "number": "第27号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について",
+      "number": "第26号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "赤穂市人事行政の運営等の状況の公表に関する条例の一部を改正する条例の制定について",
+      "number": "第25号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "赤穂市公告式条例の一部を改正する条例の制定について",
+      "number": "第24号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "令和7年度赤穂市下水道事業会計予算",
+      "number": "第23号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "令和7年度赤穂市水道事業会計予算",
+      "number": "第22号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "令和7年度赤穂市介護老人保健施設事業会計予算",
+      "number": "第21号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "令和7年度赤穂市病院事業会計予算",
+      "number": "第20号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "令和7年度赤穂市後期高齢者医療保険特別会計予算",
+      "number": "第19号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "令和7年度赤穂市介護保険特別会計予算",
+      "number": "第18号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "令和7年度赤穂市墓地公園整備事業特別会計予算",
+      "number": "第17号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "令和7年度赤穂市職員退職手当管理特別会計予算",
+      "number": "第16号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "令和7年度赤穂市国民健康保険事業特別会計予算",
+      "number": "第15号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "令和7年度赤穂市一般会計予算",
+      "number": "第14号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "市道の認定及び廃止について",
+      "number": "第13号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "職員の特殊勤務手当に関する条例の一部を改正する条例の制定について",
+      "number": "第12号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "令和6年度赤穂市下水道事業会計補正予算",
+      "number": "第11号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "令和6年度赤穂市水道事業会計補正予算",
+      "number": "第10号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "令和6年度赤穂市介護老人保健施設事業会計補正予算",
+      "number": "第9号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "令和6年度赤穂市病院事業会計補正予算",
+      "number": "第8号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "令和6年度赤穂市後期高齢者医療保険特別会計補正予算",
+      "number": "第7号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "令和6年度赤穂市介護保険特別会計補正予算",
+      "number": "第6号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "令和6年度赤穂市墓地公園整備事業特別会計補正予算",
+      "number": "第5号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "令和6年度赤穂市職員退職手当管理特別会計補正予算",
+      "number": "第4号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "令和6年度赤穂市国民健康保険事業特別会計補正予算",
+      "number": "第3号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "令和6年度赤穂市一般会計補正予算",
+      "number": "第2号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025teirei01.html"
+    },
+    {
+      "name": "令和6年度赤穂市一般会計補正予算",
+      "number": "第1号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2025rinji01.html"
+    },
+    {
+      "name": "赤穂市教育長の任命について",
+      "number": "第66号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "number": "第65号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市議会議員定数条例の一部を改正する条例の制定について",
+      "number": "第64号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市情報公開条例等の一部を改正する条例の制定について",
+      "number": "第63号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "令和6年度赤穂市一般会計補正予算",
+      "number": "第62号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "職員給与の一部未払に係る損害賠償の額の決定について",
+      "number": "第61号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "令和5年度赤穂市病院事業会計補正予算",
+      "number": "第60号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "令和5年度赤穂市一般会計補正予算",
+      "number": "第59号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市立美術工芸館の指定管理者の指定について",
+      "number": "第58号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市立民俗資料館の指定管理者の指定について",
+      "number": "第57号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市立海洋科学館の指定管理者の指定について",
+      "number": "第56号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市立歴史博物館の指定管理者の指定について",
+      "number": "第55号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市文化会館の指定管理者の指定について",
+      "number": "第54号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市立農村多目的共同利用施設の指定管理者の指定について",
+      "number": "第53号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市立駐車場の指定管理者の指定について",
+      "number": "第52号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市立まちづくり会館の指定管理者の指定について",
+      "number": "第51号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市都市公園の指定管理者の指定について",
+      "number": "第50号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市立老人福祉センターの指定管理者の指定について",
+      "number": "第49号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市在宅介護支援センターの指定管理者の指定について",
+      "number": "第48号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市デイサービスセンターの指定管理者の指定について",
+      "number": "第47号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市総合福祉会館の指定管理者の指定について",
+      "number": "第46号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市立母子・父子福祉センターの指定管理者の指定について",
+      "number": "第45号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市立福浦地区コミユニテイ・センターの指定管理者の指定について",
+      "number": "第44号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市下水道条例の一部を改正する条例の制定について",
+      "number": "第43号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市企業職員の給与の種類及び基準に関する条例の一部を改正する条例の制定について",
+      "number": "第42号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市介護保険条例の一部を改正する条例の制定について",
+      "number": "第41号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市国民健康保険税条例の一部を改正する条例の制定について",
+      "number": "第40号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市消防団員等公務災害補償条例の一部を改正する条例の制定について",
+      "number": "第39号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市消防手数料条例の一部を改正する条例の制定について",
+      "number": "第38号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市漁港管理条例の一部を改正する条例の制定について",
+      "number": "第37号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "第36号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市立老人福祉センター条例の一部を改正する条例の制定について",
+      "number": "第35号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "職員の育児休業等に関する条例の一部を改正する条例の制定について",
+      "number": "第34号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
+      "number": "第33号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "第32号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "特別職の職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "第31号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "number": "第30号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市職員の勤務時間その他の勤務条件に関する条例の一部を改正する条例の制定について",
+      "number": "第29号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例の制定について",
+      "number": "第28号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "地方自治法の一部を改正する法律等の施行に伴う関係条例の整理に関する条例の制定について",
+      "number": "第27号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市税条例の特例に関する条例及び赤穂市都市計画税条例の特例に関する条例の一部を改正する条例の制定について",
+      "number": "第26号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "令和6年度赤穂市下水道事業会計予算",
+      "number": "第25号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "令和6年度赤穂市水道事業会計予算",
+      "number": "第24号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "令和6年度赤穂市介護老人保健施設事業会計予算",
+      "number": "第23号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "令和6年度赤穂市病院事業会計予算",
+      "number": "第22号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "令和6年度赤穂市後期高齢者医療保険特別会計予算",
+      "number": "第21号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "令和6年度赤穂市介護保険特別会計予算",
+      "number": "第20号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "令和6年度赤穂市墓地公園整備事業特別会計予算",
+      "number": "第19号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "令和6年度赤穂市職員退職手当管理特別会計予算",
+      "number": "第18号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "令和6年度赤穂市国民健康保険事業特別会計予算",
+      "number": "第17号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "令和6年度赤穂市一般会計予算",
+      "number": "第16号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "市道の認定について",
+      "number": "第15号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市空家等の適正管理に関する条例の一部を改正する条例の制定について",
+      "number": "第14号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "令和5年度赤穂市水道事業会計補正予算",
+      "number": "第13号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "令和5年度赤穂市介護老人保健施設事業会計補正予算",
+      "number": "第12号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "令和5年度赤穂市病院事業会計補正予算",
+      "number": "第11号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "令和5年度赤穂市後期高齢者医療保険特別会計補正予算",
+      "number": "第10号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "令和5年度赤穂市介護保険特別会計補正予算",
+      "number": "第9号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "令和5年度赤穂市墓地公園整備事業特別会計補正予算",
+      "number": "第8号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "令和5年度赤穂市国民健康保険事業特別会計補正予算",
+      "number": "第7号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "令和5年度赤穂市一般会計補正予算",
+      "number": "第6号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024teirei01.html"
+    },
+    {
+      "name": "赤穂市公平委員会委員の選任について",
+      "number": "第5号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024rinji01.html"
+    },
+    {
+      "name": "赤穂元禄スポーツセンター、赤穂海浜スポーツセンター及びみなとひろばの指定管理者の指定について",
+      "number": "第4号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024rinji01.html"
+    },
+    {
+      "name": "土地の取得について",
+      "number": "第3号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024rinji01.html"
+    },
+    {
+      "name": "赤穂市手数料条例の一部を改正する条例の制定について",
+      "number": "第2号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024rinji01.html"
+    },
+    {
+      "name": "令和5年度赤穂市一般会計補正予算",
+      "number": "第1号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2024rinji01.html"
+    },
+    {
+      "name": "赤穂市副市長の選任について",
+      "number": "第44号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "病院事業管理者を置かないことについて",
+      "number": "第43号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "赤穂市個人情報保護審査会条例の一部を改正する条例の制定について",
+      "number": "第42号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "赤穂市議会の個人情報の保護に関する条例の制定について",
+      "number": "第41号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "赤穂市下水道条例の一部を改正する条例の制定について",
+      "number": "第40号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "赤穂市水道事業給水条例の一部を改正する条例の制定について",
+      "number": "第39号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "赤穂市国民健康保険条例の一部を改正する条例の制定について",
+      "number": "第38号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "赤穂市国民健康保険税条例の一部を改正する条例の制定について",
+      "number": "第37号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "赤穂市消防団条例の一部を改正する条例の制定について",
+      "number": "第36号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "赤穂市営住宅条例の一部を改正する条例の制定について",
+      "number": "第35号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "赤穂市心身障害者等雇用の奨励措置に関する条例を廃止する条例の制定について",
+      "number": "第34号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "赤穂市小児特定疾患医療費助成条例を廃止する条例の制定について",
+      "number": "第33号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "赤穂市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "第32号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "赤穂市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "第31号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "赤穂市子ども・子育て会議条例の一部を改正する条例の制定について",
+      "number": "第30号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "赤穂市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "第29号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "赤穂市自然環境等と再生可能エネルギー発電設備設置事業との調和に関する条例の一部を改正する条例の制定について",
+      "number": "第28号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
+      "number": "第27号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "第26号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "特別職の職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "第25号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "number": "第24号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "職員の高齢者部分休業に関する条例の制定について",
+      "number": "第23号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "令和5年度赤穂市下水道事業会計予算",
+      "number": "第22号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "令和5年度赤穂市水道事業会計予算",
+      "number": "第21号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "令和5年度赤穂市介護老人保健施設事業会計予算",
+      "number": "第20号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "令和5年度赤穂市病院事業会計予算",
+      "number": "第19号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "令和5年度赤穂市後期高齢者医療保険特別会計予算",
+      "number": "第18号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "令和5年度赤穂市介護保険特別会計予算",
+      "number": "第17号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "令和5年度赤穂市墓地公園整備事業特別会計予算",
+      "number": "第16号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "令和5年度赤穂市職員退職手当管理特別会計予算",
+      "number": "第15号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "令和5年度赤穂市国民健康保険事業特別会計予算",
+      "number": "第14号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "令和5年度赤穂市一般会計予算",
+      "number": "第13号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "赤穂市民病院の医療事故に係る損害賠償の額の決定について",
+      "number": "第12号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "市道の認定及び廃止について",
+      "number": "第11号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "水槽付消防ポンプ自動車取得契約の締結に係る議決変更について",
+      "number": "第10号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "令和4年度赤穂市介護老人保健施設事業会計補正予算",
+      "number": "第9号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "令和4年度赤穂市病院事業会計補正予算",
+      "number": "第8号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "令和4年度赤穂市後期高齢者医療保険特別会計補正予算",
+      "number": "第7号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "令和4年度赤穂市介護保険特別会計補正予算",
+      "number": "第6号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "令和4年度赤穂市墓地公園整備事業特別会計補正予算",
+      "number": "第5号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "令和4年度赤穂市国民健康保険事業特別会計補正予算",
+      "number": "第4号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "令和4年度赤穂市一般会計補正予算",
+      "number": "第3号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023teirei01.html"
+    },
+    {
+      "name": "赤穂市公平委員会委員の選任について",
+      "number": "第2号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023rinji01.html"
+    },
+    {
+      "name": "赤穂市固定資産評価審査委員会委員の選任について",
+      "number": "第1号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2023rinji01.html"
+    },
+    {
+      "name": "赤穂市議会会議規則の一部を改正する規則の制定について",
+      "number": "第32号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "公営企業管理者の給料月額について",
+      "number": "第31号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "赤穂市長等の損害賠償責任の一部免責に関する条例の一部を改正する条例の制定について",
+      "number": "第30号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "赤穂市情報公開条例等の一部を改正する条例の制定について",
+      "number": "第29号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "赤穂市国民健康保険税条例の一部を改正する条例の制定について",
+      "number": "第28号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "赤穂市消防団員等公務災害補償条例の一部を改正する条例の制定について",
+      "number": "第27号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "赤穂市海外引揚者住宅の設置及び管理に関する条例を廃止する条例の制定について",
+      "number": "第26号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "第25号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "特別職の職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "第24号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "number": "第23号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "職員の育児休業等に関する条例の一部を改正する条例の制定について",
+      "number": "第22号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "赤穂市職員の勤務時間その他の勤務条件に関する条例の一部を改正する条例の制定について",
+      "number": "第21号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "赤穂市情報公開条例及び赤穂市個人情報保護条例の一部を改正する条例の制定について",
+      "number": "第20号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "令和4年度赤穂市下水道事業会計予算",
+      "number": "第19号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "令和4年度赤穂市水道事業会計予算",
+      "number": "第18号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "令和4年度赤穂市介護老人保健施設事業会計予算",
+      "number": "第17号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "令和4年度赤穂市病院事業会計予算",
+      "number": "第16号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "令和4年度赤穂市後期高齢者医療保険特別会計予算",
+      "number": "第15号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "令和4年度赤穂市介護保険特別会計予算",
+      "number": "第14号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "令和4年度赤穂市墓地公園整備事業特別会計予算",
+      "number": "第13号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "令和4年度赤穂市職員退職手当管理特別会計予算",
+      "number": "第12号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "令和4年度赤穂市国民健康保険事業特別会計予算",
+      "number": "第11号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "令和4年度赤穂市一般会計予算",
+      "number": "第10号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "訴えの提起について",
+      "number": "第9号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "市道の認定について",
+      "number": "第8号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "令和3年度赤穂市病院事業会計補正予算",
+      "number": "第7号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "令和3年度赤穂市後期高齢者医療保険特別会計補正予算",
+      "number": "第6号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "令和3年度赤穂市介護保険特別会計補正予算",
+      "number": "第5号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "令和3年度赤穂市墓地公園整備事業特別会計補正予算",
+      "number": "第4号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "令和3年度赤穂市国民健康保険事業特別会計補正予算",
+      "number": "第3号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "令和3年度赤穂市一般会計補正予算",
+      "number": "第2号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022teirei01.html"
+    },
+    {
+      "name": "赤穂市公平委員会委員の選任について",
+      "number": "第1号議案",
+      "source": "https://www.city.ako.lg.jp/gikai/gian/2022rinji01.html"
+    }
+  ]
+}

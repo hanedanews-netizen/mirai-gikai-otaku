@@ -1,0 +1,599 @@
+{
+  "code": "34208",
+  "name": "府中市",
+  "url": "https://www.city.fuchu.hiroshima.jp/soshiki/gikai_jimukyoku/index.html",
+  "sources": [
+    {
+      "year": 2025,
+      "title": "令和7年第4回定例会 第4回定例会(PDFファイル:72.8KB)",
+      "url": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202512kaigikekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回定例会 第1回定例会(PDF:179.6KB)",
+      "url": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第4回定例会 第4回定例会(PDF:103.7KB)",
+      "url": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202406kaigikekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第4回定例会 第4回定例会(PDF:87.4KB)",
+      "url": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202312_kaigikekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回定例会 第1回定例会(PDF:112.6KB)",
+      "url": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会 第4回定例会(PDF:71.7KB)",
+      "url": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202206kaigikekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和7年度府中市一般会計補正予算(第4号)について",
+      "number": "92",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202512kaigikekka.pdf"
+    },
+    {
+      "name": "府中市特別職の職員の給与に関する条例の一部改正について",
+      "number": "91",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202512kaigikekka.pdf"
+    },
+    {
+      "name": "令和7年度府中市病院事業会計補正予算(第2号)について",
+      "number": "90",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202512kaigikekka.pdf"
+    },
+    {
+      "name": "令和7年度府中市下水道事業会計補正予算(第2号)について",
+      "number": "89",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202512kaigikekka.pdf"
+    },
+    {
+      "name": "令和7年度府中市後期高齢者医療特別会計補正予算(第3号)について",
+      "number": "88",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202512kaigikekka.pdf"
+    },
+    {
+      "name": "令和7年度府中市介護保険特別会計補正予算(第3号)について",
+      "number": "87",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202512kaigikekka.pdf"
+    },
+    {
+      "name": "令和7年度府中市国民健康保険特別会計補正予算(第3号)について",
+      "number": "86",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202512kaigikekka.pdf"
+    },
+    {
+      "name": "令和7年度府中市一般会計補正予算(第3号)について",
+      "number": "85",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202512kaigikekka.pdf"
+    },
+    {
+      "name": "府中市立学校設置条例の一部改正について",
+      "number": "84",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202512kaigikekka.pdf"
+    },
+    {
+      "name": "府中市一般職の職員の給与に関する条例の一部改正について",
+      "number": "83",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202512kaigikekka.pdf"
+    },
+    {
+      "name": "府中市行政手続における特定の個人を識別するための番号の利用等に関する条例の一部改正について",
+      "number": "82",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202512kaigikekka.pdf"
+    },
+    {
+      "name": "府中市乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について",
+      "number": "81",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202512kaigikekka.pdf"
+    },
+    {
+      "name": "字の区域の変更について",
+      "number": "80",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202512kaigikekka.pdf"
+    },
+    {
+      "name": "教育長の任命の同意について",
+      "number": "40",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "副市長の選任の同意について",
+      "number": "39",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "令和6年度府中市病院事業会計補正予算(第3号)について",
+      "number": "38",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "令和6年度府中市下水道事業会計補正予算(第2号)について",
+      "number": "37",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "令和6年度府中市病院事業債管理特別会計補正予算(第1号)について",
+      "number": "36",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "令和6年度府中市後期高齢者医療特別会計補正予算(第2号)について",
+      "number": "35",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "令和6年度府中市介護保険特別会計補正予算(第2号)について",
+      "number": "34",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "令和6年度府中市国民健康保険特別会計補正予算(第3号)について",
+      "number": "33",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "令和6年度府中市一般会計補正予算(第7号)について",
+      "number": "32",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "府中市消防団条例の一部改正について",
+      "number": "31",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "府中市地区計画の区域内における建築物等の制限に関する条例の一部改正について",
+      "number": "30",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "府中市コミュニティホーム設置及び管理条例の一部改正について",
+      "number": "29",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "府中市多機能拠点施設設置及び管理条例の一部改正について",
+      "number": "28",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "府中市観光地設置及び管理条例の一部改正について",
+      "number": "27",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "府中市企業立地促進条例の一部改正について",
+      "number": "26",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "府中市地域包括支援センターの人員及び運営に関する基準を定める条例の一部改正について",
+      "number": "25",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "府中市国民健康保険税条例の一部改正について",
+      "number": "24",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "府中市老人集会所設置及び管理条例の一部改正について",
+      "number": "23",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "府中市放課後児童クラブ条例の一部改正について",
+      "number": "22",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "府中市税条例等の一部改正について",
+      "number": "21",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "府中市公の施設における指定管理者の指定手続等に関する条例の一部改正について",
+      "number": "20",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "府中市職員に対する退職手当に関する条例の一部改正について",
+      "number": "19",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "府中市一般職の職員の給与に関する条例等の一部改正について",
+      "number": "18",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "府中市職員の育児休業等に関する条例の一部改正について",
+      "number": "17",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "府中市職員の勤務時間、休暇等に関する条例の一部改正について",
+      "number": "16",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "府中市行政組織条例の改正に伴う関係条例の整理に関する条例の制定について",
+      "number": "15",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "府中市文化財保護基金条例の制定について",
+      "number": "14",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "府中市職員の給与の額の減額に関する条例の制定について",
+      "number": "13",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "府中市情報通信技術を活用した行政の推進に関する条例の制定について",
+      "number": "12",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "11",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "福山市と府中市との間における連携中枢都市圏形成に係る連携協約の変更について",
+      "number": "10",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "府中市名誉市民の選定の同意について",
+      "number": "9",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "令和7年度府中市病院事業会計予算について",
+      "number": "7",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "令和7年度府中市下水道事業会計予算について",
+      "number": "6",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "令和7年度府中市病院事業債管理特別会計予算について",
+      "number": "5",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "令和7年度府中市後期高齢者医療特別会計予算について",
+      "number": "4",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "令和7年度府中市介護保険特別会計予算について",
+      "number": "3",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "令和7年度府中市国民健康保険特別会計予算について",
+      "number": "2",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "令和7年度府中市一般会計予算について",
+      "number": "1",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202503kaigikekka.pdf"
+    },
+    {
+      "name": "府中市行政手続における特定の個人を識別するための番号の利用等に関する条例の一部改正について",
+      "number": "59",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202406kaigikekka.pdf"
+    },
+    {
+      "name": "令和6年度府中市一般会計補正予算(第1号)について",
+      "number": "58",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202406kaigikekka.pdf"
+    },
+    {
+      "name": "府中市コミュニティホーム設置及び管理条例の一部改正について",
+      "number": "57",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202406kaigikekka.pdf"
+    },
+    {
+      "name": "府中市職員の特殊勤務手当に関する条例の一部改正について",
+      "number": "56",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202406kaigikekka.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "55",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202406kaigikekka.pdf"
+    },
+    {
+      "name": "府中市文化センター耐震改修工事請負契約の締結について",
+      "number": "101",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202312_kaigikekka.pdf"
+    },
+    {
+      "name": "令和5年度府中市病院事業会計補正予算(第2号)について",
+      "number": "100",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202312_kaigikekka.pdf"
+    },
+    {
+      "name": "令和5年度府中市介護保険特別会計補正予算(第2号)について",
+      "number": "99",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202312_kaigikekka.pdf"
+    },
+    {
+      "name": "令和5年度府中市国民健康保険特別会計補正予算(第2号)について",
+      "number": "98",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202312_kaigikekka.pdf"
+    },
+    {
+      "name": "令和5年度府中市一般会計補正予算(第7号)について",
+      "number": "97",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202312_kaigikekka.pdf"
+    },
+    {
+      "name": "令和5年度府中市一般会計補正予算(第6号)について",
+      "number": "96",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202312_kaigikekka.pdf"
+    },
+    {
+      "name": "府中市空家等対策の推進に関する条例の一部改正について",
+      "number": "95",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202312_kaigikekka.pdf"
+    },
+    {
+      "name": "i-coreFUCHUの設置及び管理条例及びi-coreFUCHUの設置及び管理条例の一部を改正する条例の一部改正について",
+      "number": "94",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202312_kaigikekka.pdf"
+    },
+    {
+      "name": "府中市国民健康保険税条例の一部改正について",
+      "number": "93",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202312_kaigikekka.pdf"
+    },
+    {
+      "name": "府中市一般職の職員の給与に関する条例等の一部改正について",
+      "number": "90",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202312_kaigikekka.pdf"
+    },
+    {
+      "name": "附属機関等の庶務に係る関係条例の整備に関する条例の制定について",
+      "number": "89",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202312_kaigikekka.pdf"
+    },
+    {
+      "name": "府中市子ども・子育て会議設置条例の制定について",
+      "number": "88",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202312_kaigikekka.pdf"
+    },
+    {
+      "name": "字の区域の変更について",
+      "number": "87",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202312_kaigikekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "86",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202312_kaigikekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "85",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202312_kaigikekka.pdf"
+    },
+    {
+      "name": "副市長の選任の同意について",
+      "number": "35",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "こども家庭庁設置法の施行に伴う関係法律の整備に関する法律の施行に伴う関係条例の整理に関する条例の制定について",
+      "number": "34",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "令和4年度府中市下水道事業会計補正予算(第2号)について",
+      "number": "33",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "令和4年度府中市病院事業債管理特別会計補正予算(第2号)について",
+      "number": "32",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "令和4年度府中市後期高齢者医療特別会計補正予算(第2号)について",
+      "number": "31",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "令和4年度府中市介護保険特別会計補正予算(第2号)について",
+      "number": "30",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "令和4年度府中市一般会計補正予算(第7号)について",
+      "number": "29",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "府中市体育施設設置及び管理に関する条例の一部改正について",
+      "number": "28",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "府中市消防団条例の一部改正について",
+      "number": "27",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "府中市道路占用料徴収条例の一部改正について",
+      "number": "26",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "府中市国民健康保険条例の一部改正について",
+      "number": "25",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "府中市病院事業の設置及び管理等に関する条例の一部改正について",
+      "number": "24",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "府中市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "number": "23",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "府中市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "number": "22",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "府中市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+      "number": "21",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "府中市乳幼児等医療費支給条例の一部改正について",
+      "number": "20",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "府中市債権管理条例の一部改正について",
+      "number": "19",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "府中市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部改正について",
+      "number": "18",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "府中市印鑑の登録及び証明に関する条例の一部改正について",
+      "number": "17",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "府中市行政組織条例の一部改正について",
+      "number": "16",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "水道事業の廃止に伴う関係条例の整理に関する条例の制定について",
+      "number": "15",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "和解について",
+      "number": "14",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "(仮称)府中市民プール整備事業設計施工請負契約の締結について",
+      "number": "13",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "(仮称)府中市クリーンセンター(ごみ中継施設)施設整備工事請負契約の締結について",
+      "number": "12",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "矢野温泉公園四季の里等の指定管理者の指定について",
+      "number": "11",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "number": "10",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "number": "9",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "令和5年度府中市病院事業会計予算について",
+      "number": "7",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "令和5年度府中市下水道事業会計予算について",
+      "number": "6",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "令和5年度府中市病院事業債管理特別会計予算について",
+      "number": "5",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "令和5年度府中市後期高齢者医療特別会計予算について",
+      "number": "4",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "令和5年度府中市介護保険特別会計予算について",
+      "number": "3",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "令和5年度府中市国民健康保険特別会計予算について",
+      "number": "2",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "令和5年度府中市一般会計予算について",
+      "number": "1",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202303_kaigikekka.pdf"
+    },
+    {
+      "name": "令和4年度府中市一般会計補正予算(第3号)について",
+      "number": "39",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202206kaigikekka.pdf"
+    },
+    {
+      "name": "令和4年度府中市一般会計補正予算(第2号)について",
+      "number": "38",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202206kaigikekka.pdf"
+    },
+    {
+      "name": "府中市の議会の議員及び長の選挙における選挙運動の公費負担に関する条例の一部改正について",
+      "number": "37",
+      "source": "https://www.city.fuchu.hiroshima.jp/material/files/group/19/202206kaigikekka.pdf"
+    }
+  ]
+}

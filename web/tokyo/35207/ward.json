@@ -1,0 +1,1135 @@
+{
+  "code": "35207",
+  "name": "下松市",
+  "url": "https://www.city.kudamatsu.lg.jp/gikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "【結果(令和8年9月定例会)】(PDF:129KB)",
+      "url": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202609kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "【結果(令和8年6月定例会)】(PDF:132KB)",
+      "url": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202606kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "結果(令和8年3月定例会)】(PDF:118KB)",
+      "url": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "【結果(令和7年12月定例会)】(PDF:125KB)",
+      "url": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202512kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "【結果(令和7年3月定例会)】(PDF:141KB)",
+      "url": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "【結果(令和6年12月定例会)】(PDF:128KB)",
+      "url": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r612.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "【結果(令和6年3月定例会)】(PDF:140KB)",
+      "url": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "【結果(令和5年12月定例会)】(PDF:112KB)",
+      "url": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "【結果(令和5年3月定例会)】(PDF:129KB)",
+      "url": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/20230324gizikekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "【結果(令和4年12月定例会)】(PDF:114KB)",
+      "url": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/20221221gizikekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "【結果(令和4年9月定例会)】(PDF:95KB)",
+      "url": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/20220922gizikekka2.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "動産の買入れについて",
+      "number": "議案第59号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202609kekka.pdf"
+    },
+    {
+      "name": "下松市立小学校設置条例等の一部を改正する条例",
+      "number": "議案第58号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202609kekka.pdf"
+    },
+    {
+      "name": "下松市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議案第57号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202609kekka.pdf"
+    },
+    {
+      "name": "下松市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議案第56号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202609kekka.pdf"
+    },
+    {
+      "name": "下松市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議案第55号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202609kekka.pdf"
+    },
+    {
+      "name": "下松市老人福祉会館条例を廃止する条例",
+      "number": "議案第54号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202609kekka.pdf"
+    },
+    {
+      "name": "指定管理者に管理を行わせる公の施設の範囲の変更について",
+      "number": "議案第53号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202609kekka.pdf"
+    },
+    {
+      "name": "下松市福祉センター条例の一部を改正する条例",
+      "number": "議案第52号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202609kekka.pdf"
+    },
+    {
+      "name": "下松市消防吏員特殊勤務手当支給条例の一部を改正する条例",
+      "number": "議案第51号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202609kekka.pdf"
+    },
+    {
+      "name": "下松市都市公園条例の一部を改正する条例",
+      "number": "議案第50号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202609kekka.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議案第49号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202609kekka.pdf"
+    },
+    {
+      "name": "下松市県収入証紙購入基金条例を廃止する条例",
+      "number": "議案第48号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202609kekka.pdf"
+    },
+    {
+      "name": "下松市職員の勤務時間等に関する条例の一部を改正する条例",
+      "number": "議案第47号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202609kekka.pdf"
+    },
+    {
+      "name": "下松市コミュニティバスの運行に関する条例の一部を改正する条例",
+      "number": "議案第46号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202609kekka.pdf"
+    },
+    {
+      "name": "令和8年度下松市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第45号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202609kekka.pdf"
+    },
+    {
+      "name": "令和8年度下松市介護保険特別会計補正予算(第2号)",
+      "number": "議案第44号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202609kekka.pdf"
+    },
+    {
+      "name": "令和8年度下松市一般会計補正予算(第2号)",
+      "number": "議案第43号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202609kekka.pdf"
+    },
+    {
+      "name": "令和8年度下松市介護保険特別会計補正予算(第1号)",
+      "number": "議案第34号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202606kekka.pdf"
+    },
+    {
+      "name": "令和8年度下松市一般会計補正予算(第1号)",
+      "number": "議案第33号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202606kekka.pdf"
+    },
+    {
+      "name": "下松市介護保険条例の一部を改正する条例",
+      "number": "議案第32号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "下松市国民健康保険税条例の一部を改正する条例",
+      "number": "議案第31号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "下松市職員の給与に関する条例の一部を改正する条例",
+      "number": "議案第30号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "下松市介護保険条例の一部を改正する条例",
+      "number": "議案第29号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第28号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第27号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "下松市会計年度任用職員の給与等に関する条例の一部を改正する条例",
+      "number": "議案第26号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "下松市職員の勤務時間等に関する条例の一部を改正する条例",
+      "number": "議案第25号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "下松市行政手続条例の一部を改正する条例",
+      "number": "議案第24号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "令和8年度下松市公共下水道事業会計予算",
+      "number": "議案第23号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "令和8年度下松市簡易水道事業会計予算",
+      "number": "議案第22号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "令和8年度下松市工業用水道事業会計予算",
+      "number": "議案第21号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "令和8年度下松市水道事業会計予算",
+      "number": "議案第20号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "令和8年度下松市国民宿舎特別会計予算",
+      "number": "議案第19号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "令和8年度下松市後期高齢者医療特別会計予算",
+      "number": "議案第18号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "令和8年度下松市介護保険特別会計予算",
+      "number": "議案第17号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "令和8年度下松市国民健康保険特別会計予算",
+      "number": "議案第16号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "令和8年度下松市一般会計予算",
+      "number": "議案第15号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "下松市特定乳児等通園支援事業の運営に関する基準を定める条例",
+      "number": "議案第14号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "下松市附属機関設置条例の一部を改正する条例",
+      "number": "議案第13号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定期間の変更について",
+      "number": "議案第12号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "下松市老人集会所条例の一部を改正する条例",
+      "number": "議案第11号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定期間の変更について",
+      "number": "議案第10号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "財産の無償譲渡について",
+      "number": "議案第9号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "下松市火災予防条例の一部を改正する条例",
+      "number": "議案第8号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "周南都市計画事業下松市中部土地区画整理事業施行条例を廃止する条例",
+      "number": "議案第7号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "旗岡市営住宅C号棟建設工事(建築主体)請負契約の一部を変更する契約の締結について",
+      "number": "議案第6号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "米川地域づくり拠点施設造成工事請負契約の一部を変更する契約の締結について",
+      "number": "議案第5号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "下松市手数料条例の一部を改正する条例",
+      "number": "議案第4号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "令和7年度下松市公共下水道事業会計補正予算(第1号)",
+      "number": "議案第3号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "令和7年度下松市一般会計補正予算(第8号)",
+      "number": "議案第2号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r8-kekka.pdf"
+    },
+    {
+      "name": "下松市市長等に対する期末手当の支給に関する条例の一部を改正する条例",
+      "number": "議案第87号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202512kekka.pdf"
+    },
+    {
+      "name": "下松市職員の給与に関する条例等の一部を改正する条例",
+      "number": "議案第86号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202512kekka.pdf"
+    },
+    {
+      "name": "下松市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例",
+      "number": "議案第85号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度下松市水道事業会計補正予算(第2号)",
+      "number": "議案第84号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度下松市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第83号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度下松市一般会計補正予算(第5号)",
+      "number": "議案第82号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202512kekka.pdf"
+    },
+    {
+      "name": "下松市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例等の一部を改正する条例",
+      "number": "議案第81号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202512kekka.pdf"
+    },
+    {
+      "name": "下松市乳児等通園支援事業の設備及び運営に関する基準を定める条例",
+      "number": "議案第80号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202512kekka.pdf"
+    },
+    {
+      "name": "下松市火災予防条例の一部を改正する条例",
+      "number": "議案第77号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202512kekka.pdf"
+    },
+    {
+      "name": "字の区域を変更して、新たに町の区域を画することについて",
+      "number": "議案第76号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202512kekka.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議案第75号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202512kekka.pdf"
+    },
+    {
+      "name": "市道路線の廃止について",
+      "number": "議案第74号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202512kekka.pdf"
+    },
+    {
+      "name": "下松市道路占用料徴収条例の一部を改正する条例",
+      "number": "議案第73号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202512kekka.pdf"
+    },
+    {
+      "name": "下松市印鑑条例の一部を改正する条例",
+      "number": "議案第72号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202512kekka.pdf"
+    },
+    {
+      "name": "下松市手数料条例の一部を改正する条例",
+      "number": "議案第71号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202512kekka.pdf"
+    },
+    {
+      "name": "下松市営土地改良事業の施行について",
+      "number": "議案第70号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202512kekka.pdf"
+    },
+    {
+      "name": "下松市火入れに関する条例の一部を改正する条例",
+      "number": "議案第69号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202512kekka.pdf"
+    },
+    {
+      "name": "下松市下谷菅沢辺地総合整備計画の変更について",
+      "number": "議案第68号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202512kekka.pdf"
+    },
+    {
+      "name": "施設使用料等の適正化のための見直しに伴う関係条例の整備に関する条例",
+      "number": "議案第67号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度下松市簡易水道事業会計補正予算(第1号)",
+      "number": "議案第66号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度下松市介護保険特別会計補正予算(第2号)",
+      "number": "議案第65号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202512kekka.pdf"
+    },
+    {
+      "name": "令和7年度下松市一般会計補正予算(第4号)",
+      "number": "議案第64号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202512kekka.pdf"
+    },
+    {
+      "name": "下松市家庭的保育事業等の設備及び運営に関する基準を定める条例及び下松市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議案第34号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第33号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "令和6年度下松市一般会計補正予算(第11号)",
+      "number": "議案第32号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "下松市公民館条例の一部を改正する条例",
+      "number": "議案第31号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "下松市立小学校設置条例の一部を改正する条例",
+      "number": "議案第30号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "下松市附属機関設置条例の一部を改正する条例",
+      "number": "議案第29号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "下松市保健センター条例の一部を改正する条例",
+      "number": "議案第28号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "下松市上下水道局企業職員の給与の種類及び基準に関する条例及び地方公務員法の改正に伴う関係条例の整備に関する条例の一部を改正する条例",
+      "number": "議案第27号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "下松市水道事業及び簡易水道事業の布設工事監督者及び水道技術管理者に関する条例の一部を改正する条例",
+      "number": "議案第26号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "下松市非常勤消防団員に係る退職報償金の支給に関する条例の一部を改正する条例",
+      "number": "議案第25号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "下松市国民宿舎条例の一部を改正する条例",
+      "number": "議案第24号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "下松市職員の退職手当に関する条例の一部を改正する条例",
+      "number": "議案第23号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "下松市会計年度任用職員の給与等に関する条例の一部を改正する条例",
+      "number": "議案第22号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "下松市職員の給与に関する条例等の一部を改正する条例",
+      "number": "議案第21号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "下松市職員の育児休業等に関する条例及び下松市職員の勤務時間等に関する条例の一部を改正する条例",
+      "number": "議案第20号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例",
+      "number": "議案第19号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "令和7年度下松市公共下水道事業会計予算",
+      "number": "議案第18号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "令和7年度下松市簡易水道事業会計予算",
+      "number": "議案第17号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "令和7年度下松市工業用水道事業会計予算",
+      "number": "議案第16号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "令和7年度下松市水道事業会計予算",
+      "number": "議案第15号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "令和7年度下松市国民宿舎特別会計予算",
+      "number": "議案第14号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "令和7年度下松市後期高齢者医療特別会計予算",
+      "number": "議案第13号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "令和7年度下松市介護保険特別会計予算",
+      "number": "議案第12号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "令和7年度下松市国民健康保険特別会計予算",
+      "number": "議案第11号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "令和7年度下松市一般会計予算",
+      "number": "議案第10号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "公集児童の家建設工事(建築主体)請負契約の一部を変更する契約の締結について",
+      "number": "議案第9号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "下松市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例",
+      "number": "議案第8号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議案第7号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "山口県市町総合事務組合を組織する地方公共団体の数の減少及び共同処理する事務の構成団体の変更並びにこれに伴う規約の変更について",
+      "number": "議案第6号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "下松市新型コロナウイルス感染症対策基金条例を廃止する条例",
+      "number": "議案第5号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "令和6年度下松市公共下水道事業会計補正予算(第2号)",
+      "number": "議案第4号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "令和6年度下松市国民健康保険特別会計補正予算(第3号)",
+      "number": "議案第3号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "令和6年度下松市一般会計補正予算(第10号)",
+      "number": "議案第2号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202503kekka.pdf"
+    },
+    {
+      "name": "下松市職員の勤務時間等に関する条例の一部を改正する条例",
+      "number": "議案第64号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r612.pdf"
+    },
+    {
+      "name": "下松市市長等に対する期末手当の支給に関する条例の一部を改正する条例",
+      "number": "議案第63号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r612.pdf"
+    },
+    {
+      "name": "下松市職員の給与に関する条例等の一部を改正する条例",
+      "number": "議案第62号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r612.pdf"
+    },
+    {
+      "name": "下松市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例",
+      "number": "議案第61号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r612.pdf"
+    },
+    {
+      "name": "令和6年度下松市公共下水道事業会計補正予算(第1号)",
+      "number": "議案第60号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r612.pdf"
+    },
+    {
+      "name": "令和6年度下松市水道事業会計補正予算(第1号)",
+      "number": "議案第59号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r612.pdf"
+    },
+    {
+      "name": "令和6年度下松市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第58号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r612.pdf"
+    },
+    {
+      "name": "令和6年度下松市一般会計補正予算(第8号)",
+      "number": "議案第57号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r612.pdf"
+    },
+    {
+      "name": "下松市下水道条例の一部を改正する条例",
+      "number": "議案第56号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r612.pdf"
+    },
+    {
+      "name": "下松市下水道審議会条例の一部を改正する条例",
+      "number": "議案第55号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r612.pdf"
+    },
+    {
+      "name": "恋ヶ浜緑地公園芝生広場改修工事請負契約の一部を変更する契約の締結について",
+      "number": "議案第54号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r612.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議案第53号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r612.pdf"
+    },
+    {
+      "name": "市道路線の廃止について",
+      "number": "議案第52号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r612.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第51号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r612.pdf"
+    },
+    {
+      "name": "下松市税条例等の一部を改正する条例",
+      "number": "議案第50号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r612.pdf"
+    },
+    {
+      "name": "令和6年度下松市一般会計補正予算(第7号)",
+      "number": "議案第49号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/r612.pdf"
+    },
+    {
+      "name": "下松市水道事業等及び公共下水道事業の設置等に関する条例の一部を改正する条例",
+      "number": "議案第28号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "下松市市長等の損害賠償責任の一部免責に関する条例の一部を改正する条例",
+      "number": "議案第27号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "下松市税条例の一部を改正する条例",
+      "number": "議案第26号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "令和5年度下松市一般会計補正予算(第10号)",
+      "number": "議案第25号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "動産の買入れについて",
+      "number": "議案第24号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "花岡小学校特別教室棟改築工事(建築主体)請負契約の一部を変更する契約の締結について",
+      "number": "議案第23号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "下松市介護保険条例の一部を改正する条例",
+      "number": "議案第22号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "下松市水道事業及び簡易水道事業給水条例及び下松市水道事業及び簡易水道事業の布設工事監督者及び水道技術管理者に関する条例の一部を改正する条例",
+      "number": "議案第21号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "下松市消防手数料条例の一部を改正する条例",
+      "number": "議案第20号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "下松市職員の給与に関する条例等の一部を改正する条例",
+      "number": "議案第19号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "下松市会計年度任用職員の給与等に関する条例の一部を改正する条例",
+      "number": "議案第18号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "令和6年度下松市公共下水道事業会計予算",
+      "number": "議案第17号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "令和6年度下松市簡易水道事業会計予算",
+      "number": "議案第16号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "令和6年度下松市工業用水道事業会計予算",
+      "number": "議案第15号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "令和6年度下松市水道事業会計予算",
+      "number": "議案第14号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "令和6年度下松市国民宿舎特別会計予算",
+      "number": "議案第13号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "令和6年度下松市後期高齢者医療特別会計予算",
+      "number": "議案第12号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "令和6年度下松市介護保険特別会計予算",
+      "number": "議案第11号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "令和6年度下松市国民健康保険特別会計予算",
+      "number": "議案第10号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "令和6年度下松市一般会計予算",
+      "number": "議案第9号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "下松市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議案第8号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議案第7号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "下松市道路占用料徴収条例の一部を改正する条例",
+      "number": "議案第6号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "下松市手数料条例の一部を改正する条例",
+      "number": "議案第5号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "下松市勤労者総合福祉センター条例の一部を改正する条例",
+      "number": "議案第4号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "山口県市町総合事務組合を組織する地方公共団体の数の増加及び共同処理する事務の構成団体の変更並びにこれに伴う規約の変更について",
+      "number": "議案第3号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "令和5年度下松市一般会計補正予算(第9号)",
+      "number": "議案第2号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/2403kekka.pdf"
+    },
+    {
+      "name": "下松市国民健康保険税条例の一部を改正する条例",
+      "number": "議案第96号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "下松市市長等に対する期末手当の支給に関する条例の一部を改正する条例",
+      "number": "議案第95号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "下松市職員の給与に関する条例等の一部を改正する条例",
+      "number": "議案第94号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "下松市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例",
+      "number": "議案第93号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "令和5年度下松市介護保険特別会計補正予算(第2号)",
+      "number": "議案第92号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "令和5年度下松市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第91号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "令和5年度下松市一般会計補正予算(第7号)",
+      "number": "議案第90号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "令和5年度下松市一般会計補正予算(第5号)",
+      "number": "議案第89号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第88号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第87号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第86号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第85号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第84号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第83号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第82号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第81号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第80号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第79号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第78号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第77号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第76号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第75号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第74号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第73号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第72号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第71号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第70号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第69号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第68号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第67号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第66号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "下松市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議案第65号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "下松市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議案第64号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "下松市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議案第63号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議案第62号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "下松市議会議員及び下松市長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
+      "number": "議案第61号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "笠戸島ハイツ解体工事請負契約の一部を変更する契約の締結について",
+      "number": "議案第60号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "下松市財政状況の公表に関する条例",
+      "number": "議案第59号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "令和5年度下松市一般会計補正予算(第6号)",
+      "number": "議案第58号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/202312kekka.pdf"
+    },
+    {
+      "name": "令和4年度下松市一般会計補正予算(第9号)",
+      "number": "議案第33号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/20230324gizikekka.pdf"
+    },
+    {
+      "name": "令和4年度下松市一般会計補正予算(第8号)",
+      "number": "議案第30号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/20230324gizikekka.pdf"
+    },
+    {
+      "name": "下松市子ども・子育て会議条例の一部を改正する条例",
+      "number": "議案第29号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/20230324gizikekka.pdf"
+    },
+    {
+      "name": "花岡小学校特別教室棟改築工事(建築主体)請負契約の締結について",
+      "number": "議案第28号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/20230324gizikekka.pdf"
+    },
+    {
+      "name": "令和5年度下松市水道事業会計予算",
+      "number": "議案第18号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/20230324gizikekka.pdf"
+    },
+    {
+      "name": "令和5年度下松市後期高齢者医療特別会計予算",
+      "number": "議案第16号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/20230324gizikekka.pdf"
+    },
+    {
+      "name": "令和5年度下松市介護保険特別会計予算",
+      "number": "議案第15号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/20230324gizikekka.pdf"
+    },
+    {
+      "name": "令和5年度下松市国民健康保険特別会計予算",
+      "number": "議案第14号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/20230324gizikekka.pdf"
+    },
+    {
+      "name": "令和5年度下松市一般会計予算",
+      "number": "議案第13号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/20230324gizikekka.pdf"
+    },
+    {
+      "name": "下松市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議案第12号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/20230324gizikekka.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議案第8号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/20230324gizikekka.pdf"
+    },
+    {
+      "name": "下松市部制条例の一部を改正する条例",
+      "number": "議案第7号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/20230324gizikekka.pdf"
+    },
+    {
+      "name": "令和4年度下松市水道事業会計補正予算(第1号)",
+      "number": "議案第3号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/20230324gizikekka.pdf"
+    },
+    {
+      "name": "令和4年度下松市一般会計補正予算(第7号)",
+      "number": "議案第1号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/20230324gizikekka.pdf"
+    },
+    {
+      "name": "笠戸島ハイツ解体工事請負契約の締結について",
+      "number": "議案第59号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/20221221gizikekka.pdf"
+    },
+    {
+      "name": "令和4年度下松市一般会計補正予算(第6号)",
+      "number": "議案第56号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/20221221gizikekka.pdf"
+    },
+    {
+      "name": "下松市個人情報保護法施行条例",
+      "number": "議案第48号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/20221221gizikekka.pdf"
+    },
+    {
+      "name": "令和4年度下松市一般会計補正予算(第5号)",
+      "number": "議案第47号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/20221221gizikekka.pdf"
+    },
+    {
+      "name": "令和4年度下松市介護保険特別会計補正予算(第1号)",
+      "number": "議案第36号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/20220922gizikekka2.pdf"
+    },
+    {
+      "name": "令和4年度下松市一般会計補正予算(第3号)",
+      "number": "議案第35号",
+      "source": "https://www.city.kudamatsu.lg.jp/gikai/gikai/giann/documents/20220922gizikekka2.pdf"
+    }
+  ]
+}

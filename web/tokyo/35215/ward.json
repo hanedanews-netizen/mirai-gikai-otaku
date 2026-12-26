@@ -1,0 +1,818 @@
+{
+  "code": "35215",
+  "name": "周南市",
+  "url": "https://www.city.shunan.lg.jp/site/gk/",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年第3回周南市議会定例会付議事件-山口県周南市",
+      "url": "https://www.city.shunan.lg.jp/soshiki/99/151443.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第2回周南市議会定例会付議事件-山口県周南市",
+      "url": "https://www.city.shunan.lg.jp/soshiki/99/147737.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回周南市議会定例会付議事件[PDFファイル/136KB]",
+      "url": "https://www.city.shunan.lg.jp/uploaded/attachment/116276.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回周南市議会定例会付議事件-山口県周南市",
+      "url": "https://www.city.shunan.lg.jp/soshiki/99/142869.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第5回周南市議会定例会付議事件-山口県周南市",
+      "url": "https://www.city.shunan.lg.jp/soshiki/99/155166.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第4回周南市議会臨時会付議事件-山口県周南市",
+      "url": "https://www.city.shunan.lg.jp/soshiki/99/154229.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回定例会 議案等審議結果一覧表[PDFファイル/183KB]",
+      "url": "https://www.city.shunan.lg.jp/uploaded/attachment/118661.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回周南市議会定例会付議事件[PDFファイル/137KB]",
+      "url": "https://www.city.shunan.lg.jp/uploaded/attachment/107466.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回周南市議会定例会付議事件-山口県周南市",
+      "url": "https://www.city.shunan.lg.jp/soshiki/99/127608",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回周南市議会臨時会付議事件-山口県周南市",
+      "url": "https://www.city.shunan.lg.jp/soshiki/99/126607",
+      "checked": "2026-12-27",
+      "topics": ""
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和7年度周南市一般会計及び特別会計歳入歳出決算の認定について",
+      "number": "104",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "和解することについて",
+      "number": "103",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "令和7年度周南市モーターボート競走事業会計剰余金の処分について",
+      "number": "102",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "令和7年度周南市モーターボート競走事業会計決算の認定について",
+      "number": "101",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "令和7年度周南市介護老人保健施設事業会計決算の認定について",
+      "number": "100",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "令和7年度周南市病院事業会計決算の認定について",
+      "number": "99",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "令和7年度周南市下水道事業会計剰余金の処分について",
+      "number": "98",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "令和7年度周南市下水道事業会計決算の認定について",
+      "number": "97",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "令和7年度周南市水道事業会計剰余金の処分について",
+      "number": "96",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "令和7年度周南市水道事業会計決算の認定について",
+      "number": "95",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "字の区域の変更について",
+      "number": "88",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "周南市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について",
+      "number": "85",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "周南市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例制定について",
+      "number": "84",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "周南市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定について",
+      "number": "83",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "令和8年度周南市介護老人保健施設事業会計補正予算(第1号)",
+      "number": "82",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "令和8年度周南市病院事業会計補正予算(第1号)",
+      "number": "81",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "令和8年度周南市駐車場事業特別会計補正予算(第1号)",
+      "number": "80",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "令和8年度周南市地方卸売市場事業特別会計補正予算(第1号)",
+      "number": "79",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "令和8年度周南市介護保険特別会計補正予算(第1号)",
+      "number": "78",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "令和8年度周南市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "77",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "令和8年度周南市国民健康保険特別会計補正予算(第1号)",
+      "number": "76",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "令和8年度周南市一般会計補正予算(第4号)",
+      "number": "75",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "令和8年度周南市一般会計補正予算(第3号)についての専決処分を報告し、承認を求めることについて",
+      "number": "74",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "人権擁護委員候補者の推薦について",
+      "number": "73",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/151443.html"
+    },
+    {
+      "name": "周南市監査委員の選任について",
+      "number": "72",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/147737.html"
+    },
+    {
+      "name": "周南市消防団員等公務災害補償条例の一部を改正する条例制定について",
+      "number": "67",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/147737.html"
+    },
+    {
+      "name": "周南市特殊勤務手当支給条例の一部を改正する条例制定について",
+      "number": "66",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/147737.html"
+    },
+    {
+      "name": "令和8年度周南市一般会計補正予算(第2号)",
+      "number": "65",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/147737.html"
+    },
+    {
+      "name": "市道の認定及び廃止について",
+      "number": "64",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/147737.html"
+    },
+    {
+      "name": "公有水面の埋立ての承認について",
+      "number": "63",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/147737.html"
+    },
+    {
+      "name": "権利の放棄について",
+      "number": "62",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/147737.html"
+    },
+    {
+      "name": "周南市コミュニティバスの運行に関する条例の一部を改正する条例制定について",
+      "number": "61",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/147737.html"
+    },
+    {
+      "name": "周南市自転車等駐車場条例の一部を改正する条例制定について",
+      "number": "60",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/147737.html"
+    },
+    {
+      "name": "周南市地方活力向上地域における固定資産税の不均一課税に関する条例の一部を改正する条例制定について",
+      "number": "59",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/147737.html"
+    },
+    {
+      "name": "周南市印鑑条例の一部を改正する条例制定について",
+      "number": "58",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/147737.html"
+    },
+    {
+      "name": "周南市北部拠点施設条例制定について",
+      "number": "57",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/147737.html"
+    },
+    {
+      "name": "周南市市税条例の一部を改正する条例制定について",
+      "number": "56",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/147737.html"
+    },
+    {
+      "name": "周南市旅費条例の一部を改正する条例制定について",
+      "number": "55",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/147737.html"
+    },
+    {
+      "name": "令和8年度周南市一般会計補正予算(第1号)",
+      "number": "54",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/147737.html"
+    },
+    {
+      "name": "アメリカ合衆国軍隊の構成員等の所有する軽自動車等に対する軽自動車税の種別割の賦課徴収の特例に関する条例の一部を改正する条例制定についての専決処分を報告し、承認を求めることについて",
+      "number": "53",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/147737.html"
+    },
+    {
+      "name": "周南市市税条例の一部を改正する条例制定についての専決処分を報告し、承認を求めることについて",
+      "number": "52",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/147737.html"
+    },
+    {
+      "name": "周南市農業委員会委員の任命について",
+      "number": "51",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/147737.html"
+    },
+    {
+      "name": "周南市固定資産評価員の選任について",
+      "number": "50",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/147737.html"
+    },
+    {
+      "name": "周南市教育委員会委員の任命について",
+      "number": "49",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/147737.html"
+    },
+    {
+      "name": "周南市公平委員会委員の選任について",
+      "number": "48",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/147737.html"
+    },
+    {
+      "name": "周南市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例制定について",
+      "number": "47",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "周南市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例制定について",
+      "number": "46",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "周南市市長等の給与に関する条例の一部を改正する条例制定について",
+      "number": "45",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "周南市一般職の職員の給与に関する条例の一部を改正する条例制定について",
+      "number": "44",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "周南市中須辺地総合整備計画の変更について",
+      "number": "39",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "周南市大津島辺地総合整備計画の策定について",
+      "number": "38",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "周南市火災予防条例の一部を改正する条例制定について",
+      "number": "37",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "周南市消防団員等公務災害補償条例の一部を改正する条例制定について",
+      "number": "36",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "周南市営改良住宅条例の一部を改正する条例制定について",
+      "number": "35",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "周南市営住宅条例の一部を改正する条例制定について",
+      "number": "34",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "周南市地方卸売市場条例の一部を改正する条例制定について",
+      "number": "33",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "周南市企業立地促進条例の一部を改正する条例制定について",
+      "number": "32",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "周南市病院事業の設置等に関する条例の一部を改正する条例制定について",
+      "number": "31",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "周南市国民健康保険条例の一部を改正する条例制定について",
+      "number": "30",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "周南市介護保険条例の一部を改正する条例制定について",
+      "number": "29",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "周南市県収入証紙調達基金条例を廃止する条例制定について",
+      "number": "28",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例制定について",
+      "number": "27",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "周南市行政手続条例の一部を改正する条例制定について",
+      "number": "26",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "令和8年度周南市モーターボート競走事業会計予算",
+      "number": "25",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "令和8年度周南市介護老人保健施設事業会計予算",
+      "number": "24",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "令和8年度周南市病院事業会計予算",
+      "number": "23",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "令和8年度周南市下水道事業会計予算",
+      "number": "22",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "令和8年度周南市水道事業会計予算",
+      "number": "21",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "令和8年度周南市駐車場事業特別会計予算",
+      "number": "20",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "令和8年度周南市地方卸売市場事業特別会計予算",
+      "number": "19",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "令和8年度周南市介護保険特別会計予算",
+      "number": "18",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "令和8年度周南市後期高齢者医療特別会計予算",
+      "number": "17",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "令和8年度周南市国民健康保険鹿野診療所特別会計予算",
+      "number": "16",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "令和8年度周南市国民健康保険特別会計予算",
+      "number": "15",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "令和8年度周南市一般会計予算",
+      "number": "14",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "令和7年度周南市介護老人保健施設事業会計補正予算(第2号)",
+      "number": "8",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "令和7年度周南市病院事業会計補正予算(第2号)",
+      "number": "7",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "令和7年度周南市介護保険特別会計補正予算(第4号)",
+      "number": "6",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "令和7年度周南市後期高齢者医療特別会計補正予算(第4号)",
+      "number": "5",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "令和7年度周南市国民健康保険特別会計補正予算(第4号)",
+      "number": "4",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "令和7年度周南市一般会計補正予算(第11号)",
+      "number": "3",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "令和7年度周南市一般会計補正予算(第10号)についての専決処分を報告し、承認を求めることについて",
+      "number": "2",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "人権擁護委員候補者の推薦について",
+      "number": "1",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/142869.html"
+    },
+    {
+      "name": "周南市・光地区消防組合・下松市消防通信指令事務協議会を設置する地方公共団体の数の増加及び周南市・光地区消防組合・下松市消防通信指令事務協議会規約の変更について",
+      "number": "162",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "訴えの提起をすることについて",
+      "number": "161",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "訴えの提起をすることについて",
+      "number": "160",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "訴えの提起をすることについて",
+      "number": "159",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "訴えの提起をすることについて",
+      "number": "158",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "不動産(土地)の買入れについて",
+      "number": "156",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "周南市モーターボート競走事業の設置等に関する条例の一部を改正する条例制定について",
+      "number": "140",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "周南市下水道条例の一部を改正する条例制定について",
+      "number": "139",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "周南市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例制定について",
+      "number": "138",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "周南市火災予防条例の一部を改正する条例制定について",
+      "number": "137",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "周南市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について",
+      "number": "136",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "周南市新南陽コミュニティセンター条例の一部を改正する条例制定について",
+      "number": "135",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "周南市景観条例の一部を改正する条例制定について",
+      "number": "134",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "周南市都市公園条例の一部を改正する条例制定について",
+      "number": "133",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "周南市準用河川管理条例の一部を改正する条例制定について",
+      "number": "132",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "周南市法定外公共物管理条例の一部を改正する条例制定について",
+      "number": "131",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "周南市道路占用料徴収条例の一部を改正する条例制定について",
+      "number": "130",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "周南市病院事業基金条例制定について",
+      "number": "129",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "周南市介護老人保健施設事業の設置等に関する条例の一部を改正する条例制定について",
+      "number": "128",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "周南市病院事業の設置等に関する条例の一部を改正する条例制定について",
+      "number": "127",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "周南市鹿野観光交流拠点施設条例制定について",
+      "number": "126",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "周南市体育施設条例の一部を改正する条例制定について",
+      "number": "125",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "周南市財政状況の公表に関する条例の一部を改正する条例制定について",
+      "number": "124",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "周南市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例制定について",
+      "number": "123",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "周南市市長等の給与に関する条例の一部を改正する条例制定について",
+      "number": "122",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "周南市一般職の職員の給与に関する条例の一部を改正する条例制定について",
+      "number": "121",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "令和8年度周南市モーターボート競走事業会計補正予算(第1号)",
+      "number": "120",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "令和8年度周南市介護老人保健施設事業会計補正予算(第3号)",
+      "number": "119",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "令和8年度周南市介護老人保健施設事業会計補正予算(第2号)",
+      "number": "118",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "令和8年度周南市病院事業会計補正予算(第2号)",
+      "number": "117",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "令和8年度周南市地方卸売市場事業特別会計補正予算(第3号)",
+      "number": "116",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "令和8年度周南市介護保険特別会計補正予算(第3号)",
+      "number": "115",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "令和8年度周南市後期高齢者医療特別会計補正予算(第3号)",
+      "number": "114",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "令和8年度周南市国民健康保険鹿野診療所特別会計補正予算(第2号)",
+      "number": "113",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "令和8年度周南市国民健康保険特別会計補正予算(第3号)",
+      "number": "112",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "令和8年度周南市一般会計補正予算(第6号)",
+      "number": "111",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "令和8年度周南市地方卸売市場事業特別会計補正予算(第2号)",
+      "number": "110",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "令和8年度周南市介護保険特別会計補正予算(第2号)",
+      "number": "109",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "令和8年度周南市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "108",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "令和8年度周南市国民健康保険鹿野診療所特別会計補正予算(第1号)",
+      "number": "107",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "令和8年度周南市国民健康保険特別会計補正予算(第2号)",
+      "number": "106",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "令和8年度周南市一般会計補正予算(第5号)",
+      "number": "105",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/155166.html"
+    },
+    {
+      "name": "令和7年度周南市一般会計補正予算(第10号)",
+      "number": "",
+      "source": "https://www.city.shunan.lg.jp/uploaded/attachment/118661.pdf"
+    },
+    {
+      "name": "周南市監査委員の選任について",
+      "number": "57",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/127608"
+    },
+    {
+      "name": "周南市ボートレース事業局企業職員の給与の種類及び基準を定める条例の一部を改正する条例制定について",
+      "number": "55",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/127608"
+    },
+    {
+      "name": "周南市上下水道局企業職員の給与の種類及び基準を定める条例の一部を改正する条例制定について",
+      "number": "54",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/127608"
+    },
+    {
+      "name": "周南市消防団員等公務災害補償条例の一部を改正する条例制定について",
+      "number": "53",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/127608"
+    },
+    {
+      "name": "周南市国民健康保険条例の一部を改正する条例制定について",
+      "number": "52",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/127608"
+    },
+    {
+      "name": "周南市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例制定について",
+      "number": "51",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/127608"
+    },
+    {
+      "name": "周南市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例制定について",
+      "number": "50",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/127608"
+    },
+    {
+      "name": "周南市市長等の給与に関する条例の一部を改正する条例制定について",
+      "number": "49",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/127608"
+    },
+    {
+      "name": "周南市一般職の職員の給与に関する条例の一部を改正する条例制定について",
+      "number": "48",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/127608"
+    },
+    {
+      "name": "令和7年度周南市一般会計補正予算(第1号)",
+      "number": "47",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/127608"
+    },
+    {
+      "name": "令和6年度周南市一般会計補正予算(12号)",
+      "number": "46",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/127608"
+    },
+    {
+      "name": "令和6年度周南市モーターボート競走事業会計補正予算(第3号)",
+      "number": "12",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/127608"
+    },
+    {
+      "name": "令和6年度周南市病院事業会計補正予算(第2号)",
+      "number": "11",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/127608"
+    },
+    {
+      "name": "令和6年度周南市介護保険特別会計補正予算(第4号)",
+      "number": "10",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/127608"
+    },
+    {
+      "name": "令和6年度周南市後期高齢者医療特別会計補正予算(第5号)",
+      "number": "9",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/127608"
+    },
+    {
+      "name": "令和6年度周南市国民健康保険特別会計補正予算(第5号)",
+      "number": "8",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/127608"
+    },
+    {
+      "name": "令和6年度周南市一般会計補正予算(第11号)",
+      "number": "7",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/127608"
+    },
+    {
+      "name": "人権擁護委員候補者の推薦について",
+      "number": "6",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/127608"
+    },
+    {
+      "name": "令和6年度周南市一般会計補正予算(第10号)",
+      "number": "2",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/126607"
+    },
+    {
+      "name": "令和6年度周南市一般会計補正予算(第9号)についての専決処分を報告し、承認を求めることについて",
+      "number": "1",
+      "source": "https://www.city.shunan.lg.jp/soshiki/99/126607"
+    }
+  ]
+}
