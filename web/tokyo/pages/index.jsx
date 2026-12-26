@@ -10,11 +10,15 @@ export function getStaticProps() {
   const prefs = Object.keys(regions).sort().map(id => ({
     id, count: all.filter(code => code.startsWith(id)).length,
   }));
+  const areas = [
+    { name: "北海道・東北", items: prefs.filter(p => p.id < "08") },
+    { name: "関東", items: prefs.filter(p => p.id >= "08") },
+  ];
   const end = new Date(Date.now()+9*3600000).getUTCFullYear();
-  return { props: { prefs, total: all.length, end } };
+  return { props: { areas, total: all.length, end } };
 }
 
-export default function Home({ prefs, total, end }) {
+export default function Home({ areas, total, end }) {
   const {basePath} = useRouter();
   const [data, loaded] = useState(null);
   const [query, search] = useState("");
@@ -36,35 +40,40 @@ export default function Home({ prefs, total, end }) {
   }
   const terms = query.split(/\s+/);
   const hits = data && query ? data.rows.filter(([year,code,no,name]) => {
-    const text = (data.councils[code]+no+name).normalize("NFKC").replace(/\s/g,"");
+    const text = (regions[code.slice(0,2)]+data.councils[code]+no+name).normalize("NFKC").replace(/\s/g,"");
     return year >= end-4 && year <= end && terms.every(t => text.includes(t));
   }) : [];
   return (
     <Frame>
       <div className="bar">
-        <h2>都県を選ぶ <small>1都6県・{total}市区町村</small></h2>
+        <h2>都道府県を選ぶ <small>{Object.keys(regions).length}都道府県・{total}市区町村</small></h2>
       </div>
-      <nav className="prefectures" aria-label="関東の都県">
-        {prefs.map(({ id, count }) => (
-          <Link key={id} href={"/" + id + "/"} prefetch={false}>
-            <small>{id}</small>
-            <strong>{regions[id]}</strong>
-            <span>{count}市区町村</span>
-            <b aria-hidden="true">→</b>
-          </Link>
-        ))}
-      </nav>
+      {areas.map(({ name, items }) => (
+        <section key={name}>
+          <h3>{name}</h3>
+          <nav className="prefectures" aria-label={name}>
+            {items.map(({ id, count }) => (
+              <Link key={id} href={"/" + id + "/"} prefetch={false}>
+                <small>{id}</small>
+                <strong>{regions[id]}</strong>
+                <span>{count}市区町村</span>
+                <b aria-hidden="true">→</b>
+              </Link>
+            ))}
+          </nav>
+        </section>
+      ))}
       <p className="notice">東京都の特別区は区ごとに、政令指定都市の行政区は市ごとに掲載しています。</p>
-      <h2>関東の議案名をまとめて検索</h2>
-      <p className="notice">直近5年の収録分が対象です。議案名の候補も含みます。年は資料の掲載年・会期に基づき、提出年と異なる場合があります。未収録の自治体は各ページの「議案名検索」から公式サイトを外部検索できます。</p>
+      <h2>全地域の議案名をまとめて検索</h2>
+      <p className="notice">都道府県名・自治体名・議案名を空白で区切って検索できます。直近5年の収録分が対象です。議案名の候補も含みます。年は資料の掲載年・会期に基づき、提出年と異なる場合があります。未収録の自治体は各ページの「議案名検索」から公式サイトを外部検索できます。</p>
       <form className="bar" onSubmit={submit}>
-        <input name="keyword" type="search" aria-label="関東の議案名検索" placeholder="例　大田区 補正予算" />
+        <input name="keyword" type="search" aria-label="全地域の議案名検索" placeholder="例　大田区 補正予算" />
         <button type="submit" disabled={state==="検索中…"}>検索</button>
       </form>
       <p aria-live="polite">{state || (query && data && "「"+query+"」の検索結果　"+hits.length+"件")}</p>
       {hits.slice(0,limit).map(([y,c,no,name,id],i) => (
         <a key={i} className="record name-hit" href={data.urls[id]}>
-          <small>{y}{["13107","13118"].includes(c) ? "年度" : "年"}　{data.councils[c]}</small>
+          <small>{y}{["13107","13118"].includes(c) ? "年度" : "年"}　{regions[c.slice(0,2)]} {data.councils[c]}</small>
           <strong>{no} {name} ↗</strong>
         </a>
       ))}

@@ -1,0 +1,801 @@
+{
+  "code": "01459",
+  "name": "美瑛町",
+  "url": "https://town.biei.hokkaido.jp/administration/parliament/",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年会議録",
+      "url": "https://town.biei.hokkaido.jp/administration/parliament/proceedings/proceedings8.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第7回美瑛町議会定例会 審議結果",
+      "url": "https://town.biei.hokkaido.jp/files/00006100/00006131/20260130151612.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 210
+    },
+    {
+      "year": 2025,
+      "title": "令和7年12月12日(第7回定例会 追加議案",
+      "url": "https://town.biei.hokkaido.jp/files/00006100/00006131/20251225084906.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年12月11日(第7回定例会 議案",
+      "url": "https://town.biei.hokkaido.jp/files/00006100/00006131/20251224140841.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年会議録",
+      "url": "https://town.biei.hokkaido.jp/administration/parliament/proceedings/proceedings7.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年12月12日(第7回定例会 議案",
+      "url": "https://town.biei.hokkaido.jp/files/00005600/00005665/061212giann.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年11月28日(第6回臨時会 議案",
+      "url": "https://town.biei.hokkaido.jp/files/00005600/00005665/1128gian.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2024,
+      "title": "令和6年会議録",
+      "url": "https://town.biei.hokkaido.jp/administration/parliament/proceedings/proceedings.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第7回美瑛町議会定例会 審議結果",
+      "url": "https://town.biei.hokkaido.jp/files/00005100/00005171/051215kekka.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 210
+    },
+    {
+      "year": 2023,
+      "title": "令和5年12月14日(第7回定例会 議案",
+      "url": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年会議録",
+      "url": "https://town.biei.hokkaido.jp/administration/parliament/proceedings/r5.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第7回美瑛町議会定例会 審議結果",
+      "url": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221216_shingikekka.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 210
+    },
+    {
+      "year": 2022,
+      "title": "令和4年12月15日(第7回定例会 議案",
+      "url": "https://town.biei.hokkaido.jp/files/00004600/00004617/20222215_gian.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年11月28日(第6回臨時会 議案",
+      "url": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221201113217.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2022,
+      "title": "令和4年会議録",
+      "url": "https://town.biei.hokkaido.jp/administration/parliament/proceedings/r4.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    }
+  ],
+  "bills": [],
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://town.biei.hokkaido.jp/administration/parliament/proceedings/proceedings8.html",
+      "name": "令和8年度各会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00006100/00006131/20251225084906.pdf",
+      "name": "令和7年度美瑛町一般会計補正予算(第5号)について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00006100/00006131/20251225084906.pdf",
+      "name": "令和7年度美瑛町の一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00006100/00006131/20251225084906.pdf",
+      "name": "令和7年度美瑛町水道事業会計補正予算(第5号)について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00006100/00006131/20251225084906.pdf",
+      "name": "令和7年度美瑛町水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00006100/00006131/20251224140841.pdf",
+      "name": "美瑛町乳幼児等医療費の助成に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00006100/00006131/20251224140841.pdf",
+      "name": "美瑛町乳幼児等医療費の助成に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00006100/00006131/20251224140841.pdf",
+      "name": "令和7年度美瑛町一般会計補正予算(第4号)について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00006100/00006131/20251224140841.pdf",
+      "name": "令和7年度美瑛町の一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00006100/00006131/20251224140841.pdf",
+      "name": "令和7年度美瑛町白金泉源事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00006100/00006131/20251224140841.pdf",
+      "name": "令和7年度美瑛町の白金泉源事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "name": "美瑛町再生可能エネルギー発電設備の適正な設置及び管理に関する条例の制定について",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00006100/00006131/20251224140841.pdf"
+    },
+    {
+      "name": "美瑛町乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00006100/00006131/20251224140841.pdf"
+    },
+    {
+      "name": "美瑛町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00006100/00006131/20251224140841.pdf"
+    },
+    {
+      "name": "美瑛町重度心身障害者及びひとり親家庭等の医療費の助成に関する条例の一部改正について",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00006100/00006131/20251224140841.pdf"
+    },
+    {
+      "name": "美瑛町乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00006100/00006131/20251224140841.pdf"
+    },
+    {
+      "name": "美瑛町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00006100/00006131/20251224140841.pdf"
+    },
+    {
+      "name": "美瑛町長角和浩幸美瑛町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00006100/00006131/20251224140841.pdf"
+    },
+    {
+      "name": "美瑛町長角和浩幸美瑛町乳幼児等医療費の助成に関する条例の一部を改正する条例",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00006100/00006131/20251224140841.pdf"
+    },
+    {
+      "name": "美瑛町重度心身障害者及びひとり親家庭等の医療費の助成に関する条例の一部を改正する条例",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00006100/00006131/20251224140841.pdf"
+    },
+    {
+      "name": "美瑛町長角和浩幸美瑛町重度心身障害者及びひとり親家庭等の医療費の助成に関する条例の一部を改正する条例",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00006100/00006131/20251224140841.pdf"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/administration/parliament/proceedings/proceedings7.html",
+      "name": "令和7年度各会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/061212giann.pdf",
+      "name": "美瑛町二地域居住体験住宅条例の一部改正",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/061212giann.pdf",
+      "name": "美瑛町二地域居住体験住宅条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/061212giann.pdf",
+      "name": "令和6年度美瑛町一般会計補正予算(第7号)について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/061212giann.pdf",
+      "name": "令和6年度美瑛町の一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/061212giann.pdf",
+      "name": "令和6年度美瑛町老人保健施設事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/061212giann.pdf",
+      "name": "令和6年度美瑛町の老人保健施設事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/061212giann.pdf",
+      "name": "令和6年度美瑛町白金泉源事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/061212giann.pdf",
+      "name": "令和6年度美瑛町の白金泉源事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/061212giann.pdf",
+      "name": "令和6年度美瑛町水道事業会計補正予算(第3号)について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/061212giann.pdf",
+      "name": "令和6年度美瑛町公共下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/061212giann.pdf",
+      "name": "令和6年度美瑛町公共下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/061212giann.pdf",
+      "name": "令和6年度美瑛町水力発電事業会計補正予算(第2号)について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/061212giann.pdf",
+      "name": "令和6年度美瑛町水力発電事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/061212giann.pdf",
+      "name": "令和6年度美瑛町立病院事業会計補正予算(第2号)について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/061212giann.pdf",
+      "name": "令和6年度美瑛町水道事業会計予算",
+      "number": ""
+    },
+    {
+      "name": "美瑛町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/061212giann.pdf"
+    },
+    {
+      "name": "美瑛町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/061212giann.pdf"
+    },
+    {
+      "name": "美瑛町長角和浩幸美瑛町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/061212giann.pdf"
+    },
+    {
+      "name": "美瑛町長角和浩幸美瑛町二地域居住体験住宅条例の一部を改正する条例",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/061212giann.pdf"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/1128gian.pdf",
+      "name": "令和6年度美瑛町一般会計補正予算(第6号)",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/1128gian.pdf",
+      "name": "美瑛町職員の給与に関する条例の一部改正",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/1128gian.pdf",
+      "name": "美瑛町特別職の職員の給与等に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/1128gian.pdf",
+      "name": "美瑛町特別職の職員の給与等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/1128gian.pdf",
+      "name": "美瑛町教育委員会教育長の給与等に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/1128gian.pdf",
+      "name": "美瑛町教育委員会教育長の給与等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/1128gian.pdf",
+      "name": "美瑛町職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/1128gian.pdf",
+      "name": "令和6年度美瑛町一般会計補正予算(第4号)について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/1128gian.pdf",
+      "name": "令和6年度美瑛町の一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/1128gian.pdf",
+      "name": "令和6年度美瑛町一般会計補正予算(第5号)について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/1128gian.pdf",
+      "name": "令和6年度美瑛町の一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/1128gian.pdf",
+      "name": "令和6年度美瑛町の一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/1128gian.pdf",
+      "name": "令和6年度美瑛町水道事業会計補正予算(第2号)について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005600/00005665/1128gian.pdf",
+      "name": "令和6年度美瑛町水力発電事業会計補正予算(第1号)について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/administration/parliament/proceedings/proceedings.html",
+      "name": "令和6年度各会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051215kekka.pdf",
+      "name": "美瑛町青い池駐車場条例の一部改正について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051215kekka.pdf",
+      "name": "美瑛町体験交流住宅条例の一部改正について",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051215kekka.pdf",
+      "name": "美瑛町観光センター条例の一部改正について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051215kekka.pdf",
+      "name": "美瑛町都市計画税条例の一部改正について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051215kekka.pdf",
+      "name": "美瑛町税条例の一部改正について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051215kekka.pdf",
+      "name": "美瑛町観光振興基金条例の制定について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051215kekka.pdf",
+      "name": "令和5年度美瑛町一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf",
+      "name": "美瑛町税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf",
+      "name": "美瑛町都市計画税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf",
+      "name": "美瑛町観光センター条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf",
+      "name": "美瑛町地域資源活用総合交流促進施設条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf",
+      "name": "美瑛町地域資源活用総合交流促進施設条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf",
+      "name": "美瑛町体験交流住宅条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf",
+      "name": "美瑛町青い池駐車場条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf",
+      "name": "令和5年度美瑛町の一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf",
+      "name": "令和5年度美瑛町公共下水道事業会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf",
+      "name": "令和5年度美瑛町公共下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf",
+      "name": "令和5年度美瑛町水力発電事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf",
+      "name": "令和5年度美瑛町水力発電事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf",
+      "name": "令和5年度美瑛町立病院事業会計補正予算(第3号)について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf",
+      "name": "令和5年度美瑛町立病院事業会計予算",
+      "number": ""
+    },
+    {
+      "name": "美瑛町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf"
+    },
+    {
+      "name": "美瑛町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf"
+    },
+    {
+      "name": "美瑛町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf"
+    },
+    {
+      "name": "美瑛町長角和浩幸美瑛町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf"
+    },
+    {
+      "name": "美瑛町長角和浩幸美瑛町税条例の一部を改正する条例",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf"
+    },
+    {
+      "name": "美瑛町長角和浩幸美瑛町都市計画税条例の一部を改正する条例",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf"
+    },
+    {
+      "name": "美瑛町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf"
+    },
+    {
+      "name": "美瑛町長角和浩幸美瑛町観光センター条例の一部を改正する条例",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf"
+    },
+    {
+      "name": "美瑛町長角和浩幸美瑛町地域資源活用総合交流促進施設条例の一部を改正する条例",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf"
+    },
+    {
+      "name": "美瑛町長角和浩幸美瑛町体験交流住宅条例の一部を改正する条例",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf"
+    },
+    {
+      "name": "美瑛町長角和浩幸美瑛町青い池駐車場条例の一部を改正する条例",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00005100/00005171/051214gian.pdf"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/administration/parliament/proceedings/r5.html",
+      "name": "令和5年度各会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221216_shingikekka.pdf",
+      "name": "美瑛町水力発電事業会計基金条例の制定について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221216_shingikekka.pdf",
+      "name": "美瑛町職員の降給に関する条例の制定について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221216_shingikekka.pdf",
+      "name": "美瑛町職員の高齢者部分休業に関する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221216_shingikekka.pdf",
+      "name": "美瑛町水力発電事業の設置等に関する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221216_shingikekka.pdf",
+      "name": "美瑛町職員の育児休業等に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "name": "美瑛町まちづくり美瑛町持続可能な観光目的地実現条例の制定",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221216_shingikekka.pdf"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20222215_gian.pdf",
+      "name": "美瑛町職員の給与に関する条例の一部改正",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20222215_gian.pdf",
+      "name": "美瑛町職員の定年等に関する条例の一部改正",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20222215_gian.pdf",
+      "name": "美瑛町職員定数条例の一部改正について",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20222215_gian.pdf",
+      "name": "美瑛町水力発電事業会計基金条例の制定",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20222215_gian.pdf",
+      "name": "美瑛町持続可能な観光目的地実現条例の制定",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20222215_gian.pdf",
+      "name": "美瑛町職員の降給に関する条例の制定",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20222215_gian.pdf",
+      "name": "美瑛町自治基本条例の制定について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20222215_gian.pdf",
+      "name": "美瑛町まちづくり総合計画の策定と運用に関する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20222215_gian.pdf",
+      "name": "美瑛町個人情報の保護に関する法律施行条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20222215_gian.pdf",
+      "name": "美瑛町職員の高齢者部分休業に関する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20222215_gian.pdf",
+      "name": "美瑛町持続可能な観光目的地実現条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20222215_gian.pdf",
+      "name": "美瑛町公共下水道事業の設置等に関する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20222215_gian.pdf",
+      "name": "美瑛町水力発電事業の設置等に関する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20222215_gian.pdf",
+      "name": "美瑛町職員定数条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20222215_gian.pdf",
+      "name": "美瑛町職員の定年等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20222215_gian.pdf",
+      "name": "令和4年度美瑛町一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20222215_gian.pdf",
+      "name": "令和4年度美瑛町水道事業会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "name": "美瑛町職員の公益的法人等への派遣等に関する条例の一部改正について",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20222215_gian.pdf"
+    },
+    {
+      "name": "美瑛町職員の懲戒の手続及び効果に関する条例の一部改正について",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20222215_gian.pdf"
+    },
+    {
+      "name": "美瑛町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20222215_gian.pdf"
+    },
+    {
+      "name": "美瑛町長角和浩幸美瑛町職員定数条例の一部を改正する条例",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20222215_gian.pdf"
+    },
+    {
+      "name": "美瑛町長角和浩幸美瑛町職員の定年等に関する条例の一部を改正する条例",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20222215_gian.pdf"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221201113217.pdf",
+      "name": "令和4年度美瑛町一般会計補正予算(第6号)",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221201113217.pdf",
+      "name": "美瑛町特別職の職員の給与等に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221201113217.pdf",
+      "name": "美瑛町特別職の職員の給与等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221201113217.pdf",
+      "name": "美瑛町教育委員会教育長の給与等に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221201113217.pdf",
+      "name": "美瑛町教育委員会教育長の給与等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221201113217.pdf",
+      "name": "美瑛町職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221201113217.pdf",
+      "name": "令和4年度美瑛町一般会計補正予算(第5号)について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221201113217.pdf",
+      "name": "令和4年度美瑛町の一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221201113217.pdf",
+      "name": "令和4年度美瑛町の一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221201113217.pdf",
+      "name": "令和4年度美瑛町白金泉源事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221201113217.pdf",
+      "name": "令和4年度美瑛町の白金泉源事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221201113217.pdf",
+      "name": "令和4年度美瑛町公共下水道事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221201113217.pdf",
+      "name": "令和4年度美瑛町の公共下水道事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221201113217.pdf",
+      "name": "令和4年度美瑛町水道事業会計補正予算(第4号)について",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221201113217.pdf",
+      "name": "令和4年度美瑛町水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221201113217.pdf",
+      "name": "美瑛町議会の議員の報酬及び費用弁償等に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "name": "美瑛町議会の議員の報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "number": "",
+      "source": "https://town.biei.hokkaido.jp/files/00004600/00004617/20221201113217.pdf"
+    },
+    {
+      "source": "https://town.biei.hokkaido.jp/administration/parliament/proceedings/r4.html",
+      "name": "令和4年度各会計予算",
+      "number": ""
+    }
+  ]
+}

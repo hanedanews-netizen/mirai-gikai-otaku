@@ -1,0 +1,169 @@
+{
+  "code": "01453",
+  "name": "東神楽町",
+  "url": "https://www.town.higashikagura.lg.jp/c2_kurashi/shisetsu/gikai/",
+  "sources": [
+    {
+      "year": 2025,
+      "title": "令和7年9月10日 議会だより 議会だより127号",
+      "url": "https://www.town.higashikagura.lg.jp/fs/5/2/9/2/3/_/_________127_.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年6月18日 議会だより 議会だより126号",
+      "url": "https://www.town.higashikagura.lg.jp/fs/5/2/9/2/2/_/_________126_web2.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "議会だより2025年-東神楽町",
+      "url": "https://www.town.higashikagura.lg.jp/docs/15240.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年6月19日 議会だより 議会だより122号",
+      "url": "https://www.town.higashikagura.lg.jp/fs/4/8/6/5/3/_/p1_10.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "議会だより2024年-東神楽町",
+      "url": "https://www.town.higashikagura.lg.jp/docs/14513.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "議会だより2023年-東神楽町",
+      "url": "https://www.town.higashikagura.lg.jp/docs/13849.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年9月14日 議会だより 東神楽町議会だより115号",
+      "url": "https://www.town.higashikagura.lg.jp/fs/3/6/6/2/0/_/_____115_.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年6月15日 議会だより 東神楽町議会だより114号",
+      "url": "https://www.town.higashikagura.lg.jp/fs/3/6/6/2/2/_/_____No114.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "議会だより2022年-東神楽町",
+      "url": "https://www.town.higashikagura.lg.jp/docs/13057.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    }
+  ],
+  "bills": [],
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.higashikagura.lg.jp/fs/5/2/9/2/3/_/_________127_.pdf",
+      "name": "令和7年度一般会計補正予算(第4号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.town.higashikagura.lg.jp/fs/5/2/9/2/3/_/_________127_.pdf",
+      "name": "東神楽町地域まちづくり条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.higashikagura.lg.jp/fs/5/2/9/2/2/_/_________126_web2.pdf",
+      "name": "令和7年度一般会計補正予算(第2号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.town.higashikagura.lg.jp/fs/5/2/9/2/2/_/_________126_web2.pdf",
+      "name": "東神楽町会計年度任用職員の給与及び費用弁償東神楽町職員の給与に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.higashikagura.lg.jp/fs/5/2/9/2/2/_/_________126_web2.pdf",
+      "name": "東神楽町都市公園条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "name": "東神楽町税条例の一部を改正する条例",
+      "number": "",
+      "source": "https://www.town.higashikagura.lg.jp/fs/5/2/9/2/2/_/_________126_web2.pdf"
+    },
+    {
+      "source": "https://www.town.higashikagura.lg.jp/fs/4/8/6/5/3/_/p1_10.pdf",
+      "name": "東神楽町子ども発達支援センター条例の一部を改正する条例",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.town.higashikagura.lg.jp/fs/4/8/6/5/3/_/p1_10.pdf",
+      "name": "東神楽町都市計画税条例の一部を改正する条例",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.town.higashikagura.lg.jp/fs/4/8/6/5/3/_/p1_10.pdf",
+      "name": "東神楽町税条例の一部を改正する条例",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.town.higashikagura.lg.jp/fs/4/8/6/5/3/_/p1_10.pdf",
+      "name": "令和6年度東神楽町下水道事業会計補正予算(第1号)",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.town.higashikagura.lg.jp/fs/4/8/6/5/3/_/p1_10.pdf",
+      "name": "令和6年度東神楽町水道事業会計補正予算(第1号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.town.higashikagura.lg.jp/fs/4/8/6/5/3/_/p1_10.pdf",
+      "name": "令和6年度東神楽町一般会計補正予算(第2号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.town.higashikagura.lg.jp/fs/3/6/6/2/0/_/_____115_.pdf",
+      "name": "令和4年度一般会計補正予算(第5号)",
+      "number": "議案1号"
+    },
+    {
+      "source": "https://www.town.higashikagura.lg.jp/fs/3/6/6/2/0/_/_____115_.pdf",
+      "name": "令和4年度一般会計補正予算(第4号)",
+      "number": "議案第1号"
+    },
+    {
+      "name": "東神楽町子どもの医療費の助成に関する条例の一部改正について",
+      "number": "",
+      "source": "https://www.town.higashikagura.lg.jp/fs/3/6/6/2/0/_/_____115_.pdf"
+    },
+    {
+      "source": "https://www.town.higashikagura.lg.jp/fs/3/6/6/2/2/_/_____No114.pdf",
+      "name": "令和4年度一般会計予算",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.town.higashikagura.lg.jp/fs/3/6/6/2/2/_/_____No114.pdf",
+      "name": "令和4年度一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.higashikagura.lg.jp/fs/3/6/6/2/2/_/_____No114.pdf",
+      "name": "令和3年度一般会計予算",
+      "number": ""
+    }
+  ]
+}

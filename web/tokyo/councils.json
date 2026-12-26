@@ -1,4 +1,2034 @@
 {
+  "01100": [
+    "https://www.city.sapporo.jp/gikai/index.html",
+    "https://www.city.sapporo.jp/gikai/s345/5907.html",
+    "https://www.city.sapporo.jp/gikai/s345/210390.html",
+    "https://www.city.sapporo.jp/shisei/5887/result/index.html"
+  ],
+  "01202": [
+    "https://www.city.hakodate.hokkaido.jp/category/bunya/gyoseimachizukuri/shigikai/",
+    "https://www.city.hakodate.hokkaido.jp/docs/2014011000230/",
+    "https://www.city.hakodate.hokkaido.jp/docs/2014030600237/",
+    "https://www.city.hakodate.hokkaido.jp/docs/2021110200089/"
+  ],
+  "01203": [
+    "https://www.city.otaru.lg.jp/categories/bunya/gikai/",
+    "https://www.city.otaru.lg.jp/docs/2021031500121/",
+    "https://www.city.otaru.lg.jp/categories/bunya/mayor/teisyutuyosangian/",
+    "https://www.city.otaru.lg.jp/docs/2020113000634/"
+  ],
+  "01204": [
+    "https://www.city.asahikawa.hokkaido.jp/council/index.html",
+    "https://www.city.asahikawa.hokkaido.jp/700/731/735/d067936.html",
+    "https://www.city.asahikawa.hokkaido.jp/council/6400/6410/index.html",
+    "https://www.city.asahikawa.hokkaido.jp/council/6400/6430/index.html"
+  ],
+  "01205": [
+    "https://www.city.muroran.lg.jp/administration/?category=82",
+    "https://www.city.muroran.lg.jp/administration/?category=410",
+    "https://www.city.muroran.lg.jp/administration/?content=4794",
+    "https://www.city.muroran.lg.jp/administration/?category=411"
+  ],
+  "01206": [
+    "https://www.city.kushiro.lg.jp/shigikai/index.html",
+    "https://www.city.kushiro.lg.jp/shigikai/goannai/1002846.html",
+    "https://www.city.kushiro.lg.jp/shigikai/kekka/1002853.html",
+    "https://www.city.kushiro.lg.jp/shisei/shisaku/1007011/index.html"
+  ],
+  "01207": [
+    "https://www.city.obihiro.hokkaido.jp/shisei/shigikai/index.html",
+    "https://www.city.obihiro.hokkaido.jp/shisei/shigikai/kaigi/1001294.html",
+    "https://www.city.obihiro.hokkaido.jp/shisei/shigikai/kaigi/1001281.html",
+    "https://www.city.obihiro.hokkaido.jp/shisei/shigikai/kouhou/1001333.html"
+  ],
+  "01208": [
+    "https://www.city.kitami.lg.jp/administration/town/category/?category=56",
+    "https://www.city.kitami.lg.jp/administration/town/detail.php?content=5905",
+    "https://www.city.kitami.lg.jp/administration/town/detail.php?content=9576",
+    "https://www.city.kitami.lg.jp/administration/town/detail.php?content=8391"
+  ],
+  "01209": [
+    "https://www.city.yubari.lg.jp/site/gikai/",
+    "https://www.city.yubari.lg.jp/site/gikai/1745.html",
+    "https://www.city.yubari.lg.jp/site/gikai/list70.html",
+    "https://www.city.yubari.lg.jp/site/gikai/list13.html"
+  ],
+  "01210": [
+    "https://www.city.iwamizawa.hokkaido.jp/soshiki/gikai_jimukyoku/iwamizawashigikai/index.html",
+    "https://www.city.iwamizawa.hokkaido.jp/soshiki/gikai_jimukyoku/iwamizawashigikai/2/index.html"
+  ],
+  "01211": [
+    "https://www.city.abashiri.hokkaido.jp/life/5/27/",
+    "https://www.city.abashiri.hokkaido.jp/site/gikai/1567.html",
+    "https://www.city.abashiri.hokkaido.jp/site/gikai/1566.html",
+    "https://www.city.abashiri.hokkaido.jp/site/gikai/1564.html"
+  ],
+  "01212": [
+    "https://www.e-rumoi.jp/gikai/index.html",
+    "https://www.e-rumoi.jp/gikai/gik_00032.html",
+    "https://www.e-rumoi.jp/gikai/cat_00004.html",
+    "https://www.e-rumoi.jp/gikai/page37_00013.html",
+    "https://www.e-rumoi.jp/gikai/gik_00036.html"
+  ],
+  "01213": [
+    "https://www.city.tomakomai.hokkaido.jp/shisei/gikai/",
+    "https://www.city.tomakomai.hokkaido.jp/gikai/shigikaidayori/minaosi.html",
+    "https://www.city.tomakomai.hokkaido.jp/gikai/kentoukai/dayoriarikata.html",
+    "https://www.city.tomakomai.hokkaido.jp/gikai/shigikaidayori/annkeitor2.html"
+  ],
+  "01214": [
+    "https://www.city.wakkanai.hokkaido.jp/gikai/",
+    "https://www.city.wakkanai.hokkaido.jp/gikai/annai/giketsukekka/index.html",
+    "https://www.city.wakkanai.hokkaido.jp/gikai/annai/giketsukekka/",
+    "https://www.city.wakkanai.hokkaido.jp/gikai/gikaijoho/gikaidayori/"
+  ],
+  "01215": [
+    "https://www.city.bibai.hokkaido.jp/"
+  ],
+  "01216": [
+    "https://www.city.ashibetsu.hokkaido.jp/shisei/gikai/",
+    "https://www.city.ashibetsu.hokkaido.jp/docs/4947.html",
+    "https://www.city.ashibetsu.hokkaido.jp/shisei/gikai/gigetsu/",
+    "https://www.city.ashibetsu.hokkaido.jp/gikai/giketsu/"
+  ],
+  "01217": [
+    "https://www.city.ebetsu.hokkaido.jp/life/4/27/146/",
+    "https://www.city.ebetsu.hokkaido.jp/site/gikai/456.html",
+    "https://www.city.ebetsu.hokkaido.jp/site/gikai/136965.html",
+    "https://www.city.ebetsu.hokkaido.jp/site/gikai/list122.html"
+  ],
+  "01218": [
+    "https://www.city.akabira.hokkaido.jp/docs/2013011700065b.html",
+    "https://www.city.akabira.hokkaido.jp/docs/2013011000349.html"
+  ],
+  "01219": [
+    "https://mombetsu.jp/gikai/",
+    "https://mombetsu.jp/gikai/minutes/",
+    "https://mombetsu.jp/gikai/minutes/?category=124",
+    "https://mombetsu.jp/gikai/minutes/?category=126"
+  ],
+  "01220": [
+    "https://www.city.shibetsu.lg.jp/soshikikarasagasu/gikaijimukyoku/index.html",
+    "https://www.city.shibetsu.lg.jp/soshikikarasagasu/gikaijimukyoku/kaigiannnai/index.html",
+    "https://www.city.shibetsu.lg.jp/soshikikarasagasu/gikaijimukyoku/kaigiannnai/7229.html",
+    "https://www.city.shibetsu.lg.jp/soshikikarasagasu/gikaijimukyoku/kaigiroku-giketukekka/index.html"
+  ],
+  "01221": [
+    "https://www.city.nayoro.lg.jp/"
+  ],
+  "01222": [
+    "https://www.city.mikasa.hokkaido.jp/assembly/",
+    "https://www.city.mikasa.hokkaido.jp/assembly/category/308.html",
+    "https://www.city.mikasa.hokkaido.jp/assembly/category/407.html",
+    "https://www.city.mikasa.hokkaido.jp/assembly/detail/00008867.html"
+  ],
+  "01223": [
+    "https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/gikai/nemuroshigi/index.html",
+    "https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/gikai/nemuroshigi/kaiginokekka/1427.html",
+    "https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/gikai/nemuroshigi/kaiginokekka/index.html",
+    "https://www.city.nemuro.hokkaido.jp/lifeinfo/kakuka/gikai/nemuroshigi/gikaikouhou/1586.html"
+  ],
+  "01224": [
+    "https://www.city.chitose.lg.jp/c70/1002791/1002819/index.html",
+    "https://www.city.chitose.lg.jp/c70/1002791/1002819/1002826/1003479.html",
+    "https://www.city.chitose.lg.jp/c70/1002791/1002819/1002826/index.html",
+    "https://www.city.chitose.lg.jp/c70/1002791/1002819/1002828/1004224.html"
+  ],
+  "01225": [
+    "https://www.city.takikawa.lg.jp/site/city-coucil-top/"
+  ],
+  "01226": [
+    "https://www.city.sunagawa.hokkaido.jp/shisei/shigikai/index.html",
+    "https://www.city.sunagawa.hokkaido.jp/shisei/shigikai/gian/",
+    "https://www.city.sunagawa.hokkaido.jp/shisei/shigikai/giketsukekka/",
+    "https://www.city.sunagawa.hokkaido.jp/shisei/shigikai/giketsukekka/index.html"
+  ],
+  "01227": [
+    "https://www.city.utashinai.hokkaido.jp/hotnews/category/152.html",
+    "https://www.city.utashinai.hokkaido.jp/hotnews/detail/00004628.html",
+    "https://www.city.utashinai.hokkaido.jp/hotnews/detail/00003817.html",
+    "https://www.city.utashinai.hokkaido.jp/hotnews/detail/00003386.html"
+  ],
+  "01228": [
+    "https://www.city.fukagawa.lg.jp/gikai/",
+    "https://www.city.fukagawa.lg.jp/gikai/gikai/i1r7hk00000007bv.html",
+    "https://www.city.fukagawa.lg.jp/gikai/gikai/i1r7hk0000000j6o.html",
+    "https://www.city.fukagawa.lg.jp/gikai/gikai/schedule/index.html"
+  ],
+  "01229": [
+    "https://www.city.furano.hokkaido.jp/shigikai/",
+    "https://www.city.furano.hokkaido.jp/shigikai/zokusei/gijiroku/",
+    "https://www.city.furano.hokkaido.jp/shigikai/kaigi/teireikai/",
+    "https://www.city.furano.hokkaido.jp/shigikai/tayori/gikai_tayori/"
+  ],
+  "01230": [
+    "https://www.noboribetsu-shigikai.org/",
+    "https://www.noboribetsu-shigikai.org/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A-%E3%81%A7%E3%81%83%E3%81%99%E3%81%8B%E3%81%99/",
+    "https://www.noboribetsu-shigikai.org/%E4%BC%9A%E8%AD%B0%E9%8C%B2/"
+  ],
+  "01231": [
+    "https://www.city.eniwa.hokkaido.jp/kurashi/shiseijoho/shigikai/index.html",
+    "https://www.city.eniwa.hokkaido.jp/kurashi/shiseijoho/shigikai/kaiginokekka/1/index.html",
+    "https://www.city.eniwa.hokkaido.jp/kurashi/shiseijoho/shigikai/kaiginogoannnai/giannitirann/shigikaiteishutsugian/index.html",
+    "https://www.city.eniwa.hokkaido.jp/kurashi/shiseijoho/shigikai/kaiginokekka/index.html"
+  ],
+  "01233": [
+    "https://www.city.date.hokkaido.jp/gikai/",
+    "https://www.city.date.hokkaido.jp/gikai/detail/00006929.html",
+    "https://www.city.date.hokkaido.jp/gikai/detail/00000254.html",
+    "https://www.city.date.hokkaido.jp/gikai/category/136.html"
+  ],
+  "01234": [
+    "https://www.city.kitahiroshima.hokkaido.jp/hotnews/category/39.html",
+    "https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00005080.html",
+    "https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00005078.html",
+    "https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00142682.html"
+  ],
+  "01235": [
+    "https://www.city.ishikari.hokkaido.jp/shisei/shiseiunei/1001908/index.html",
+    "https://www.city.ishikari.hokkaido.jp/shisei/shiseiunei/1001908/1001983/index.html",
+    "https://www.city.ishikari.hokkaido.jp/shisei/shiseiunei/1001908/1001982/1004333.html"
+  ],
+  "01236": [
+    "https://www.city.hokuto.hokkaido.jp/shisei/gikai/",
+    "https://www.city.hokuto.hokkaido.jp/shisei/gikai/gijiroku/kekka/",
+    "https://www.city.hokuto.hokkaido.jp/shisei/gikai/tayori/",
+    "https://www.city.hokuto.hokkaido.jp/shisei/gikai/gijiroku/kaigirokukensaku/"
+  ],
+  "01303": [
+    "https://www.town.tobetsu.hokkaido.jp/site/gikai/",
+    "https://www.town.tobetsu.hokkaido.jp/site/gikai/26103.html",
+    "https://www.town.tobetsu.hokkaido.jp/site/gikai/18717.html",
+    "https://www.town.tobetsu.hokkaido.jp/life/4/64/249/"
+  ],
+  "01304": [
+    "https://www.vill.shinshinotsu.hokkaido.jp/hotnews/category/40.html",
+    "https://www.vill.shinshinotsu.hokkaido.jp/hotnews/detail/00000288.html"
+  ],
+  "01331": [
+    "https://www.town.matsumae.hokkaido.jp/hotnews/category/115.html",
+    "https://www.town.matsumae.hokkaido.jp/hotnews/category/369.html",
+    "https://www.town.matsumae.hokkaido.jp/hotnews/detail/00000317.html"
+  ],
+  "01332": [
+    "https://www.town.fukushima.hokkaido.jp/gikai/",
+    "https://www.town.fukushima.hokkaido.jp/gikai/legislaturenews/"
+  ],
+  "01333": [
+    "https://www.town.shiriuchi.hokkaido.jp/chosei/gikai/"
+  ],
+  "01334": [
+    "https://www.town.kikonai.hokkaido.jp/gikai/",
+    "https://www.town.kikonai.hokkaido.jp/gikai/teireirinji/R8/1teirei.html",
+    "https://www.town.kikonai.hokkaido.jp/gikai/teireirinji/R8/4teirei.html",
+    "https://www.town.kikonai.hokkaido.jp/gikai/teireirinji/R8/3teirei.html"
+  ],
+  "01337": [
+    "https://www.town.nanae.hokkaido.jp/hotnews/category/214.html",
+    "https://www.town.nanae.hokkaido.jp/hotnews/detail/00000530.html",
+    "https://www.town.nanae.hokkaido.jp/hotnews/category/610.html",
+    "https://www.town.nanae.hokkaido.jp/hotnews/category/471.html"
+  ],
+  "01343": [
+    "https://www.town.shikabe.lg.jp/choseijoho/chogikai/index.html",
+    "https://www.town.shikabe.lg.jp/choseijoho/chogikai/951.html",
+    "https://www.town.shikabe.lg.jp/choseijoho/chogikai/1172.html"
+  ],
+  "01345": [
+    "https://www.town.hokkaido-mori.lg.jp/gyoseijoho/gikai/index.html",
+    "https://www.town.hokkaido-mori.lg.jp/soshiki/gikai/proceedings/proceedings/index.html",
+    "https://www.town.hokkaido-mori.lg.jp/soshiki/gikai/proceedings/committee/index.html",
+    "https://www.town.hokkaido-mori.lg.jp/soshiki/gikai/1/index.html"
+  ],
+  "01346": [
+    "https://www.town.yakumo.lg.jp/site/gikai/",
+    "https://www.town.yakumo.lg.jp/site/gikai/list25.html",
+    "https://www.town.yakumo.lg.jp/site/gikai/r801gikai9.html",
+    "https://www.town.yakumo.lg.jp/site/gikai/r8-kaigiroku-bunkou.html"
+  ],
+  "01347": [
+    "https://www.town.oshamambe.lg.jp/index.php"
+  ],
+  "01361": [
+    "https://www.hokkaido-esashi.jp/"
+  ],
+  "01362": [
+    "https://www.town.kaminokuni.lg.jp/hotnews/detail/00000345.html"
+  ],
+  "01363": [
+    "https://www.town.assabu.lg.jp/index.php"
+  ],
+  "01364": [
+    "https://www.town.otobe.lg.jp/section/gikai/index.html"
+  ],
+  "01367": [
+    "https://www.town.okushiri.lg.jp/hotnews/category/114.html"
+  ],
+  "01370": [
+    "https://www.town.imakane.lg.jp/"
+  ],
+  "01371": [
+    "https://www.town.setana.lg.jp/gikai/",
+    "https://www.town.setana.lg.jp/gikai/giketsu/",
+    "https://www.town.setana.lg.jp/gikai/news/57.html",
+    "https://www.town.setana.lg.jp/gikai/news/54.html"
+  ],
+  "01391": [
+    "https://www.vill.shimamaki.lg.jp/"
+  ],
+  "01392": [
+    "https://www.town.suttu.lg.jp/"
+  ],
+  "01393": [
+    "https://www.kuromatsunai.com/"
+  ],
+  "01394": [
+    "https://www.town.rankoshi.hokkaido.jp/administration/town/category/?category=48",
+    "https://www.town.rankoshi.hokkaido.jp/administration/town/detail.html?content=301",
+    "https://www.town.rankoshi.hokkaido.jp/administration/town/detail.html?content=306"
+  ],
+  "01395": [
+    "https://www.town.niseko.lg.jp/chosei/gikai/gikaidoua",
+    "https://www.town.niseko.lg.jp/chosei/gikai/schedule",
+    "https://www.town.niseko.lg.jp/chosei/gikai/schedule/",
+    "https://www.town.niseko.lg.jp/chosei/gikai/gikaidayori/"
+  ],
+  "01396": [
+    "https://www.vill.makkari.lg.jp/songikai/",
+    "https://www.vill.makkari.lg.jp/songikai/giketsu",
+    "https://www.vill.makkari.lg.jp/songikai/giketsu/",
+    "https://www.vill.makkari.lg.jp/songikai/gikaidayori/"
+  ],
+  "01397": [
+    "https://www.vill.rusutsu.lg.jp/hotnews/category/167.html",
+    "https://www.vill.rusutsu.lg.jp/hotnews/category/200.html",
+    "https://www.vill.rusutsu.lg.jp/hotnews/category/201.html"
+  ],
+  "01398": [
+    "https://www.town.kimobetsu.hokkaido.jp/town/category/?category=47",
+    "https://www.town.kimobetsu.hokkaido.jp/news/detail.php?news=196",
+    "https://www.town.kimobetsu.hokkaido.jp/news/detail.php?news=662"
+  ],
+  "01399": [
+    "https://www.town-kyogoku.jp/life/5/25/",
+    "https://www.town-kyogoku.jp/life/5/25/111/",
+    "https://www.town-kyogoku.jp/page/1073.html"
+  ],
+  "01400": [
+    "https://www.town.kutchan.hokkaido.jp/"
+  ],
+  "01401": [
+    "https://www.town.kyowa.hokkaido.jp/administration/?category=54"
+  ],
+  "01402": [
+    "https://www.town.iwanai.hokkaido.jp/%E7%94%BA%E6%94%BF%E6%83%85%E5%A0%B1/%E5%B2%A9%E5%86%85%E7%94%BA%E8%AD%B0%E4%BC%9A/",
+    "https://www.town.iwanai.hokkaido.jp/%E7%94%BA%E6%94%BF%E6%83%85%E5%A0%B1/%E5%B2%A9%E5%86%85%E7%94%BA%E8%AD%B0%E4%BC%9A/%E5%B2%A9%E5%86%85%E7%94%BA%E8%AD%B0%E4%BC%9A%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%9C%E8%AD%B0%E4%BA%8B%E6%97%A5%E7%A8%8B%EF%BC%88%E6%A1%88%EF%BC%89%EF%BC%9E/",
+    "https://www.town.iwanai.hokkaido.jp/%E7%94%BA%E6%94%BF%E6%83%85%E5%A0%B1/%E5%B2%A9%E5%86%85%E7%94%BA%E8%AD%B0%E4%BC%9A/%E5%B2%A9%E5%86%85%E7%94%BA%E8%AD%B0%E4%BC%9A%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%9C%E4%BC%9A%E6%9C%9F%E6%97%A5%E7%A8%8B%EF%BC%88%E6%A1%88%EF%BC%89%EF%BC%9E/",
+    "https://www.town.iwanai.hokkaido.jp/%E7%94%BA%E6%94%BF%E6%83%85%E5%A0%B1/%E5%B2%A9%E5%86%85%E7%94%BA%E8%AD%B0%E4%BC%9A/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A/"
+  ],
+  "01403": [
+    "https://www.vill.tomari.hokkaido.jp/machizukuri/gikai/gikaidayori/"
+  ],
+  "01404": [
+    "https://www.vill.kamoenai.hokkaido.jp/hotnews/detail/00000902.html",
+    "https://www.vill.kamoenai.hokkaido.jp/hotnews/detail/00001564.html",
+    "https://www.vill.kamoenai.hokkaido.jp/hotnews/detail/00001514.html",
+    "https://www.vill.kamoenai.hokkaido.jp/hotnews/detail/00001525.html"
+  ],
+  "01405": [
+    "https://www.town.shakotan.lg.jp/contents/content0048.html",
+    "https://www.town.shakotan.lg.jp/contents/content0730.html",
+    "https://www.town.shakotan.lg.jp/contents/content0659.html"
+  ],
+  "01406": [
+    "https://www.town.furubira.lg.jp/town/detail.php?id=57",
+    "https://www.town.furubira.lg.jp/town/detail.php?id=58",
+    "https://www.town.furubira.lg.jp/town/detail.php?id=59"
+  ],
+  "01407": [
+    "https://www.town.niki.hokkaido.jp/section/gikai/index.html",
+    "https://www.town.niki.hokkaido.jp/section/gikai/irv97600000004q2.html",
+    "https://www.town.niki.hokkaido.jp/section/gikai/irv97600000004s6.html"
+  ],
+  "01408": [
+    "https://www.town.yoichi.hokkaido.jp/gikai/",
+    "https://www.town.yoichi.hokkaido.jp/gikai/kaigikekka/2017-0419-1753-26.html",
+    "https://www.town.yoichi.hokkaido.jp/gikai/kaigikekka/2017-0419-1822-26.html",
+    "https://www.town.yoichi.hokkaido.jp/gikai/kaigikekka/"
+  ],
+  "01409": [
+    "https://www.akaigawa.com/kurashi/gikai_jimukyoku/index19.html"
+  ],
+  "01423": [
+    "https://www.town.nanporo.hokkaido.jp/about/politics/council/"
+  ],
+  "01424": [
+    "https://www.town.naie.hokkaido.jp/gikai/",
+    "https://www.town.naie.hokkaido.jp/gikai/g_kaigiroku/",
+    "https://www.town.naie.hokkaido.jp/gikai/g_kaigi/",
+    "https://www.town.naie.hokkaido.jp/gikai/g_tayori/"
+  ],
+  "01425": [
+    "https://town.kamisunagawa.hokkaido.jp/gikai_jimukyoku/index.html",
+    "https://town.kamisunagawa.hokkaido.jp/gikai_jimukyoku/kekka/index.html",
+    "https://town.kamisunagawa.hokkaido.jp/gikai_jimukyoku/dayori/511.html",
+    "https://town.kamisunagawa.hokkaido.jp/gikai_jimukyoku/kekka/rinji/index.html"
+  ],
+  "01427": [
+    "https://www.town.yuni.lg.jp/chosei/gikai",
+    "https://www.town.yuni.lg.jp/chosei/gikai/teireikai",
+    "https://www.town.yuni.lg.jp/chosei/gikai/gikaidayori-index/gikaidayori0702",
+    "https://www.town.yuni.lg.jp/chosei/gikai/gikaidayori-index/gikaidayori0505",
+    "https://www.town.yuni.lg.jp/chosei/gikai/rinjikai"
+  ],
+  "01428": [
+    "https://www.maoi-net.jp/gikai/",
+    "https://www.maoi-net.jp/gikai/kekka/",
+    "https://www.maoi-net.jp/gikai/seijirinri.html",
+    "https://www.maoi-net.jp/gikai/dayori/"
+  ],
+  "01429": [
+    "https://www.town.kuriyama.hokkaido.jp/"
+  ],
+  "01430": [
+    "https://www.town.tsukigata.hokkaido.jp/life/6/23/111/"
+  ],
+  "01431": [
+    "https://www.town.urausu.hokkaido.jp/kurashi/gyosei/urausutyo/index.html",
+    "https://www.town.urausu.hokkaido.jp/kurashi/gyosei/urausutyo/gikaidayori.html"
+  ],
+  "01432": [
+    "https://www.town.shintotsukawa.lg.jp/hotnews/category/212.html",
+    "https://www.town.shintotsukawa.lg.jp/hotnews/detail/00000610.html",
+    "https://www.town.shintotsukawa.lg.jp/hotnews/category/225.html",
+    "https://www.town.shintotsukawa.lg.jp/hotnews/category/224.html"
+  ],
+  "01433": [
+    "https://www.town.moseushi.hokkaido.jp/gikai/index.html",
+    "https://www.town.moseushi.hokkaido.jp/gikai/gijiroku/index.html",
+    "https://www.town.moseushi.hokkaido.jp/gikai/gikai-dayori/",
+    "https://www.town.moseushi.hokkaido.jp/gikai/gikai-dayori/index.html"
+  ],
+  "01434": [
+    "https://www.town.chippubetsu.hokkaido.jp/category/single.html?category=town&content_category=42",
+    "https://www.town.chippubetsu.hokkaido.jp/category/detail.html?category=town&content=229",
+    "https://www.town.chippubetsu.hokkaido.jp/category/detail.html?category=town&content=577"
+  ],
+  "01436": [
+    "https://www.town.uryu.hokkaido.jp/site/gikai/",
+    "https://www.town.uryu.hokkaido.jp/site/gikai/result/"
+  ],
+  "01437": [
+    "https://www.town.hokuryu.hokkaido.jp/chosei/gikai-gaiyou/",
+    "https://www.town.hokuryu.hokkaido.jp/chosei/6551/"
+  ],
+  "01438": [
+    "https://www.town.numata.hokkaido.jp/section/gikai/index.html"
+  ],
+  "01452": [
+    "https://www.town.takasu.hokkaido.jp/life/4/18/",
+    "https://www.town.takasu.hokkaido.jp/site/gikai/7750.html",
+    "https://www.town.takasu.hokkaido.jp/site/gikai/list40-116.html"
+  ],
+  "01453": [
+    "https://www.town.higashikagura.lg.jp/c2_kurashi/shisetsu/gikai/",
+    "https://www.town.higashikagura.lg.jp/docs/12458.html",
+    "https://www.town.higashikagura.lg.jp/docs/11432.html",
+    "https://www.town.higashikagura.lg.jp/docs/11933.html"
+  ],
+  "01454": [
+    "https://www.town.tohma.hokkaido.jp/parliament",
+    "https://www.town.tohma.hokkaido.jp/parliament/02"
+  ],
+  "01455": [
+    "https://www.town.pippu.hokkaido.jp/cms/section/gikai/index.html"
+  ],
+  "01456": [
+    "https://www.town.aibetsu.hokkaido.jp/05",
+    "https://www.town.aibetsu.hokkaido.jp/04/05"
+  ],
+  "01457": [
+    "https://www.town.hokkaido-kamikawa.lg.jp/section/gikai/index.html",
+    "https://www.town.hokkaido-kamikawa.lg.jp/section/gikai/chs8120000000ynr.html"
+  ],
+  "01458": [
+    "https://town.higashikawa.hokkaido.jp/"
+  ],
+  "01459": [
+    "https://town.biei.hokkaido.jp/administration/parliament/",
+    "https://town.biei.hokkaido.jp/administration/parliament/proceedings/"
+  ],
+  "01460": [
+    "https://www.town.kamifurano.hokkaido.jp/index.php?id=26"
+  ],
+  "01461": [
+    "https://www.town.nakafurano.lg.jp/hotnews/category/154.html",
+    "https://www.town.nakafurano.lg.jp/hotnews/detail/00000136.html"
+  ],
+  "01462": [
+    "https://www.town.minamifurano.hokkaido.jp/"
+  ],
+  "01463": [
+    "https://www.vill.shimukappu.lg.jp/shimukappu/category/nmudtq0000001pzr.html",
+    "https://www.vill.shimukappu.lg.jp/shimukappu/section/gikai/nmudtq000000cgh1.html?cp=nmudtq0000001pzr&cs=c3",
+    "https://www.vill.shimukappu.lg.jp/shimukappu/section/gikai/nmudtq000000cgh1.html",
+    "https://www.vill.shimukappu.lg.jp/shimukappu/section/gikai/nmudtq0000005czm.html"
+  ],
+  "01464": [
+    "https://www.town.wassamu.hokkaido.jp/congress-secretariat/",
+    "https://www.town.wassamu.hokkaido.jp/congress-secretariat/kohomonita/",
+    "https://www.town.wassamu.hokkaido.jp/congress-secretariat/2026/08/05/gikaidayori122-2-2/",
+    "https://www.town.wassamu.hokkaido.jp/congress-secretariat/2026/11/24/gikaidayori125/"
+  ],
+  "01465": [
+    "https://www.town.kembuchi.hokkaido.jp/gikai/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A/",
+    "https://www.town.kembuchi.hokkaido.jp/%E2%86%92%E3%80%802016%E5%B9%B4%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A/",
+    "https://www.town.kembuchi.hokkaido.jp/%E2%86%92%E3%80%802017%E5%B9%B4%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A/",
+    "https://www.town.kembuchi.hokkaido.jp/%E2%86%92%E3%80%802015%E5%B9%B4%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A/"
+  ],
+  "01468": [
+    "https://www.town.shimokawa.hokkaido.jp/section/gikai/",
+    "https://www.town.shimokawa.hokkaido.jp/section/2022/10/post-133-1.html",
+    "https://www.town.shimokawa.hokkaido.jp/section/2021/08/post-133-1.html",
+    "https://www.town.shimokawa.hokkaido.jp/section/2022/05/3-16.html"
+  ],
+  "01469": [
+    "https://www.town.bifuka.hokkaido.jp/cms/section/gikai/index.html"
+  ],
+  "01470": [
+    "https://www.vill.otoineppu.hokkaido.jp/kakuka/gikaijimu/index.html"
+  ],
+  "01471": [
+    "https://www.town.nakagawa.hokkaido.jp/section/gikaijimukyoku/index.html",
+    "https://www.town.nakagawa.hokkaido.jp/section/gikaijimukyoku/b02d3l0000002cu1.html"
+  ],
+  "01472": [
+    "https://www.town.horokanai.hokkaido.jp/information/gikai1"
+  ],
+  "01481": [
+    "https://www.town.mashike.hokkaido.jp/division/gikai/index.html",
+    "https://www.town.mashike.hokkaido.jp/division/gikai/1544764511.html"
+  ],
+  "01482": [
+    "https://www.town.obira.hokkaido.jp/hotnews/category/308.html",
+    "https://www.town.obira.hokkaido.jp/hotnews/detail/00004061.html"
+  ],
+  "01483": [
+    "https://www.town.tomamae.lg.jp/"
+  ],
+  "01484": [
+    "https://www.town.haboro.lg.jp/gikai-iinkai/gikai/index.html",
+    "https://www.town.haboro.lg.jp/gikai-iinkai/gikai/gijiroku/index.html",
+    "https://www.town.haboro.lg.jp/gikai-iinkai/gikai/gijiroku/"
+  ],
+  "01485": [
+    "https://www.vill.shosanbetsu.lg.jp/topics/gikaijimu/"
+  ],
+  "01486": [
+    "https://www.town.embetsu.hokkaido.jp/docs/4215.html"
+  ],
+  "01487": [
+    "https://www.teshiotown.hokkaido.jp/?page_id=480",
+    "https://www.teshiotown.hokkaido.jp/?page_id=485"
+  ],
+  "01511": [
+    "https://www.vill.sarufutsu.hokkaido.jp/hotnews/category/113.html",
+    "https://www.vill.sarufutsu.hokkaido.jp/hotnews/category/187.html",
+    "https://www.vill.sarufutsu.hokkaido.jp/hotnews/category/182.html",
+    "https://www.vill.sarufutsu.hokkaido.jp/hotnews/detail/00000383.html"
+  ],
+  "01512": [
+    "https://www.town.hamatonbetsu.hokkaido.jp/"
+  ],
+  "01513": [
+    "https://www.town.nakatombetsu.hokkaido.jp/bunya/5817/",
+    "https://www.town.nakatombetsu.hokkaido.jp/bunya/7360/",
+    "https://www.town.nakatombetsu.hokkaido.jp/bunya/5988/"
+  ],
+  "01514": [
+    "https://www.esashi.jp/gikai/",
+    "https://www.esashi.jp/gikai/meeting/nittei.html",
+    "https://www.esashi.jp/gikai/meeting/minutes.html",
+    "https://www.esashi.jp/gikai/meeting/"
+  ],
+  "01516": [
+    "https://www.town.toyotomi.hokkaido.jp/section/gikaijimukyoku/index.html",
+    "https://www.town.toyotomi.hokkaido.jp/section/gikaijimukyoku/ufvuj5000000101a.html"
+  ],
+  "01517": [
+    "https://www.town.rebun.hokkaido.jp/hotnews/category/113.html",
+    "https://www.town.rebun.hokkaido.jp/hotnews/detail/00001825.html"
+  ],
+  "01518": [
+    "https://www.town.rishiri.hokkaido.jp/2s_index.htm"
+  ],
+  "01519": [
+    "https://www.town.rishirifuji.hokkaido.jp/rishirifuji/1189.htm"
+  ],
+  "01520": [
+    "https://www.town.horonobe.lg.jp/www4/section/gikai/index.html",
+    "https://www.town.horonobe.lg.jp/www4/section/gikai/le009f0000008bdy.html",
+    "https://www.town.horonobe.lg.jp/www4/section/gikai/le009f0000008a13.html",
+    "https://www.town.horonobe.lg.jp/www4/section/gikai/le009f0000008b00.html"
+  ],
+  "01543": [
+    "https://www.town.bihoro.hokkaido.jp/site/gikai/",
+    "https://www.town.bihoro.hokkaido.jp/site/gikai/1097.html",
+    "https://www.town.bihoro.hokkaido.jp/site/gikai/1096.html",
+    "https://www.town.bihoro.hokkaido.jp/site/gikai/9643.html"
+  ],
+  "01544": [
+    "https://www.town.tsubetsu.hokkaido.jp/choseijoho/tsubetsugikai/index.html",
+    "https://www.town.tsubetsu.hokkaido.jp/soshiki/gikai_kansaiin/5/index.html",
+    "https://www.town.tsubetsu.hokkaido.jp/choseijoho/tsubetsugikai/5/index.html"
+  ],
+  "01545": [
+    "https://www.town.shari.hokkaido.jp/"
+  ],
+  "01546": [
+    "https://www.town.kiyosato.hokkaido.jp/administration/?category=67",
+    "https://www.town.kiyosato.hokkaido.jp/administration/?category=94",
+    "https://www.town.kiyosato.hokkaido.jp/administration/?content=528",
+    "https://www.town.kiyosato.hokkaido.jp/administration/?content=526"
+  ],
+  "01547": [
+    "https://www.town.koshimizu.hokkaido.jp/gikai/",
+    "https://www.town.koshimizu.hokkaido.jp/gikai/detail/00011140.html",
+    "https://www.town.koshimizu.hokkaido.jp/gikai/category/505.html",
+    "https://www.town.koshimizu.hokkaido.jp/gikai/detail/00009799.html"
+  ],
+  "01549": [
+    "https://www.town.kunneppu.hokkaido.jp/gikai/index.html",
+    "https://www.town.kunneppu.hokkaido.jp/gikai/gikaidayori/",
+    "https://www.town.kunneppu.hokkaido.jp/gikai/kaigiroku/",
+    "https://www.town.kunneppu.hokkaido.jp/gikai/info/3970.html"
+  ],
+  "01550": [
+    "https://www.town.oketo.hokkaido.jp/gikai/",
+    "https://www.town.oketo.hokkaido.jp/gikai/shingikekka/",
+    "https://www.town.oketo.hokkaido.jp/gikai/shingikekka/H29_shingi/",
+    "https://www.town.oketo.hokkaido.jp/gikai/shingikekka/R03_sinngi/"
+  ],
+  "01552": [
+    "https://www.town.saroma.hokkaido.jp/gikai/",
+    "https://www.town.saroma.hokkaido.jp/gikai/hongikai/giketsukekka/",
+    "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/",
+    "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/index.html"
+  ],
+  "01555": [
+    "https://engaru.jp/information/page.php?id=396",
+    "https://engaru.jp/information/page.php?id=534",
+    "https://engaru.jp/information/page.php?id=398"
+  ],
+  "01559": [
+    "https://www.town.yubetsu.lg.jp/administration/town/category/?category=12",
+    "https://www.town.yubetsu.lg.jp/administration/town/detail.html?content=516",
+    "https://www.town.yubetsu.lg.jp/administration/town/detail.html?content=280"
+  ],
+  "01560": [
+    "https://www.town.takinoue.hokkaido.jp/gikai/",
+    "https://www.town.takinoue.hokkaido.jp/gikai/kekka/",
+    "https://www.town.takinoue.hokkaido.jp/gikai/kekka/20260121/20260310.html",
+    "https://www.town.takinoue.hokkaido.jp/gikai/kekka/20260121/20260714.html"
+  ],
+  "01561": [
+    "https://www.town.okoppe.lg.jp/cms/section/gikai/index.html"
+  ],
+  "01562": [
+    "https://www.vill.nishiokoppe.lg.jp/section/gikai/index.html",
+    "https://www.vill.nishiokoppe.lg.jp/section/kyouiku/feeuub00000dgrzh.html"
+  ],
+  "01563": [
+    "https://www.town.oumu.hokkaido.jp/gyoseijoho/omuchogikai/index.html",
+    "https://www.town.oumu.hokkaido.jp/gyoseijoho/omuchogikai/893.html",
+    "https://www.town.oumu.hokkaido.jp/gyoseijoho/omuchogikai/2478.html"
+  ],
+  "01564": [
+    "https://www.town.ozora.hokkaido.jp/soshiki/1002/1/index.html",
+    "https://www.town.ozora.hokkaido.jp/soshiki/1002/1/5/818.html",
+    "https://www.town.ozora.hokkaido.jp/soshiki/1002/1/5/1/819.html",
+    "https://www.town.ozora.hokkaido.jp/soshiki/1002/1/4/index.html"
+  ],
+  "01571": [
+    "https://www.town.toyoura.hokkaido.jp/hotnews/category/167.html",
+    "https://www.town.toyoura.hokkaido.jp/hotnews/category/308.html",
+    "https://www.town.toyoura.hokkaido.jp/hotnews/category/268.html"
+  ],
+  "01575": [
+    "https://www.town.sobetsu.lg.jp/gikai.html"
+  ],
+  "01578": [
+    "https://www.town.shiraoi.hokkaido.jp/town/51"
+  ],
+  "01581": [
+    "https://www.town.atsuma.lg.jp/life/5/35/",
+    "https://www.town.atsuma.lg.jp/site/gikai/list24-54.html",
+    "https://www.town.atsuma.lg.jp/site/gikai/list23-46.html"
+  ],
+  "01584": [
+    "https://www.town.toyako.hokkaido.jp/"
+  ],
+  "01585": [
+    "https://www.town.abira.lg.jp/gyosei/gikai",
+    "https://www.town.abira.lg.jp/gyosei/kaigiroku"
+  ],
+  "01586": [
+    "https://www.town.mukawa.lg.jp/1045.htm",
+    "https://www.town.mukawa.lg.jp/2872.htm",
+    "https://www.town.mukawa.lg.jp/item/4544.htm",
+    "https://www.town.mukawa.lg.jp/1110.htm"
+  ],
+  "01601": [
+    "https://www.town.hidaka.hokkaido.jp/administration/?category=82",
+    "https://www.town.hidaka.hokkaido.jp/administration/?category=235",
+    "https://www.town.hidaka.hokkaido.jp/administration/?category=105",
+    "https://www.town.hidaka.hokkaido.jp/administration/?category=153"
+  ],
+  "01602": [
+    "https://www.town.biratori.hokkaido.jp/choseijoho/biratorichogikai/index.html",
+    "https://www.town.biratori.hokkaido.jp/choseijoho/biratorichogikai/gikainokatsudo/1505.html",
+    "https://www.town.biratori.hokkaido.jp/soshikikarasagasu/gikaijimukyoku/gijikakari_shomugakari/1/1/2/index.html",
+    "https://www.town.biratori.hokkaido.jp/choseijoho/biratorichogikai/1517.html"
+  ],
+  "01604": [
+    "https://www.niikappu.jp/gyose/gikai/index.html",
+    "https://www.niikappu.jp/gyose/gikai/gikai_kaigiroku.html"
+  ],
+  "01607": [
+    "https://www.town.urakawa.hokkaido.jp/gyosei/council/",
+    "https://www.town.urakawa.hokkaido.jp/gyosei/administration/?category=129",
+    "https://www.town.urakawa.hokkaido.jp/gyosei/council/?category=157",
+    "https://www.town.urakawa.hokkaido.jp/gyosei/news/detail.html?content=1069"
+  ],
+  "01608": [
+    "https://www.samani.jp/"
+  ],
+  "01609": [
+    "https://www.town.erimo.lg.jp/section/gikai/tayori.html"
+  ],
+  "01610": [
+    "https://www.shinhidaka-hokkaido.jp/gikai/",
+    "https://www.shinhidaka-hokkaido.jp/gikai/detail/00000185.html"
+  ],
+  "01631": [
+    "https://www.town.otofuke.hokkaido.jp/machi/gikai/",
+    "https://www.town.otofuke.hokkaido.jp/gikai/kekka/",
+    "https://www.town.otofuke.hokkaido.jp/gikai/gikaidayori/",
+    "https://www.town.otofuke.hokkaido.jp/gikai/gikaidayori/application.html"
+  ],
+  "01632": [
+    "https://www.shihoro.jp/town/category/?category=18",
+    "https://www.shihoro.jp/assembly/giketsu/",
+    "https://www.shihoro.jp/assembly/public/",
+    "https://www.shihoro.jp/assembly/minutes/"
+  ],
+  "01633": [
+    "https://www.kamishihoro.jp/gikai/",
+    "https://www.kamishihoro.jp/gikai/result",
+    "https://www.kamishihoro.jp/page/00000151",
+    "https://www.kamishihoro.jp/page/00000153"
+  ],
+  "01634": [
+    "https://www.town.shikaoi.lg.jp/gikai/",
+    "https://www.town.shikaoi.lg.jp/gikai/giketsu/",
+    "https://www.town.shikaoi.lg.jp/gikai/nittei/",
+    "https://www.town.shikaoi.lg.jp/gikai/news/"
+  ],
+  "01635": [
+    "https://shintoku-town.jp/gyousei/gikai/",
+    "https://shintoku-town.jp/gyousei/gikai/giketsu",
+    "https://shintoku-town.jp/gyousei/gikai/giketsu/",
+    "https://shintoku-town.jp/gyousei/gikai/gikaigian/"
+  ],
+  "01636": [
+    "https://www.town.shimizu.hokkaido.jp/gikai/",
+    "https://www.town.shimizu.hokkaido.jp/gikai/schedule/",
+    "https://www.town.shimizu.hokkaido.jp/gikai/public/",
+    "https://www.town.shimizu.hokkaido.jp/gikai/proceeding/"
+  ],
+  "01637": [
+    "https://mgikai.memuro.net/gikai.htm",
+    "https://mgikai.memuro.net/public/letters.html"
+  ],
+  "01638": [
+    "https://www.vill.nakasatsunai.hokkaido.jp/"
+  ],
+  "01639": [
+    "https://www.sarabetsu.jp/gikai/",
+    "https://www.sarabetsu.jp/gikai/singikekka/",
+    "https://www.sarabetsu.jp/gikai/koho/",
+    "https://www.sarabetsu.jp/gikai/kaigiroku/"
+  ],
+  "01641": [
+    "https://www.town.taiki.hokkaido.jp/choseijoho/taikichogikai/index.html",
+    "https://www.town.taiki.hokkaido.jp/choseijoho/taikichogikai/1698.html",
+    "https://www.town.taiki.hokkaido.jp/choseijoho/taikichogikai/1700.html"
+  ],
+  "01642": [
+    "https://www.town.hiroo.lg.jp/"
+  ],
+  "01643": [
+    "https://www.town.makubetsu.lg.jp/gikai/",
+    "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/",
+    "https://www.town.makubetsu.lg.jp/gikai/hongikai/shingikekka/",
+    "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/"
+  ],
+  "01644": [
+    "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/",
+    "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/info/11194.html",
+    "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/index.html",
+    "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/"
+  ],
+  "01645": [
+    "https://www.toyokoro.jp/site/gikai/",
+    "https://www.toyokoro.jp/site/gikai/1010.html",
+    "https://www.toyokoro.jp/site/gikai/1316.html"
+  ],
+  "01646": [
+    "https://www.town.honbetsu.hokkaido.jp/web/parliament/index.html",
+    "https://www.town.honbetsu.hokkaido.jp/web/parliament/parliament02.html",
+    "https://www.town.honbetsu.hokkaido.jp/web/parliament/parliament04.html",
+    "https://www.town.honbetsu.hokkaido.jp/web/parliament/parliament06.html"
+  ],
+  "01647": [
+    "https://www.town.ashoro.hokkaido.jp/gikai/",
+    "https://www.town.ashoro.hokkaido.jp/gikai/page_5.html",
+    "https://www.town.ashoro.hokkaido.jp/gikai/about/gikaidayori/index.html",
+    "https://www.town.ashoro.hokkaido.jp/gikai/about/gikaidayori/"
+  ],
+  "01648": [
+    "https://www.rikubetsu.jp/gikai/",
+    "https://www.rikubetsu.jp/gikai/giketu_kekka/",
+    "https://www.rikubetsu.jp/gikai/kaigiroku/"
+  ],
+  "01649": [
+    "https://www.urahoro.jp/gikai/",
+    "https://www.urahoro.jp/council/?category=294",
+    "https://www.urahoro.jp/council/?category=254",
+    "https://www.urahoro.jp/council/?category=119"
+  ],
+  "01661": [
+    "https://www.town.kushiro.lg.jp/"
+  ],
+  "01662": [
+    "https://www.akkeshi-town.jp/chogikai/",
+    "https://www.akkeshi-town.jp/chogikai/news/",
+    "https://www.akkeshi-town.jp/chogikai/minutes/",
+    "https://www.akkeshi-town.jp/chogikai/minutes/r6/"
+  ],
+  "01663": [
+    "https://www.townhamanaka.jp/kakuka/gikaijimukyoku/index.html",
+    "https://www.townhamanaka.jp/gyousei/kaigi/index.html",
+    "https://www.townhamanaka.jp/gyousei/gikaidayori/index.html"
+  ],
+  "01664": [
+    "https://town.shibecha.hokkaido.jp/top/"
+  ],
+  "01665": [
+    "https://www.town.teshikaga.hokkaido.jp/kurashi/soshikiichiran/gikaijimukyoku/index.html",
+    "https://www.town.teshikaga.hokkaido.jp/kurashi/soshikiichiran/gikaijimukyoku/1/gikaidayori/919.html",
+    "https://www.town.teshikaga.hokkaido.jp/kurashi/soshikiichiran/gikaijimukyoku/1/gikaidayori/index.html"
+  ],
+  "01667": [
+    "https://www.vill.tsurui.lg.jp/muranoshokai_sonsei/tsuruimuragikai/index.html",
+    "https://www.vill.tsurui.lg.jp/muranoshokai_sonsei/tsuruimuragikai/gikaidayori/index.html"
+  ],
+  "01668": [
+    "https://www.town.shiranuka.lg.jp/gyosei/category/nfml630000000de2.html",
+    "https://www.town.shiranuka.lg.jp/section/gikai/nfml630000000nxl.html"
+  ],
+  "01691": [
+    "https://betsukai.jp/"
+  ],
+  "01692": [
+    "https://www.nakashibetsu.jp/"
+  ],
+  "01693": [
+    "https://www.shibetsutown.jp/administration/?category=52",
+    "https://www.shibetsutown.jp/administration/?content=134",
+    "https://www.shibetsutown.jp/administration/?content=1032",
+    "https://www.shibetsutown.jp/administration/?content=971"
+  ],
+  "01694": [
+    "https://www.rausu-town.jp/pages/cat/29",
+    "https://www.rausu-town.jp/pages/view/149",
+    "https://www.rausu-town.jp/pages/view/151"
+  ],
+  "02201": [
+    "https://www.city.aomori.aomori.jp/gikai/index.html",
+    "https://www.city.aomori.aomori.jp/gikai/kakonogikaijoukyou/1007129/index.html",
+    "https://www.city.aomori.aomori.jp/gikai/kouhou_kouchou/1007310/1007311.html",
+    "https://www.city.aomori.aomori.jp/gikai/kouhou_kouchou/1007310/index.html"
+  ],
+  "02202": [
+    "https://www.city.hirosaki.aomori.jp/gikai/",
+    "https://www.city.hirosaki.aomori.jp/gikai/gikaidayori.html",
+    "https://www.city.hirosaki.aomori.jp/gikai/iinkaikaigiroku.html"
+  ],
+  "02203": [
+    "https://www.city.hachinohe.aomori.jp/gyoseijoho/hachinoheshigikai/index.html",
+    "https://www.city.hachinohe.aomori.jp/gyoseijoho/hachinoheshigikai/honkaigi/14502.html",
+    "https://www.city.hachinohe.aomori.jp/gyoseijoho/johokokai/shichoteishutsugian/index.html",
+    "https://www.city.hachinohe.aomori.jp/gyoseijoho/hachinoheshigikai/honkaigi/9036.html"
+  ],
+  "02204": [
+    "https://www.city.kuroishi.aomori.jp/shisei/gikai/index.html",
+    "https://www.city.kuroishi.aomori.jp/shisei/gikai/gikai_kaigiroku.html",
+    "https://www.city.kuroishi.aomori.jp/shisei/gikai/gikaidayori.html"
+  ],
+  "02205": [
+    "https://www.city.goshogawara.lg.jp/gikai/index.html",
+    "https://www.city.goshogawara.lg.jp/gikai/1-1honnkaigikaisaijoukyou.html",
+    "https://www.city.goshogawara.lg.jp/gikai/gikaidayori.html"
+  ],
+  "02206": [
+    "https://www.city.towada.lg.jp/shisei/gikai/",
+    "https://www.city.towada.lg.jp/shisei/gikai/gikaidayori/",
+    "https://www.city.towada.lg.jp/shisei/gikai/gikaidayori/index.html",
+    "https://www.city.towada.lg.jp/shisei/gikai/gikaidayori/2026-1030-1838-176.html"
+  ],
+  "02207": [
+    "https://www.city.misawa.lg.jp/index.cfm/24,html",
+    "https://www.city.misawa.lg.jp/index.cfm/24,31575,118,420,html",
+    "https://www.city.misawa.lg.jp/index.cfm/10,56459,40,203,html",
+    "https://www.city.misawa.lg.jp/index.cfm/24,11423,118,420,html"
+  ],
+  "02208": [
+    "https://www.city.mutsu.lg.jp/gikai/",
+    "https://www.city.mutsu.lg.jp/gikai/letter/",
+    "https://www.city.mutsu.lg.jp/gikai/letter/index.html",
+    "https://www.city.mutsu.lg.jp/gikai/letter/244teireikai_gikaidayori.html"
+  ],
+  "02209": [
+    "https://www.city.tsugaru.aomori.jp/joho/mokuteki/administration/shigikai/index.html",
+    "https://www.city.tsugaru.aomori.jp/joho/mokuteki/administration/shigikai/gikaidayori/index.html",
+    "https://www.city.tsugaru.aomori.jp/joho/mokuteki/administration/shigikai/kaigiroku/index.html",
+    "https://www.city.tsugaru.aomori.jp/joho/mokuteki/administration/shigikai/gikaidayori/5851.html"
+  ],
+  "02210": [
+    "https://www.city.hirakawa.lg.jp/jouhou/gikai/index.html",
+    "https://www.city.hirakawa.lg.jp/jouhou/gikai/nittei/kekka.html",
+    "https://www.city.hirakawa.lg.jp/jouhou/gikai/tayori/past.html",
+    "https://www.city.hirakawa.lg.jp/jouhou/gikai/tayori/index.html"
+  ],
+  "02301": [
+    "https://www.town.hiranai.aomori.jp/chosei/gikai/index.html",
+    "https://www.town.hiranai.aomori.jp/chosei/gikai/1429.html",
+    "https://www.town.hiranai.aomori.jp/chosei/gikai/1422.html"
+  ],
+  "02303": [
+    "https://www.town.imabetsu.lg.jp/gyousei/gikai/seigan.html",
+    "https://www.town.imabetsu.lg.jp/gyousei/gikai/2025-0317-1111-1.html",
+    "https://www.town.imabetsu.lg.jp/gyousei/gikai/dayori.html"
+  ],
+  "02304": [
+    "https://www.vill.yomogita.lg.jp/sonsei/gikai/",
+    "https://www.vill.yomogita.lg.jp/sonsei/gikai/gijiroku.html",
+    "https://www.vill.yomogita.lg.jp/sonsei/gikai/letter.html"
+  ],
+  "02307": [
+    "https://www.town.sotogahama.lg.jp/gyosei/gikai/index.html",
+    "https://www.town.sotogahama.lg.jp/gyosei/gikai/gikai_dayori.html"
+  ],
+  "02321": [
+    "https://www.town.ajigasawa.lg.jp/about_town/gikai/index.html",
+    "https://www.town.ajigasawa.lg.jp/about_town/gikai/gikaikohoajigasawa.html",
+    "https://www.town.ajigasawa.lg.jp/about_town/gikai/gikai-kaigiroku.html"
+  ],
+  "02323": [
+    "https://www.town.fukaura.lg.jp/category/bunya/gikai/",
+    "https://www.town.fukaura.lg.jp/doc/2024090200018/",
+    "https://www.town.fukaura.lg.jp/category/bunya/gikai/kouhou/",
+    "https://www.town.fukaura.lg.jp/category/bunya/gikai/teireikai/"
+  ],
+  "02343": [
+    "https://www.nishimeya.jp/sonseijoho/songikai/index.html"
+  ],
+  "02361": [
+    "https://www.town.fujisaki.lg.jp/index.cfm/9,0,83,html",
+    "https://www.town.fujisaki.lg.jp/index.cfm/9,0,83,376,html",
+    "https://www.town.fujisaki.lg.jp/index.cfm/9,0,83,221,html"
+  ],
+  "02362": [
+    "https://www.town.owani.lg.jp/gyousei/gikai/",
+    "https://www.town.owani.lg.jp/gyousei/gikai/teireikairinjikai/index.html",
+    "https://www.town.owani.lg.jp/gyousei/gikai/teireikairinjikai/"
+  ],
+  "02367": [
+    "https://www.vill.inakadate.lg.jp/"
+  ],
+  "02381": [
+    "https://www.town.itayanagi.aomori.jp/gikai/index.html",
+    "https://www.town.itayanagi.aomori.jp/gikai/teirei/index.html",
+    "https://www.town.itayanagi.aomori.jp/gikai/teirei/",
+    "https://www.town.itayanagi.aomori.jp/gikai/tayori.html"
+  ],
+  "02384": [
+    "https://www.town.tsuruta.lg.jp/"
+  ],
+  "02387": [
+    "https://www.town.nakadomari.lg.jp/gyoseijoho/gikai/index.html",
+    "https://www.town.nakadomari.lg.jp/gyoseijoho/gikai/kaigiroku/index.html"
+  ],
+  "02401": [
+    "https://www.town.noheji.aomori.jp/life/chosei/gikai",
+    "https://www.town.noheji.aomori.jp/life/chosei/gikai/2787"
+  ],
+  "02402": [
+    "https://www.town.shichinohe.lg.jp/gyosei/gikai/jimukyoku/index.html",
+    "https://www.town.shichinohe.lg.jp/gyosei/gikai/chouchou/index.html",
+    "https://www.town.shichinohe.lg.jp/gyosei/gikai/gikai/index.html",
+    "https://www.town.shichinohe.lg.jp/gyosei/gikai/gikaidayori/index.html"
+  ],
+  "02405": [
+    "https://www.town.rokunohe.aomori.jp/category/bunya/chousei/cyougikai/",
+    "https://www.town.rokunohe.aomori.jp/docs/2023031500001/",
+    "https://www.town.rokunohe.aomori.jp/docs/2023080700002/",
+    "https://www.town.rokunohe.aomori.jp/docs/2023090400001/"
+  ],
+  "02406": [
+    "https://www.town.yokohama.lg.jp/index.cfm/10,107,30,html",
+    "https://www.town.yokohama.lg.jp/index.cfm/10,0,30,html",
+    "https://www.town.yokohama.lg.jp/index.cfm/10,0,47,html"
+  ],
+  "02408": [
+    "https://www.town.tohoku.lg.jp/chousei/gikai/gikai.html"
+  ],
+  "02411": [
+    "https://www.rokkasho.jp/index.cfm/15,html",
+    "https://www.rokkasho.jp/index.cfm/15,1563,32,134,html",
+    "https://www.rokkasho.jp/index.cfm/15,0,32,134,html",
+    "https://www.rokkasho.jp/index.cfm/15,494,32,136,html"
+  ],
+  "02412": [
+    "https://www.town.oirase.aomori.jp/site/gikai/",
+    "https://www.town.oirase.aomori.jp/site/gikai/list19-60.html",
+    "https://www.town.oirase.aomori.jp/site/gikai/gikaikaigiroku.html"
+  ],
+  "02423": [
+    "https://www.town.ooma.lg.jp/organization/gikaisoshiki/gikai_list.html"
+  ],
+  "02424": [
+    "https://www.vill.higashidoori.lg.jp/"
+  ],
+  "02425": [
+    "https://www.kazamaura.jp/administration/%E8%AD%B0%E4%BC%9A%E6%83%85%E5%A0%B1/",
+    "https://www.kazamaura.jp/administration/%e8%ad%b0%e4%bc%9a%e6%83%85%e5%a0%b1/%e8%ad%b0%e4%bc%9a%e5%ba%83%e5%a0%b1/"
+  ],
+  "02426": [
+    "https://www.vill.sai.lg.jp/gikaidayori/",
+    "https://www.vill.sai.lg.jp/parliament/meeting/"
+  ],
+  "02441": [
+    "https://www.town.sannohe.aomori.jp/choseijoho/gikai/index.html",
+    "https://www.town.sannohe.aomori.jp/choseijoho/gikai/dayori/544.html",
+    "https://www.town.sannohe.aomori.jp/choseijoho/gikai/dayori/index.html"
+  ],
+  "02442": [
+    "https://www.town.gonohe.aomori.jp/chosei/gikai/index.html"
+  ],
+  "02443": [
+    "https://www.town.takko.lg.jp/index.cfm/13,0,45,html",
+    "https://www.town.takko.lg.jp/index.cfm/13,0,45,190,html",
+    "https://www.town.takko.lg.jp/index.cfm/13,0,45,218,html"
+  ],
+  "02445": [
+    "https://www.town.aomori-nanbu.lg.jp/site/gikai/",
+    "https://www.town.aomori-nanbu.lg.jp/site/gikai/1222.html",
+    "https://www.town.aomori-nanbu.lg.jp/site/gikai/1226.html",
+    "https://www.town.aomori-nanbu.lg.jp/site/gikai/list23.html"
+  ],
+  "02446": [
+    "https://www.town.hashikami.lg.jp/index.cfm/9,0,46,html",
+    "https://www.town.hashikami.lg.jp/index.cfm/9,0,46,437,html",
+    "https://www.town.hashikami.lg.jp/index.cfm/9,0,46,436,html",
+    "https://www.town.hashikami.lg.jp/index.cfm/9,0,46,438,html"
+  ],
+  "02450": [
+    "https://www.vill.shingo.aomori.jp/public/ogani/sosiki/page-22130/"
+  ],
+  "03201": [
+    "https://www.city.morioka.iwate.jp/shisei/shigikai/index.html",
+    "https://www.city.morioka.iwate.jp/shisei/shigikai/teirei_rinji/1018673/index.html",
+    "https://www.city.morioka.iwate.jp/shisei/shigikai/giketsukekka/index.html",
+    "https://www.city.morioka.iwate.jp/shisei/shigikai/teirei_rinji/1018611/index.html"
+  ],
+  "03202": [
+    "https://www.city.miyako.iwate.jp/gyosei/gyoseijoho/gikai/index.html",
+    "https://www.city.miyako.iwate.jp/gyosei/soshiki/gikai/1/2/1/index.html",
+    "https://www.city.miyako.iwate.jp/gyosei/soshiki/gikai/1/2/index.html",
+    "https://www.city.miyako.iwate.jp/gyosei/gyoseijoho/gikai/8539.html"
+  ],
+  "03203": [
+    "https://www.city.ofunato.iwate.jp/genre/category/administration/shiseiunei/council",
+    "https://www.city.ofunato.iwate.jp/genre/category/administration/shiseiunei/council/councildisclosure/councilnewsletter",
+    "https://www.city.ofunato.iwate.jp/genre/category/administration/shiseiunei/council/kaigiinfo/councilinfo",
+    "https://www.city.ofunato.iwate.jp/archive/p20261105134910"
+  ],
+  "03205": [
+    "https://www.city.hanamaki.iwate.jp/shigikai/index.html",
+    "https://www.city.hanamaki.iwate.jp/shigikai/1004054/1021572.html",
+    "https://www.city.hanamaki.iwate.jp/shigikai/1004054/index.html",
+    "https://www.city.hanamaki.iwate.jp/shigikai/1004079/index.html"
+  ],
+  "03206": [
+    "https://www.city.kitakami.iwate.jp/life/kitakamishigikai/index.html",
+    "https://www.city.kitakami.iwate.jp/life/kitakamishigikai/gikainittei_shingikekka/gianoyobishingikekka/index.html",
+    "https://www.city.kitakami.iwate.jp/life/kitakamishigikai/gikainittei_shingikekka/index.html",
+    "https://www.city.kitakami.iwate.jp/life/kitakamishigikai/kaigiroku/index.html"
+  ],
+  "03207": [
+    "https://www.city.kuji.iwate.jp/index.html"
+  ],
+  "03208": [
+    "https://www.city.tono.lg.jp/shisei/gikai/index.html",
+    "https://www.city.tono.lg.jp/shisei/gikai/3/2/index.html",
+    "https://www.city.tono.lg.jp/shisei/gikai/3/index.html",
+    "https://www.city.tono.lg.jp/shisei/gikai/3/1/index.html"
+  ],
+  "03209": [
+    "https://www.city.ichinoseki.iwate.jp/genre/shisei-jouhou/shigikai",
+    "https://www.city.ichinoseki.iwate.jp/archive/contents-88119",
+    "https://www.city.ichinoseki.iwate.jp/genre/shisei-jouhou/shityouteisytu-gian-shiryou/gian",
+    "https://www.city.ichinoseki.iwate.jp/genre/shisei-jouhou/shityouteisytu-gian-shiryou"
+  ],
+  "03210": [
+    "https://www.city.rikuzentakata.iwate.jp/shisei_shinokeikaku/shigikai/index.html",
+    "https://www.city.rikuzentakata.iwate.jp/soshiki/gikaijimukyoku/4/index.html",
+    "https://www.city.rikuzentakata.iwate.jp/soshiki/gikaijimukyoku/4/R801190/10038.html",
+    "https://www.city.rikuzentakata.iwate.jp/soshiki/gikaijimukyoku/4/R801190/9674.html"
+  ],
+  "03211": [
+    "https://www.city.kamaishi.iwate.jp/category/shigikai/",
+    "https://www.city.kamaishi.iwate.jp/category/shigikai/honkaigi/",
+    "https://www.city.kamaishi.iwate.jp/category/shigikai/dayori/",
+    "https://www.city.kamaishi.iwate.jp/shigikai/docs/2020022700724/"
+  ],
+  "03213": [
+    "https://www.city.ninohe.lg.jp/menu/21",
+    "https://www.city.ninohe.lg.jp/info/19",
+    "https://www.city.ninohe.lg.jp/info/20",
+    "https://www.city.ninohe.lg.jp/Info/29"
+  ],
+  "03214": [
+    "https://www.city.hachimantai.lg.jp/site/gikai/",
+    "https://www.city.hachimantai.lg.jp/site/gikaidayori/",
+    "https://www.city.hachimantai.lg.jp/site/gikaidayori/31159.html",
+    "https://www.city.hachimantai.lg.jp/site/gikaidayori/31723.html"
+  ],
+  "03215": [
+    "https://www.city.oshu.iwate.jp/gikai/index.html",
+    "https://www.city.oshu.iwate.jp/gikai/shigikaidayori/index.html",
+    "https://www.city.oshu.iwate.jp/gikai/teireikai_rinjikai/index.html",
+    "https://www.city.oshu.iwate.jp/gikai/shigikaidayori/3615.html"
+  ],
+  "03216": [
+    "https://www.city.takizawa.iwate.jp/shigikai",
+    "https://www.city.takizawa.iwate.jp/shigikai/gikai-other/kaigiroku",
+    "https://www.city.takizawa.iwate.jp/shigikai/gikai-katsudo/shigikai-dayori"
+  ],
+  "03301": [
+    "https://www.town.shizukuishi.iwate.jp/",
+    "https://www.town.shizukuishi.iwate.jp/docs/2015012700037/"
+  ],
+  "03302": [
+    "https://www.town.kuzumaki.lg.jp/category/bunya/shigoto/gikai/",
+    "https://www.town.kuzumaki.lg.jp/docs/2015111700150/",
+    "https://www.town.kuzumaki.lg.jp/docs/2015112600138/",
+    "https://www.town.kuzumaki.lg.jp/category/bunya/kouhou/gikaidayori/"
+  ],
+  "03303": [
+    "https://town.iwate.iwate.jp/gikai/",
+    "https://town.iwate.iwate.jp/gikai/schedule/schedule/",
+    "https://town.iwate.iwate.jp/gikai/magazine/archive-gikaidayori/",
+    "https://town.iwate.iwate.jp/gikai/magazine/magazine/"
+  ],
+  "03321": [
+    "https://www.town.shiwa.iwate.jp/chosei/1",
+    "https://www.town.shiwa.iwate.jp/chosei/1/keikakuitiran/",
+    "https://www.town.shiwa.iwate.jp/chosei/1/kaigiroku/",
+    "https://www.town.shiwa.iwate.jp/chosei/1/kaigiroku/2713.html/"
+  ],
+  "03322": [
+    "https://www.town.yahaba.iwate.jp/soshiki/gikai/yahabagikai/top/",
+    "https://www.town.yahaba.iwate.jp/soshiki/gikai/yahabagikai/gikai-nittei/",
+    "https://www.town.yahaba.iwate.jp/soshiki/gikai/yahabagikai/gikai-dayori-bn/",
+    "https://www.town.yahaba.iwate.jp/soshiki/gikai/yahabagikai/gijiroku/"
+  ],
+  "03366": [
+    "https://www.town.nishiwaga.lg.jp/chogikai/index.html",
+    "https://www.town.nishiwaga.lg.jp/chogikai/3/index.html"
+  ],
+  "03381": [
+    "https://www.town.kanegasaki.iwate.jp/categories/bunya/gyousei/gikai/"
+  ],
+  "03402": [
+    "https://www.town.hiraizumi.iwate.jp/category/town-administration/hiraizumi-town-council/",
+    "https://www.town.hiraizumi.iwate.jp/%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A-21212/"
+  ],
+  "03441": [
+    "https://www.town.sumita.iwate.jp/bunya/gikai/",
+    "https://www.town.sumita.iwate.jp/docs/2025062600010/",
+    "https://www.town.sumita.iwate.jp/docs/2021091000012/",
+    "https://www.town.sumita.iwate.jp/bunya/gikaikekka/"
+  ],
+  "03461": [
+    "https://www.town.otsuchi.iwate.jp/gyosei/gikai/",
+    "https://www.town.otsuchi.iwate.jp/gyosei/gikai/gikauho/",
+    "https://www.town.otsuchi.iwate.jp/gyosei/gikai/kaigiroku/",
+    "https://www.town.otsuchi.iwate.jp/gyosei/docs/441667.html"
+  ],
+  "03482": [
+    "https://www.town.yamada.iwate.jp/chousei/gikai/",
+    "https://www.town.yamada.iwate.jp/docs/99.html",
+    "https://www.town.yamada.iwate.jp/docs/154.html",
+    "https://www.town.yamada.iwate.jp/chousei/gikai/teireikai/"
+  ],
+  "03483": [
+    "https://www.town.iwaizumi.lg.jp/category/attribute/town/gikai/",
+    "https://www.town.iwaizumi.lg.jp/docs/2019100900019/",
+    "https://www.town.iwaizumi.lg.jp/docs/2018091200016/",
+    "https://www.town.iwaizumi.lg.jp/docs/2016050600013/"
+  ],
+  "03484": [
+    "https://www.vill.tanohata.iwate.jp/bunya/gikai/",
+    "https://www.vill.tanohata.iwate.jp/docs/2018022800063/",
+    "https://www.vill.tanohata.iwate.jp/docs/2018022800049/",
+    "https://www.vill.tanohata.iwate.jp/docs/2019051500016/"
+  ],
+  "03485": [
+    "https://www.vill.fudai.iwate.jp/soshiki/gikai/",
+    "https://www.vill.fudai.iwate.jp/docs/204.html",
+    "https://www.vill.fudai.iwate.jp/docs/300.html",
+    "https://www.vill.fudai.iwate.jp/docs/443.html"
+  ],
+  "03501": [
+    "https://www.town.karumai.iwate.jp/article/gyosei/gikai/",
+    "https://www.town.karumai.iwate.jp/article/gyosei/gikai/yoteikekka/",
+    "https://www.town.karumai.iwate.jp/article/gyosei/gikai/kaigirokudata/",
+    "https://www.town.karumai.iwate.jp/article/gyosei/gikai/gikaijoho/"
+  ],
+  "03503": [
+    "https://www.vill.noda.iwate.jp/soshiki/gikaijimukyoku/nodasongikai/302.html",
+    "https://www.vill.noda.iwate.jp/soshiki/gikaijimukyoku/nodasongikai/1845.html"
+  ],
+  "03506": [
+    "https://www.vill.kunohe.iwate.jp/gyousei/50_gikaijimukyoku/",
+    "https://www.vill.kunohe.iwate.jp/gyousei/50_gikaijimukyoku/kaigiroku/",
+    "https://www.vill.kunohe.iwate.jp/gyousei/50_gikaijimukyoku/tayori/"
+  ],
+  "03507": [
+    "https://www.town.hirono.iwate.jp/category/bunya/gikai/",
+    "https://www.town.hirono.iwate.jp/doc/2021111000046/",
+    "https://www.town.hirono.iwate.jp/category/mokuteki/koho/",
+    "https://www.town.hirono.iwate.jp/category/bunya/gikai/dayori/"
+  ],
+  "03524": [
+    "https://www.town.ichinohe.iwate.jp/gyoseijoho/2/index.html",
+    "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/gikaidayori/index.html",
+    "https://www.town.ichinohe.iwate.jp/gyoseijoho/2/2769.html",
+    "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/gikaidayori/tayori_2022/4298.html",
+    "https://www.town.ichinohe.iwate.jp/gyoseijoho/2/2772.html"
+  ],
+  "04100": [
+    "https://www.gikai.city.sendai.jp/",
+    "https://www.gikai.city.sendai.jp/result/member_proposal/index.html",
+    "https://www.gikai.city.sendai.jp/result/mayor_proposal/index.html",
+    "https://www.gikai.city.sendai.jp/result/index.html"
+  ],
+  "04202": [
+    "https://www.city.ishinomaki.lg.jp/d0100/index.html",
+    "https://www.city.ishinomaki.lg.jp/d0100/d0060/d0020/index.html",
+    "https://www.city.ishinomaki.lg.jp/d0100/d0060/d0020/d2027/index.html",
+    "https://www.city.ishinomaki.lg.jp/d0100/d0080/index.html"
+  ],
+  "04203": [
+    "https://www.city.shiogama.miyagi.jp/life/5/36/",
+    "https://www.city.shiogama.miyagi.jp/soshiki/2/2578.html",
+    "https://www.city.shiogama.miyagi.jp/soshiki/2/3592.html",
+    "https://www.city.shiogama.miyagi.jp/life/5/36/182/"
+  ],
+  "04205": [
+    "https://www.kesennuma.miyagi.jp/li/shisei/160/index.html",
+    "https://www.kesennuma.miyagi.jp/sec/s155/010/010/080/090/100/20220121145900.html",
+    "https://www.kesennuma.miyagi.jp/li/shisei/160/120/index.html",
+    "https://www.kesennuma.miyagi.jp/li/shisei/160/020/index.html"
+  ],
+  "04206": [
+    "https://www.city.shiroishi.miyagi.jp/"
+  ],
+  "04207": [
+    "https://www.city.natori.miyagi.jp/site/gikai/",
+    "https://www.city.natori.miyagi.jp/site/gikai/3515.html",
+    "https://www.city.natori.miyagi.jp/site/gikai/list15-50.html",
+    "https://www.city.natori.miyagi.jp/site/gikai/list15-51.html"
+  ],
+  "04208": [
+    "https://www.city.kakuda.lg.jp/soshiki/19/",
+    "https://www.city.kakuda.lg.jp/soshiki/19/17069.html",
+    "https://www.city.kakuda.lg.jp/site/gikaidayori/",
+    "https://www.city.kakuda.lg.jp/soshiki/19/109.html"
+  ],
+  "04209": [
+    "https://www.city.tagajo.miyagi.jp/shise/shigikai/index.html",
+    "https://www.city.tagajo.miyagi.jp/gikai/shise/shigikai/terekai/gian.html",
+    "https://www.city.tagajo.miyagi.jp/gikai/shise/shigikai/shikumi/dayori.html",
+    "https://www.city.tagajo.miyagi.jp/shise/shigikai/terekai/index.html"
+  ],
+  "04211": [
+    "https://www.city.iwanuma.miyagi.jp/"
+  ],
+  "04212": [
+    "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/index.html",
+    "https://www.city.tome.miyagi.jp/koshitu/shisejoho/gyose/teisyutsugian.html",
+    "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/koho/gikaidayori/index.html",
+    "https://www.city.tome.miyagi.jp/gikaijimu/shisejoho/gyose/shigikai/koho/gikaidayori/gikaidayoridai84gou_owabi.html"
+  ],
+  "04213": [
+    "https://www.kuriharacity.jp/li/030/050/index.html",
+    "https://www.kuriharacity.jp/li/030/050/030/index.html",
+    "https://www.kuriharacity.jp/li/030/050/040/index.html"
+  ],
+  "04214": [
+    "https://www.city.higashimatsushima.miyagi.jp/gikai/index.html",
+    "https://www.city.higashimatsushima.miyagi.jp/gikai/giketsukekka-ichiran.html",
+    "https://www.city.higashimatsushima.miyagi.jp/gikai/shigikaidayori/shigikaidayori.html",
+    "https://www.city.higashimatsushima.miyagi.jp/gikai/shigikaidayori/backnumber/h-gikai_bn20230501.html"
+  ],
+  "04215": [
+    "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/index.html",
+    "https://www.city.osaki.miyagi.jp/shisei/shiseijoho/sigikai/18579.html",
+    "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/somubu/somuka/3_1/index.html",
+    "https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/gikaijimukyoku/21373.html"
+  ],
+  "04216": [
+    "https://www.tomiya-city.miyagi.jp/shisei/shigikai/",
+    "https://www.tomiya-city.miyagi.jp/shisei/shigikai/kekka/",
+    "https://www.tomiya-city.miyagi.jp/shisei/shigikai/nittei/",
+    "https://www.tomiya-city.miyagi.jp/shisei/shigikai/gikaidayori/"
+  ],
+  "04301": [
+    "https://www.town.zao.miyagi.jp/gikai/gikaidayori.html",
+    "https://www.town.zao.miyagi.jp/gikai/index.html"
+  ],
+  "04302": [
+    "https://www.town.shichikashuku.miyagi.jp/town/gikai/",
+    "https://www.town.shichikashuku.miyagi.jp/town/gikai/gijiroku.html"
+  ],
+  "04321": [
+    "https://www.town.ogawara.miyagi.jp/2327.htm",
+    "https://www.town.ogawara.miyagi.jp/2223.htm",
+    "https://www.town.ogawara.miyagi.jp/2221.htm",
+    "https://www.town.ogawara.miyagi.jp/2764.htm",
+    "https://www.town.ogawara.miyagi.jp/2765.htm"
+  ],
+  "04322": [
+    "https://www.town.murata.miyagi.jp/"
+  ],
+  "04323": [
+    "https://www.town.shibata.miyagi.jp/index.cfm/82,0,169,html",
+    "https://www.town.shibata.miyagi.jp/index.cfm/82,27349,169,296,html",
+    "https://www.town.shibata.miyagi.jp/index.cfm/82,0,169,296,html",
+    "https://www.town.shibata.miyagi.jp/index.cfm/82,69408,169,330,html"
+  ],
+  "04324": [
+    "https://www.town.kawasaki.miyagi.jp/"
+  ],
+  "04341": [
+    "https://www.town.marumori.miyagi.jp/town/category/?category=57",
+    "https://www.town.marumori.miyagi.jp/detail.php?content=1031",
+    "https://www.town.marumori.miyagi.jp/detail.php?content=953"
+  ],
+  "04361": [
+    "https://www.town.watari.miyagi.jp/council/",
+    "https://www.town.watari.miyagi.jp/council/category/?category=244",
+    "https://www.town.watari.miyagi.jp/council/category/?category=309",
+    "https://www.town.watari.miyagi.jp/council/detail.php?content=137"
+  ],
+  "04362": [
+    "https://www.town.yamamoto.miyagi.jp/site/gikai/",
+    "https://www.town.yamamoto.miyagi.jp/site/gikai/list3-302.html",
+    "https://www.town.yamamoto.miyagi.jp/site/gikai/276.html",
+    "https://www.town.yamamoto.miyagi.jp/site/gikai/list6-18.html"
+  ],
+  "04401": [
+    "https://www.town.miyagi-matsushima.lg.jp/site/gikai/",
+    "https://www.town.miyagi-matsushima.lg.jp/site/gikai/1510.html",
+    "https://www.town.miyagi-matsushima.lg.jp/site/gikai/1154.html"
+  ],
+  "04404": [
+    "https://www.shichigahama.com/benricho/keyword/gikai_key01.html",
+    "https://www.shichigahama.com/benricho/joho/gikai4-010-10958.html",
+    "https://www.shichigahama.com/benricho/joho/gikai4-010-10126.html",
+    "https://www.shichigahama.com/benricho/joho/gikai4-010-11008.html"
+  ],
+  "04406": [
+    "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/index.html",
+    "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/1/2731.html",
+    "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/2/index.html",
+    "https://www.town.rifu.miyagi.jp/gyosei/chosei/rifuchogikai/1/index.html"
+  ],
+  "04421": [
+    "https://www.town.taiwa.miyagi.jp/choseijoho/gikai/index.html",
+    "https://www.town.taiwa.miyagi.jp/soshiki/gikaijimukyoku/gijishomu/490.html",
+    "https://www.town.taiwa.miyagi.jp/choseijoho/gikai/gikai_joho/3/2835.html",
+    "https://www.town.taiwa.miyagi.jp/choseijoho/gikai/kaigiroku/index.html"
+  ],
+  "04422": [
+    "https://www.town.miyagi-osato.lg.jp/site/oosato-gikai/",
+    "https://www.town.miyagi-osato.lg.jp/site/oosato-gikai/sinngikekka.html",
+    "https://www.town.miyagi-osato.lg.jp/site/oosato-gikai/kaigiroku.html",
+    "https://www.town.miyagi-osato.lg.jp/soshiki/gikai/teireikai-rinjikai.html",
+    "https://www.town.miyagi-osato.lg.jp/soshiki/gikai/gikaikouhou.html"
+  ],
+  "04424": [
+    "https://www.village.ohira.miyagi.jp/6/4/index.html",
+    "https://www.village.ohira.miyagi.jp/6/4/1/index.html",
+    "https://www.village.ohira.miyagi.jp/6/4/3/index.html",
+    "https://www.village.ohira.miyagi.jp/6/4/3/1/index.html"
+  ],
+  "04444": [
+    "https://www.town.shikama.miyagi.jp/chosei/gikai/index.html",
+    "https://www.town.shikama.miyagi.jp/soshiki/gikai/1/4/index.html",
+    "https://www.town.shikama.miyagi.jp/chosei/gikai/1514.html",
+    "https://www.town.shikama.miyagi.jp/chosei/gikai/1170.html"
+  ],
+  "04445": [
+    "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/index.html",
+    "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/giketsukekka/index.html",
+    "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/gijiroku/index.html",
+    "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/6163.html"
+  ],
+  "04501": [
+    "https://www.town.wakuya.miyagi.jp/gyose/gikai/index.html",
+    "https://www.town.wakuya.miyagi.jp/gyose/gikai/kekka.html",
+    "https://www.town.wakuya.miyagi.jp/gyose/gikai/dayori.html"
+  ],
+  "04505": [
+    "https://www.town.misato.miyagi.jp/15tyogikai/",
+    "https://www.town.misato.miyagi.jp/15tyogikai/153singi/index.html",
+    "https://www.town.misato.miyagi.jp/15tyogikai/153singi/",
+    "https://www.town.misato.miyagi.jp/15tyogikai/156koho/"
+  ],
+  "04581": [
+    "https://gikai-town-onagawa.jp/",
+    "https://gikai-town-onagawa.jp/gikaidayori.html"
+  ],
+  "04606": [
+    "https://www.town.minamisanriku.miyagi.jp/gikai/index.html",
+    "https://www.town.minamisanriku.miyagi.jp/gikai/letter/295.html",
+    "https://www.town.minamisanriku.miyagi.jp/gikai/minutes/index.html",
+    "https://www.town.minamisanriku.miyagi.jp/gikai/letter/index.html"
+  ],
+  "05201": [
+    "https://www.city.akita.lg.jp/shigikai/index.html",
+    "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html",
+    "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1035600/1035603.html",
+    "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+  ],
+  "05202": [
+    "https://www.city.noshiro.lg.jp/city/gikai/",
+    "https://www.city.noshiro.lg.jp/city/teisyutugian/",
+    "https://www.city.noshiro.lg.jp/city/gikai/kaigi/back/",
+    "https://www.city.noshiro.lg.jp/city/gikai/dayori/"
+  ],
+  "05203": [
+    "https://www.city.yokote.lg.jp/shigikai/index.html",
+    "https://www.city.yokote.lg.jp/shigikai/1001553/1003537/index.html",
+    "https://www.city.yokote.lg.jp/shigikai/1001549/1003536/1004358.html",
+    "https://www.city.yokote.lg.jp/shigikai/1001553/1003539/index.html"
+  ],
+  "05204": [
+    "https://www.city.odate.lg.jp/city/soshiki/gikaizimu",
+    "https://www.city.odate.lg.jp/city/soshiki/gikaizimu/p12026",
+    "https://www.city.odate.lg.jp/city/handbook/handbook13/page56/kaigiroku",
+    "https://www.city.odate.lg.jp/city/handbook/handbook14/page61/information/p561"
+  ],
+  "05206": [
+    "https://www.city.oga.akita.jp/living_information/shiseijoho/ogashigikai/index.html",
+    "https://www.city.oga.akita.jp/living_information/shiseijoho/ogashigikai/gikaidayori/index.html"
+  ],
+  "05207": [
+    "https://www.city-yuzawa.jp/site/gikai/",
+    "https://www.city-yuzawa.jp/site/gikai/list61-173.html",
+    "https://www.city-yuzawa.jp/site/gikai/1651.html",
+    "https://www.city-yuzawa.jp/site/gikai/585.html"
+  ],
+  "05209": [
+    "https://www.city.kazuno.lg.jp/shisei_machizukuri/gikai/index.html",
+    "https://www.city.kazuno.lg.jp/shisei_machizukuri/gikai/5264.html",
+    "https://www.city.kazuno.lg.jp/shisei_machizukuri/gikai/4/index.html"
+  ],
+  "05210": [
+    "https://www.city.yurihonjo.lg.jp/1001571/index.html",
+    "https://www.city.yurihonjo.lg.jp/1001571/1001644/index.html",
+    "https://www.city.yurihonjo.lg.jp/1001571/1001642/1008332/index.html",
+    "https://www.city.yurihonjo.lg.jp/1001571/1001643/index.html"
+  ],
+  "05211": [
+    "https://www.city.katagami.lg.jp/gyosei/gyoseijoho/shigikai/index.html",
+    "https://www.city.katagami.lg.jp/soshiki/gikaijimukyoku/shigikaidayori/1063.html",
+    "https://www.city.katagami.lg.jp/gyosei/gyoseijoho/shigikai/shigikaidayori/2765.html",
+    "https://www.city.katagami.lg.jp/soshiki/gikaijimukyoku/shigikaidayori/index.html"
+  ],
+  "05212": [
+    "https://www.city.daisen.lg.jp/genre/administration/council",
+    "https://www.city.daisen.lg.jp/archive/contents-11954",
+    "https://www.city.daisen.lg.jp/genre/administration/council/deliberationresults",
+    "https://www.city.daisen.lg.jp/genre/administration/council/regularmeeting"
+  ],
+  "05213": [
+    "https://www.city.kitaakita.akita.jp/archive/p11346",
+    "https://www.city.kitaakita.akita.jp/genre/shigikai/teirei_gikai",
+    "https://www.city.kitaakita.akita.jp/genre/shigikai/shigikai_dayori",
+    "https://www.city.kitaakita.akita.jp/archive/p20260202124213"
+  ],
+  "05214": [
+    "https://www.city.nikaho.akita.jp/gyosei/gyoseijoho/gikai/index.html"
+  ],
+  "05215": [
+    "https://www.city.semboku.akita.jp/government/assembly/",
+    "https://www.city.semboku.akita.jp/government/assembly/kekka2025.html",
+    "https://www.city.semboku.akita.jp/government/assembly/kekka2024.html",
+    "https://www.city.semboku.akita.jp/government/assembly/kekka.html"
+  ],
+  "05303": [
+    "https://www.town.kosaka.akita.jp/kurashi_gyosei/kosakamachigikai/index.html",
+    "https://www.town.kosaka.akita.jp/kurashi_gyosei/kosakamachigikai/kaigiroku/index.html",
+    "https://www.town.kosaka.akita.jp/machinososhiki/gikaijimukyoku/gikaikoho/index.html",
+    "https://www.town.kosaka.akita.jp/kurashi_gyosei/kosakamachigikai/gikaikoho/index.html"
+  ],
+  "05327": [
+    "https://www.vill.kamikoani.akita.jp/menu/6",
+    "https://www.vill.kamikoani.akita.jp/info/94"
+  ],
+  "05346": [
+    "https://www.town.fujisato.akita.jp/town/c613/",
+    "https://www.town.fujisato.akita.jp/town/c613/teireirinji/2267",
+    "https://www.town.fujisato.akita.jp/town/c613/teireirinji/"
+  ],
+  "05348": [
+    "https://www.town.mitane.akita.jp/gyoseijoho/gikai/index.html",
+    "https://www.town.mitane.akita.jp/gyoseijoho/gikai/2/index.html"
+  ],
+  "05349": [
+    "https://www.town.happo.lg.jp/genre/kurashi/ghosei/gikai",
+    "https://www.town.happo.lg.jp/archive/p20230703153729",
+    "https://www.town.happo.lg.jp/genre/kurashi/ghosei/gikai/tayori",
+    "https://www.town.happo.lg.jp/genre/kurashi/ghosei/gikai/gijiroku"
+  ],
+  "05361": [
+    "https://www.town.gojome.akita.jp/town/gikai/",
+    "https://www.town.gojome.akita.jp/town/gikai/gikaioshirase/639",
+    "https://www.town.gojome.akita.jp/town/gikai/kaigiroku/",
+    "https://www.town.gojome.akita.jp/town/gikai/gikaikouhou/630"
+  ],
+  "05363": [
+    "https://www.town.hachirogata.akita.jp/gikai/index.html",
+    "https://www.town.hachirogata.akita.jp/gikai/1001560/index.html",
+    "https://www.town.hachirogata.akita.jp/gikai/1001561/index.html"
+  ],
+  "05366": [
+    "https://www.town.ikawa.akita.jp/life/6/26/",
+    "https://www.town.ikawa.akita.jp/site/gikai/list9-45.html",
+    "https://www.town.ikawa.akita.jp/site/gikai/1305.html",
+    "https://www.town.ikawa.akita.jp/site/gikai/list12-58.html"
+  ],
+  "05368": [
+    "https://www.vill.ogata.akita.jp/"
+  ],
+  "05434": [
+    "https://www.town.misato.akita.jp/genre/chousei/gikai",
+    "https://www.town.misato.akita.jp/archive/contents-3535/",
+    "https://www.town.misato.akita.jp/archive/contents-3535",
+    "https://www.town.misato.akita.jp/archive/contents-3508/"
+  ],
+  "05463": [
+    "https://www.town.ugo.lg.jp/administration/index.html?category_id=51",
+    "https://www.town.ugo.lg.jp/administration/detail.html?id=1247&category_id=51",
+    "https://www.town.ugo.lg.jp/administration/detail.html?id=1251&category_id=51"
+  ],
+  "05464": [
+    "https://vill.higashinaruse.lg.jp/category/villager/village_government/gikai/",
+    "https://vill.higashinaruse.lg.jp/villager/village_government/gikai/reviewresults/post-35671/",
+    "https://vill.higashinaruse.lg.jp/category/villager/village_government/gikai/reviewresults/",
+    "https://vill.higashinaruse.lg.jp/villager/village_government/gikai/gikaidayori/post-25843/"
+  ],
+  "06201": [
+    "https://www.city.yamagata-yamagata.lg.jp/gikai/index.html",
+    "https://www.city.yamagata-yamagata.lg.jp/shiseijoho/1009495/1009501.html",
+    "https://www.city.yamagata-yamagata.lg.jp/shiseijoho/1009495/1009707.html",
+    "https://www.city.yamagata-yamagata.lg.jp/gikai/kaigikekka/index.html"
+  ],
+  "06202": [
+    "https://www.city.yonezawa.yamagata.jp/gikai/index.html",
+    "https://www.city.yonezawa.yamagata.jp/soshiki/12/1037/5/teireikai/result/7683.html",
+    "https://www.city.yonezawa.yamagata.jp/gikai/teirei_rinji_kaigi/teireikai/8575.html",
+    "https://www.city.yonezawa.yamagata.jp/soshiki/12/1037/5/teireikai/result/index.html"
+  ],
+  "06203": [
+    "https://www.city.tsuruoka.lg.jp/shisei/gikai/index.html",
+    "https://www.city.tsuruoka.lg.jp/shisei/gikai/kaigiannai/kekka/index.html",
+    "https://www.city.tsuruoka.lg.jp/shisei/shiyakusyo/gikaigian/index.html",
+    "https://www.city.tsuruoka.lg.jp/shisei/shiyakusyo/gikaigian/teisyutuanken.html"
+  ],
+  "06204": [
+    "https://www.city.sakata.lg.jp/shisei/shigikai/sakatashigikai.html",
+    "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/somu022027gian.html",
+    "https://www.city.sakata.lg.jp/shisei/shigikai/teisyutugian/index.html",
+    "https://www.city.sakata.lg.jp/shisei/shigikai/gikaijyouho/shigikaidayori.html"
+  ],
+  "06205": [
+    "https://www.city.shinjo.yamagata.jp/060/index.html",
+    "https://www.city.shinjo.yamagata.jp/s015/030/010/20150322115800.html",
+    "https://www.city.shinjo.yamagata.jp/060/020/010/index.html",
+    "https://www.city.shinjo.yamagata.jp/060/030/index.html"
+  ],
+  "06206": [
+    "https://www.city.sagae.yamagata.jp/shigikai/index.html",
+    "https://www.city.sagae.yamagata.jp/shigikai/gijiroku/index.html",
+    "https://www.city.sagae.yamagata.jp/shigikai/kaigiinfo/index.html",
+    "https://www.city.sagae.yamagata.jp/shigikai/gijiroku/search.html"
+  ],
+  "06207": [
+    "https://www.city.kaminoyama.yamagata.jp/"
+  ],
+  "06208": [
+    "https://www.city.murayama.lg.jp/shisei/gikai/index.html",
+    "https://www.city.murayama.lg.jp/shisei/gikai/gikaijimu0120210922.html",
+    "https://www.city.murayama.lg.jp/shisei/gikai/teireikaikekka.html",
+    "https://www.city.murayama.lg.jp/shisei/gikai/kaigirokuetauran.html"
+  ],
+  "06209": [
+    "https://www.city.nagai.yamagata.jp/shigikai/index.html",
+    "https://www.city.nagai.yamagata.jp/soshiki/gikai/106/203/1/4/15_10/15806.html",
+    "https://www.city.nagai.yamagata.jp/soshiki/gikai/106/203/1/4/15_10/15807.html",
+    "https://www.city.nagai.yamagata.jp/soshiki/gikai/106/203/1/4/15_10/15805.html"
+  ],
+  "06210": [
+    "https://www.city.tendo.yamagata.jp/congress/",
+    "https://www.city.tendo.yamagata.jp/congress/seigan/seigann_kekka.html",
+    "https://www.city.tendo.yamagata.jp/congress/kaigiyotei/kaigiyotei_kaigikekka_R08.html",
+    "https://www.city.tendo.yamagata.jp/congress/gikaidayori/gikaidayori.html",
+    "https://www.city.tendo.yamagata.jp/congress/kaigiroku/"
+  ],
+  "06211": [
+    "https://www.city.higashine.yamagata.jp/section_list/section018/",
+    "https://www.city.higashine.yamagata.jp/section_list/section018/kaigikekka/",
+    "https://www.city.higashine.yamagata.jp/section_list/section018/354",
+    "https://www.city.higashine.yamagata.jp/section_list/section018/gikaidayori/"
+  ],
+  "06212": [
+    "https://www.city.obanazawa.yamagata.jp/shisei/shigikai/",
+    "https://www.city.obanazawa.yamagata.jp/shisei/shigikai/gikaiho/",
+    "https://www.city.obanazawa.yamagata.jp/shisei/shigikai/gikai-kaigiroku/gikai-r5/2480",
+    "https://www.city.obanazawa.yamagata.jp/shisei/shigikai/gikai-kaigiroku/gikai-r5/2670"
+  ],
+  "06213": [
+    "https://www.city.nanyo.yamagata.jp/"
+  ],
+  "06301": [
+    "https://www.town.yamanobe.yamagata.jp/site/gikai/",
+    "https://www.town.yamanobe.yamagata.jp/site/gikai/list9-94.html"
+  ],
+  "06302": [
+    "https://www.town.nakayama.yamagata.jp/gikai/index.html",
+    "https://www.town.nakayama.yamagata.jp/gikai/dayori/1447.html",
+    "https://www.town.nakayama.yamagata.jp/gikai/bocho/2299.html",
+    "https://www.town.nakayama.yamagata.jp/gikai/dayori/index.html"
+  ],
+  "06321": [
+    "https://www.town.kahoku.yamagata.jp/gyouseizyouhou/kahokutyougikai/index.html",
+    "https://www.town.kahoku.yamagata.jp/gyouseizyouhou/kahokutyougikai/2552.html",
+    "https://www.town.kahoku.yamagata.jp/gyouseizyouhou/kahokutyougikai/kaigiroku/index.html"
+  ],
+  "06322": [
+    "https://www.town.nishikawa.yamagata.jp/site/gikai/",
+    "https://www.town.nishikawa.yamagata.jp/site/gikai/list3-10.html",
+    "https://www.town.nishikawa.yamagata.jp/site/gikai/list3-11.html",
+    "https://www.town.nishikawa.yamagata.jp/site/gikai/list4-16.html"
+  ],
+  "06323": [
+    "https://www.town.asahi.yamagata.jp/"
+  ],
+  "06324": [
+    "https://www.town.oe.yamagata.jp/government/chousei/council/",
+    "https://www.town.oe.yamagata.jp/government/chousei/council/gikai-dayori/",
+    "https://www.town.oe.yamagata.jp/government/chousei/council/gikai-dayori/625",
+    "https://www.town.oe.yamagata.jp/government/chousei/council/chougikai_kaigiroku/"
+  ],
+  "06341": [
+    "https://www.town.oishida.yamagata.jp/chousei/chousei/index.html",
+    "https://www.town.oishida.yamagata.jp/chousei/chousei/tayori/201604/index.html",
+    "https://www.town.oishida.yamagata.jp/chousei/chousei/tayori/201604/gikai20211025.html",
+    "https://www.town.oishida.yamagata.jp/chousei/chousei/tayori/201604/gikai202107.html"
+  ],
+  "06361": [
+    "https://www.town.kaneyama.yamagata.jp/kaneyamamachigikai/index.html",
+    "https://www.town.kaneyama.yamagata.jp/kaneyamamachigikai/1325.html",
+    "https://www.town.kaneyama.yamagata.jp/kaneyamamachigikai/kaneyamagikaidayori/R6/4274.html",
+    "https://www.town.kaneyama.yamagata.jp/kaneyamamachigikai/kaneyamagikaidayori/reiwa8/4549.html"
+  ],
+  "06362": [
+    "https://town.mogami.lg.jp/admin/03koukai-shiryou/16gikai-data.php",
+    "https://town.mogami.lg.jp/info/05gikai/08gikai.php"
+  ],
+  "06363": [
+    "https://www.town.funagata.yamagata.jp/li/gikai/index.html",
+    "https://www.town.funagata.yamagata.jp/s027/gikai/040/270/gikai_saiketsujoukyou.html",
+    "https://www.town.funagata.yamagata.jp/li/gikai/020/index.html",
+    "https://www.town.funagata.yamagata.jp/li/gikai/010/index.html"
+  ],
+  "06364": [
+    "https://www.town.mamurogawa.yamagata.jp/chosei/gikai/index.html",
+    "https://www.town.mamurogawa.yamagata.jp/soshiki/gikai/1_1/index.html",
+    "https://www.town.mamurogawa.yamagata.jp/chosei/gikai/2/index.html",
+    "https://www.town.mamurogawa.yamagata.jp/chosei/gikai/5390.html"
+  ],
+  "06365": [
+    "https://www.vill.ohkura.yamagata.jp/gyoseijoho/okurasongikai/1029.html",
+    "https://www.vill.ohkura.yamagata.jp/gyoseijoho/okurasongikai/2301.html"
+  ],
+  "06366": [
+    "https://www.vill.sakegawa.yamagata.jp/council/gikai-dayori/"
+  ],
+  "06367": [
+    "https://www.vill.tozawa.yamagata.jp/gikai/",
+    "https://www.vill.tozawa.yamagata.jp/gikai/koho/"
+  ],
+  "06381": [
+    "https://www.town.takahata.yamagata.jp/site/gikai/"
+  ],
+  "06382": [
+    "https://www.town.kawanishi.yamagata.jp/gikai/",
+    "https://www.town.kawanishi.yamagata.jp/gikai/gikaidayori/",
+    "https://www.town.kawanishi.yamagata.jp/gikai/kaigiroku/",
+    "https://www.town.kawanishi.yamagata.jp/gikai/teireikai/"
+  ],
+  "06401": [
+    "https://www.town.oguni.yamagata.jp/"
+  ],
+  "06402": [
+    "https://www.town.shirataka.lg.jp/1053.htm",
+    "https://www.town.shirataka.lg.jp/1138.htm",
+    "https://www.town.shirataka.lg.jp/1134.htm"
+  ],
+  "06403": [
+    "https://www.town.iide.yamagata.jp/004/",
+    "https://www.town.iide.yamagata.jp/004/gikaidayori.html",
+    "https://www.town.iide.yamagata.jp/004/R40210.html"
+  ],
+  "06426": [
+    "https://www.town.mikawa.yamagata.jp/gikai/index.html",
+    "https://www.town.mikawa.yamagata.jp/gikai/gikaikouhou.html"
+  ],
+  "06428": [
+    "https://www.town.shonai.lg.jp/gyousei/gikai/index.html",
+    "https://www.town.shonai.lg.jp/gyousei/gikai/gikai/giketukekka.html",
+    "https://www.town.shonai.lg.jp/gyousei/gikai/gikai/gikai_kouhou.html",
+    "https://www.town.shonai.lg.jp/gyousei/gikai/gikai/teireikaigoannai.html"
+  ],
+  "06461": [
+    "https://www.town.yuza.yamagata.jp/genre/gikai",
+    "https://www.town.yuza.yamagata.jp/archive/contents-782",
+    "https://www.town.yuza.yamagata.jp/archive/contents-778",
+    "https://www.town.yuza.yamagata.jp/archive/contents-774"
+  ],
+  "07201": [
+    "https://www.city.fukushima.fukushima.jp/gikai/index.html",
+    "https://www.city.fukushima.fukushima.jp/gikai/gian/2/index.html",
+    "https://www.city.fukushima.fukushima.jp/gikai/gian/1/index.html",
+    "https://www.city.fukushima.fukushima.jp/gikai/gian/index.html"
+  ],
+  "07202": [
+    "https://www.city.aizuwakamatsu.fukushima.jp/category/bunya/shigikai/",
+    "https://www.city.aizuwakamatsu.fukushima.jp/docs/2015020300014/",
+    "https://www.city.aizuwakamatsu.fukushima.jp/category/bunya/shigikai/giketsukekka/",
+    "https://www.city.aizuwakamatsu.fukushima.jp/docs/2010053100020/"
+  ],
+  "07203": [
+    "https://www.city.koriyama.lg.jp/site/gikai/",
+    "https://www.city.koriyama.lg.jp/site/gikai/2651.html",
+    "https://www.city.koriyama.lg.jp/site/gikai/2650.html",
+    "https://www.city.koriyama.lg.jp/site/gikai/15402.html"
+  ],
+  "07204": [
+    "https://www.city.iwaki.lg.jp/www/genre/1000100000384/index.html",
+    "https://www.city.iwaki.lg.jp/www/contents/1001000004942/index.html",
+    "https://www.city.iwaki.lg.jp/www/contents/1001000004918/index.html",
+    "https://www.city.iwaki.lg.jp/www/genre/1446790894759/index.html"
+  ],
+  "07205": [
+    "https://www.city.shirakawa.fukushima.jp/page/dir000591.html",
+    "https://www.city.shirakawa.fukushima.jp/page/dir000918.html",
+    "https://www.city.shirakawa.fukushima.jp/page/dir000836.html",
+    "https://www.city.shirakawa.fukushima.jp/page/page001395.html"
+  ],
+  "07207": [
+    "https://www.city.sukagawa.fukushima.jp/shisei/soshiki/1004332.html"
+  ],
+  "07208": [
+    "https://www.city.kitakata.fukushima.jp/life/4/32/",
+    "https://www.city.kitakata.fukushima.jp/site/gikai/list13-305.html",
+    "https://www.city.kitakata.fukushima.jp/site/gikai/list13.html",
+    "https://www.city.kitakata.fukushima.jp/soshiki/guzi-somu/65198.html"
+  ],
+  "07209": [
+    "https://www.city.soma.fukushima.jp/kanrenn_soshiki/somashigikai/index.html",
+    "https://www.city.soma.fukushima.jp/kanrenn_soshiki/somashigikai/kaigi_jouhou/R5/R5_1/13581.html",
+    "https://www.city.soma.fukushima.jp/kanrenn_soshiki/somashigikai/kaigi_jouhou/r8/r8-1/19368.html",
+    "https://www.city.soma.fukushima.jp/kanrenn_soshiki/somashigikai/kaigi_jouhou/r7/r7_1/17426.html"
+  ],
+  "07210": [
+    "https://www.city.nihonmatsu.lg.jp/gikai/index.html",
+    "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/",
+    "https://www.city.nihonmatsu.lg.jp/gikai/tayori/r8/page014537.html",
+    "https://www.city.nihonmatsu.lg.jp/gikai/tayori/r8/page014324.html"
+  ],
+  "07211": [
+    "https://www.city.tamura.lg.jp/life/4/23/",
+    "https://www.city.tamura.lg.jp/site/gikai/giketsukekka.html",
+    "https://www.city.tamura.lg.jp/site/gikai/gikaidayori2.html",
+    "https://www.city.tamura.lg.jp/site/gikai/kaigiroku-ichiran.html"
+  ],
+  "07212": [
+    "https://www.city.minamisoma.lg.jp/portal/admin/shigikai/index.html",
+    "https://www.city.minamisoma.lg.jp/portal/admin/shigikai/1/index.html",
+    "https://www.city.minamisoma.lg.jp/portal/admin/shigikai/3/index.html"
+  ],
+  "07213": [
+    "https://www.city.fukushima-date.lg.jp/"
+  ],
+  "07214": [
+    "https://www.city.motomiya.lg.jp/"
+  ],
+  "07301": [
+    "https://www.town.koori.fukushima.jp/site/gikai/",
+    "https://www.town.koori.fukushima.jp/site/gikai/list19-69.html",
+    "https://www.town.koori.fukushima.jp/site/gikai/list23-78.html",
+    "https://www.town.koori.fukushima.jp/site/gikai/list22-76.html"
+  ],
+  "07303": [
+    "https://www.town.kunimi.fukushima.jp/"
+  ],
+  "07308": [
+    "https://www.town.kawamata.lg.jp/"
+  ],
+  "07322": [
+    "https://www.vill.otama.fukushima.jp/"
+  ],
+  "07342": [
+    "https://www.town.kagamiishi.fukushima.jp/gikai/",
+    "https://www.town.kagamiishi.fukushima.jp/gikai/tayori/index.html"
+  ],
+  "07344": [
+    "https://www.vill.tenei.fukushima.jp/site/gikai/",
+    "https://www.vill.tenei.fukushima.jp/site/gikai/list19-53.html",
+    "https://www.vill.tenei.fukushima.jp/site/gikai/list19-54.html",
+    "https://www.vill.tenei.fukushima.jp/site/gikai/kaikiyotei.html"
+  ],
+  "07362": [
+    "https://www.town.shimogo.fukushima.jp/shimogo/gikai/index.html",
+    "https://www.town.shimogo.fukushima.jp/shimogo/gikai/650.html",
+    "https://www.town.shimogo.fukushima.jp/organization/gikai/1/648.html",
+    "https://www.town.shimogo.fukushima.jp/organization/gikai/1/651.html"
+  ],
+  "07364": [
+    "https://www.vill.hinoemata.lg.jp/"
+  ],
+  "07367": [
+    "https://www.town.tadami.lg.jp/",
+    "https://www.town.tadami.lg.jp/parliament/minutes/index.html"
+  ],
+  "07368": [
+    "https://www.town.minamiaizu.lg.jp/official/choseijoho/minamiaiadumatigikai/index.html",
+    "https://www.town.minamiaizu.lg.jp/official/soshikikarasagasu/gikaijimukyoku/minamiaizumachigikai/2/index.html",
+    "https://www.town.minamiaizu.lg.jp/official/soshikikarasagasu/gikaijimukyoku/minamiaizumachigikai/2/3919.html",
+    "https://www.town.minamiaizu.lg.jp/official/soshikikarasagasu/gikaijimukyoku/minamiaizumachigikai/2/3135.html"
+  ],
+  "07402": [
+    "https://www.vill.kitashiobara.fukushima.jp/site/gikai/",
+    "https://www.vill.kitashiobara.fukushima.jp/site/gikai/list2-33.html",
+    "https://www.vill.kitashiobara.fukushima.jp/site/gikai/1359.html",
+    "https://www.vill.kitashiobara.fukushima.jp/site/gikai/1358.html"
+  ],
+  "07405": [
+    "https://www.town.nishiaizu.fukushima.jp/site/gikai/",
+    "https://www.town.nishiaizu.fukushima.jp/site/gikai/list16-22.html",
+    "https://www.town.nishiaizu.fukushima.jp/site/gikai/list16.html",
+    "https://www.town.nishiaizu.fukushima.jp/site/gikai/912.html"
+  ],
+  "07407": [
+    "https://www.town.bandai.fukushima.jp/"
+  ],
+  "07408": [
+    "https://www.town.inawashiro.fukushima.jp/site/gikai/",
+    "https://www.town.inawashiro.fukushima.jp/site/gikai/2982.html",
+    "https://www.town.inawashiro.fukushima.jp/site/gikai/1330.html",
+    "https://www.town.inawashiro.fukushima.jp/site/gikai/1337.html"
+  ],
+  "07421": [
+    "https://www.town.aizubange.fukushima.jp/site/gikai/",
+    "https://www.town.aizubange.fukushima.jp/site/gikai/9932.html",
+    "https://www.town.aizubange.fukushima.jp/site/gikai/9700.html",
+    "https://www.town.aizubange.fukushima.jp/site/gikai/list3-21.html"
+  ],
+  "07422": [
+    "https://www.vill.yugawa.fukushima.jp/site/yugawa-gikai/",
+    "https://www.vill.yugawa.fukushima.jp/site/yugawa-gikai/gian-sanpi.html",
+    "https://www.vill.yugawa.fukushima.jp/site/yugawa-gikai/list2-7.html",
+    "https://www.vill.yugawa.fukushima.jp/site/yugawa-gikai/gikaidayori2.html"
+  ],
+  "07423": [
+    "https://www.town.yanaizu.fukushima.jp/categories/bunya/gyosei-machizukuri/chogikai/",
+    "https://www.town.yanaizu.fukushima.jp/docs/2015022400088/"
+  ],
+  "07444": [
+    "https://www.town.mishima.fukushima.jp/"
+  ],
+  "07445": [
+    "https://www.town.kaneyama.fukushima.jp/"
+  ],
+  "07446": [
+    "https://www.vill.showa.fukushima.jp/procedure/227/",
+    "https://www.vill.showa.fukushima.jp/procedure/229/"
+  ],
+  "07447": [
+    "https://www.town.aizumisato.fukushima.jp/gyosei/gyoseijoho/3/index.html",
+    "https://www.town.aizumisato.fukushima.jp/soshiki/1001/1/4/8/4_1/index.html",
+    "https://www.town.aizumisato.fukushima.jp/soshiki/1001/1/4/8/1/index.html",
+    "https://www.town.aizumisato.fukushima.jp/soshiki/1001/1/4/7/index.html"
+  ],
+  "07461": [
+    "https://www.vill.nishigo.fukushima.jp/sonseijoho/nishigomuragikai/index.html",
+    "https://www.vill.nishigo.fukushima.jp/sonseijoho/nishigomuragikai/teireikai_rinjikaijoho/4362.html",
+    "https://www.vill.nishigo.fukushima.jp/sonseijoho/nishigomuragikai/teireikai_rinjikaijoho/index.html",
+    "https://www.vill.nishigo.fukushima.jp/sonseijoho/nishigomuragikai/5361.html"
+  ],
+  "07464": [
+    "https://www.vill.izumizaki.fukushima.jp/muragikai/",
+    "https://www.vill.izumizaki.fukushima.jp/muragikai/gikaihokoku/",
+    "https://www.vill.izumizaki.fukushima.jp/muragikai/page000123.html",
+    "https://www.vill.izumizaki.fukushima.jp/muragikai/gikaihokoku/reiwa4/"
+  ],
+  "07465": [
+    "https://www.vill-nakajima.jp/page/dir001938.html",
+    "https://www.vill-nakajima.jp/page/page000726.html",
+    "https://www.vill-nakajima.jp/page/dir000822.html",
+    "https://www.vill-nakajima.jp/page/dir001941.html"
+  ],
+  "07466": [
+    "https://www.town.yabuki.fukushima.jp/page/dir000056.html",
+    "https://www.town.yabuki.fukushima.jp/page/page006493.html",
+    "https://www.town.yabuki.fukushima.jp/page/page008691.html",
+    "https://www.town.yabuki.fukushima.jp/page/page006767.html"
+  ],
+  "07481": [
+    "https://www.town.tanagura.fukushima.jp/chosei/gikai/",
+    "https://www.town.tanagura.fukushima.jp/chosei/gikai/page003177.html",
+    "https://www.town.tanagura.fukushima.jp/chosei/gikai/tanaguragikaidayori/gikaidayori-backnumber/gikaidayori-heisei20/page000505.html",
+    "https://www.town.tanagura.fukushima.jp/chosei/gikai/tanaguragikaidayori/gikaidayori-backnumber/gikaidayori-heisei20/page000506.html"
+  ],
+  "07482": [
+    "https://www.town.yamatsuri.fukushima.jp/page/dir000080.html",
+    "https://www.town.yamatsuri.fukushima.jp/page/page000160.html",
+    "https://www.town.yamatsuri.fukushima.jp/page/page000184.html"
+  ],
+  "07483": [
+    "https://www.town.hanawa.fukushima.jp/page/dir000309.html",
+    "https://www.town.hanawa.fukushima.jp/page/dir000348.html",
+    "https://www.town.hanawa.fukushima.jp/page/dir000337.html",
+    "https://www.town.hanawa.fukushima.jp/page/dir000323.html"
+  ],
+  "07484": [
+    "https://www.vill.samegawa.fukushima.jp/sonseijoho/gikai/",
+    "https://www.vill.samegawa.fukushima.jp/sonseijoho/gikai/kaigiroku/",
+    "https://www.vill.samegawa.fukushima.jp/sonseijoho/gikai/gikai/",
+    "https://www.vill.samegawa.fukushima.jp/sonseijoho/gikai/kaigiroku/r7/"
+  ],
+  "07501": [
+    "https://www.town.ishikawa.fukushima.jp/admin/assembly/",
+    "https://www.town.ishikawa.fukushima.jp/gikai/index.php"
+  ],
+  "07502": [
+    "https://www.vill.tamakawa.fukushima.jp/gikai/"
+  ],
+  "07503": [
+    "https://www.vill.hirata.fukushima.jp/"
+  ],
+  "07504": [
+    "https://www.town.asakawa.fukushima.jp/gikai/",
+    "https://www.town.asakawa.fukushima.jp/gikai/kouhou/",
+    "https://www.town.asakawa.fukushima.jp/gikai/kiroku/"
+  ],
+  "07505": [
+    "https://www.town.furudono.fukushima.jp/gikai",
+    "https://www.town.furudono.fukushima.jp/gikai/shinngikeltuka/534",
+    "https://www.town.furudono.fukushima.jp/gikai/shinngikeltuka/",
+    "https://www.town.furudono.fukushima.jp/gikai/shinngikeltuka",
+    "https://www.town.furudono.fukushima.jp/gikai/kaigiroku/3318",
+    "https://www.town.furudono.fukushima.jp/gikai/gikaidayori/"
+  ],
+  "07521": [
+    "https://www.town.miharu.fukushima.jp/site/gikai/",
+    "https://www.town.miharu.fukushima.jp/site/gikai/miharu-gikaidayori.html",
+    "https://www.town.miharu.fukushima.jp/site/gikai/list19.html",
+    "https://www.town.miharu.fukushima.jp/site/gikai/kaigirokumidasi.html"
+  ],
+  "07522": [
+    "https://www.town.ono.fukushima.jp/"
+  ],
+  "07541": [
+    "https://www.town.hirono.fukushima.jp/chousei/gikai/index.html",
+    "https://www.town.hirono.fukushima.jp/chousei/gikai/1002978/index.html",
+    "https://www.town.hirono.fukushima.jp/chousei/gikai/1001697/1001604/index.html",
+    "https://www.town.hirono.fukushima.jp/chousei/gikai/1001697/1001603/index.html"
+  ],
+  "07542": [
+    "https://www.town.naraha.lg.jp/admin/cat341/",
+    "https://www.town.naraha.lg.jp/admin/cat341/cat357/index.html",
+    "https://www.town.naraha.lg.jp/admin/cat341/cat357/",
+    "https://www.town.naraha.lg.jp/gikai/kouhou/index.php?y=2022"
+  ],
+  "07543": [
+    "https://www.tomioka-town.jp/life/4/25/89/",
+    "https://www.tomioka-town.jp/soshiki/gikai/1029.html",
+    "https://www.tomioka-town.jp/soshiki/gikai/1126.html"
+  ],
+  "07544": [
+    "https://www.kawauchimura.jp/gyosei/news/page000806.html",
+    "https://www.kawauchimura.jp/gikai/tayori/"
+  ],
+  "07545": [
+    "https://www.town.okuma.fukushima.jp/site/gikai/",
+    "https://www.town.okuma.fukushima.jp/site/gikai/list15-50.html",
+    "https://www.town.okuma.fukushima.jp/site/gikai/list15.html",
+    "https://www.town.okuma.fukushima.jp/site/gikai/list15-49.html"
+  ],
+  "07546": [
+    "https://www.town.fukushima-futaba.lg.jp/gikai/",
+    "https://www.town.fukushima-futaba.lg.jp/1615.htm",
+    "https://www.town.fukushima-futaba.lg.jp/6178.htm",
+    "https://www.town.fukushima-futaba.lg.jp/1110.htm"
+  ],
+  "07547": [
+    "https://www.town.namie.fukushima.jp/site/gikai/",
+    "https://www.town.namie.fukushima.jp/site/gikai/list26.html",
+    "https://www.town.namie.fukushima.jp/site/gikai/list27.html",
+    "https://www.town.namie.fukushima.jp/site/gikai/list26-414.html"
+  ],
+  "07548": [
+    "https://www.katsurao.org/"
+  ],
+  "07561": [
+    "https://www.shinchi-town.jp/"
+  ],
+  "07564": [
+    "https://www.vill.iitate.fukushima.jp/site/gikai/",
+    "https://www.vill.iitate.fukushima.jp/site/gikai/list14.html",
+    "https://www.vill.iitate.fukushima.jp/site/gikai/list14-47.html",
+    "https://www.vill.iitate.fukushima.jp/site/gikai/list10.html"
+  ],
   "08201": [
     "https://www.city.mito.lg.jp/site/gikai/",
     "https://www.city.mito.lg.jp/site/gikai/18571.html",

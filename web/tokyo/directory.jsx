@@ -6,7 +6,7 @@ export default function Directory({ list, pref }) {
   const [area, select] = useState(0);
   const areas = pref === "13" ? ["すべて","23区","多摩の市","多摩の町村","島しょ"] : ["すべて","市","町","村"];
   const filtered = list.filter((w) =>
-    (!area || area === w.region) && [w.name, w.code, ...w.aliases.flat()].some(value => value.includes(q.normalize("NFKC").trim())),
+    (!area || area === w.region) && [w.name, w.code, ...w.aliases.flat()].some(value => value.normalize("NFKC").includes(q.normalize("NFKC").replace(/\s/g, ""))),
   );
   return (
     <Frame pref={pref}>

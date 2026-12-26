@@ -18,21 +18,33 @@ with sync_playwright() as automation:
     assert all("大田区" in t and "補正予算" in t for t in page.locator(".name-hit").all_inner_texts())
     codes = json.loads((Path(__file__).parent / "councils.json").read_text())
     regions = json.loads((Path(__file__).parent / "regions.json").read_text())
-    assert len(codes) == 316 and len(regions) == 7
-    assert page.locator(".prefectures a").count() == 7
+    for area in ("北海道", "青森県", "岩手県", "宮城県", "秋田県", "山形県", "福島県"):
+        page.fill("input", area + " 補正予算")
+        page.get_by_role("button", name="検索", exact=True).click()
+        page.locator(".name-hit small").filter(has_text=area).first.wait_for(timeout=8000)
+        hits = page.locator(".name-hit").all_inner_texts()
+        assert hits and all(area in t and "補正予算" in t for t in hits)
+    assert len(codes) == 722 and len(regions) == 14
+    assert page.locator(".prefectures a").count() == 14
     for pref in sorted(regions):
         link = page.locator(".prefectures a").filter(has_text=regions[pref])
         assert link.evaluate("a => a.href") == f"{base}{pref}/"
         link.click()
         page.wait_for_url(f"{base}{pref}/")
+        page.locator(".grid a").first.wait_for()
         links = page.locator(".grid a").evaluate_all("els=>els.map(el=>[el.href, el.textContent])")
         expected = {f"{base}{c}/":json.loads((Path(__file__).parent/c/"ward.json").read_text())["name"] for c in codes if c.startswith(pref)}
         assert len(links)==len(expected) and all(expected[url] in text for url,text in links)
+        if pref in ("01","04"):
+            for query in (("札幌市中央区", "０１１０１") if pref=="01" else ("仙台市青葉区", "０４１０１")):
+                page.fill("input",query)
+                page.wait_for_function("document.querySelectorAll('.grid a').length === 1")
+                assert page.locator(".grid a").evaluate("a => a.href") == base+pref+"100/"
         if pref=="14":
             for query in ("横浜市中区","１４１０４"):
                 page.fill("input", query)
                 assert page.locator(".grid a").evaluate("a => a.href") == base+"14100/"
-        page.get_by_text("← 都県一覧").click()
+        page.get_by_text("← 都道府県一覧").click()
         page.wait_for_url(base)
     page.locator(".prefectures a").filter(has_text="東京都").click()
     page.wait_for_url(base+"13/")
@@ -104,7 +116,7 @@ with sync_playwright() as automation:
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
     page.locator("header a").last.click()
     page.wait_for_url(base+code[:2]+"/")
-    page.get_by_text("← 都県一覧").click()
+    page.get_by_text("← 都道府県一覧").click()
     page.wait_for_url(base)
     assert not errors, errors
     browser.close()

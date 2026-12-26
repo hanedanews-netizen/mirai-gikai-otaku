@@ -15,7 +15,7 @@ def links(doc, selector):
 
 def verify():
     top = links(page(""), ".prefectures a")
-    assert len(top) == len(regions) == 7
+    assert len(top) == len(regions) == 14
     index = json.loads((root/"out/titles.json").read_text())
     assert set(index["councils"]) == set(codes)
     from collections import Counter
@@ -64,8 +64,8 @@ def verify():
             if not w["sources"]:assert "未収録" in detail.select_one(".notice").text
             seen.add(code)
     assert expected == Counter((y,c,n,t,index["urls"][i]) for y,c,n,t,i in index["rows"])
-    assert seen == set(codes) and len(seen)==316
-    print("Verified 7 prefectures and 316 municipalities")
+    assert seen == set(codes) and len(seen)==722
+    print("Verified 14 prefectures and 722 municipalities")
 
 if __name__ == "__main__":
     verify()

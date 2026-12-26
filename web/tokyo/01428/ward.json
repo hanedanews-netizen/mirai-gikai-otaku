@@ -1,0 +1,1389 @@
+{
+  "code": "01428",
+  "name": "長沼町",
+  "url": "https://www.maoi-net.jp/gikai/",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年(2026年)第4回臨時会の結果",
+      "url": "https://www.maoi-net.jp/gikai/kekka/202604rinji.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年(2026年)第4回定例会の結果",
+      "url": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年(2026年)第3回臨時会の結果",
+      "url": "https://www.maoi-net.jp/gikai/kekka/202603rinnji.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年(2026年)第3回定例会の結果",
+      "url": "https://www.maoi-net.jp/gikai/kekka/202603teirei.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年(2026年)第2回定例会の結果",
+      "url": "https://www.maoi-net.jp/gikai/kekka/202602teirei.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年(2026年)第2回臨時会の結果",
+      "url": "https://www.maoi-net.jp/gikai/kekka/202602rinnji.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年(2026年)第1回定例会の結果",
+      "url": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "令和8年(2026年)第1回臨時会の結果",
+      "url": "https://www.maoi-net.jp/gikai/kekka/202601rinnji.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年(2025年)第6回臨時会の結果",
+      "url": "https://www.maoi-net.jp/gikai/kekka/202506rinnji.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 180
+    },
+    {
+      "year": 2025,
+      "title": "令和7年(2025年)第5回臨時会の結果",
+      "url": "https://www.maoi-net.jp/gikai/kekka/rinnji202505.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 150
+    },
+    {
+      "year": 2025,
+      "title": "令和7年(2025年)第4回定例会の結果",
+      "url": "https://www.maoi-net.jp/gikai/kekka/202504teirei.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年(2025年)第4回臨時会の結果",
+      "url": "https://www.maoi-net.jp/gikai/kekka/202504rinji.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年(2025年)第3回定例会の結果",
+      "url": "https://www.maoi-net.jp/gikai/kekka/202503teirei.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年(2025年)第2回定例会の結果",
+      "url": "https://www.maoi-net.jp/gikai/kekka/teirei202502.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    }
+  ],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第25号",
+      "name": "令和8年度町立長沼診療所特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第24号",
+      "name": "令和8年度町立長沼病院事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第23号",
+      "name": "令和8年度長沼町一般会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第22号",
+      "name": "財産の取得について(長沼学園共用一般備品・体育備品一式)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第21号",
+      "name": "財産の取得について(長沼学園教職員用備品一式)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第20号",
+      "name": "財産の取得について(長沼学園特別教室用備品一式)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第19号",
+      "name": "財産の取得について(長沼学園児童生徒用備品一式)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第18号",
+      "name": "工事請負契約の変更について(長沼町一体型義務教育学校新築工事(機械設備工事))",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第17号",
+      "name": "工事請負契約の変更について(長沼町一体型義務教育学校新築工事(電気設備工事))",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第16号",
+      "name": "工事請負契約の変更について(長沼町一体型義務教育学校新築工事(建築工事))",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第15号",
+      "name": "工事請負契約の締結について(山加山線舗装改修工事)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第14号",
+      "name": "令和8年度長沼町下水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第13号",
+      "name": "令和8年度長沼町立介護療養型老人保健施設事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第12号",
+      "name": "令和8年度長沼町介護保険特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第11号",
+      "name": "令和8年度長沼町国民健康保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第10号",
+      "name": "令和8年度長沼町一般会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第9号",
+      "name": "長沼町下水道条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第8号",
+      "name": "長沼町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第7号",
+      "name": "長沼町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第6号",
+      "name": "長沼町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第5号",
+      "name": "長沼町基金条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第4号",
+      "name": "常勤特別職給与条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第3号",
+      "name": "職員の給与に関する条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第2号",
+      "name": "長沼町附属機関設置条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第4回定例会の結果",
+      "number": "議案第1号",
+      "name": "長沼町行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第3回定例会の結果",
+      "number": "議案第8号",
+      "name": "令和8年度長沼町介護保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202603teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第3回定例会の結果",
+      "number": "議案第7号",
+      "name": "令和8年度長沼町一般会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202603teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第3回定例会の結果",
+      "number": "議案第6号",
+      "name": "町及び字の区域の廃止並びに町の区域の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202603teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第3回定例会の結果",
+      "number": "議案第5号",
+      "name": "長沼町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202603teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第3回定例会の結果",
+      "number": "議案第4号",
+      "name": "長沼町地域福祉基金条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202603teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第3回定例会の結果",
+      "number": "議案第3号",
+      "name": "町立長沼診療所の設置に伴う関係条例の整理に関する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202603teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第3回定例会の結果",
+      "number": "議案第2号",
+      "name": "長沼町美しい景観づくり条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202603teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第3回臨時会の結果",
+      "number": "議案第1号",
+      "name": "令和8年度長沼町一般会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202603rinnji.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第3回定例会の結果",
+      "number": "議案第1号",
+      "name": "長沼町認可地縁団体印鑑条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202603teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第2回定例会の結果",
+      "number": "議案第8号",
+      "name": "令和8年度長沼町一般会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202602teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第2回定例会の結果",
+      "number": "議案第7号",
+      "name": "町立長沼診療所等運営審議会条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202602teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第2回定例会の結果",
+      "number": "議案第6号",
+      "name": "町立長沼診療所使用料及び手数料条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202602teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第2回定例会の結果",
+      "number": "議案第5号",
+      "name": "町立長沼診療所条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202602teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第2回定例会の結果",
+      "number": "議案第4号",
+      "name": "長沼町国民健康保険条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202602teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第2回定例会の結果",
+      "number": "議案第3号",
+      "name": "長沼町基金条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202602teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第2回臨時会の結果",
+      "number": "議案第3号",
+      "name": "ながぬま温泉の指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202602rinnji.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第2回定例会の結果",
+      "number": "議案第2号",
+      "name": "長沼町特別会計条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202602teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第2回臨時会の結果",
+      "number": "議案第2号",
+      "name": "マオイの丘公園の指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202602rinnji.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第2回定例会の結果",
+      "number": "議案第1号",
+      "name": "職員等の旅費に関する条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202602teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第2回臨時会の結果",
+      "number": "議案第1号",
+      "name": "マオイオートランドの指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202602rinnji.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回定例会の結果",
+      "number": "議案第21号",
+      "name": "令和7年度長沼町一般会計補正予算(第8号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回定例会の結果",
+      "number": "議案第20号",
+      "name": "令和7年度長沼町介護保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回定例会の結果",
+      "number": "議案第19号",
+      "name": "令和7年度長沼町一般会計補正予算(第7号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回定例会の結果",
+      "number": "議案第18号",
+      "name": "長沼町地域福祉基金条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回定例会の結果",
+      "number": "議案第17号",
+      "name": "長沼町基金条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回定例会の結果",
+      "number": "議案第16号",
+      "name": "長沼町過疎地域持続的発展市町村計画の策定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回定例会の結果",
+      "number": "議案第15号",
+      "name": "長沼町火入れに関する条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回定例会の結果",
+      "number": "議案第14号",
+      "name": "長沼町墓地条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回定例会の結果",
+      "number": "議案第13号",
+      "name": "長沼町国民健康保険条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回定例会の結果",
+      "number": "議案第12号",
+      "name": "長沼町特定乳児等通園支援事業の運営に関する基準を定める条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回定例会の結果",
+      "number": "議案第11号",
+      "name": "長沼町水泳プール条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回定例会の結果",
+      "number": "議案第10号",
+      "name": "長沼町学校給食の実施及び学校給食費の管理に関する条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回定例会の結果",
+      "number": "議案第9号",
+      "name": "固定資産評価審査委員会条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回定例会の結果",
+      "number": "議案第8号",
+      "name": "長沼町行政手続条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回臨時会の結果",
+      "number": "議案第8号",
+      "name": "令和7年度長沼町下水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601rinnji.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回定例会の結果",
+      "number": "議案第7号",
+      "name": "令和8年度長沼町下水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回臨時会の結果",
+      "number": "議案第7号",
+      "name": "令和7年度町立長沼病院事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601rinnji.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回定例会の結果",
+      "number": "議案第6号",
+      "name": "令和8年度町立長沼病院事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回臨時会の結果",
+      "number": "議案第6号",
+      "name": "令和7年度長沼町立介護療養型老人保健施設事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601rinnji.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回定例会の結果",
+      "number": "議案第5号",
+      "name": "令和8年度長沼町立介護療養型老人保健施設事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回臨時会の結果",
+      "number": "議案第5号",
+      "name": "令和7年度長沼町介護保険特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601rinnji.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回定例会の結果",
+      "number": "議案第4号",
+      "name": "令和8年度長沼町介護保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回臨時会の結果",
+      "number": "議案第4号",
+      "name": "令和7年度長沼町一般会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601rinnji.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回定例会の結果",
+      "number": "議案第3号",
+      "name": "令和8年度長沼町後期高齢者医療保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回臨時会の結果",
+      "number": "議案第3号",
+      "name": "会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601rinnji.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回定例会の結果",
+      "number": "議案第2号",
+      "name": "令和8年度長沼町国民健康保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回臨時会の結果",
+      "number": "議案第2号",
+      "name": "常勤特別職給与条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601rinnji.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回定例会の結果",
+      "number": "議案第1号",
+      "name": "令和8年度長沼町一般会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年(2026年)第1回臨時会の結果",
+      "number": "議案第1号",
+      "name": "職員の給与に関する条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601rinnji.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第5回臨時会の結果",
+      "number": "議案第3号",
+      "name": "工事請負契約の締結について(長沼町一体型義務教育学校新築工事(機械設備工事))",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/rinnji202505.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第5回臨時会の結果",
+      "number": "議案第2号",
+      "name": "工事請負契約の締結について(長沼町一体型義務教育学校新築工事(電気設備工事))",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/rinnji202505.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第5回臨時会の結果",
+      "number": "議案第1号",
+      "name": "工事請負契約の締結について(長沼町一体型義務教育学校新築工事(建築工事))",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/rinnji202505.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第4回定例会の結果",
+      "number": "議案第12号",
+      "name": "工事請負契約の締結について(山加山線舗装改修工事)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202504teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第4回定例会の結果",
+      "number": "議案第11号",
+      "name": "令和7年度長沼町後期高齢者医療保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202504teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第4回定例会の結果",
+      "number": "議案第10号",
+      "name": "令和7年度長沼町国民健康保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202504teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第4回定例会の結果",
+      "number": "議案第9号",
+      "name": "令和7年度長沼町一般会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202504teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第4回定例会の結果",
+      "number": "議案第8号",
+      "name": "レストハウスながぬま温泉条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202504teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第4回定例会の結果",
+      "number": "議案第7号",
+      "name": "長沼町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202504teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第4回定例会の結果",
+      "number": "議案第6号",
+      "name": "長沼町乳児等通園支援事業の設備及び運営に関する基準を定める条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202504teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第4回定例会の結果",
+      "number": "議案第5号",
+      "name": "長沼町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202504teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第4回定例会の結果",
+      "number": "議案第4号",
+      "name": "長沼町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202504teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第4回定例会の結果",
+      "number": "議案第3号",
+      "name": "長沼町議会議員及び長沼町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202504teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第4回定例会の結果",
+      "number": "議案第2号",
+      "name": "マオイオートランド条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202504teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第4回定例会の結果",
+      "number": "議案第1号",
+      "name": "ながぬまコミュニティ公園条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202504teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第4回臨時会の結果",
+      "number": "議案第1号",
+      "name": "工事請負契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202504rinji.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第3回定例会の結果",
+      "number": "議案第10号",
+      "name": "工事請負契約の締結について(フシコ第2枝川改修工事)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202503teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第3回定例会の結果",
+      "number": "議案第9号",
+      "name": "令和7年度長沼町介護保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202503teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第3回定例会の結果",
+      "number": "議案第8号",
+      "name": "令和7年度長沼町一般会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202503teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第3回定例会の結果",
+      "number": "議案第7号",
+      "name": "北海道町村議会議員公務災害補償等組合規約の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202503teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第3回定例会の結果",
+      "number": "議案第6号",
+      "name": "北海道市町村総合事務組合規約の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202503teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第3回定例会の結果",
+      "number": "議案第5号",
+      "name": "北海道市町村職員退職手当組合規約の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202503teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第3回定例会の結果",
+      "number": "議案第4号",
+      "name": "災害弔慰金の支給等に関する条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202503teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第3回定例会の結果",
+      "number": "議案第3号",
+      "name": "職員の育児休業等に関する条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202503teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第3回定例会の結果",
+      "number": "議案第2号",
+      "name": "職員の勤務時間及び休暇等に関する条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202503teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第3回定例会の結果",
+      "number": "議案第1号",
+      "name": "長沼町行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/202503teirei.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第2回定例会の結果",
+      "number": "議案第12号",
+      "name": "令和7年度長沼町一般会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/teirei202502.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第2回定例会の結果",
+      "number": "議案第11号",
+      "name": "財産の取得について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/teirei202502.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第2回定例会の結果",
+      "number": "議案第10号",
+      "name": "長沼町基金条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/teirei202502.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第2回定例会の結果",
+      "number": "議案第9号",
+      "name": "字の区域の廃止について(新光東地区道営農地整備事業(経営体育成型))",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/teirei202502.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第2回定例会の結果",
+      "number": "議案第8号",
+      "name": "字の区域の廃止について(国営農地再編整備事業南長沼地区)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/teirei202502.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第2回定例会の結果",
+      "number": "議案第7号",
+      "name": "財産の取得について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/teirei202502.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第2回定例会の結果",
+      "number": "議案第6号",
+      "name": "工事請負契約の変更について(山加山線舗装改修工事)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/teirei202502.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第2回定例会の結果",
+      "number": "議案第5号",
+      "name": "長沼町国民健康保険条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/teirei202502.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第2回定例会の結果",
+      "number": "議案第4号",
+      "name": "長沼町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/teirei202502.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第2回定例会の結果",
+      "number": "議案第3号",
+      "name": "長沼町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/teirei202502.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第2回定例会の結果",
+      "number": "議案第2号",
+      "name": "長沼町未来をひらく人づくり基金条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/teirei202502.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年(2025年)第2回定例会の結果",
+      "number": "議案第1号",
+      "name": "長沼町基金条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.maoi-net.jp/gikai/kekka/teirei202502.html",
+      "tags": []
+    }
+  ],
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "name": "長沼町議会の個人情報の保護に関する条例の一部を改正する条例",
+      "number": "議案第86号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "name": "長沼町下水道条例の一部を改正する条例",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "name": "長沼町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "name": "長沼町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "name": "長沼町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "name": "長沼町附属機関設置条例の一部を改正する条例",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202604teirei.html",
+      "name": "長沼町行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202603teirei.html",
+      "name": "長沼町議会委員会条例の一部を改正する条例",
+      "number": "議案第79号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202603teirei.html",
+      "name": "長沼町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202603teirei.html",
+      "name": "長沼町美しい景観づくり条例の一部を改正する条例",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202603teirei.html",
+      "name": "長沼町認可地縁団体印鑑条例の一部を改正する条例",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202602teirei.html",
+      "name": "長沼町特別会計条例の一部を改正する条例",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "name": "長沼町地域福祉基金条例の一部を改正する条例",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "name": "長沼町基金条例の一部を改正する条例",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "name": "長沼町火入れに関する条例の一部を改正する条例",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "name": "長沼町墓地条例の一部を改正する条例",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "name": "長沼町国民健康保険条例の一部を改正する条例",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "name": "長沼町水泳プール条例の一部を改正する条例",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "name": "長沼町学校給食の実施及び学校給食費の管理に関する条例の一部を改正する条例",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202601teirei.html",
+      "name": "長沼町行政手続条例の一部を改正する条例",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202504teirei.html",
+      "name": "長沼町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202504teirei.html",
+      "name": "長沼町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202504teirei.html",
+      "name": "長沼町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202504teirei.html",
+      "name": "長沼町議会議員及び長沼町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/202503teirei.html",
+      "name": "長沼町行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/teirei202502.html",
+      "name": "長沼町国民健康保険条例の一部を改正する条例",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/teirei202502.html",
+      "name": "長沼町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/teirei202502.html",
+      "name": "長沼町未来をひらく人づくり基金条例の一部を改正する条例",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.maoi-net.jp/gikai/kekka/teirei202502.html",
+      "name": "長沼町基金条例の一部を改正する条例",
+      "number": "議案第1号"
+    }
+  ]
+}
