@@ -7,7 +7,7 @@
       "year": 2026,
       "title": "【本会議】【令和8年】12月会議(議案一覧)",
       "url": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/1796290521225917/",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
     },
@@ -23,7 +23,7 @@
       "year": 2026,
       "title": "【本会議】【令和8年】9月会議(議案一覧)",
       "url": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/1787564887941141/",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 90
     },
@@ -55,7 +55,7 @@
       "year": 2026,
       "title": "【本会議】【令和8年】4月会議(議案一覧)",
       "url": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/17766556821244896/",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 40
     },
@@ -66,6 +66,14 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "【本会議】【令和8年】1月第2回会議(議案一覧)",
+      "url": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/17688103131706/",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 10
     },
     {
       "year": 2026,
@@ -296,6 +304,18 @@
     },
     {
       "year": 2026,
+      "session": "【本会議】【令和8年】12月会議(議案一覧)",
+      "number": "発議案第6号",
+      "name": "日常生活圏におけるクマ出没への初動対応強化及び緊急銃猟制度の運用改善を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/1796290521225917/",
+      "evidence": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/1796290521225917/",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
       "session": "【本会議】【令和8年】10月会議(議案一覧)",
       "number": "議案第84号",
       "name": "令和8年度紫波町一般会計補正予算(第7号)",
@@ -412,6 +432,30 @@
       "result": "原案可決",
       "status": "enacted",
       "source": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/1787564887941141/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "【本会議】【令和8年】9月会議(議案一覧)",
+      "number": "発議案第4号",
+      "name": "米の再生産可能な価格確保と農業者への支援を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/1787564887941141/",
+      "evidence": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/1787564887941141/",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "【本会議】【令和8年】9月会議(議案一覧)",
+      "number": "発議案第3号",
+      "name": "子どものゆたかな学びの実現のため、教職員定数改善及び義務教育費国庫負担率の引き上げを求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/1787564887941141/",
+      "evidence": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/1787564887941141/",
+      "verified": "2026-12-27",
       "tags": []
     },
     {
@@ -572,6 +616,18 @@
       "result": "原案可決",
       "status": "enacted",
       "source": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/17766556821244896/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "【本会議】【令和8年】4月会議(議案一覧)",
+      "number": "発議案第1号",
+      "name": "アメリカ・イスラエルによるイラン攻撃の即時停止と平和的解決を求める意見書",
+      "result": "原案否決",
+      "status": "rejected",
+      "source": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/17766556821244896/",
+      "evidence": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/17766556821244896/",
+      "verified": "2026-12-27",
       "tags": []
     },
     {
@@ -872,6 +928,66 @@
       "result": "原案可決",
       "status": "enacted",
       "source": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/177192212528129/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "【本会議】【令和8年】1月第2回会議(議案一覧)",
+      "number": "議案第5号",
+      "name": "令和7年度紫波町後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/17688103131706/",
+      "evidence": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/17688103131706/",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "【本会議】【令和8年】1月第2回会議(議案一覧)",
+      "number": "議案第4号",
+      "name": "令和7年度紫波町国民健康保険事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/17688103131706/",
+      "evidence": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/17688103131706/",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "【本会議】【令和8年】1月第2回会議(議案一覧)",
+      "number": "議案第3号",
+      "name": "令和7年度紫波町一般会計補正予算(第6号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/17688103131706/",
+      "evidence": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/17688103131706/",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "【本会議】【令和8年】1月第2回会議(議案一覧)",
+      "number": "議案第2号",
+      "name": "紫波町立赤石小学校校舎増築業務の変更請負契約の締結に関し議決を求めることについて",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/17688103131706/",
+      "evidence": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/17688103131706/",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "【本会議】【令和8年】1月第2回会議(議案一覧)",
+      "number": "議案第1号",
+      "name": "東北本線紫波中央・古館間七久保跨線橋の耐震補修工事委託に関する変更協定の締結に関し議決を求めることについて",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/17688103131706/",
+      "evidence": "https://www.town.shiwa.iwate.jp/chosei/1/11_2_honkaigi8/17688103131706/",
+      "verified": "2026-12-27",
       "tags": []
     },
     {

@@ -13,6 +13,14 @@
     },
     {
       "year": 2026,
+      "title": "令和8年定例会 提出議案および議決結果一覧/相馬市公式ホームページ",
+      "url": "https://www.city.soma.fukushima.jp/kanrenn_soshiki/somashigikai/kaigi_jouhou/r8/6kai12tuki/21398.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
       "title": "令和8年第5回9月定例会/相馬市公式ホームページ",
       "url": "https://www.city.soma.fukushima.jp/kanrenn_soshiki/somashigikai/kaigi_jouhou/r8/r8-5/index.html",
       "checked": "2026-12-26",
@@ -83,13 +91,6 @@
       "year": 2026,
       "title": "令和8年定例会 提出議案および議決結果一覧/相馬市公式ホームページ",
       "url": "https://www.city.soma.fukushima.jp/kanrenn_soshiki/somashigikai/kaigi_jouhou/r8/R8rinnjikai/20629.html",
-      "checked": "2026-12-27",
-      "topics": ""
-    },
-    {
-      "year": 2026,
-      "title": "令和8年定例会 提出議案および議決結果一覧/相馬市公式ホームページ",
-      "url": "https://www.city.soma.fukushima.jp/kanrenn_soshiki/somashigikai/kaigi_jouhou/r8/6kai12tuki/21398.html",
       "checked": "2026-12-27",
       "topics": ""
     },
@@ -278,14 +279,22 @@
       "topics": ""
     }
   ],
-  "bills": [],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年定例会 提出議案および議決結果一覧/相馬市公式ホームページ",
+      "number": "80",
+      "name": "相馬市一時預かり事業の実施に関する条例の一部を改正する条例について",
+      "status": "introduced",
+      "result": "継続審査",
+      "tags": [],
+      "source": "https://www.city.soma.fukushima.jp/kanrenn_soshiki/somashigikai/kaigi_jouhou/r8/6kai12tuki/21398.html",
+      "evidence": "https://www.city.soma.fukushima.jp/kanrenn_soshiki/somashigikai/kaigi_jouhou/r8/6kai12tuki/21398.html",
+      "verified": "2026-12-27"
+    }
+  ],
   "checked": "2026-12-26",
   "titleIndex": [
-    {
-      "source": "https://www.city.soma.fukushima.jp/material/files/group/34/R8_3_gianitiran_tuiki-1-1.pdf",
-      "name": "督促手数料の廃止に伴う関係条例の整備に関する条例の制定",
-      "number": ""
-    },
     {
       "source": "https://www.city.soma.fukushima.jp/kanrenn_soshiki/somashigikai/kaigi_jouhou/r8/6kai12tuki/21398.html",
       "name": "相馬市公立学校体育施設の開放に関する条例の一部を改正する条例について",
@@ -398,11 +407,6 @@
     },
     {
       "source": "https://www.city.soma.fukushima.jp/kanrenn_soshiki/somashigikai/kaigi_jouhou/r8/6kai12tuki/21398.html",
-      "name": "相馬市一時預かり事業の実施に関する条例の一部を改正する条例について",
-      "number": "80"
-    },
-    {
-      "source": "https://www.city.soma.fukushima.jp/kanrenn_soshiki/somashigikai/kaigi_jouhou/r8/6kai12tuki/21398.html",
       "name": "相馬市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
       "number": "79"
     },
@@ -440,6 +444,16 @@
       "source": "https://www.city.soma.fukushima.jp/kanrenn_soshiki/somashigikai/kaigi_jouhou/r8/6kai12tuki/21398.html",
       "name": "相馬市そうま市民活動支援センター条例の制定について",
       "number": "72"
+    },
+    {
+      "source": "https://www.city.soma.fukushima.jp/kanrenn_soshiki/somashigikai/kaigi_jouhou/r8/6kai12tuki/21398.html",
+      "name": "令和8年度相馬市一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.soma.fukushima.jp/material/files/group/34/R8_3_gianitiran_tuiki-1-1.pdf",
+      "name": "督促手数料の廃止に伴う関係条例の整備に関する条例の制定",
+      "number": ""
     },
     {
       "source": "https://www.city.soma.fukushima.jp/kanrenn_soshiki/somashigikai/kaigi_jouhou/r8/r8-5/20764.html",
@@ -704,11 +718,6 @@
     {
       "source": "https://www.city.soma.fukushima.jp/kanrenn_soshiki/somashigikai/kaigi_jouhou/r8/r8-1/19368.html",
       "name": "令和7年度相馬市一般会計補正予算(第7号)",
-      "number": ""
-    },
-    {
-      "source": "https://www.city.soma.fukushima.jp/kanrenn_soshiki/somashigikai/kaigi_jouhou/r8/6kai12tuki/21398.html",
-      "name": "令和8年度相馬市一般会計補正予算(第4号)",
       "number": ""
     },
     {

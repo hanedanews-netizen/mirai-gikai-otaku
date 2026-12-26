@@ -7,7 +7,7 @@
       "year": 2026,
       "title": "令和8年12月会議の審議結果一覧",
       "url": "https://www.city.kamagaya.chiba.jp/gikai/teireikai/singikekka0812.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
     },
@@ -23,7 +23,7 @@
       "year": 2026,
       "title": "令和8年9月会議の審議結果一覧",
       "url": "https://www.city.kamagaya.chiba.jp/gikai/teireikai/sinngi-kekka0809.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 90
     },
@@ -39,7 +39,7 @@
       "year": 2026,
       "title": "令和8年6月会議の審議結果一覧",
       "url": "https://www.city.kamagaya.chiba.jp/gikai/teireikai/sinngikekka0806.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 60
     },
@@ -55,7 +55,7 @@
       "year": 2026,
       "title": "令和8年5月会議の審議結果一覧",
       "url": "https://www.city.kamagaya.chiba.jp/gikai/teireikai/shinngi0805.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 50
     },
@@ -71,7 +71,7 @@
       "year": 2026,
       "title": "令和8年3月会議の審議結果一覧",
       "url": "https://www.city.kamagaya.chiba.jp/gikai/teireikai/shinngi0803.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 30
     },
@@ -409,6 +409,18 @@
     },
     {
       "year": 2026,
+      "session": "令和8年12月会議の審議結果一覧",
+      "number": "発議案第1号",
+      "name": "鎌ケ谷市議会の個人情報の保護に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.kamagaya.chiba.jp/gikai/teireikai/singikekka0812.html",
+      "evidence": "https://www.city.kamagaya.chiba.jp/gikai/teireikai/singikekka0812.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
       "session": "令和8年9月会議の審議結果一覧",
       "number": "議案第17号",
       "name": "令和8年度鎌ケ谷市一般会計補正予算(第3号)",
@@ -470,11 +482,35 @@
     {
       "year": 2026,
       "session": "令和8年9月会議の審議結果一覧",
+      "number": "発議案第4号",
+      "name": "国際情勢の変化を見据えた平和外交と非核三原則の堅持を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.kamagaya.chiba.jp/gikai/teireikai/sinngi-kekka0809.html",
+      "evidence": "https://www.city.kamagaya.chiba.jp/gikai/teireikai/sinngi-kekka0809.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月会議の審議結果一覧",
       "number": "議案第3号",
       "name": "鎌ケ谷市総合福祉保健センター設置及び管理条例の一部を改正する条例の制定について",
       "result": "原案可決",
       "status": "enacted",
       "source": "https://www.city.kamagaya.chiba.jp/gikai/teireikai/sinngi-kekka0809.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月会議の審議結果一覧",
+      "number": "発議案第3号",
+      "name": "義務教育費国庫負担制度の堅持等に関する意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.kamagaya.chiba.jp/gikai/teireikai/sinngi-kekka0809.html",
+      "evidence": "https://www.city.kamagaya.chiba.jp/gikai/teireikai/sinngi-kekka0809.html",
+      "verified": "2026-12-27",
       "tags": []
     },
     {
@@ -519,12 +555,48 @@
     },
     {
       "year": 2026,
+      "session": "令和8年6月会議の審議結果一覧",
+      "number": "発議案第1号",
+      "name": "令和9年度介護報酬改定及び介護保険制度改正に向けた意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.kamagaya.chiba.jp/gikai/teireikai/sinngikekka0806.html",
+      "evidence": "https://www.city.kamagaya.chiba.jp/gikai/teireikai/sinngikekka0806.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年5月会議の審議結果一覧",
+      "number": "発議案第2号",
+      "name": "鎌ケ谷市議会会議規則の一部を改正する規則の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.kamagaya.chiba.jp/gikai/teireikai/shinngi0805.html",
+      "evidence": "https://www.city.kamagaya.chiba.jp/gikai/teireikai/shinngi0805.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
       "session": "令和8年5月会議の審議結果一覧",
       "number": "議案第1号",
       "name": "鎌ケ谷市ホテル等の建築規制に関する条例の一部を改正する条例の制定について",
       "result": "原案可決",
       "status": "enacted",
       "source": "https://www.city.kamagaya.chiba.jp/gikai/teireikai/shinngi0805.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年5月会議の審議結果一覧",
+      "number": "発議案第1号",
+      "name": "鎌ケ谷市議会委員会条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.kamagaya.chiba.jp/gikai/teireikai/shinngi0805.html",
+      "evidence": "https://www.city.kamagaya.chiba.jp/gikai/teireikai/shinngi0805.html",
+      "verified": "2026-12-27",
       "tags": []
     },
     {
@@ -755,6 +827,18 @@
       "result": "原案可決",
       "status": "enacted",
       "source": "https://www.city.kamagaya.chiba.jp/gikai/teireikai/shinngi0803.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月会議の審議結果一覧",
+      "number": "発議案第1号",
+      "name": "アメリカ合衆国及びイスラエルによるイランへの攻撃中止と中東地域の即時停戦を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.kamagaya.chiba.jp/gikai/teireikai/shinngi0803.html",
+      "evidence": "https://www.city.kamagaya.chiba.jp/gikai/teireikai/shinngi0803.html",
+      "verified": "2026-12-27",
       "tags": []
     },
     {

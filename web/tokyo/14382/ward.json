@@ -7,7 +7,7 @@
       "year": 2026,
       "title": "令和8年12月定例会議決結果",
       "url": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
     },
@@ -15,7 +15,7 @@
       "year": 2026,
       "title": "令和8年9月定例会議決結果",
       "url": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 90
     },
@@ -23,7 +23,7 @@
       "year": 2026,
       "title": "令和8年6月定例会議決結果",
       "url": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 60
     },
@@ -31,7 +31,7 @@
       "year": 2026,
       "title": "令和8年3月定例会議決結果",
       "url": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 30
     },
@@ -39,7 +39,7 @@
       "year": 2026,
       "title": "令和8年1月臨時会議決結果",
       "url": "https://www.town.hakone.kanagawa.jp/www/contents/1766452004881/index.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 10
     },
@@ -204,7 +204,680 @@
       "sequence": 80
     }
   ],
-  "bills": [],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議決結果",
+      "number": "議案第88号",
+      "name": "工事請負契約の一部変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議決結果",
+      "number": "議案第87号",
+      "name": "令和8年度箱根町水道事業会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議決結果",
+      "number": "議案第86号",
+      "name": "令和8年度箱根町温泉特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議決結果",
+      "number": "議案第85号",
+      "name": "令和8年度箱根町後期高齢者医療特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議決結果",
+      "number": "議案第84号",
+      "name": "令和8年度箱根町国民健康保険特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議決結果",
+      "number": "議案第83号",
+      "name": "令和8年度箱根町一般会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議決結果",
+      "number": "議案第82号",
+      "name": "箱根町火災予防条例の一部を改正する条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議決結果",
+      "number": "議案第81号",
+      "name": "箱根町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議決結果",
+      "number": "議案第80号",
+      "name": "箱根町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議決結果",
+      "number": "議案第79号",
+      "name": "箱根町特定教育・保育施設及び特定地域型保育事業並びに特定子ども・子育て支援施設等の運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議決結果",
+      "number": "議案第78号",
+      "name": "箱根町議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議決結果",
+      "number": "議案第77号",
+      "name": "特別職の職員の給与に関する条例の一部を改正する条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議決結果",
+      "number": "議案第76号",
+      "name": "箱根町職員の給与に関する条例及び箱根町非常勤職員報酬及び費用弁償に関する条例の一部を改正する条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議決結果",
+      "number": "議案第75号",
+      "name": "箱根町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月定例会議決結果",
+      "number": "議案第73号",
+      "name": "特別市の法制化反対を求める意見書の提出について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月定例会議決結果",
+      "number": "議案第57号",
+      "name": "令和8年度箱根町公共下水道事業会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月定例会議決結果",
+      "number": "議案第56号",
+      "name": "令和8年度箱根町介護保険特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月定例会議決結果",
+      "number": "議案第55号",
+      "name": "令和8年度箱根町後期高齢者医療特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月定例会議決結果",
+      "number": "議案第54号",
+      "name": "令和8年度箱根町一般会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月定例会議決結果",
+      "number": "議案第53号",
+      "name": "箱根町宿泊税条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年6月定例会議決結果",
+      "number": "議案第50号",
+      "name": "物件供給契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年6月定例会議決結果",
+      "number": "議案第46号",
+      "name": "工事請負契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年6月定例会議決結果",
+      "number": "議案第45号",
+      "name": "令和8年度箱根町一般会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年6月定例会議決結果",
+      "number": "議案第44号",
+      "name": "箱根町消防団員等公務災害補償条例の一部を改正する条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年6月定例会議決結果",
+      "number": "議案第43号",
+      "name": "箱根町水道事業給水条例の一部を改正する条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年6月定例会議決結果",
+      "number": "議案第42号",
+      "name": "箱根町印鑑条例の一部を改正する条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年6月定例会議決結果",
+      "number": "議案第41号",
+      "name": "箱根町監査委員条例及び箱根町水道事業及び公共下水道事業の設置等に関する条例の一部を改正する条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第38号",
+      "name": "箱根町指定金融機関の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第37号",
+      "name": "令和7年度箱根町公共下水道事業会計補正予算(第4号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第36号",
+      "name": "令和7年度箱根町水道事業会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第35号",
+      "name": "令和7年度箱根町国民健康保険特別会計補正予算(第4号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第34号",
+      "name": "総合計画・都市計画マスタープラン審査特別委員会の設置に関する決議について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第31号",
+      "name": "令和8年度箱根町公共下水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第30号",
+      "name": "令和8年度箱根町水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第29号",
+      "name": "令和8年度箱根町育英奨学金特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第28号",
+      "name": "令和8年度箱根町温泉特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第27号",
+      "name": "令和8年度箱根町蛸川財産区特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第26号",
+      "name": "令和8年度箱根町仙石原財産区特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第25号",
+      "name": "令和8年度箱根町宮城野財産区特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第24号",
+      "name": "令和8年度箱根町温泉財産区特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第23号",
+      "name": "令和8年度箱根町介護保険特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第22号",
+      "name": "令和8年度箱根町後期高齢者医療特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第21号",
+      "name": "令和8年度箱根町国民健康保険特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第20号",
+      "name": "令和8年度箱根町一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第19号",
+      "name": "令和7年度箱根町公共下水道事業会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第18号",
+      "name": "令和7年度箱根町温泉特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第17号",
+      "name": "令和7年度箱根町介護保険特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第16号",
+      "name": "令和7年度箱根町国民健康保険特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第15号",
+      "name": "令和7年度箱根町一般会計補正予算(第6号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第12号",
+      "name": "箱根町景観条例の一部を改正する条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第11号",
+      "name": "箱根町国民健康保険条例の一部を改正する条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第10号",
+      "name": "箱根町立宮城野保育園条例等の一部を改正する条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第9号",
+      "name": "箱根町介護保険条例の一部を改正する条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第8号",
+      "name": "箱根町職員の勤務時間及び休暇等に関する条例及び箱根町職員の給与に関する条例の一部を改正する条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第4号",
+      "name": "箱根町職員の旅費に関する条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年1月臨時会議決結果",
+      "number": "議案第2号",
+      "name": "令和7年度箱根町一般会計補正予算(第5号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1766452004881/index.html",
+      "evidence": "https://www.town.hakone.kanagawa.jp/www/contents/1766452004881/index.html",
+      "verified": "2026-12-27",
+      "tags": []
+    }
+  ],
   "checked": "2026-12-26",
   "titleIndex": [
     {
@@ -219,83 +892,8 @@
     },
     {
       "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
-      "name": "工事請負契約の一部変更について",
-      "number": "議案第88号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
-      "name": "令和8年度箱根町水道事業会計補正予算(第1号)",
-      "number": "議案第87号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
-      "name": "令和8年度箱根町温泉特別会計補正予算(第1号)",
-      "number": "議案第86号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
-      "name": "令和8年度箱根町後期高齢者医療特別会計補正予算(第2号)",
-      "number": "議案第85号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
-      "name": "令和8年度箱根町国民健康保険特別会計補正予算(第1号)",
-      "number": "議案第84号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
-      "name": "令和8年度箱根町一般会計補正予算(第3号)",
-      "number": "議案第83号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
-      "name": "箱根町火災予防条例の一部を改正する条例の制定について",
-      "number": "議案第82号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
-      "name": "箱根町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
-      "number": "議案第81号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
-      "name": "箱根町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
-      "number": "議案第80号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
-      "name": "箱根町特定教育・保育施設及び特定地域型保育事業並びに特定子ども・子育て支援施設等の運営に関する基準を定める条例の一部を改正する条例の制定について",
-      "number": "議案第79号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
-      "name": "箱根町議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
-      "number": "議案第78号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
-      "name": "特別職の職員の給与に関する条例の一部を改正する条例の制定について",
-      "number": "議案第77号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
-      "name": "箱根町職員の給与に関する条例及び箱根町非常勤職員報酬及び費用弁償に関する条例の一部を改正する条例の制定について",
-      "number": "議案第76号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
-      "name": "箱根町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
-      "number": "議案第75号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1793586311067/index.html",
       "name": "専決処分の承認を求めることについて",
       "number": "議案第74号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html",
-      "name": "特別市の法制化反対を求める意見書の提出について",
-      "number": "議案第73号"
     },
     {
       "source": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html",
@@ -368,69 +966,9 @@
       "number": "議案第58号"
     },
     {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html",
-      "name": "令和8年度箱根町公共下水道事業会計補正予算(第1号)",
-      "number": "議案第57号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html",
-      "name": "令和8年度箱根町介護保険特別会計補正予算(第1号)",
-      "number": "議案第56号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html",
-      "name": "令和8年度箱根町後期高齢者医療特別会計補正予算(第1号)",
-      "number": "議案第55号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html",
-      "name": "令和8年度箱根町一般会計補正予算(第2号)",
-      "number": "議案第54号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1787536208536/index.html",
-      "name": "箱根町宿泊税条例の制定について",
-      "number": "議案第53号"
-    },
-    {
       "source": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
       "name": "固定資産評価審査委員会委員の選任について",
       "number": "議案第52号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
-      "name": "物件供給契約の締結について",
-      "number": "議案第50号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
-      "name": "工事請負契約の締結について",
-      "number": "議案第46号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
-      "name": "令和8年度箱根町一般会計補正予算(第1号)",
-      "number": "議案第45号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
-      "name": "箱根町消防団員等公務災害補償条例の一部を改正する条例の制定について",
-      "number": "議案第44号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
-      "name": "箱根町水道事業給水条例の一部を改正する条例の制定について",
-      "number": "議案第43号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
-      "name": "箱根町印鑑条例の一部を改正する条例の制定について",
-      "number": "議案第42号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
-      "name": "箱根町監査委員条例及び箱根町水道事業及び公共下水道事業の設置等に関する条例の一部を改正する条例の制定について",
-      "number": "議案第41号"
     },
     {
       "source": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
@@ -446,151 +984,6 @@
       "source": "https://www.town.hakone.kanagawa.jp/www/contents/1778803442950/index.html",
       "name": "令和7年度箱根町公共下水道事業会計予算",
       "number": ""
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "箱根町指定金融機関の指定について",
-      "number": "議案第38号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "令和7年度箱根町公共下水道事業会計補正予算(第4号)",
-      "number": "議案第37号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "令和7年度箱根町水道事業会計補正予算(第2号)",
-      "number": "議案第36号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "令和7年度箱根町国民健康保険特別会計補正予算(第4号)",
-      "number": "議案第35号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "総合計画・都市計画マスタープラン審査特別委員会の設置に関する決議について",
-      "number": "議案第34号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "令和8年度箱根町公共下水道事業会計予算",
-      "number": "議案第31号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "令和8年度箱根町水道事業会計予算",
-      "number": "議案第30号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "令和8年度箱根町育英奨学金特別会計予算",
-      "number": "議案第29号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "令和8年度箱根町温泉特別会計予算",
-      "number": "議案第28号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "令和8年度箱根町蛸川財産区特別会計予算",
-      "number": "議案第27号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "令和8年度箱根町仙石原財産区特別会計予算",
-      "number": "議案第26号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "令和8年度箱根町宮城野財産区特別会計予算",
-      "number": "議案第25号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "令和8年度箱根町温泉財産区特別会計予算",
-      "number": "議案第24号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "令和8年度箱根町介護保険特別会計予算",
-      "number": "議案第23号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "令和8年度箱根町後期高齢者医療特別会計予算",
-      "number": "議案第22号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "令和8年度箱根町国民健康保険特別会計予算",
-      "number": "議案第21号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "令和8年度箱根町一般会計予算",
-      "number": "議案第20号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "令和7年度箱根町公共下水道事業会計補正予算(第3号)",
-      "number": "議案第19号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "令和7年度箱根町温泉特別会計補正予算(第1号)",
-      "number": "議案第18号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "令和7年度箱根町介護保険特別会計補正予算(第2号)",
-      "number": "議案第17号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "令和7年度箱根町国民健康保険特別会計補正予算(第3号)",
-      "number": "議案第16号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "令和7年度箱根町一般会計補正予算(第6号)",
-      "number": "議案第15号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "箱根町景観条例の一部を改正する条例の制定について",
-      "number": "議案第12号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "箱根町国民健康保険条例の一部を改正する条例の制定について",
-      "number": "議案第11号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "箱根町立宮城野保育園条例等の一部を改正する条例の制定について",
-      "number": "議案第10号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "箱根町介護保険条例の一部を改正する条例の制定について",
-      "number": "議案第9号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "箱根町職員の勤務時間及び休暇等に関する条例及び箱根町職員の給与に関する条例の一部を改正する条例の制定について",
-      "number": "議案第8号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1769059234952/index.html",
-      "name": "箱根町職員の旅費に関する条例の制定について",
-      "number": "議案第4号"
-    },
-    {
-      "source": "https://www.town.hakone.kanagawa.jp/www/contents/1766452004881/index.html",
-      "name": "令和7年度箱根町一般会計補正予算(第5号)",
-      "number": "議案第2号"
     },
     {
       "source": "https://www.town.hakone.kanagawa.jp/www/contents/1762224491927/index.html",

@@ -7,7 +7,7 @@
       "year": 2026,
       "title": "議事結果(令和8年第6回定例会)/つべつ緑のふるさと愛林のまち津別町",
       "url": "https://www.town.tsubetsu.hokkaido.jp/soshiki/gikai_kansaiin/5/15_2/4432.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 180
     },
@@ -293,6 +293,18 @@
       "result": "原案可決",
       "status": "enacted",
       "source": "https://www.town.tsubetsu.hokkaido.jp/soshiki/gikai_kansaiin/5/15_2/4432.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議事結果(令和8年第6回定例会)",
+      "number": "発議4号",
+      "name": "津別町議会の個人情報の保護に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.tsubetsu.hokkaido.jp/soshiki/gikai_kansaiin/5/15_2/4432.html",
+      "evidence": "https://www.town.tsubetsu.hokkaido.jp/soshiki/gikai_kansaiin/5/15_2/4432.html",
+      "verified": "2026-12-27",
       "tags": []
     },
     {
@@ -1418,11 +1430,6 @@
   ],
   "checked": "2026-12-26",
   "titleIndex": [
-    {
-      "source": "https://www.town.tsubetsu.hokkaido.jp/soshiki/gikai_kansaiin/5/15_2/4432.html",
-      "name": "津別町議会の個人情報の保護に関する条例の一部を改正する条例の制定について",
-      "number": ""
-    },
     {
       "source": "https://www.town.tsubetsu.hokkaido.jp/soshiki/gikai_kansaiin/5/15_2/4439.html",
       "name": "津別町国民健康保険税条例の一部を改正する条例の制定について",

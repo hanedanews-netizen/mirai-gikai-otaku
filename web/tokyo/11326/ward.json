@@ -36,6 +36,14 @@
       "sequence": 120
     },
     {
+      "year": 2026,
+      "title": "令和8年第4回（12月）議会定例会 議決の結果",
+      "url": "https://www.town.moroyama.saitama.jp/gyoseisite/choseijoho/moroyamamachigikai/teireikai_rinjikai/5019.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
       "year": 2025,
       "title": "議会だより 131号/令和7年(2025年)12月議会",
       "url": "https://www.town.moroyama.saitama.jp/material/files/group/2/gikaidayori131.pdf",
@@ -164,7 +172,32 @@
       "sequence": 30
     }
   ],
-  "bills": [],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年第4回（12月）議会定例会 議決の結果",
+      "number": "議案第66号",
+      "name": "町道の路線の廃止について",
+      "status": "introduced",
+      "result": "閉会中の継続審査",
+      "tags": [],
+      "source": "https://www.town.moroyama.saitama.jp/gyoseisite/choseijoho/moroyamamachigikai/teireikai_rinjikai/5019.html",
+      "evidence": "https://www.town.moroyama.saitama.jp/gyoseisite/choseijoho/moroyamamachigikai/teireikai_rinjikai/5019.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会提出議案",
+      "number": "議案第57号",
+      "name": "毛呂山町体育施設に関する条例の一部を改正する条例",
+      "status": "introduced",
+      "result": "閉会中の継続審査",
+      "tags": [],
+      "source": "https://www.town.moroyama.saitama.jp/material/files/group/2/giannkennmei50812.pdf",
+      "evidence": "https://www.town.moroyama.saitama.jp/gyoseisite/choseijoho/moroyamamachigikai/teireikai_rinjikai/5019.html",
+      "verified": "2026-12-27"
+    }
+  ],
   "checked": "2026-12-26",
   "titleIndex": [
     {
@@ -191,11 +224,6 @@
       "source": "https://www.town.moroyama.saitama.jp/material/files/group/2/giannkennmei50812.pdf",
       "name": "令和8年度毛呂山町一般会計補正予算(第3号)",
       "number": "議案第59号"
-    },
-    {
-      "source": "https://www.town.moroyama.saitama.jp/material/files/group/2/giannkennmei50812.pdf",
-      "name": "毛呂山町体育施設に関する条例の一部を改正する条例",
-      "number": "議案第57号"
     },
     {
       "source": "https://www.town.moroyama.saitama.jp/material/files/group/2/gikaidayori128.pdf",

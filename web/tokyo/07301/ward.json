@@ -61,6 +61,14 @@
     },
     {
       "year": 2026,
+      "title": "令和8年第1回(1月15日)臨時会審議結果-桑折町議会-桑折町ホームページ(議会事務局)",
+      "url": "https://www.town.koori.fukushima.jp/site/gikai/4064.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 10
+    },
+    {
+      "year": 2026,
       "title": "令和8年請願・陳情審査結果",
       "url": "https://www.town.koori.fukushima.jp/site/gikai/5593.html",
       "checked": "2026-12-26",
@@ -801,6 +809,18 @@
       "result": "原案可決",
       "status": "enacted",
       "source": "https://www.town.koori.fukushima.jp/site/gikai/5431.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回(1月15日)臨時会審議結果-桑折町議会-桑折町ホームページ(議会事務局)",
+      "number": "議案第1号",
+      "name": "令和7年度桑折町一般会計補正予算(第9号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.koori.fukushima.jp/site/gikai/4064.html",
+      "evidence": "https://www.town.koori.fukushima.jp/site/gikai/4064.html",
+      "verified": "2026-12-27",
       "tags": []
     }
   ],

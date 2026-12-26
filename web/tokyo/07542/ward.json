@@ -7,7 +7,7 @@
       "year": 2026,
       "title": "令和8年第6回12月楢葉町議会定例会の結果について",
       "url": "https://www.town.naraha.lg.jp/admin/cat341/cat357/010119.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
     },
@@ -170,6 +170,18 @@
     }
   ],
   "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年第6回12月楢葉町議会定例会の結果について",
+      "number": "発議第4号",
+      "name": "議員派遣について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.naraha.lg.jp/admin/cat341/cat357/010119.html",
+      "evidence": "https://www.town.naraha.lg.jp/admin/cat341/cat357/010119.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
     {
       "year": 2026,
       "session": "令和8年第4回7月楢葉町議会臨時会の結果について",

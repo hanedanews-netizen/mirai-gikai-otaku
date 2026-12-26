@@ -7,7 +7,7 @@
       "year": 2026,
       "title": "第9回定例議会(会期令和8年12月8日~17日)",
       "url": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
     },
@@ -15,7 +15,7 @@
       "year": 2026,
       "title": "第6回定例議会(会期令和8年9月3日~24日)",
       "url": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/6_893.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 90
     },
@@ -23,7 +23,7 @@
       "year": 2026,
       "title": "第4回定例議会(会期令和8年6月11日~19日)",
       "url": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/4_861119_1.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 60
     },
@@ -31,7 +31,7 @@
       "year": 2026,
       "title": "第2回定例議会(会期令和8年3月6日~19日)",
       "url": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/2_836_1.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 30
     },
@@ -125,6 +125,30 @@
     {
       "year": 2026,
       "session": "第9回定例議会(会期令和8年12月8日~17日)",
+      "number": "議案第125号",
+      "name": "十勝圏複合事務組合規約の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
+      "evidence": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "第9回定例議会(会期令和8年12月8日~17日)",
+      "number": "議案第124号",
+      "name": "指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
+      "evidence": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "第9回定例議会(会期令和8年12月8日~17日)",
       "number": "議案第123号",
       "name": "令和8年度清水町下水道事業会計補正予算(第5号)の設定について",
       "result": "原案可決",
@@ -185,6 +209,18 @@
     {
       "year": 2026,
       "session": "第9回定例議会(会期令和8年12月8日~17日)",
+      "number": "議案第117号",
+      "name": "公共下水道の構造の技術上の基準等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
+      "evidence": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "第9回定例議会(会期令和8年12月8日~17日)",
       "number": "議案第116号",
       "name": "清水町農村環境改善センター設置及び管理条例の一部を改正する条例の制定について",
       "result": "原案可決",
@@ -230,6 +266,66 @@
       "result": "原案可決",
       "status": "enacted",
       "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "第9回定例議会(会期令和8年12月8日~17日)",
+      "number": "議案第111号",
+      "name": "清水町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
+      "evidence": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "第9回定例議会(会期令和8年12月8日~17日)",
+      "number": "議案第110号",
+      "name": "清水町公民館使用条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
+      "evidence": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "第9回定例議会(会期令和8年12月8日~17日)",
+      "number": "議案第109号",
+      "name": "清水町手数料徴収条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
+      "evidence": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "第9回定例議会(会期令和8年12月8日~17日)",
+      "number": "議案第108号",
+      "name": "町税条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
+      "evidence": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "第9回定例議会(会期令和8年12月8日~17日)",
+      "number": "議員提出議案第2号",
+      "name": "清水町議会の個人情報の保護に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
+      "evidence": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
+      "verified": "2026-12-27",
       "tags": []
     },
     {
@@ -285,11 +381,47 @@
     {
       "year": 2026,
       "session": "第6回定例議会(会期令和8年9月3日~24日)",
+      "number": "議案第79号",
+      "name": "重度心身障害者及びひとり親家庭等の医療費の助成に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/6_893.html",
+      "evidence": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/6_893.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "第6回定例議会(会期令和8年9月3日~24日)",
+      "number": "議案第78号",
+      "name": "清水町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/6_893.html",
+      "evidence": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/6_893.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "第6回定例議会(会期令和8年9月3日~24日)",
       "number": "議案第77号",
       "name": "常勤特別職員の給与に関する条例の一部を改正する条例の制定について",
       "result": "原案可決",
       "status": "enacted",
       "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/6_893.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "第6回定例議会(会期令和8年9月3日~24日)",
+      "number": "議案第76号",
+      "name": "清水町議会議員の議員報酬、期末手当及び費用弁償条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/6_893.html",
+      "evidence": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/6_893.html",
+      "verified": "2026-12-27",
       "tags": []
     },
     {
@@ -340,6 +472,78 @@
       "result": "原案可決",
       "status": "enacted",
       "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/4_861119_1.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "第4回定例議会(会期令和8年6月11日~19日)",
+      "number": "議案第45号",
+      "name": "財産の交換、譲与、無償貸付等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/4_861119_1.html",
+      "evidence": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/4_861119_1.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "第2回定例議会(会期令和8年3月6日~19日)",
+      "number": "議案第28号",
+      "name": "清水町過疎地域持続的発展市町村計画の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/2_836_1.html",
+      "evidence": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/2_836_1.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "第2回定例議会(会期令和8年3月6日~19日)",
+      "number": "議案第20号",
+      "name": "清水町地域包括支援センターの事業の人員及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/2_836_1.html",
+      "evidence": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/2_836_1.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "第2回定例議会(会期令和8年3月6日~19日)",
+      "number": "議案第19号",
+      "name": "児童福祉法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/2_836_1.html",
+      "evidence": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/2_836_1.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "第2回定例議会(会期令和8年3月6日~19日)",
+      "number": "議案第16号",
+      "name": "乳幼児等医療費の助成に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/2_836_1.html",
+      "evidence": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/2_836_1.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "第2回定例議会(会期令和8年3月6日~19日)",
+      "number": "議案第8号",
+      "name": "職員の分限についての手続及び効果に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/2_836_1.html",
+      "evidence": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/2_836_1.html",
+      "verified": "2026-12-27",
       "tags": []
     },
     {
@@ -937,16 +1141,6 @@
   "titleIndex": [
     {
       "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
-      "name": "十勝圏複合事務組合規約の変更について",
-      "number": "議案第125号"
-    },
-    {
-      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
-      "name": "指定管理者の指定について",
-      "number": "議案第124号"
-    },
-    {
-      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
       "name": "令和8年度清水町下水道事業会計補正予算(第5号)",
       "number": "議案第123号"
     },
@@ -974,36 +1168,6 @@
       "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
       "name": "令和8年度清水町一般会計補正予算(第10号)",
       "number": "議案第118号"
-    },
-    {
-      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
-      "name": "公共下水道の構造の技術上の基準等に関する条例の一部を改正する条例の制定について",
-      "number": "議案第117号"
-    },
-    {
-      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
-      "name": "清水町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
-      "number": "議案第111号"
-    },
-    {
-      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
-      "name": "清水町公民館使用条例の一部を改正する条例の制定について",
-      "number": "議案第110号"
-    },
-    {
-      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
-      "name": "清水町手数料徴収条例の一部を改正する条例の制定について",
-      "number": "議案第109号"
-    },
-    {
-      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
-      "name": "町税条例の一部を改正する条例の制定について",
-      "number": "議案第108号"
-    },
-    {
-      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/9_8128.html",
-      "name": "清水町議会の個人情報の保護に関する条例の一部を改正する条例の制定について",
-      "number": "議員提出議案第2号"
     },
     {
       "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/6_893.html",
@@ -1056,21 +1220,6 @@
       "number": "議案第80号"
     },
     {
-      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/6_893.html",
-      "name": "重度心身障害者及びひとり親家庭等の医療費の助成に関する条例の一部を改正する条例の制定について",
-      "number": "議案第79号"
-    },
-    {
-      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/6_893.html",
-      "name": "清水町認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例の制定について",
-      "number": "議案第78号"
-    },
-    {
-      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/6_893.html",
-      "name": "清水町議会議員の議員報酬、期末手当及び費用弁償条例の一部を改正する条例の制定について",
-      "number": "議案第76号"
-    },
-    {
       "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/4_861119_1.html",
       "name": "令和8年度清水町一般会計補正予算(第3号)の設定について",
       "number": "議案第71号"
@@ -1121,19 +1270,9 @@
       "number": "議案第46号"
     },
     {
-      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/4_861119_1.html",
-      "name": "財産の交換、譲与、無償貸付等に関する条例の一部を改正する条例の制定について",
-      "number": "議案第45号"
-    },
-    {
       "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/2_836_1.html",
       "name": "清水町公平委員会委員の選任について",
       "number": "議案第29号"
-    },
-    {
-      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/2_836_1.html",
-      "name": "清水町過疎地域持続的発展市町村計画の変更について",
-      "number": "議案第28号"
     },
     {
       "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/2_836_1.html",
@@ -1202,23 +1341,8 @@
     },
     {
       "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/2_836_1.html",
-      "name": "清水町地域包括支援センターの事業の人員及び運営に関する基準を定める条例の一部を改正する条例の制定について",
-      "number": "議案第20号"
-    },
-    {
-      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/2_836_1.html",
-      "name": "児童福祉法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について",
-      "number": "議案第19号"
-    },
-    {
-      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/2_836_1.html",
       "name": "清水町国民健康保険税条例の一部を改正する条例の制定について",
       "number": "議案第18号"
-    },
-    {
-      "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/2_836_1.html",
-      "name": "乳幼児等医療費の助成に関する条例の一部を改正する条例の制定について",
-      "number": "議案第16号"
     },
     {
       "source": "https://www.town.shimizu.hokkaido.jp/gikai/schedule/details/2_836_1.html",

@@ -7,15 +7,23 @@
       "year": 2026,
       "title": "令和8年第4回定例会",
       "url": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
     },
     {
       "year": 2026,
+      "title": "令和8年第3回定例会",
+      "url": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
       "title": "令和8年第2回定例会",
       "url": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 60
     },
@@ -23,7 +31,7 @@
       "year": 2026,
       "title": "令和8年第2回臨時会",
       "url": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17365.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 60
     },
@@ -31,7 +39,7 @@
       "year": 2026,
       "title": "令和8年第1回定例会",
       "url": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 30
     },
@@ -39,7 +47,7 @@
       "year": 2026,
       "title": "令和8年第1回臨時会",
       "url": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16300.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 30
     },
@@ -117,6 +125,906 @@
   ],
   "bills": [
     {
+      "year": 2026,
+      "session": "令和8年第4回定例会",
+      "number": "議案第111号",
+      "name": "令和8年度幕別町一般会計補正予算(第9号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会",
+      "number": "議案第109号",
+      "name": "令和8年度幕別町下水道事業会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会",
+      "number": "議案第108号",
+      "name": "令和8年度幕別町水道事業会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会",
+      "number": "議案第107号",
+      "name": "令和8年度幕別町介護保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会",
+      "number": "議案第106号",
+      "name": "令和8年度幕別町後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会",
+      "number": "議案第105号",
+      "name": "令和8年度幕別町国民健康保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会",
+      "number": "議案第104号",
+      "name": "令和8年度幕別町一般会計補正予算(第8号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会",
+      "number": "議案第103号",
+      "name": "十勝圏複合事務組合規約の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会",
+      "number": "議案第102号",
+      "name": "幕別町家庭的保育事業等の設備及び運営に関する基準を定める条例及び幕別町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会",
+      "number": "議案第101号",
+      "name": "幕別町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び幕別町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会",
+      "number": "議案第100号",
+      "name": "幕別町保育条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会",
+      "number": "議案第99号",
+      "name": "幕別町議会議員の期末手当に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会",
+      "number": "議案第98号",
+      "name": "特別職の職員で常勤の者の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会",
+      "number": "議案第97号",
+      "name": "幕別町会計年の任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会",
+      "number": "議案第96号",
+      "name": "幕別町職員の給与に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会",
+      "number": "議案第95号",
+      "name": "令和8年度幕別町一般会計補正予算(第7号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会",
+      "number": "議案第94号",
+      "name": "幕別町立認定こども園条例及び幕別町子育て支援センター条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会",
+      "number": "議案第88号",
+      "name": "財産の処分について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会",
+      "number": "議案第87号",
+      "name": "令和8年度幕別町下水道事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会",
+      "number": "議案第86号",
+      "name": "令和8年度幕別町水道事業会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会",
+      "number": "議案第85号",
+      "name": "令和8年度幕別町介護保険特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会",
+      "number": "議案第84号",
+      "name": "令和8年度幕別町国民健康保険特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会",
+      "number": "議案第83号",
+      "name": "令和8年度幕別町一般会計補正予算(第6号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会",
+      "number": "議案第82号",
+      "name": "令和7年度下水道事業会計未処分利益剰余金の処分について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会",
+      "number": "議案第81号",
+      "name": "町道の路線認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会",
+      "number": "議案第79号",
+      "name": "幕別町監査委員条例及び幕別町水道事業、簡易水道事業及び下水道事業の設置等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会",
+      "number": "発議第4号",
+      "name": "米国産生食用馬鈴しょの輸入解禁反対等を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/18857.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会",
+      "number": "議案第75号",
+      "name": "令和8年度幕別町一般会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会",
+      "number": "議案第47号",
+      "name": "令和8年度幕別町水道事業会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会",
+      "number": "議案第46号",
+      "name": "令和8年度幕別町介護保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会",
+      "number": "議案第45号",
+      "name": "令和8年度幕別町一般会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会",
+      "number": "議案第44号",
+      "name": "幕別町辺地総合整備計画の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会",
+      "number": "議案第43号",
+      "name": "幕別町アルコ236条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会",
+      "number": "議案第42号",
+      "name": "幕別町情報通信技術を活用した行政の推進に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回臨時会",
+      "number": "議案第40号",
+      "name": "令和8年度幕別町水道事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17365.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17365.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回臨時会",
+      "number": "議案第39号",
+      "name": "令和8年度幕別町国民健康保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17365.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17365.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回臨時会",
+      "number": "議案第38号",
+      "name": "令和8年度幕別町一般会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17365.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17365.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回臨時会",
+      "number": "議案第37号",
+      "name": "幕別町総合介護条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17365.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17365.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回臨時会",
+      "number": "議案第36号",
+      "name": "幕別町国民健康保険税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17365.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17365.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回臨時会",
+      "number": "議案第35号",
+      "name": "幕別町税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17365.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17365.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回臨時会",
+      "number": "議案第34号",
+      "name": "幕別町行政手続条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17365.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17365.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会",
+      "number": "発議第3号",
+      "name": "幕別町議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会",
+      "number": "発議第2号",
+      "name": "幕別町議会の議員の定数を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第33号",
+      "name": "令和8年度幕別町下水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第32号",
+      "name": "令和8年度幕別町水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第31号",
+      "name": "令和8年度幕別町一般会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第30号",
+      "name": "幕別町過疎地域持続的発展市町村計画の策定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第29号",
+      "name": "幕別町立へき地診療所条例を廃止する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第28号",
+      "name": "幕別町消防団条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第27号",
+      "name": "幕別町火入れに関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第26号",
+      "name": "幕別町子育て支援センター条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第24号",
+      "name": "幕別町修学支援資金条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第23号",
+      "name": "幕別町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第22号",
+      "name": "特別職の職員で医師等の報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第21号",
+      "name": "特別職の職員で非常勤の者の報酬及び費用弁償に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第20号",
+      "name": "幕別町附属機関設置条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第19号",
+      "name": "幕別町監査委員条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第17号",
+      "name": "幕別町特定乳児等通園支援事業の運営に関する基準を定める条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第16号",
+      "name": "幕別町乳児等通園支援事業の設備及び運営に関する基準を定める条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第15号",
+      "name": "令和7年度幕別町下水道事業会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第14号",
+      "name": "令和7年度幕別町水道事業会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第13号",
+      "name": "令和7年度幕別町介護保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第12号",
+      "name": "令和7年度幕別町後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第11号",
+      "name": "令和7年度幕別町国民健康保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第10号",
+      "name": "令和7年度幕別町一般会計補正予算(第11号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第9号",
+      "name": "令和8年度幕別町下水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第8号",
+      "name": "令和8年度幕別町水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第7号",
+      "name": "令和8年度幕別町介護保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第6号",
+      "name": "令和8年度幕別町後期高齢者医療特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第5号",
+      "name": "令和8年度幕別町国民健康保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "議案第4号",
+      "name": "令和8年度幕別町一般会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回臨時会",
+      "number": "議案第3号",
+      "name": "令和7年度幕別町一般会計補正予算(第9号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16300.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16300.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回臨時会",
+      "number": "議案第2号",
+      "name": "幕別町簡易水道事業給水条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16300.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16300.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回臨時会",
+      "number": "議案第1号",
+      "name": "幕別町水道事業給水条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16300.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16300.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会",
+      "number": "発議第1号",
+      "name": "幕別町議会議員の定数及び議員報酬のあり方調査特別委員会の設置について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "evidence": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
       "year": 2023,
       "session": "令和5年第1回定例会",
       "number": "議案第29号",
@@ -141,83 +1049,8 @@
   "titleIndex": [
     {
       "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
-      "name": "令和8年度幕別町一般会計補正予算(第9号)",
-      "number": "議案第111号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
       "name": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
       "number": "議案第110号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
-      "name": "令和8年度幕別町下水道事業会計補正予算(第3号)",
-      "number": "議案第109号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
-      "name": "令和8年度幕別町水道事業会計補正予算(第5号)",
-      "number": "議案第108号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
-      "name": "令和8年度幕別町介護保険特別会計補正予算(第3号)",
-      "number": "議案第107号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
-      "name": "令和8年度幕別町後期高齢者医療特別会計補正予算(第1号)",
-      "number": "議案第106号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
-      "name": "令和8年度幕別町国民健康保険特別会計補正予算(第3号)",
-      "number": "議案第105号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
-      "name": "令和8年度幕別町一般会計補正予算(第8号)",
-      "number": "議案第104号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
-      "name": "十勝圏複合事務組合規約の変更について",
-      "number": "議案第103号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
-      "name": "幕別町家庭的保育事業等の設備及び運営に関する基準を定める条例及び幕別町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
-      "number": "議案第102号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
-      "name": "幕別町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び幕別町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
-      "number": "議案第101号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
-      "name": "幕別町保育条例の一部を改正する条例",
-      "number": "議案第100号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
-      "name": "幕別町議会議員の期末手当に関する条例の一部を改正する条例",
-      "number": "議案第99号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
-      "name": "特別職の職員で常勤の者の給与に関する条例の一部を改正する条例",
-      "number": "議案第98号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
-      "name": "幕別町会計年の任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
-      "number": "議案第97号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
-      "name": "幕別町職員の給与に関する条例の一部を改正する条例について",
-      "number": "議案第96号"
     },
     {
       "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/19449.html",
@@ -246,88 +1079,8 @@
     },
     {
       "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
-      "name": "令和8年度幕別町一般会計補正予算(第5号)",
-      "number": "議案第75号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
       "name": "農業委員会委員の任命につき同意を求めることについて",
       "number": "議案第48号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
-      "name": "令和8年度幕別町水道事業会計補正予算(第3号)",
-      "number": "議案第47号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
-      "name": "令和8年度幕別町介護保険特別会計補正予算(第1号)",
-      "number": "議案第46号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
-      "name": "令和8年度幕別町一般会計補正予算(第4号)",
-      "number": "議案第45号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
-      "name": "幕別町辺地総合整備計画の変更について",
-      "number": "議案第44号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
-      "name": "幕別町アルコ236条例の一部を改正する条例",
-      "number": "議案第43号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
-      "name": "幕別町情報通信技術を活用した行政の推進に関する条例",
-      "number": "議案第42号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17365.html",
-      "name": "令和8年度幕別町水道事業会計補正予算(第2号)",
-      "number": "議案第40号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17365.html",
-      "name": "令和8年度幕別町国民健康保険特別会計補正予算(第1号)",
-      "number": "議案第39号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17365.html",
-      "name": "令和8年度幕別町一般会計補正予算(第3号)",
-      "number": "議案第38号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17365.html",
-      "name": "幕別町総合介護条例の一部を改正する条例",
-      "number": "議案第37号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17365.html",
-      "name": "幕別町国民健康保険税条例の一部を改正する条例",
-      "number": "議案第36号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17365.html",
-      "name": "幕別町税条例の一部を改正する条例",
-      "number": "議案第35号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17365.html",
-      "name": "幕別町行政手続条例の一部を改正する条例",
-      "number": "議案第34号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
-      "name": "幕別町議会の議員の定数を定める条例の一部を改正する条例",
-      "number": ""
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
-      "name": "幕別町議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
-      "number": ""
     },
     {
       "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/17784.html",
@@ -346,46 +1099,6 @@
     },
     {
       "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "令和8年度幕別町下水道事業会計補正予算(第1号)",
-      "number": "議案第33号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "令和8年度幕別町水道事業会計補正予算(第1号)",
-      "number": "議案第32号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "令和8年度幕別町一般会計補正予算(第1号)",
-      "number": "議案第31号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "幕別町過疎地域持続的発展市町村計画の策定について",
-      "number": "議案第30号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "幕別町立へき地診療所条例を廃止する条例",
-      "number": "議案第29号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "幕別町消防団条例の一部を改正する条例",
-      "number": "議案第28号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "幕別町火入れに関する条例の一部を改正する条例",
-      "number": "議案第27号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "幕別町子育て支援センター条例の一部を改正する条例",
-      "number": "議案第26号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
       "name": "幕別町発達支援センター条例の一部改正する条例",
       "number": "議案第25号"
     },
@@ -396,123 +1109,8 @@
     },
     {
       "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "幕別町修学支援資金条例の一部を改正する条例",
-      "number": "議案第24号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "幕別町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
-      "number": "議案第23号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "特別職の職員で医師等の報酬及び費用弁償等に関する条例の一部を改正する条例",
-      "number": "議案第22号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "特別職の職員で非常勤の者の報酬及び費用弁償に関する条例の一部を改正する条例",
-      "number": "議案第21号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "幕別町附属機関設置条例の一部を改正する条例",
-      "number": "議案第20号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "幕別町監査委員条例の一部を改正する条例",
-      "number": "議案第19号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
       "name": "幕別町アイヌ文化交流センター条例",
       "number": "議案第18号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "幕別町特定乳児等通園支援事業の運営に関する基準を定める条例",
-      "number": "議案第17号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "幕別町乳児等通園支援事業の設備及び運営に関する基準を定める条例",
-      "number": "議案第16号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "令和7年度幕別町下水道事業会計補正予算(第4号)",
-      "number": "議案第15号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "令和7年度幕別町水道事業会計補正予算(第5号)",
-      "number": "議案第14号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "令和7年度幕別町介護保険特別会計補正予算(第3号)",
-      "number": "議案第13号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "令和7年度幕別町後期高齢者医療特別会計補正予算(第2号)",
-      "number": "議案第12号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "令和7年度幕別町国民健康保険特別会計補正予算(第3号)",
-      "number": "議案第11号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "令和7年度幕別町一般会計補正予算(第11号)",
-      "number": "議案第10号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "令和8年度幕別町下水道事業会計予算",
-      "number": "議案第9号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "令和8年度幕別町水道事業会計予算",
-      "number": "議案第8号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "令和8年度幕別町介護保険特別会計予算",
-      "number": "議案第7号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "令和8年度幕別町後期高齢者医療特別会計予算",
-      "number": "議案第6号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "令和8年度幕別町国民健康保険特別会計予算",
-      "number": "議案第5号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",
-      "name": "令和8年度幕別町一般会計予算",
-      "number": "議案第4号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16300.html",
-      "name": "令和7年度幕別町一般会計補正予算(第9号)",
-      "number": "議案第3号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16300.html",
-      "name": "幕別町簡易水道事業給水条例の一部を改正する条例",
-      "number": "議案第2号"
-    },
-    {
-      "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16300.html",
-      "name": "幕別町水道事業給水条例の一部を改正する条例",
-      "number": "議案第1号"
     },
     {
       "source": "https://www.town.makubetsu.lg.jp/gikai/hongikai/gian/gijinittei/gianshosai_r8/16576.html",

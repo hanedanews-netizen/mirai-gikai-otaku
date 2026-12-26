@@ -15,7 +15,7 @@
       "year": 2026,
       "title": "令和8年第4回区議会定例会審議案件及び審議結果等",
       "url": "https://www.city.setagaya.lg.jp/02030/37099.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": ""
     },
     {
@@ -29,7 +29,7 @@
       "year": 2026,
       "title": "令和8年第3回区議会定例会議案賛否一覧表",
       "url": "https://www.city.setagaya.lg.jp/02030/36460.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": ""
     },
     {
@@ -750,6 +750,42 @@
     },
     {
       "year": 2026,
+      "session": "令和8年第4回区議会定例会審議案件及び審議結果等",
+      "number": "議員提出議案第8号",
+      "name": "米国産の生食用ジャガイモの輸入解禁を行わないことを求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.setagaya.lg.jp/02030/37099.html",
+      "evidence": "https://www.city.setagaya.lg.jp/02030/37099.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回区議会定例会審議案件及び審議結果等",
+      "number": "議員提出議案第7号",
+      "name": "化学物質過敏症に関する対策強化を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.setagaya.lg.jp/02030/37099.html",
+      "evidence": "https://www.city.setagaya.lg.jp/02030/37099.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回区議会定例会審議案件及び審議結果等",
+      "number": "議員提出議案第6号",
+      "name": "世田谷区議会個人情報保護条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.setagaya.lg.jp/02030/37099.html",
+      "evidence": "https://www.city.setagaya.lg.jp/02030/37099.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
       "session": "令和8年第3回区議会定例会議案賛否一覧表",
       "number": "議案第93号",
       "name": "世田谷区幼保連携型認定こども園の学級の編制、職員、設備及び運営の基準に関する条例の一部を改正する条例",
@@ -1097,6 +1133,18 @@
       "status": "enacted",
       "tags": [],
       "source": "https://www.city.setagaya.lg.jp/02030/36460.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回区議会定例会議案賛否一覧表",
+      "number": "議員提出議案第5号",
+      "name": "オウム真理教(アレフ・ひかりの輪・山田らの集団)に対する公安調査庁による観察処分の期間更新を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.setagaya.lg.jp/02030/36460.html",
+      "evidence": "https://www.city.setagaya.lg.jp/02030/36460.html",
+      "verified": "2026-12-27",
+      "tags": []
     },
     {
       "year": 2026,

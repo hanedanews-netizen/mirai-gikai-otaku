@@ -36,6 +36,13 @@
       "sequence": 10
     },
     {
+      "year": 2026,
+      "title": "大石田町議会だより 第189号",
+      "url": "https://www.town.oishida.yamagata.jp/chousei/chousei/tayori/201604/gikai202607.files/ooisidagikai-189.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "議会だより2025年10月No.186:大石田町公式ウェブサイト",
       "url": "https://www.town.oishida.yamagata.jp/chousei/chousei/tayori/201604/gikaidayori186.html",
@@ -155,6 +162,21 @@
   "bills": [],
   "checked": "2026-12-26",
   "titleIndex": [
+    {
+      "name": "一般会計補正予算(第1回)",
+      "number": "",
+      "source": "https://www.town.oishida.yamagata.jp/chousei/chousei/tayori/201604/gikai202607.files/ooisidagikai-189.pdf"
+    },
+    {
+      "name": "一般会計補正予算(第2回)",
+      "number": "",
+      "source": "https://www.town.oishida.yamagata.jp/chousei/chousei/tayori/201604/gikai202607.files/ooisidagikai-189.pdf"
+    },
+    {
+      "name": "一般会計補正予算(第3回)",
+      "number": "",
+      "source": "https://www.town.oishida.yamagata.jp/chousei/chousei/tayori/201604/gikai202607.files/ooisidagikai-189.pdf"
+    },
     {
       "source": "https://www.town.oishida.yamagata.jp/chousei/chousei/kaigiroku/gikai2026.files/R7.3.pdf",
       "name": "大石田町一般職の職員の給与に関する条例の一部を改正する条例",

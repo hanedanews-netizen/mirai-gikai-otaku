@@ -7,7 +7,7 @@
       "year": 2026,
       "title": "令和8年第4回定例会会議結果",
       "url": "https://www.town.shirako.lg.jp/0000006714.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
     },
@@ -15,7 +15,7 @@
       "year": 2026,
       "title": "令和8年第3回定例会会議結果",
       "url": "https://www.town.shirako.lg.jp/0000006530.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 90
     },
@@ -31,7 +31,7 @@
       "year": 2026,
       "title": "令和8年第2回定例会会議結果",
       "url": "https://www.town.shirako.lg.jp/0000006361.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 60
     },
@@ -47,7 +47,7 @@
       "year": 2026,
       "title": "令和8年第1回定例会会議結果",
       "url": "https://www.town.shirako.lg.jp/0000006358.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 30
     },
@@ -315,6 +315,30 @@
     },
     {
       "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "発議案第2号",
+      "name": "白子町議会の個人情報の保護に関する条例の一部を改正する条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.shirako.lg.jp/0000006714.html",
+      "evidence": "https://www.town.shirako.lg.jp/0000006714.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "発議案第1号",
+      "name": "給与返還等請求住民訴訟の判決を踏まえた行政運営の適正化と再発防止を求める決議について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.shirako.lg.jp/0000006714.html",
+      "evidence": "https://www.town.shirako.lg.jp/0000006714.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
       "session": "令和8年第3回定例会会議結果",
       "number": "議案第12号",
       "name": "財産の処分について",
@@ -435,6 +459,18 @@
     },
     {
       "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "発議案第1号",
+      "name": "議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.shirako.lg.jp/0000006530.html",
+      "evidence": "https://www.town.shirako.lg.jp/0000006530.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
       "session": "令和8年第2回臨時会会議結果",
       "number": "議案第4号",
       "name": "個別外部監査契約の締結について",
@@ -475,6 +511,18 @@
     },
     {
       "year": 2026,
+      "session": "令和8年第2回定例会会議結果",
+      "number": "発議案第2号",
+      "name": "国における2027年度教育予算拡充に関する意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shirako.lg.jp/0000006361.html",
+      "evidence": "https://www.town.shirako.lg.jp/0000006361.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
       "session": "令和8年第2回臨時会会議結果",
       "number": "議案第1号",
       "name": "白子町外部監査契約に基づく監査に関する条例についての制定について",
@@ -491,6 +539,18 @@
       "result": "原案可決",
       "status": "enacted",
       "source": "https://www.town.shirako.lg.jp/0000006361.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会会議結果",
+      "number": "発議案第1号",
+      "name": "義務教育費国庫負担制度の堅持に関する意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shirako.lg.jp/0000006361.html",
+      "evidence": "https://www.town.shirako.lg.jp/0000006361.html",
+      "verified": "2026-12-27",
       "tags": []
     },
     {
@@ -681,6 +741,18 @@
       "result": "原案可決",
       "status": "enacted",
       "source": "https://www.town.shirako.lg.jp/0000006358.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "発議案第2号",
+      "name": "白子町議会傍聴規則の一部を改正する規則の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.shirako.lg.jp/0000006358.html",
+      "evidence": "https://www.town.shirako.lg.jp/0000006358.html",
+      "verified": "2026-12-27",
       "tags": []
     },
     {

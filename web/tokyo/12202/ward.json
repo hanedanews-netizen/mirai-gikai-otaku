@@ -7,7 +7,7 @@
       "year": 2026,
       "title": "令和8年12月市議会定例会",
       "url": "https://www.city.choshi.chiba.jp/gikai/page190025_00020.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
     },
@@ -669,6 +669,18 @@
       "result": "可決",
       "status": "enacted",
       "source": "https://www.city.choshi.chiba.jp/gikai/page190025_00020.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月市議会定例会",
+      "number": "発議案第1号",
+      "name": "銚子市議会の個人情報の保護に関する条例の一部を改正する条例制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.choshi.chiba.jp/gikai/page190025_00020.html",
+      "evidence": "https://www.city.choshi.chiba.jp/gikai/page190025_00020.html",
+      "verified": "2026-12-27",
       "tags": []
     },
     {

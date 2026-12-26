@@ -36,6 +36,13 @@
       "sequence": 10
     },
     {
+      "year": 2026,
+      "title": "真室川町議会だより 第175号",
+      "url": "https://www.town.mamurogawa.yamagata.jp/material/files/group/7/gikaidayori175.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "議会だより170号(令和7年4月号)/真室川町公式ホームページ",
       "url": "https://www.town.mamurogawa.yamagata.jp/chosei/gikai/1/13_2/4593.html",
@@ -108,6 +115,13 @@
       "sequence": 10
     },
     {
+      "year": 2024,
+      "title": "真室川町議会だより 第167号",
+      "url": "https://www.town.mamurogawa.yamagata.jp/material/files/group/7/gikaidayori167.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2023,
       "title": "議会だより164号(令和5年10月号)/真室川町公式ホームページ",
       "url": "https://www.town.mamurogawa.yamagata.jp/chosei/gikai/1/13/1743.html",
@@ -173,5 +187,17 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "name": "真室川駅前ひろばの設置及び管理に関する条例の制定",
+      "number": "議案第43号",
+      "source": "https://www.town.mamurogawa.yamagata.jp/material/files/group/7/gikaidayori175.pdf"
+    },
+    {
+      "name": "真室川町障がいのある人もない人も共に生きるまちづくり条例の一部改正",
+      "number": "",
+      "source": "https://www.town.mamurogawa.yamagata.jp/material/files/group/7/gikaidayori167.pdf"
+    }
+  ]
 }

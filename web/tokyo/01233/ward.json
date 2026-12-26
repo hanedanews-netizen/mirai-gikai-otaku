@@ -13,6 +13,14 @@
     },
     {
       "year": 2026,
+      "title": "令和8年第4回伊達市議会定例会 市長提出議案(議案第1号から議案第16号)",
+      "url": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20261208075458.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
       "title": "令和8年第3回定例会",
       "url": "https://www.city.date.hokkaido.jp/hotnews/files/00000200/00000254/20260924174555.pdf",
       "checked": "2026-12-26",
@@ -24,6 +32,22 @@
       "title": "令和8年第3回臨時会",
       "url": "https://www.city.date.hokkaido.jp/hotnews/files/00000200/00000254/20261120160859.pdf",
       "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第3回伊達市議会臨時会 市長提出議案(議案第1号から議案第10号)",
+      "url": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20261117083632.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第3回伊達市議会定例会 市長提出議案(議案第1号から報告第4号)",
+      "url": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20260903162040.pdf",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 90
     },
@@ -355,6 +379,141 @@
   "bills": [],
   "checked": "2026-12-26",
   "titleIndex": [
+    {
+      "name": "令和8年度伊達市公共下水道事業会計補正予算(第2号)",
+      "number": "議案第16号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20261208075458.pdf"
+    },
+    {
+      "name": "令和8年度伊達市簡易水道事業会計補正予算(第3号)",
+      "number": "議案第15号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20261208075458.pdf"
+    },
+    {
+      "name": "令和8年度伊達市水道事業会計補正予算(第3号)",
+      "number": "議案第14号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20261208075458.pdf"
+    },
+    {
+      "name": "令和8年度伊達市介護保険特別会計補正予算(第3号)",
+      "number": "議案第13号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20261208075458.pdf"
+    },
+    {
+      "name": "令和8年度伊達市一般会計補正予算(第7号)",
+      "number": "議案第12号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20261208075458.pdf"
+    },
+    {
+      "name": "伊達市水道事業の設置等に関する条例等の一部を改正する条例",
+      "number": "議案第11号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20261208075458.pdf"
+    },
+    {
+      "name": "伊達市スポーツ施設条例の一部を改正する条例",
+      "number": "議案第10号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20261208075458.pdf"
+    },
+    {
+      "name": "公の施設に係る指定管理者の指定について",
+      "number": "議案第1号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20261208075458.pdf"
+    },
+    {
+      "name": "令和8年度伊達市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第12号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20260903162040.pdf"
+    },
+    {
+      "name": "令和8年度伊達市介護保険特別会計補正予算(第1号)",
+      "number": "議案第11号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20260903162040.pdf"
+    },
+    {
+      "name": "令和8年度伊達市公共下水道事業会計補正予算(第1号)",
+      "number": "議案第10号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20261117083632.pdf"
+    },
+    {
+      "name": "令和8年度伊達市国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第10号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20260903162040.pdf"
+    },
+    {
+      "name": "令和8年度伊達市簡易水道事業会計補正予算(第2号)",
+      "number": "議案第9号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20261117083632.pdf"
+    },
+    {
+      "name": "令和8年度伊達市一般会計補正予算(第4号)",
+      "number": "議案第9号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20260903162040.pdf"
+    },
+    {
+      "name": "令和8年度伊達市水道事業会計補正予算(第2号)",
+      "number": "議案第8号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20261117083632.pdf"
+    },
+    {
+      "name": "伊達市大滝区定住促進住宅条例の一部を改正する条例",
+      "number": "議案第8号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20260903162040.pdf"
+    },
+    {
+      "name": "令和8年度伊達市介護保険特別会計補正予算(第2号)",
+      "number": "議案第7号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20261117083632.pdf"
+    },
+    {
+      "name": "伊達市景観条例の一部を改正する条例",
+      "number": "議案第7号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20260903162040.pdf"
+    },
+    {
+      "name": "令和8年度伊達市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第6号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20261117083632.pdf"
+    },
+    {
+      "name": "令和8年度伊達市一般会計補正予算(第6号)",
+      "number": "議案第5号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20261117083632.pdf"
+    },
+    {
+      "name": "伊達市認可地縁団体印鑑条例の一部を改正する条例",
+      "number": "議案第5号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20260903162040.pdf"
+    },
+    {
+      "name": "伊達市職員の給与に関する条例の一部を改正する条例",
+      "number": "議案第4号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20261117083632.pdf"
+    },
+    {
+      "name": "伊達市税条例の一部を改正する条例",
+      "number": "議案第4号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20260903162040.pdf"
+    },
+    {
+      "name": "伊達市長等の給与に関する条例の一部を改正する条例",
+      "number": "議案第3号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20261117083632.pdf"
+    },
+    {
+      "name": "胆振支庁管内公平委員会委員の選任について",
+      "number": "議案第3号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20260903162040.pdf"
+    },
+    {
+      "name": "議会の議員の議員報酬等に関する条例の一部を改正する条例",
+      "number": "議案第2号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20261117083632.pdf"
+    },
+    {
+      "name": "教育委員会委員の任命について",
+      "number": "議案第2号",
+      "source": "https://www.city.date.hokkaido.jp/hotnews/files/00006900/00006929/20260903162040.pdf"
+    },
     {
       "source": "https://www.city.date.hokkaido.jp/hotnews/files/00000200/00000254/20260318141918.pdf",
       "name": "令和8年度伊達市水道事業会計予算",

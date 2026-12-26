@@ -7,7 +7,7 @@
       "year": 2026,
       "title": "委員会付託案件及び審査結果(令和8年第4回定例会)",
       "url": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
     },
@@ -79,7 +79,7 @@
       "year": 2026,
       "title": "委員会付託案件及び審査結果(令和8年第2回定例会)",
       "url": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 60
     },
@@ -119,7 +119,7 @@
       "year": 2026,
       "title": "委員会付託案件及び審査結果(令和8年第1回定例会)",
       "url": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 30
     },
@@ -468,78 +468,578 @@
       "sequence": 30
     }
   ],
-  "bills": [],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第4回定例会)-八千代市公式ホームページ",
+      "number": "議案第29号",
+      "name": "令和8年度八千代市公共下水道事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第4回定例会)-八千代市公式ホームページ",
+      "number": "議案第28号",
+      "name": "令和8年度八千代市後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第4回定例会)-八千代市公式ホームページ",
+      "number": "議案第27号",
+      "name": "令和8年度八千代市墓地事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第4回定例会)-八千代市公式ホームページ",
+      "number": "議案第26号",
+      "name": "令和8年度八千代市介護保険事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第4回定例会)-八千代市公式ホームページ",
+      "number": "議案第25号",
+      "name": "令和8年度八千代市国民健康保険事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第4回定例会)-八千代市公式ホームページ",
+      "number": "議案第24号",
+      "name": "令和8年度八千代市一般会計補正予算(第7号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第4回定例会)-八千代市公式ホームページ",
+      "number": "議案第23号",
+      "name": "八千代市一般職員の給与に関する条例等の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第4回定例会)-八千代市公式ホームページ",
+      "number": "議案第22号",
+      "name": "八千代市特別職の職員の給与,旅費及び費用弁償に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第4回定例会)-八千代市公式ホームページ",
+      "number": "議案第21号",
+      "name": "千葉県市町村総合事務組合を組織する地方公共団体の数の減少及び千葉県市町村総合事務組合規約の変更に関する協議について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第4回定例会)-八千代市公式ホームページ",
+      "number": "議案第20号",
+      "name": "路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第4回定例会)-八千代市公式ホームページ",
+      "number": "議案第8号",
+      "name": "令和8年度八千代市公共下水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第4回定例会)-八千代市公式ホームページ",
+      "number": "議案第7号",
+      "name": "令和8年度八千代市水道事業会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第4回定例会)-八千代市公式ホームページ",
+      "number": "議案第6号",
+      "name": "令和8年度八千代市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第4回定例会)-八千代市公式ホームページ",
+      "number": "議案第5号",
+      "name": "令和8年度八千代市介護保険事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第4回定例会)-八千代市公式ホームページ",
+      "number": "議案第2号",
+      "name": "八千代市火災予防条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第4回定例会)-八千代市公式ホームページ",
+      "number": "議案第1号",
+      "name": "八千代市教育支援センターの設置及び管理に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第2回定例会)-八千代市公式ホームページ",
+      "number": "議案第9号",
+      "name": "令和8年度八千代市一般会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第2回定例会)-八千代市公式ホームページ",
+      "number": "議案第7号",
+      "name": "八千代市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第2回定例会)-八千代市公式ホームページ",
+      "number": "議案第6号",
+      "name": "八千代市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第2回定例会)-八千代市公式ホームページ",
+      "number": "議案第5号",
+      "name": "八千代市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第2回定例会)-八千代市公式ホームページ",
+      "number": "議案第4号",
+      "name": "八千代ふるさとステーションの設置及び管理に関する条例の一部を改正する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第2回定例会)-八千代市公式ホームページ",
+      "number": "議案第3号",
+      "name": "八千代市水道事業及び公共下水道事業の設置等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第2回定例会)-八千代市公式ホームページ",
+      "number": "議案第2号",
+      "name": "八千代市税条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第2回定例会)-八千代市公式ホームページ",
+      "number": "議案第1号",
+      "name": "八千代市行政手続条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第1回定例会)-八千代市公式ホームページ",
+      "number": "議案第27号",
+      "name": "令和8年度八千代市公共下水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第1回定例会)-八千代市公式ホームページ",
+      "number": "議案第26号",
+      "name": "令和8年度八千代市水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第1回定例会)-八千代市公式ホームページ",
+      "number": "議案第25号",
+      "name": "令和8年度八千代市後期高齢者医療特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第1回定例会)-八千代市公式ホームページ",
+      "number": "議案第24号",
+      "name": "令和8年度八千代市墓地事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第1回定例会)-八千代市公式ホームページ",
+      "number": "議案第23号",
+      "name": "令和8年度八千代市介護保険事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第1回定例会)-八千代市公式ホームページ",
+      "number": "議案第22号",
+      "name": "令和8年度八千代市国民健康保険事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第1回定例会)-八千代市公式ホームページ",
+      "number": "議案第21号",
+      "name": "令和8年度八千代市一般会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第1回定例会)-八千代市公式ホームページ",
+      "number": "議案第20号",
+      "name": "令和7年度八千代市水道事業会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第1回定例会)-八千代市公式ホームページ",
+      "number": "議案第19号",
+      "name": "令和7年度八千代市墓地事業特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第1回定例会)-八千代市公式ホームページ",
+      "number": "議案第18号",
+      "name": "令和7年度八千代市介護保険事業特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第1回定例会)-八千代市公式ホームページ",
+      "number": "議案第17号",
+      "name": "令和7年度八千代市国民健康保険事業特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第1回定例会)-八千代市公式ホームページ",
+      "number": "議案第15号",
+      "name": "令和7年度八千代市一般会計補正予算(第6号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第1回定例会)-八千代市公式ホームページ",
+      "number": "議案第13号",
+      "name": "八千代市立公民館の設置及び管理に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第1回定例会)-八千代市公式ホームページ",
+      "number": "議案第12号",
+      "name": "八千代市国民健康保険条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第1回定例会)-八千代市公式ホームページ",
+      "number": "議案第11号",
+      "name": "八千代市総合生涯学習プラザの設置及び管理に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第1回定例会)-八千代市公式ホームページ",
+      "number": "議案第10号",
+      "name": "八千代市介護保険条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第1回定例会)-八千代市公式ホームページ",
+      "number": "議案第8号",
+      "name": "八千代市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第1回定例会)-八千代市公式ホームページ",
+      "number": "議案第7号",
+      "name": "八千代市手数料条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第1回定例会)-八千代市公式ホームページ",
+      "number": "議案第5号",
+      "name": "八千代市一般職員の給与に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第1回定例会)-八千代市公式ホームページ",
+      "number": "議案第4号",
+      "name": "八千代市一般職員の旅費に関する条例及び八千代市特別職の職員の給与,旅費及び費用弁償に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第1回定例会)-八千代市公式ホームページ",
+      "number": "議案第3号",
+      "name": "八千代市職員定数条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第1回定例会)-八千代市公式ホームページ",
+      "number": "議案第2号",
+      "name": "八千代市犯罪被害者等支援条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "委員会付託案件及び審査結果(令和8年第1回定例会)-八千代市公式ホームページ",
+      "number": "議案第1号",
+      "name": "八千代市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "evidence": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
+      "verified": "2026-12-27",
+      "tags": []
+    }
+  ],
   "checked": "2026-12-26",
   "titleIndex": [
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
-      "name": "令和8年度八千代市公共下水道事業会計補正予算(第2号)",
-      "number": "議案第29号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
-      "name": "令和8年度八千代市後期高齢者医療特別会計補正予算(第2号)",
-      "number": "議案第28号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
-      "name": "令和8年度八千代市墓地事業特別会計補正予算(第2号)",
-      "number": "議案第27号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
-      "name": "令和8年度八千代市介護保険事業特別会計補正予算(第2号)",
-      "number": "議案第26号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
-      "name": "令和8年度八千代市国民健康保険事業特別会計補正予算(第1号)",
-      "number": "議案第25号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
-      "name": "令和8年度八千代市一般会計補正予算(第7号)",
-      "number": "議案第24号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
-      "name": "八千代市一般職員の給与に関する条例等の一部を改正する条例の制定について",
-      "number": "議案第23号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
-      "name": "八千代市特別職の職員の給与,旅費及び費用弁償に関する条例の一部を改正する条例の制定について",
-      "number": "議案第22号"
-    },
     {
       "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88991.html",
       "name": "八千代市議会の個人情報の保護に関する条例の一部を改正する条例の制定について",
       "number": "議案第21号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
-      "name": "路線の認定について",
-      "number": "議案第20号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
-      "name": "令和8年度八千代市公共下水道事業会計補正予算(第1号)",
-      "number": "議案第8号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
-      "name": "令和8年度八千代市水道事業会計補正予算(第3号)",
-      "number": "議案第7号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
-      "name": "令和8年度八千代市後期高齢者医療特別会計補正予算(第1号)",
-      "number": "議案第6号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
-      "name": "令和8年度八千代市介護保険事業特別会計補正予算(第1号)",
-      "number": "議案第5号"
     },
     {
       "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
@@ -550,16 +1050,6 @@
       "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
       "name": "令和8年度八千代市一般会計補正予算(第5号)",
       "number": "議案第3号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
-      "name": "八千代市火災予防条例の一部を改正する条例の制定について",
-      "number": "議案第2号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/88309.html",
-      "name": "八千代市教育支援センターの設置及び管理に関する条例の一部を改正する条例の制定について",
-      "number": "議案第1号"
     },
     {
       "source": "https://www.city.yachiyo.lg.jp/soshiki/52/85462.html",
@@ -598,11 +1088,6 @@
     },
     {
       "source": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
-      "name": "令和8年度八千代市一般会計補正予算(第2号)",
-      "number": "議案第9号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
       "name": "八千代市記号式投票に関する条例を廃止する条例の制定について",
       "number": "議案第8号"
     },
@@ -612,159 +1097,9 @@
       "number": "議案第8号"
     },
     {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
-      "name": "八千代市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
-      "number": "議案第7号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
-      "name": "八千代市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例の制定について",
-      "number": "議案第6号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
-      "name": "八千代市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
-      "number": "議案第5号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
-      "name": "八千代ふるさとステーションの設置及び管理に関する条例の一部を改正する条例の一部を改正する条例の制定について",
-      "number": "議案第4号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
-      "name": "八千代市水道事業及び公共下水道事業の設置等に関する条例の一部を改正する条例の制定について",
-      "number": "議案第3号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
-      "name": "八千代市税条例の一部を改正する条例の制定について",
-      "number": "議案第2号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/79965.html",
-      "name": "八千代市行政手続条例の一部を改正する条例の制定について",
-      "number": "議案第1号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "name": "令和8年度八千代市公共下水道事業会計予算",
-      "number": "議案第27号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "name": "令和8年度八千代市水道事業会計予算",
-      "number": "議案第26号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "name": "令和8年度八千代市後期高齢者医療特別会計予算",
-      "number": "議案第25号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "name": "令和8年度八千代市墓地事業特別会計予算",
-      "number": "議案第24号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "name": "令和8年度八千代市介護保険事業特別会計予算",
-      "number": "議案第23号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "name": "令和8年度八千代市国民健康保険事業特別会計予算",
-      "number": "議案第22号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "name": "令和8年度八千代市一般会計予算",
-      "number": "議案第21号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "name": "令和7年度八千代市水道事業会計補正予算(第3号)",
-      "number": "議案第20号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "name": "令和7年度八千代市墓地事業特別会計補正予算(第3号)",
-      "number": "議案第19号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "name": "令和7年度八千代市介護保険事業特別会計補正予算(第4号)",
-      "number": "議案第18号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "name": "令和7年度八千代市国民健康保険事業特別会計補正予算(第4号)",
-      "number": "議案第17号"
-    },
-    {
       "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
       "name": "令和7年度八千代市一般会計補正予算(第7号)",
       "number": "議案第16号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "name": "令和7年度八千代市一般会計補正予算(第6号)",
-      "number": "議案第15号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "name": "八千代市立公民館の設置及び管理に関する条例の一部を改正する条例の制定について",
-      "number": "議案第13号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "name": "八千代市国民健康保険条例の一部を改正する条例の制定について",
-      "number": "議案第12号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "name": "八千代市総合生涯学習プラザの設置及び管理に関する条例の一部を改正する条例の制定について",
-      "number": "議案第11号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "name": "八千代市介護保険条例の一部を改正する条例の制定について",
-      "number": "議案第10号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "name": "八千代市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例の制定について",
-      "number": "議案第8号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "name": "八千代市手数料条例の一部を改正する条例の制定について",
-      "number": "議案第7号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "name": "八千代市一般職員の給与に関する条例の一部を改正する条例の制定について",
-      "number": "議案第5号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "name": "八千代市一般職員の旅費に関する条例及び八千代市特別職の職員の給与,旅費及び費用弁償に関する条例の一部を改正する条例の制定について",
-      "number": "議案第4号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "name": "八千代市職員定数条例の一部を改正する条例の制定について",
-      "number": "議案第3号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "name": "八千代市犯罪被害者等支援条例の制定について",
-      "number": "議案第2号"
-    },
-    {
-      "source": "https://www.city.yachiyo.lg.jp/soshiki/52/75733.html",
-      "name": "八千代市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
-      "number": "議案第1号"
     },
     {
       "source": "https://www.city.yachiyo.lg.jp/soshiki/52/73610.html",

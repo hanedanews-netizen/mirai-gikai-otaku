@@ -32,7 +32,116 @@
       "topics": ""
     }
   ],
-  "bills": [],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年第3回(9月)定例会",
+      "number": "議案第14号",
+      "name": "令和8年度一戸町下水道事業会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/7262.html",
+      "evidence": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/7262.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回(9月)定例会",
+      "number": "議案第13号",
+      "name": "令和8年度一戸町水道事業会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/7262.html",
+      "evidence": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/7262.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回(9月)定例会",
+      "number": "議案第12号",
+      "name": "令和8年度一戸町国民健康保険事業勘定特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/7262.html",
+      "evidence": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/7262.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回(9月)定例会",
+      "number": "議案第11号",
+      "name": "令和8年度一戸町一般会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/7262.html",
+      "evidence": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/7262.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回(9月)定例会",
+      "number": "発議案第1号",
+      "name": "ゆたかな学びの実現、定数改善及び義務教育費国庫負担率2分の1の復元に係る意見書の提出について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/7262.html",
+      "evidence": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/7262.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回(6月)定例会",
+      "number": "議案第8号",
+      "name": "令和8年度一戸町下水道事業会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/6864.html",
+      "evidence": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/6864.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回(6月)定例会",
+      "number": "議案第7号",
+      "name": "令和8年度一戸町水道事業会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/6864.html",
+      "evidence": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/6864.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回(6月)定例会",
+      "number": "議案第6号",
+      "name": "令和8年度一戸町一般会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/6864.html",
+      "evidence": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/6864.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回(6月)定例会",
+      "number": "発議案第1号",
+      "name": "国指定名勝鳥越山へ通じる案内標識の整備を求める意見書の提出について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/6864.html",
+      "evidence": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/6864.html",
+      "verified": "2026-12-27",
+      "tags": []
+    }
+  ],
   "guides": [
     {
       "url": "https://www.town.ichinohe.iwate.jp/gyoseijoho/2/2772.html",
@@ -59,43 +168,8 @@
   "titleIndex": [
     {
       "source": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/7262.html",
-      "name": "令和8年度一戸町下水道事業会計補正予算(第2号)",
-      "number": "議案第14号"
-    },
-    {
-      "source": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/7262.html",
-      "name": "令和8年度一戸町水道事業会計補正予算(第2号)",
-      "number": "議案第13号"
-    },
-    {
-      "source": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/7262.html",
-      "name": "令和8年度一戸町国民健康保険事業勘定特別会計補正予算(第1号)",
-      "number": "議案第12号"
-    },
-    {
-      "source": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/7262.html",
-      "name": "令和8年度一戸町一般会計補正予算(第2号)",
-      "number": "議案第11号"
-    },
-    {
-      "source": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/7262.html",
       "name": "農業委員会委員の任命に同意を求めることについて",
       "number": "議案第1号"
-    },
-    {
-      "source": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/6864.html",
-      "name": "令和8年度一戸町下水道事業会計補正予算(第1号)",
-      "number": "議案第8号"
-    },
-    {
-      "source": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/6864.html",
-      "name": "令和8年度一戸町水道事業会計補正予算(第1号)",
-      "number": "議案第7号"
-    },
-    {
-      "source": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/6864.html",
-      "name": "令和8年度一戸町一般会計補正予算(第1号)",
-      "number": "議案第6号"
     },
     {
       "source": "https://www.town.ichinohe.iwate.jp/soshikikarasagasu/gikaijimukyoku/chogikai/teireikai_rinnjikai_kekka/18ki/2026_gikai_kekka/6864.html",

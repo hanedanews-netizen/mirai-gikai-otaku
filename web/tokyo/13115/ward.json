@@ -7,14 +7,14 @@
       "year": 2026,
       "title": "令和8年第4回定例会議案・議決結果の一覧",
       "url": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": ""
     },
     {
       "year": 2026,
       "title": "令和8年第3回定例会議案・議決結果の一覧",
       "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/28862.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": ""
     },
     {
@@ -28,21 +28,21 @@
       "year": 2026,
       "title": "令和8年第2回定例会議案・議決結果の一覧",
       "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": ""
     },
     {
       "year": 2026,
       "title": "令和8年第1回臨時会議案・議決結果の一覧",
       "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/24566.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": ""
     },
     {
       "year": 2026,
       "title": "令和8年第1回定例会議案・議決結果の一覧",
       "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": ""
     },
     {
@@ -448,6 +448,18 @@
     },
     {
       "year": 2026,
+      "session": "令和8年第4回定例会議案・議決結果の一覧",
+      "number": "議員提出議案第10号",
+      "name": "杉並区議会議員定数条例の一部を改正する条例",
+      "result": "原案否決",
+      "status": "rejected",
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html",
+      "evidence": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
       "session": "令和8年第3回定例会議案・議決結果の一覧",
       "number": "第90号",
       "name": "杉並区荻窪体育館外2施設の指定管理者の指定について(区民生活委員会付託案件)",
@@ -535,6 +547,30 @@
       "status": "enacted",
       "tags": [],
       "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/28862.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議案・議決結果の一覧",
+      "number": "議員提出議案第8号",
+      "name": "オウム真理教(アレフ・ひかりの輪・山田らの集団)に対する観察処分の期間更新を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/28862.html",
+      "evidence": "https://www.city.suginami.tokyo.jp/kugikai/s117/28862.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議案・議決結果の一覧",
+      "number": "委員会提出議案第1号",
+      "name": "固定資産税及び都市計画税の軽減措置の継続を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/28862.html",
+      "evidence": "https://www.city.suginami.tokyo.jp/kugikai/s117/28862.html",
+      "verified": "2026-12-27",
+      "tags": []
     },
     {
       "year": 2026,
@@ -818,6 +854,30 @@
     },
     {
       "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "議員提出議案第6号",
+      "name": "東京外かく環状道路工事におけるシールドマシンの安全確保対策を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html",
+      "evidence": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "議員提出議案第5号",
+      "name": "核兵器禁止条約の署名・批准に向けた環境整備と非核三原則の堅持を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html",
+      "evidence": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
       "session": "令和8年第1回臨時会議案・議決結果の一覧",
       "number": "第2号",
       "name": "令和7年度杉並区一般会計補正予算(第6号)(総務財政委員会付託案件)",
@@ -835,6 +895,18 @@
       "status": "enacted",
       "tags": [],
       "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24566.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回臨時会議案・議決結果の一覧",
+      "number": "議員提出議案第1号",
+      "name": "従来の健康保険証の復活を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24566.html",
+      "evidence": "https://www.city.suginami.tokyo.jp/kugikai/s117/24566.html",
+      "verified": "2026-12-27",
+      "tags": []
     },
     {
       "year": 2026,
@@ -1155,6 +1227,30 @@
       "status": "enacted",
       "tags": [],
       "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "議員提出議案第4号",
+      "name": "訪問介護の基本報酬の引上げを求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html",
+      "evidence": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "議員提出議案第2号",
+      "name": "カルテ等医療記録の保存期間見直しと保存体制の整備を求める意見書",
+      "result": "原案否決",
+      "status": "rejected",
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html",
+      "evidence": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html",
+      "verified": "2026-12-27",
+      "tags": []
     },
     {
       "year": 2025,

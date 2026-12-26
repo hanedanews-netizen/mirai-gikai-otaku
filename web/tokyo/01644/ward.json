@@ -7,7 +7,7 @@
       "year": 2026,
       "title": "令和8年議案等一覧",
       "url": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": ""
     },
     {
@@ -57,11 +57,839 @@
     {
       "year": 2026,
       "session": "令和8年議案等一覧",
+      "number": "議案第101号",
+      "name": "令和8年度池田町一般会計補正予算(第8号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第100号",
+      "name": "令和8年度池田町ブドウ・ブドウ酒事業会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第99号",
+      "name": "令和8年度池田町介護保険事業特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第98号",
+      "name": "令和8年度池田町後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第97号",
+      "name": "令和8年度池田町国民健康保険事業特別会計補正予算(第6号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第96号",
+      "name": "令和8年度池田町一般会計補正予算(第7号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第95号",
+      "name": "十勝圏複合事務組合規約の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第94号",
+      "name": "池田町カーリング場設置条例及び池田町カーリング場使用条例を廃止する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第93号",
+      "name": "池田町道路占用料条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第92号",
+      "name": "池田町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第91号",
+      "name": "池田町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第88号",
+      "name": "池田町職員等の旅費に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第87号",
+      "name": "令和8年度池田町下水道事業会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第86号",
+      "name": "令和8年度池田町水道事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第85号",
+      "name": "令和8年度池田町ブドウ・ブドウ酒事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第84号",
+      "name": "令和8年度池田町介護保険事業特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第83号",
+      "name": "令和8年度池田町国民健康保険事業特別会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第82号",
+      "name": "令和8年度池田町一般会計補正予算(第6号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第80号",
+      "name": "町長等の給与等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第76号",
+      "name": "令和8年度池田町介護保険事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第75号",
+      "name": "令和8年度池田町国民健康保険事業特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第74号",
+      "name": "令和8年度池田町一般会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第65号",
+      "name": "令和8年度池田町国民健康保険事業特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第64号",
+      "name": "令和8年度池田町一般会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第60号",
+      "name": "工事請負契約の締結に関する件",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第58号",
+      "name": "和解及び損害賠償の額の決定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第57号",
+      "name": "令和8年度池田町病院事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第56号",
+      "name": "令和8年度池田町下水道事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第55号",
+      "name": "令和8年度池田町水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第54号",
+      "name": "令和8年度池田町ブドウ・ブドウ酒事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第53号",
+      "name": "令和8年度池田町介護保険事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第52号",
+      "name": "令和8年度池田町国民健康保険事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第51号",
+      "name": "令和8年度池田町一般会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第50号",
+      "name": "財産の無償貸付に関する件",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第47号",
+      "name": "池田町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第46号",
+      "name": "池田町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第45号",
+      "name": "池田町印鑑登録及び証明に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第44号",
+      "name": "令和8年度池田町後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第43号",
+      "name": "令和8年度池田町国民健康保険事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第42号",
+      "name": "令和8年度池田町一般会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第41号",
+      "name": "財産の取得に関する件",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第40号",
+      "name": "池田町下水道事業受益者負担金条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第39号",
+      "name": "池田町国民健康保険税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第38号",
+      "name": "池田町学校給食センター条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第37号",
+      "name": "池田町税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第36号",
+      "name": "池田町行政手続条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第35号",
+      "name": "令和8年度池田町下水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第34号",
+      "name": "令和8年度池田町一般会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第33号",
+      "name": "令和7年度池田町介護保険事業特別会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第32号",
+      "name": "令和7年度池田町一般会計補正予算(第12号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第22号",
+      "name": "過疎地域持続的発展市町村計画の策定に関する件",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第21号",
+      "name": "池田町生活資金貸付基金条例を廃止する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第20号",
+      "name": "池田町火入れに関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第19号",
+      "name": "池田町介護保険条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第18号",
+      "name": "池田町手数料条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第17号",
+      "name": "池田町職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
       "number": "議案第16号",
       "name": "池田町会計年度任用職員の給与及び費用弁償に関する条例一部を改正する条例",
       "result": "原案可決",
       "status": "enacted",
       "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第15号",
+      "name": "池田町職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第14号",
+      "name": "令和7年度池田町病院事業会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第13号",
+      "name": "令和7年度池田町下水道事業会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第12号",
+      "name": "令和7年度池田町水道事業会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第11号",
+      "name": "令和7年度池田町ブドウ・ブドウ酒事業会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第10号",
+      "name": "令和7年度池田町介護保険事業特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第9号",
+      "name": "令和7年度池田町後期高齢者医療特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第8号",
+      "name": "令和7年度池田町国民健康保険事業特別会計補正予算(第7号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第7号",
+      "name": "令和7年度池田町一般会計補正予算(第11号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第6号",
+      "name": "損害賠償の額の決定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第4号",
+      "name": "令和7年度池田町一般会計補正予算(第10号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "議案第2号",
+      "name": "令和7年度池田町国民健康保険事業特別会計補正予算(第6号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議案等一覧",
+      "number": "発議案第2号",
+      "name": "池田町議会会議規則の一部を改正する規則",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "evidence": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
+      "verified": "2026-12-27",
       "tags": []
     },
     {
@@ -1889,106 +2717,6 @@
   "titleIndex": [
     {
       "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町一般会計補正予算(第8号)",
-      "number": "議案第101号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町ブドウ・ブドウ酒事業会計補正予算(第3号)",
-      "number": "議案第100号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町介護保険事業特別会計補正予算(第4号)",
-      "number": "議案第99号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町後期高齢者医療特別会計補正予算(第2号)",
-      "number": "議案第98号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町国民健康保険事業特別会計補正予算(第6号)",
-      "number": "議案第97号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町一般会計補正予算(第7号)",
-      "number": "議案第96号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "池田町カーリング場設置条例及び池田町カーリング場使用条例を廃止する条例",
-      "number": "議案第94号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "池田町道路占用料条例の一部を改正する条例",
-      "number": "議案第93号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "池田町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
-      "number": "議案第92号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "池田町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
-      "number": "議案第91号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "池田町職員等の旅費に関する条例の一部を改正する条例",
-      "number": "議案第88号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町下水道事業会計補正予算(第3号)",
-      "number": "議案第87号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町水道事業会計補正予算(第2号)",
-      "number": "議案第86号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町ブドウ・ブドウ酒事業会計補正予算(第2号)",
-      "number": "議案第85号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町介護保険事業特別会計補正予算(第3号)",
-      "number": "議案第84号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町国民健康保険事業特別会計補正予算(第5号)",
-      "number": "議案第83号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町一般会計補正予算(第6号)",
-      "number": "議案第82号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町介護保険事業特別会計補正予算(第2号)",
-      "number": "議案第76号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町国民健康保険事業特別会計補正予算(第4号)",
-      "number": "議案第75号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町一般会計補正予算(第5号)",
-      "number": "議案第74号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
       "name": "池田町病院事業の設置等に関する条例の一部を改正する条例",
       "number": "議案第73号"
     },
@@ -2001,126 +2729,6 @@
       "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
       "name": "池田町職員定数条例の一部を改正する条例",
       "number": "議案第69号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町国民健康保険事業特別会計補正予算(第3号)",
-      "number": "議案第65号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町一般会計補正予算(第4号)",
-      "number": "議案第64号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町病院事業会計補正予算(第1号)",
-      "number": "議案第57号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町下水道事業会計補正予算(第2号)",
-      "number": "議案第56号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町水道事業会計補正予算(第1号)",
-      "number": "議案第55号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町ブドウ・ブドウ酒事業会計補正予算(第1号)",
-      "number": "議案第54号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町介護保険事業特別会計補正予算(第1号)",
-      "number": "議案第53号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町国民健康保険事業特別会計補正予算(第2号)",
-      "number": "議案第52号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町一般会計補正予算(第3号)",
-      "number": "議案第51号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "池田町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
-      "number": "議案第47号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "池田町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
-      "number": "議案第46号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "池田町印鑑登録及び証明に関する条例の一部を改正する条例",
-      "number": "議案第45号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町後期高齢者医療特別会計補正予算(第1号)",
-      "number": "議案第44号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町国民健康保険事業特別会計補正予算(第1号)",
-      "number": "議案第43号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町一般会計補正予算(第2号)",
-      "number": "議案第42号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "池田町下水道事業受益者負担金条例の一部を改正する条例",
-      "number": "議案第40号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "池田町国民健康保険税条例の一部を改正する条例",
-      "number": "議案第39号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "池田町学校給食センター条例の一部を改正する条例",
-      "number": "議案第38号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "池田町税条例の一部を改正する条例",
-      "number": "議案第37号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "池田町行政手続条例の一部を改正する条例",
-      "number": "議案第36号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町下水道事業会計補正予算(第1号)",
-      "number": "議案第35号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和8年度池田町一般会計補正予算(第1号)",
-      "number": "議案第34号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和7年度池田町介護保険事業特別会計補正予算(第5号)",
-      "number": "議案第33号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和7年度池田町一般会計補正予算(第12号)",
-      "number": "議案第32号"
     },
     {
       "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
@@ -2164,76 +2772,6 @@
     },
     {
       "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "池田町生活資金貸付基金条例を廃止する条例",
-      "number": "議案第21号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "池田町火入れに関する条例の一部を改正する条例",
-      "number": "議案第20号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "池田町介護保険条例の一部を改正する条例",
-      "number": "議案第19号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "池田町手数料条例の一部を改正する条例",
-      "number": "議案第18号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "池田町職員の特殊勤務手当に関する条例の一部を改正する条例",
-      "number": "議案第17号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "池田町職員の給与に関する条例の一部を改正する条例",
-      "number": "議案第15号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和7年度池田町病院事業会計補正予算(第3号)",
-      "number": "議案第14号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和7年度池田町下水道事業会計補正予算(第4号)",
-      "number": "議案第13号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和7年度池田町水道事業会計補正予算(第5号)",
-      "number": "議案第12号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和7年度池田町ブドウ・ブドウ酒事業会計補正予算(第4号)",
-      "number": "議案第11号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和7年度池田町介護保険事業特別会計補正予算(第4号)",
-      "number": "議案第10号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和7年度池田町後期高齢者医療特別会計補正予算(第3号)",
-      "number": "議案第9号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和7年度池田町国民健康保険事業特別会計補正予算(第7号)",
-      "number": "議案第8号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和7年度池田町一般会計補正予算(第11号)",
-      "number": "議案第7号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
       "name": "池田町事務分掌条例の一部を改正する条例",
       "number": "議案第5号"
     },
@@ -2244,11 +2782,6 @@
     },
     {
       "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和7年度池田町一般会計補正予算(第10号)",
-      "number": "議案第4号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
       "name": "令和7年度池田町病院事業会計補正予算(第2号)",
       "number": "議案第3号"
     },
@@ -2256,11 +2789,6 @@
       "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
       "name": "池田町議会委員会条例の一部を改正する条例",
       "number": "議案第3号"
-    },
-    {
-      "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",
-      "name": "令和7年度池田町国民健康保険事業特別会計補正予算(第6号)",
-      "number": "議案第2号"
     },
     {
       "source": "https://www.town.hokkaido-ikeda.lg.jp/kikan/gikai/giketsu/11794.html",

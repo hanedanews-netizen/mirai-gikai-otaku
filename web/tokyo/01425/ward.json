@@ -7,7 +7,7 @@
       "year": 2026,
       "title": "議会の結果・会議録(令和8年第4回定例会12月9日〜12月11日)/北海道上砂川町公式ホームページ",
       "url": "https://town.kamisunagawa.hokkaido.jp/gikai_jimukyoku/kekka/teirei/r8/2656.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
     },
@@ -281,6 +281,18 @@
     },
     {
       "year": 2026,
+      "session": "議会の結果・会議録(令和8年第4回定例会12月9日〜12月11日)",
+      "number": "議案第44号",
+      "name": "第2号会計年度任用職員の給与に関する条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://town.kamisunagawa.hokkaido.jp/gikai_jimukyoku/kekka/teirei/r8/2656.html",
+      "evidence": "https://town.kamisunagawa.hokkaido.jp/gikai_jimukyoku/kekka/teirei/r8/2656.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
       "session": "議会の結果・会議録(令和8年第4回定例会12月9日〜12月11日)/北海道上砂川町公式ホームページ",
       "number": "議案第43号",
       "name": "特別職の職員の給与に関する条例及び上砂川町議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例制定について",
@@ -317,6 +329,18 @@
       "result": "原案可決",
       "status": "enacted",
       "source": "https://town.kamisunagawa.hokkaido.jp/gikai_jimukyoku/kekka/teirei/r8/2656.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議会の結果・会議録(令和8年第4回定例会12月9日〜12月11日)",
+      "number": "発議第1号",
+      "name": "上砂川町議会会議規則の一部を改正する規則制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://town.kamisunagawa.hokkaido.jp/gikai_jimukyoku/kekka/teirei/r8/2656.html",
+      "evidence": "https://town.kamisunagawa.hokkaido.jp/gikai_jimukyoku/kekka/teirei/r8/2656.html",
+      "verified": "2026-12-27",
       "tags": []
     },
     {

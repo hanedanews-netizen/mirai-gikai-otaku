@@ -5,6 +5,22 @@
   "sources": [
     {
       "year": 2026,
+      "title": "令和8年第4回十和田市議会定例会 理事者側提出議案一覧(追加議案あり)(46KB)",
+      "url": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-4_rijisyagawateisyutsutsuikagian.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第3回十和田市議会定例会 理事者側提出議案一覧(追加議案あり)(44KB)",
+      "url": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-3_rijisyagawateisyutsutsuikagian.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
       "title": "令和8年第2回十和田市議会定例会 理事者側提出議案一覧(追加議案あり)",
       "url": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-2_rijisyagawateisyutsutsuikagian.pdf",
       "checked": "2026-12-26",
@@ -154,6 +170,126 @@
   "bills": [],
   "checked": "2026-12-26",
   "titleIndex": [
+    {
+      "name": "令和8年度十和田市病院事業会計補正予算(第5号)",
+      "number": "議案第82号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-4_rijisyagawateisyutsutsuikagian.pdf"
+    },
+    {
+      "name": "令和8年度十和田市下水道事業会計補正予算(第2号)",
+      "number": "議案第81号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-4_rijisyagawateisyutsutsuikagian.pdf"
+    },
+    {
+      "name": "令和8年度十和田市水道事業会計補正予算(第3号)",
+      "number": "議案第80号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-4_rijisyagawateisyutsutsuikagian.pdf"
+    },
+    {
+      "name": "令和8年度十和田市介護保険事業特別会計補正予算(第4号)",
+      "number": "議案第79号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-4_rijisyagawateisyutsutsuikagian.pdf"
+    },
+    {
+      "name": "令和8年度十和田市後期高齢者医療特別会計補正予算(第3号)",
+      "number": "議案第78号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-4_rijisyagawateisyutsutsuikagian.pdf"
+    },
+    {
+      "name": "令和8年度十和田市国民健康保険事業特別会計補正予算(第3号)",
+      "number": "議案第77号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-4_rijisyagawateisyutsutsuikagian.pdf"
+    },
+    {
+      "name": "令和8年度十和田市一般会計補正予算(第6号)",
+      "number": "議案第76号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-4_rijisyagawateisyutsutsuikagian.pdf"
+    },
+    {
+      "name": "十和田市職員の給与に関する条例等の一部を改正する条例の制定",
+      "number": "議案第73号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-4_rijisyagawateisyutsutsuikagian.pdf"
+    },
+    {
+      "name": "令和8年度十和田市病院事業会計補正予算(第4号)",
+      "number": "議案第72号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-4_rijisyagawateisyutsutsuikagian.pdf"
+    },
+    {
+      "name": "令和8年度十和田市下水道事業会計補正予算(第1号)",
+      "number": "議案第71号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-4_rijisyagawateisyutsutsuikagian.pdf"
+    },
+    {
+      "name": "令和8年度十和田市水道事業会計補正予算(第2号)",
+      "number": "議案第70号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-4_rijisyagawateisyutsutsuikagian.pdf"
+    },
+    {
+      "name": "令和8年度十和田市介護保険事業特別会計補正予算(第3号)",
+      "number": "議案第69号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-4_rijisyagawateisyutsutsuikagian.pdf"
+    },
+    {
+      "name": "令和8年度十和田市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第68号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-4_rijisyagawateisyutsutsuikagian.pdf"
+    },
+    {
+      "name": "令和8年度十和田市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "議案第67号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-4_rijisyagawateisyutsutsuikagian.pdf"
+    },
+    {
+      "name": "令和8年度十和田市一般会計補正予算(第5号)",
+      "number": "議案第66号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-4_rijisyagawateisyutsutsuikagian.pdf"
+    },
+    {
+      "name": "公の施設(十和田市馬事公苑)の指定管理者の指定について",
+      "number": "議案第61号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-4_rijisyagawateisyutsutsuikagian.pdf"
+    },
+    {
+      "name": "公の施設(十和田職業能力開発校)の指定管理者の指定について",
+      "number": "議案第59号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-4_rijisyagawateisyutsutsuikagian.pdf"
+    },
+    {
+      "name": "令和8年度十和田市病院事業会計補正予算(第3号)",
+      "number": "議案第58号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-3_rijisyagawateisyutsutsuikagian.pdf"
+    },
+    {
+      "name": "令和8年度十和田市一般会計補正予算(第4号)",
+      "number": "議案第57号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-3_rijisyagawateisyutsutsuikagian.pdf"
+    },
+    {
+      "name": "令和8年度十和田市病院事業会計補正予算(第2号)",
+      "number": "議案第56号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-3_rijisyagawateisyutsutsuikagian.pdf"
+    },
+    {
+      "name": "令和8年度十和田市介護保険事業特別会計補正予算(第2号)",
+      "number": "議案第55号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-3_rijisyagawateisyutsutsuikagian.pdf"
+    },
+    {
+      "name": "令和8年度十和田市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第54号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-3_rijisyagawateisyutsutsuikagian.pdf"
+    },
+    {
+      "name": "令和8年度十和田市一般会計補正予算(第3号)",
+      "number": "議案第52号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-3_rijisyagawateisyutsutsuikagian.pdf"
+    },
+    {
+      "name": "第3次十和田市総合計画基本構想について",
+      "number": "議案第51号",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-3_rijisyagawateisyutsutsuikagian.pdf"
+    },
     {
       "source": "https://www.city.towada.lg.jp/shisei/gikai/teireikai/files/R08-2_rijisyagawateisyutsutsuikagian.pdf",
       "name": "令和8年度十和田市水道事業会計補正予算(第1号)",

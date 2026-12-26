@@ -15,7 +15,7 @@
       "year": 2026,
       "title": "令和8年第4回定例会",
       "url": "https://www.city.tsukubamirai.lg.jp/gikai/kekka/shingi/r08/page008000.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
     },
@@ -31,7 +31,7 @@
       "year": 2026,
       "title": "令和8年第3回定例会",
       "url": "https://www.city.tsukubamirai.lg.jp/gikai/kekka/shingi/r08/page007811.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 90
     },
@@ -488,6 +488,30 @@
     },
     {
       "year": 2026,
+      "session": "令和8年第4回定例会",
+      "number": "発議第7号",
+      "name": "教職員定数改善及び義務教育費国庫負担制度堅持のための政府予算に係る意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.tsukubamirai.lg.jp/gikai/kekka/shingi/r08/page008000.html",
+      "evidence": "https://www.city.tsukubamirai.lg.jp/gikai/kekka/shingi/r08/page008000.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会",
+      "number": "発議第6号",
+      "name": "つくばみらい市議会の個人情報の保護に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.tsukubamirai.lg.jp/gikai/kekka/shingi/r08/page008000.html",
+      "evidence": "https://www.city.tsukubamirai.lg.jp/gikai/kekka/shingi/r08/page008000.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
       "session": "令和8年第3回定例会",
       "number": "議案第56号",
       "name": "令和8年度つくばみらい市一般会計補正予算(第5号)",
@@ -634,6 +658,30 @@
       "result": "可決",
       "status": "enacted",
       "source": "https://www.city.tsukubamirai.lg.jp/gikai/kekka/shingi/r08/page007811.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会",
+      "number": "発議第5号",
+      "name": "つくばみらい市政務活動費の交付に関する条例の全部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.tsukubamirai.lg.jp/gikai/kekka/shingi/r08/page007811.html",
+      "evidence": "https://www.city.tsukubamirai.lg.jp/gikai/kekka/shingi/r08/page007811.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会",
+      "number": "発議第3号",
+      "name": "非核三原則の堅持を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.tsukubamirai.lg.jp/gikai/kekka/shingi/r08/page007811.html",
+      "evidence": "https://www.city.tsukubamirai.lg.jp/gikai/kekka/shingi/r08/page007811.html",
+      "verified": "2026-12-27",
       "tags": []
     },
     {

@@ -5,9 +5,9 @@
   "sources": [
     {
       "year": 2026,
-      "title": "令和8年12月定例会の結果",
+      "title": "令和8年12月定例会の結果（第7号は撤回、同名の第13号は原案可決）",
       "url": "https://www.city.sosa.lg.jp/page/page007760.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
     },
@@ -31,7 +31,7 @@
       "year": 2026,
       "title": "令和8年9月定例会の結果",
       "url": "https://www.city.sosa.lg.jp/page/page007384.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 90
     },
@@ -327,6 +327,18 @@
     },
     {
       "year": 2026,
+      "session": "令和8年12月定例会の結果",
+      "number": "発議案第1号",
+      "name": "匝瑳市議会個人情報保護条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.sosa.lg.jp/page/page007760.html",
+      "evidence": "https://www.city.sosa.lg.jp/page/page007760.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
       "session": "令和8年9月定例会の結果",
       "number": "議案第15号",
       "name": "匝瑳市監査委員条例及び匝瑳市病院事業の設置等に関する条例の一部を改正する条例の制定について",
@@ -423,6 +435,42 @@
       "result": "原案可決",
       "status": "enacted",
       "source": "https://www.city.sosa.lg.jp/page/page007384.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月定例会の結果",
+      "number": "発議案第3号",
+      "name": "非核三原則の堅持を求める意見書について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.sosa.lg.jp/page/page007384.html",
+      "evidence": "https://www.city.sosa.lg.jp/page/page007384.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月定例会の結果",
+      "number": "発議案第2号",
+      "name": "匝瑳市議会委員会条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.sosa.lg.jp/page/page007384.html",
+      "evidence": "https://www.city.sosa.lg.jp/page/page007384.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月定例会の結果",
+      "number": "発議案第1号",
+      "name": "匝瑳市議会ハラスメント防止条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.sosa.lg.jp/page/page007384.html",
+      "evidence": "https://www.city.sosa.lg.jp/page/page007384.html",
+      "verified": "2026-12-27",
       "tags": []
     },
     {
@@ -2516,5 +2564,12 @@
       "tags": []
     }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "name": "匝瑳市総合支所設置条例の一部を改正する条例の制定について",
+      "number": "議案第7号",
+      "source": "https://www.city.sosa.lg.jp/page/page007760.html"
+    }
+  ]
 }

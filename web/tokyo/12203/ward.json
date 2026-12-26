@@ -29,6 +29,22 @@
     },
     {
       "year": 2026,
+      "title": "令和8年9月市川市議会定例会議案等の審議結果一覧-市川市議会-市川市公式Webサイト(議事課)",
+      "url": "https://www.city.ichikawa.lg.jp/site/gikai/73996.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年6月市川市議会定例会議案等の審議結果一覧-市川市議会-市川市公式Webサイト(議事課)",
+      "url": "https://www.city.ichikawa.lg.jp/site/gikai/63243.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
       "title": "令和8年2月市川市議会定例会-市川市議会-市川市公式Webサイト(議事課)",
       "url": "https://www.city.ichikawa.lg.jp/site/gikai/32587.html",
       "checked": "2026-12-26",
@@ -47,7 +63,7 @@
       "year": 2026,
       "title": "令和8年2月市川市議会定例会議案等の審議結果一覧-市川市議会-市川市公式Webサイト(議事課)",
       "url": "https://www.city.ichikawa.lg.jp/site/gikai/32594.html",
-      "checked": "2026-12-26",
+      "checked": "2026-12-27",
       "topics": "",
       "sequence": 20
     },
@@ -234,7 +250,92 @@
       "sequence": 70
     }
   ],
-  "bills": [],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年9月市川市議会定例会議案等の審議結果一覧-市川市議会-市川市公式Webサイト(議事課)",
+      "number": "発議第16号",
+      "name": "いわゆる国保逃れが発覚した太田丈之議員に対する問責決議について",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.ichikawa.lg.jp/site/gikai/73996.html",
+      "evidence": "https://www.city.ichikawa.lg.jp/site/gikai/73996.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月市川市議会定例会議案等の審議結果一覧-市川市議会-市川市公式Webサイト(議事課)",
+      "number": "発議第14号",
+      "name": "外国人に関する政策における人権保障の原則を堅持することを求める意見書の提出について",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.ichikawa.lg.jp/site/gikai/73996.html",
+      "evidence": "https://www.city.ichikawa.lg.jp/site/gikai/73996.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月市川市議会定例会議案等の審議結果一覧-市川市議会-市川市公式Webサイト(議事課)",
+      "number": "発議第13号",
+      "name": "OTC類似薬の保険給付見直しに関し、必要な医療へのアクセス保障を求める意見書の提出について",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.ichikawa.lg.jp/site/gikai/73996.html",
+      "evidence": "https://www.city.ichikawa.lg.jp/site/gikai/73996.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年6月市川市議会定例会議案等の審議結果一覧-市川市議会-市川市公式Webサイト(議事課)",
+      "number": "発議第6号",
+      "name": "いわゆる国保逃れが発覚した太田丈之議員に対する辞職勧告決議について",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.ichikawa.lg.jp/site/gikai/63243.html",
+      "evidence": "https://www.city.ichikawa.lg.jp/site/gikai/63243.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年6月市川市議会定例会議案等の審議結果一覧-市川市議会-市川市公式Webサイト(議事課)",
+      "number": "発議第5号",
+      "name": "国民健康保険税の納税を回避するために社会保険制度を利用した、太田丈之議員に対し厳正な対応を求める決議について",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.ichikawa.lg.jp/site/gikai/63243.html",
+      "evidence": "https://www.city.ichikawa.lg.jp/site/gikai/63243.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月市川市議会定例会議案等の審議結果一覧-市川市議会-市川市公式Webサイト(議事課)",
+      "number": "発議第42号",
+      "name": "議長としての資質に欠ける言動を繰り返し、議会運営に混乱と支障を来す大久保たかし議長に対する不信任決議について",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.ichikawa.lg.jp/site/gikai/32594.html",
+      "evidence": "https://www.city.ichikawa.lg.jp/site/gikai/32594.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月市川市議会定例会議案等の審議結果一覧-市川市議会-市川市公式Webサイト(議事課)",
+      "number": "発議第39号",
+      "name": "非核三原則の堅持を求める意見書の提出について",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.ichikawa.lg.jp/site/gikai/32594.html",
+      "evidence": "https://www.city.ichikawa.lg.jp/site/gikai/32594.html",
+      "verified": "2026-12-27",
+      "tags": []
+    }
+  ],
   "checked": "2026-12-26",
   "titleIndex": [
     {

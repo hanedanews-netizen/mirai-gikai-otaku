@@ -233,6 +233,34 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 20
+    },
+    {
+      "year": 2022,
+      "title": "令和4年蔵王町議会定例会12月会議令和4年12月7日 会議録",
+      "url": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0412-2/R04012-2.htm",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年蔵王町議会定例会12月会議令和4年11月28日 会議録",
+      "url": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0412-1/R04012-1.htm",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年蔵王町議会定例会第2回3月会議令和4年3月29日 会議録",
+      "url": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0403-6/0403-6.htm",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年蔵王町議会定例会3月会議令和4年3月2日 会議録",
+      "url": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0403-2/0403-2.htm",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -572,6 +600,126 @@
       "source": "https://www.town.zao.miyagi.jp/gikaidayori/gikai/rinjigou10/050215.pdf",
       "name": "令和5年度各会計予算",
       "number": ""
+    },
+    {
+      "name": "令和4年度蔵王町下水道事業会計補正予算(第3号)",
+      "number": "議案第87号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0412-2/R04012-2.htm"
+    },
+    {
+      "name": "令和4年度蔵王町水道事業会計補正予算(第3号)",
+      "number": "議案第86号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0412-2/R04012-2.htm"
+    },
+    {
+      "name": "令和4年度蔵王町国民健康保険蔵王病院事業会計補正予算(第5号)",
+      "number": "議案第85号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0412-2/R04012-2.htm"
+    },
+    {
+      "name": "令和4年度蔵王町介護保険特別会計補正予算(第3号)",
+      "number": "議案第84号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0412-2/R04012-2.htm"
+    },
+    {
+      "name": "令和4年度蔵王町一般会計補正予算(第9号)",
+      "number": "議案第83号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0412-2/R04012-2.htm"
+    },
+    {
+      "name": "仙南地域広域行政事務組合規約を変更することについて",
+      "number": "議案第82号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0412-2/R04012-2.htm"
+    },
+    {
+      "name": "蔵王町下水道条例の一部を改正することについて",
+      "number": "議案第81号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0412-2/R04012-2.htm"
+    },
+    {
+      "name": "蔵王町職員の定年等に関する条例等の一部を改正する等の条例を制定することについて",
+      "number": "議案第80号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0412-2/R04012-2.htm"
+    },
+    {
+      "name": "蔵王町の特定の事務を取り扱う郵便局の指定について",
+      "number": "議案第79号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0412-2/R04012-2.htm"
+    },
+    {
+      "name": "固定資産評価審査委員会委員の選任に関し議会の同意を求めることについて",
+      "number": "議案第78号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0412-2/R04012-2.htm"
+    },
+    {
+      "name": "白石市外二町組合の解散に伴う財産処分について",
+      "number": "議案第77号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0412-1/R04012-1.htm"
+    },
+    {
+      "name": "白石市外二町組合の解散について",
+      "number": "議案第76号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0412-1/R04012-1.htm"
+    },
+    {
+      "name": "令和3年度蔵王町下水道事業会計補正予算(第3号)",
+      "number": "議案第35号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0403-6/0403-6.htm"
+    },
+    {
+      "name": "令和3年度蔵王町水道事業会計補正予算(第5号)",
+      "number": "議案第34号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0403-6/0403-6.htm"
+    },
+    {
+      "name": "令和3年度蔵王町国民健康保険蔵王病院事業会計補正予算(第6号)",
+      "number": "議案第33号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0403-6/0403-6.htm"
+    },
+    {
+      "name": "令和3年度蔵王町一般会計補正予算(第15号)",
+      "number": "議案第32号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0403-6/0403-6.htm"
+    },
+    {
+      "name": "令和4年度蔵王町下水道事業会計予算",
+      "number": "議案第14号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0403-2/0403-2.htm"
+    },
+    {
+      "name": "令和4年度蔵王町水道事業会計予算",
+      "number": "議案第13号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0403-2/0403-2.htm"
+    },
+    {
+      "name": "令和4年度蔵王町国民健康保険蔵王病院事業会計予算",
+      "number": "議案第12号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0403-2/0403-2.htm"
+    },
+    {
+      "name": "令和4年度蔵王町後期高齢者医療特別会計予算",
+      "number": "議案第11号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0403-2/0403-2.htm"
+    },
+    {
+      "name": "令和4年度蔵王町介護保険特別会計予算",
+      "number": "議案第10号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0403-2/0403-2.htm"
+    },
+    {
+      "name": "令和4年度蔵王町宮財産区特別会計予算",
+      "number": "議案第9号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0403-2/0403-2.htm"
+    },
+    {
+      "name": "令和4年度蔵王町国民健康保険特別会計予算",
+      "number": "議案第8号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0403-2/0403-2.htm"
+    },
+    {
+      "name": "令和4年度蔵王町一般会計予算",
+      "number": "議案第7号",
+      "source": "https://www.town.zao.miyagi.jp/gijiroku/gijiroku/R0403-2/0403-2.htm"
     }
   ]
 }
