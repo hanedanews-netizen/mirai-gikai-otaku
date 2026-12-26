@@ -170,6 +170,13 @@
       "topics": ""
     },
     {
+      "url": "https://www.vill.rusutsu.lg.jp/hotnews/files/00004200/00004251/2025gikaidayori185.pdf#page=2",
+      "year": 2025,
+      "title": "2025年 留寿都村議会だより（PDF 2ページ）",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2024,
       "title": "令和6年11月議会だより181号",
       "url": "https://www.vill.rusutsu.lg.jp/hotnews/files/00004100/00004117/20250526133851.pdf",
@@ -381,5 +388,22 @@
       "tags": []
     }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.vill.rusutsu.lg.jp/hotnews/files/00004200/00004251/2025gikaidayori185.pdf#page=2",
+      "name": "留寿都村議会議員及び留寿都村長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.rusutsu.lg.jp/hotnews/files/00004200/00004251/2025gikaidayori185.pdf#page=2",
+      "name": "留寿都村保健師等就業時一時金貸付条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.rusutsu.lg.jp/hotnews/files/00004200/00004251/2025gikaidayori185.pdf#page=2",
+      "name": "留寿都村公共下水道条例の一部を改正する条例について",
+      "number": ""
+    }
+  ]
 }

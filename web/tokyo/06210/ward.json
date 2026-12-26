@@ -72,6 +72,34 @@
       "url": "https://www.city.tendo.yamagata.jp/congress/gikaidayori/gikaidayori.html",
       "checked": "2026-12-26",
       "topics": ""
+    },
+    {
+      "url": "https://www.city.tendo.yamagata.jp/congress/gikaidayori/dayori189.pdf",
+      "year": 2025,
+      "title": "天童市議会だより 第189号(6月定例会)",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "url": "https://www.city.tendo.yamagata.jp/congress/gikaidayori/dayori184.pdf",
+      "year": 2024,
+      "title": "天童市議会だより 第184号(3月定例会)",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "url": "https://www.city.tendo.yamagata.jp/congress/gikaidayori/dayori180.pdf",
+      "year": 2023,
+      "title": "天童市議会だより 第180号(3月定例会)",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "url": "https://www.city.tendo.yamagata.jp/congress/gikaidayori/dayori176.pdf",
+      "year": 2022,
+      "title": "天童市議会だより 第176号(3月定例会)",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -505,6 +533,26 @@
     {
       "source": "https://www.city.tendo.yamagata.jp/congress/gikaidayori/dayori_186.pdf",
       "name": "計決算(全会一致)関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tendo.yamagata.jp/congress/gikaidayori/dayori189.pdf",
+      "name": "天童市市税条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tendo.yamagata.jp/congress/gikaidayori/dayori184.pdf",
+      "name": "天童市介護保険条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tendo.yamagata.jp/congress/gikaidayori/dayori180.pdf",
+      "name": "天童市手数料条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tendo.yamagata.jp/congress/gikaidayori/dayori176.pdf",
+      "name": "令和4年度天童市一般会計予算",
       "number": ""
     }
   ]

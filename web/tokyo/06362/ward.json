@@ -221,6 +221,13 @@
       "sequence": 30
     },
     {
+      "url": "https://town.mogami.lg.jp/data/gikaidayori/no187.pdf#page=4",
+      "year": 2024,
+      "title": "2024年 最上町議会だより（PDF 4ページ）",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2023,
       "title": "議会だよりNo183(令和5年12月定例会)",
       "url": "https://town.mogami.lg.jp/data/gikaidayori/no183.pdf",
@@ -253,6 +260,13 @@
       "sequence": 30
     },
     {
+      "url": "https://town.mogami.lg.jp/data/gikaidayori/no182.pdf#page=3",
+      "year": 2023,
+      "title": "2023年 最上町議会だより（PDF 3ページ）",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "議会だよりNo179(令和4年12月定例会)",
       "url": "https://town.mogami.lg.jp/data/gikaidayori/no179.pdf",
@@ -283,6 +297,13 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 30
+    },
+    {
+      "url": "https://town.mogami.lg.jp/data/gikaidayori/no179.pdf#page=3",
+      "year": 2022,
+      "title": "2022年 最上町議会だより（PDF 3ページ）",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -801,6 +822,46 @@
     {
       "source": "https://town.mogami.lg.jp/data/gikai-gijiroku/2025-6-gikai-gijiroku-teirei.pdf",
       "name": "最上町介護老人保健施設事業設置及び管理等に関する条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://town.mogami.lg.jp/data/gikaidayori/no187.pdf#page=4",
+      "name": "令和6年度一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.mogami.lg.jp/data/gikaidayori/no182.pdf#page=3",
+      "name": "令和5年度一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.mogami.lg.jp/data/gikaidayori/no182.pdf#page=3",
+      "name": "令和5年度国民健康保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.mogami.lg.jp/data/gikaidayori/no179.pdf#page=3",
+      "name": "令和4年度最上町一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.mogami.lg.jp/data/gikaidayori/no179.pdf#page=3",
+      "name": "令和4年度最上町国民健康保険事業特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.mogami.lg.jp/data/gikaidayori/no179.pdf#page=3",
+      "name": "最上町ふれあいの里の指定管理者の指定について",
+      "number": ""
+    },
+    {
+      "source": "https://town.mogami.lg.jp/data/gikaidayori/no179.pdf#page=3",
+      "name": "地方公務員法の一部を改正する法律の施行に伴う関係条例の整備に関する条例",
+      "number": ""
+    },
+    {
+      "source": "https://town.mogami.lg.jp/data/gikaidayori/no179.pdf#page=3",
+      "name": "最上町職員の高齢者部分休業に関する条例",
       "number": ""
     }
   ]

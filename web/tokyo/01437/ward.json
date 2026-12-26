@@ -4,6 +4,13 @@
   "url": "https://www.town.hokuryu.hokkaido.jp/chosei/gikai-gaiyou/",
   "sources": [
     {
+      "url": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/gikaidayori_2026-05.pdf",
+      "year": 2026,
+      "title": "2026年5月 北竜町議会だより",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "令和7年3月13日(木曜日)〇議事日程",
       "url": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/teireikai_r7-03-13.pdf",
@@ -103,6 +110,116 @@
   "bills": [],
   "checked": "2026-12-26",
   "titleIndex": [
+    {
+      "source": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/gikaidayori_2026-05.pdf",
+      "name": "監査委員の選任について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/gikaidayori_2026-05.pdf",
+      "name": "北竜町新規就農者誘致特別措置条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/gikaidayori_2026-05.pdf",
+      "name": "北竜町子育ち未来まちづくり基金条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/gikaidayori_2026-05.pdf",
+      "name": "北竜町移住定住促進住宅の設置及び管理に関する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/gikaidayori_2026-05.pdf",
+      "name": "職員の給与に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/gikaidayori_2026-05.pdf",
+      "name": "北竜町職員等の旅費に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/gikaidayori_2026-05.pdf",
+      "name": "職員の育児休業等に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/gikaidayori_2026-05.pdf",
+      "name": "北竜町営住宅の設置及び管理に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/gikaidayori_2026-05.pdf",
+      "name": "北竜町農業集落排水処理施設条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/gikaidayori_2026-05.pdf",
+      "name": "北竜町個別排水処理施設管理条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/gikaidayori_2026-05.pdf",
+      "name": "北竜町簡易水道事業給水条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/gikaidayori_2026-05.pdf",
+      "name": "令和7年度北竜町一般会計補正予算(第6号)について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/gikaidayori_2026-05.pdf",
+      "name": "令和7年度北竜町一般会計補正予算(第7号)について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/gikaidayori_2026-05.pdf",
+      "name": "令和7年度北竜町国民健康保険特別会計補正予算(第3号)について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/gikaidayori_2026-05.pdf",
+      "name": "令和7年度北竜町介護保険特別会計補正予算(第2号)について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/gikaidayori_2026-05.pdf",
+      "name": "令和7年度北竜町簡易水道事業会計補正予算(第3号)について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/gikaidayori_2026-05.pdf",
+      "name": "令和8年度北竜町一般会計予算について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/gikaidayori_2026-05.pdf",
+      "name": "令和8年度北竜町国民健康保険特別会計予算について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/gikaidayori_2026-05.pdf",
+      "name": "令和8年度北竜町後期高齢者医療特別会計予算について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/gikaidayori_2026-05.pdf",
+      "name": "令和8年度北竜町介護保険特別会計予算について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/gikaidayori_2026-05.pdf",
+      "name": "令和8年度北竜町簡易水道事業会計予算について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/gikaidayori_2026-05.pdf",
+      "name": "北竜町特定乳幼児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "number": ""
+    },
     {
       "source": "https://www.town.hokuryu.hokkaido.jp/wp-content/uploads/2026/06/teireikai_r7-03-13.pdf",
       "name": "令和7年度北竜町簡易水道事業会計予算について",

@@ -70,6 +70,55 @@
       "url": "https://town.iwate.iwate.jp/gikai/r6t4-kekka/",
       "checked": "2026-12-27",
       "topics": ""
+    },
+    {
+      "url": "https://town.iwate.iwate.jp/gikai/令和５年第６回臨時会　議決結果/",
+      "year": 2023,
+      "title": "令和5年第6回臨時会議決結果",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "url": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%95%E5%9B%9E%E8%87%A8%E6%99%82%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "year": 2023,
+      "title": "令和5年第5回臨時会議決結果",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "url": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%94%E5%9B%9E%E8%87%A8%E6%99%82%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "year": 2023,
+      "title": "令和5年第4回臨時会議決結果",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "url": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%92%E5%9B%9E%E8%87%A8%E6%99%82%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "year": 2023,
+      "title": "令和5年第2回臨時会議決結果",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "url": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E8%87%A8%E6%99%82%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "year": 2023,
+      "title": "令和5年第1回臨時会議決結果",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "url": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "year": 2023,
+      "title": "令和5年第1回定例会議決結果",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "url": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%94%E5%B9%B4%E7%AC%AC%EF%BC%93%E5%9B%9E%E8%87%A8%E6%99%82%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "year": 2022,
+      "title": "令和4年第3回臨時会議決結果",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [
@@ -805,6 +854,171 @@
       "source": "https://town.iwate.iwate.jp/gikai/r6t4-kekka/",
       "name": "岩手町ひとり親家庭医療費給付条例の一部を改正する条例",
       "number": ""
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/令和５年第６回臨時会　議決結果/",
+      "name": "岩手町立沼宮内小学校校舎(管理棟)大規模改修工事の変更請負契約の締結に関し議決を求めることについて",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/令和５年第６回臨時会　議決結果/",
+      "name": "雪浦橋橋梁上部工整備工事の請負契約の締結に関し議決を求めることについて",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%95%E5%9B%9E%E8%87%A8%E6%99%82%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "葉木田橋橋梁上部広整備工事の請負契約の締結に関し議決を求めることについて",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%94%E5%9B%9E%E8%87%A8%E6%99%82%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "令和5年度岩手町一般会計補正予算(第3号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%92%E5%9B%9E%E8%87%A8%E6%99%82%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "令和5年度岩手町一般会計補正予算(第1号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%92%E5%9B%9E%E8%87%A8%E6%99%82%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "令和4年度岩手町一般会計補正予算(第7号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E8%87%A8%E6%99%82%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "葉木田橋橋梁整備工事の変更請負契約の締結に関し議決を求めることについて",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E8%87%A8%E6%99%82%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "雪浦橋橋梁下部工(A1橋台)工事の変更請負契約の締結に関し議決を求めることについて",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E8%87%A8%E6%99%82%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "令和4年度岩手町一般会計補正予算(第5号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "岩手県市町村総合事務組合を組織する地方公共団体の数の増減及び岩手県市町村総合事務組合規約の一部変更の協議に関し議決を求めることについて",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "岩手町過疎地域持続的発展計画の変更について",
+      "number": "議案第21号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "岩手町立沼宮内小学校校舎(教室棟)大規模改修工事【第II期】の変更請負契約の締結に関し議決を求めることについて",
+      "number": "議案第20号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "岩手町墓地公園条例の一部を改正する条例の制定について",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "岩手町子ども・子育て会議条例の一部を改正する条例の制定について",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "岩手町特定教育・保育施設及び特定地域型保育事業並びに特定子ども・子育て支援施設等の運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "岩手町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "岩手町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "岩手町情報公開条例等の一部を改正する条例の制定について",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "岩手町個人情報保護法施行条例の制定について",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "令和5年度岩手町水道事業会計予算",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "令和5年度岩手町下水道事業会計予算",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "令和5年度岩手町戸別浄化槽事業特別会計予算",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "令和5年度岩手町後期高齢者医療特別会計予算",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "令和5年度岩手町国民健康保険特別会計予算",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "令和5年度岩手町一般会計予算",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "令和4年度岩手町水道事業会計補正予算(第4号)",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "令和4年度岩手町下水道事業会計補正予算(第4号)",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "令和4年度岩手町戸別浄化槽事業特別会計補正予算(第2号)",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "令和4年度岩手町後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "令和4年度岩手町国民健康保険特別会計補正予算(第4号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%95%E5%B9%B4%E7%AC%AC%EF%BC%91%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "令和4年度岩手町一般会計補正予算(第6号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%94%E5%B9%B4%E7%AC%AC%EF%BC%93%E5%9B%9E%E8%87%A8%E6%99%82%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "岩手町立沼宮内小学校校舎(教室棟)大規模改修工事【第II期】の変更請負契約の締結に関し議決を求めることについて",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/%E4%BB%A4%E5%92%8C%EF%BC%94%E5%B9%B4%E7%AC%AC%EF%BC%93%E5%9B%9E%E8%87%A8%E6%99%82%E4%BC%9A%E3%80%80%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C/",
+      "name": "令和4年度岩手町一般会計補正予算(第3号)",
+      "number": "議案第1号"
     }
   ]
 }

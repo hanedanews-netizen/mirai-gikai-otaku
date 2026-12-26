@@ -194,6 +194,13 @@
       "sequence": 20
     },
     {
+      "url": "https://www.town.yokohama.lg.jp/index.cfm/10,107,c,html/107/20240801-095549.pdf#page=3",
+      "year": 2024,
+      "title": "2024年 横浜町議会だより（PDF 3ページ）",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2023,
       "title": "議会だより第182号(令和5年11月1日発行)[9772KBpdfファイル]",
       "url": "https://www.town.yokohama.lg.jp/index.cfm/10,107,c,html/107/20240327-150155.pdf",
@@ -234,6 +241,13 @@
       "sequence": 20
     },
     {
+      "url": "https://www.town.yokohama.lg.jp/index.cfm/10,107,c,html/107/20230517-102207.pdf#page=2",
+      "year": 2023,
+      "title": "2023年 横浜町議会だより（PDF 2ページ）",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "議会だより第178号(令和4年12月1日発行)[8782KBpdfファイル]",
       "url": "https://www.town.yokohama.lg.jp/index.cfm/10,107,c,html/107/20221201-122327.pdf",
@@ -264,6 +278,13 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 20
+    },
+    {
+      "url": "https://www.town.yokohama.lg.jp/index.cfm/10,107,c,html/107/20220511-130434.pdf#page=2",
+      "year": 2022,
+      "title": "2022年 横浜町議会だより（PDF 2ページ）",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -542,6 +563,41 @@
     {
       "source": "https://www.town.yokohama.lg.jp/index.cfm/10,12437,c,html/12437/20250606-092448.pdf",
       "name": "令和7年度横浜町水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.yokohama.lg.jp/index.cfm/10,107,c,html/107/20240801-095549.pdf#page=3",
+      "name": "令和6年度横浜町一般会計補正予算(第2号)",
+      "number": "議案第35号"
+    },
+    {
+      "source": "https://www.town.yokohama.lg.jp/index.cfm/10,107,c,html/107/20240801-095549.pdf#page=3",
+      "name": "令和6年度横浜町介護保険特別会計補正予算(第1号)",
+      "number": "議案第34号"
+    },
+    {
+      "source": "https://www.town.yokohama.lg.jp/index.cfm/10,107,c,html/107/20240801-095549.pdf#page=3",
+      "name": "令和6年度横浜町国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第33号"
+    },
+    {
+      "source": "https://www.town.yokohama.lg.jp/index.cfm/10,107,c,html/107/20240801-095549.pdf#page=3",
+      "name": "令和6年度横浜町一般会計補正予算(第1号)",
+      "number": "議案第32号"
+    },
+    {
+      "source": "https://www.town.yokohama.lg.jp/index.cfm/10,107,c,html/107/20240801-095549.pdf#page=3",
+      "name": "横浜町国民健康保険税条例の一部を改正する条例",
+      "number": "議案第29号"
+    },
+    {
+      "source": "https://www.town.yokohama.lg.jp/index.cfm/10,107,c,html/107/20230517-102207.pdf#page=2",
+      "name": "令和5年度横浜町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.yokohama.lg.jp/index.cfm/10,107,c,html/107/20220511-130434.pdf#page=2",
+      "name": "令和4年度横浜町一般会計予算",
       "number": ""
     }
   ]

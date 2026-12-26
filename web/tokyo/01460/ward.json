@@ -44,6 +44,20 @@
       "url": "https://www.town.kamifurano.hokkaido.jp/contents/08gikai/0810gikai/topik/20250501rinji4.pdf",
       "checked": "2026-12-27",
       "topics": ""
+    },
+    {
+      "url": "https://www.town.kamifurano.hokkaido.jp/contents/20down/gikai-ko/gikaiR06-04(122-1).pdf",
+      "year": 2024,
+      "title": "2024年 上富良野町議会 審議資料",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "url": "https://www.town.kamifurano.hokkaido.jp/contents/20down/gikai-ko/gikaiR06-02(121-1).pdf",
+      "year": 2023,
+      "title": "2023年 上富良野町議会 審議資料",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -93,6 +107,71 @@
     {
       "source": "https://www.town.kamifurano.hokkaido.jp/contents/08gikai/0810gikai/topik/20250501rinji4.pdf",
       "name": "令和7年度上富良野町病院事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kamifurano.hokkaido.jp/contents/20down/gikai-ko/gikaiR06-04(122-1).pdf",
+      "name": "令和6年度上富良野町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kamifurano.hokkaido.jp/contents/20down/gikai-ko/gikaiR06-04(122-1).pdf",
+      "name": "令和6年度一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kamifurano.hokkaido.jp/contents/20down/gikai-ko/gikaiR06-04(122-1).pdf",
+      "name": "令和6年度上富良野町介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kamifurano.hokkaido.jp/contents/20down/gikai-ko/gikaiR06-02(121-1).pdf",
+      "name": "令和5年度上富良野町一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kamifurano.hokkaido.jp/contents/20down/gikai-ko/gikaiR06-02(121-1).pdf",
+      "name": "令和5年度上富良野町一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kamifurano.hokkaido.jp/contents/20down/gikai-ko/gikaiR06-02(121-1).pdf",
+      "name": "令和5年度上富良野町国民健康保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kamifurano.hokkaido.jp/contents/20down/gikai-ko/gikaiR06-02(121-1).pdf",
+      "name": "令和5年度上富良野町介護保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kamifurano.hokkaido.jp/contents/20down/gikai-ko/gikaiR06-02(121-1).pdf",
+      "name": "令和5年度上富良野町水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kamifurano.hokkaido.jp/contents/20down/gikai-ko/gikaiR06-02(121-1).pdf",
+      "name": "令和5年度上富良野町一般会計補正予算(第9号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kamifurano.hokkaido.jp/contents/20down/gikai-ko/gikaiR06-02(121-1).pdf",
+      "name": "令和5年度上富良野町一般会計補正予算(第10号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kamifurano.hokkaido.jp/contents/20down/gikai-ko/gikaiR06-02(121-1).pdf",
+      "name": "令和5年度上富良野町国民健康保険特別会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kamifurano.hokkaido.jp/contents/20down/gikai-ko/gikaiR06-02(121-1).pdf",
+      "name": "令和5年度上富良野町介護保険特別会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kamifurano.hokkaido.jp/contents/20down/gikai-ko/gikaiR06-02(121-1).pdf",
+      "name": "令和5年度上富良野町一般会計補正予算(第11号)",
       "number": ""
     }
   ]

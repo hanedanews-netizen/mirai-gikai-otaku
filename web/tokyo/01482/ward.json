@@ -4,6 +4,13 @@
   "url": "https://www.town.obira.hokkaido.jp/hotnews/category/308.html",
   "sources": [
     {
+      "url": "https://www.town.obira.hokkaido.jp/hotnews/detail/00004306.html",
+      "year": 2026,
+      "title": "令和8年第4回小平町議会定例会",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2026,
       "title": "議会だより(2026年)",
       "url": "https://www.town.obira.hokkaido.jp/gikai/",
@@ -63,6 +70,91 @@
   "bills": [],
   "checked": "2026-12-26",
   "titleIndex": [
+    {
+      "source": "https://www.town.obira.hokkaido.jp/hotnews/detail/00004306.html",
+      "name": "小平町特別職報酬等審議会条例の制定について",
+      "number": "議案第75号"
+    },
+    {
+      "source": "https://www.town.obira.hokkaido.jp/hotnews/detail/00004306.html",
+      "name": "令和8年度小平町下水道事業会計補正予算(第2号)",
+      "number": "議案第74号"
+    },
+    {
+      "source": "https://www.town.obira.hokkaido.jp/hotnews/detail/00004306.html",
+      "name": "令和8年度小平町水道事業会計補正予算(第2号)",
+      "number": "議案第73号"
+    },
+    {
+      "source": "https://www.town.obira.hokkaido.jp/hotnews/detail/00004306.html",
+      "name": "令和8年度小平町介護サービス事業特別会計補正予算(第1号)",
+      "number": "議案第72号"
+    },
+    {
+      "source": "https://www.town.obira.hokkaido.jp/hotnews/detail/00004306.html",
+      "name": "令和8年度小平町介護保険特別会計保険事業勘定補正予算(第3号)",
+      "number": "議案第71号"
+    },
+    {
+      "source": "https://www.town.obira.hokkaido.jp/hotnews/detail/00004306.html",
+      "name": "令和8年度小平町国民健康保険特別会計事業勘定補正予算(第2号)",
+      "number": "議案第70号"
+    },
+    {
+      "source": "https://www.town.obira.hokkaido.jp/hotnews/detail/00004306.html",
+      "name": "令和8年度小平町一般会計補正予算(第5号)",
+      "number": "議案第69号"
+    },
+    {
+      "source": "https://www.town.obira.hokkaido.jp/hotnews/detail/00004306.html",
+      "name": "小平共同調理場設置条例の一部を改正する条例について",
+      "number": "議案第68号"
+    },
+    {
+      "source": "https://www.town.obira.hokkaido.jp/hotnews/detail/00004306.html",
+      "name": "北海道留萌郡小平町立学校設置条例の一部を改正する条例について",
+      "number": "議案第67号"
+    },
+    {
+      "source": "https://www.town.obira.hokkaido.jp/hotnews/detail/00004306.html",
+      "name": "小平町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第66号"
+    },
+    {
+      "source": "https://www.town.obira.hokkaido.jp/hotnews/detail/00004306.html",
+      "name": "小平町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第65号"
+    },
+    {
+      "source": "https://www.town.obira.hokkaido.jp/hotnews/detail/00004306.html",
+      "name": "小平町職員の勤務時間及び休暇等に関する条例の一部を改正する条例について",
+      "number": "議案第64号"
+    },
+    {
+      "source": "https://www.town.obira.hokkaido.jp/hotnews/detail/00004306.html",
+      "name": "小平町パートタイム会計年度任用職員の報酬、期末手当、勤勉手当及び費用弁償に関する条例の一部を改正する条例について",
+      "number": "議案第63号"
+    },
+    {
+      "source": "https://www.town.obira.hokkaido.jp/hotnews/detail/00004306.html",
+      "name": "小平町フルタイム会計年度任用職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案第62号"
+    },
+    {
+      "source": "https://www.town.obira.hokkaido.jp/hotnews/detail/00004306.html",
+      "name": "町長等の給与に関する条例の一部を改正する条例について",
+      "number": "議案第61号"
+    },
+    {
+      "source": "https://www.town.obira.hokkaido.jp/hotnews/detail/00004306.html",
+      "name": "議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について",
+      "number": "議案第60号"
+    },
+    {
+      "source": "https://www.town.obira.hokkaido.jp/hotnews/detail/00004306.html",
+      "name": "職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案第59号"
+    },
     {
       "source": "https://www.town.obira.hokkaido.jp/gikai/pdf/620_26768916.pdf",
       "name": "援条例の制定について",

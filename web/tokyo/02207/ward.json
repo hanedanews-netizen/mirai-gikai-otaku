@@ -4,9 +4,58 @@
   "url": "https://www.city.misawa.lg.jp/index.cfm/24,html",
   "sources": [
     {
+      "url": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260114-112459.pdf",
+      "year": 2026,
+      "title": "令和8年第1回臨時会 議会資料",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "url": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+      "year": 2026,
+      "title": "令和8年第1回定例会 議会資料",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "url": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20250124-133027.pdf",
+      "year": 2025,
+      "title": "令和7年第1回臨時会 議会資料",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "url": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20250317-094409.pdf",
+      "year": 2025,
+      "title": "令和7年第1回定例会 議会資料",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2024,
       "title": "令和6年3月 議会だより",
       "url": "https://www.city.misawa.lg.jp/index.cfm/24,15020,c,html/15020/20240502-100615.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "url": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20230317-105614.pdf",
+      "year": 2023,
+      "title": "令和5年第1回定例会 議会資料",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "url": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220428-163521.pdf",
+      "year": 2022,
+      "title": "令和4年第1回臨時会 議会資料",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "url": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "year": 2022,
+      "title": "令和4年第1回定例会 議会資料",
       "checked": "2026-12-27",
       "topics": ""
     }
@@ -14,6 +63,206 @@
   "bills": [],
   "checked": "2026-12-26",
   "titleIndex": [
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260114-112459.pdf",
+      "name": "令和7年度三沢市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260114-112459.pdf",
+      "name": "令和7年度三沢市水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260114-112459.pdf",
+      "name": "令和7年度三沢市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+      "name": "三沢市奨学金条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+      "name": "令和8年度三沢市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+      "name": "令和8年度三沢市国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+      "name": "令和8年度三沢市介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+      "name": "令和8年度三沢市後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+      "name": "令和8年度三沢市水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+      "name": "令和8年度三沢市下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+      "name": "令和7年度三沢市一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+      "name": "令和7年度三沢市一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+      "name": "令和7年度三沢市一般会計補正予算(第9号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+      "name": "令和7年度三沢市介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+      "name": "令和7年度三沢市水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+      "name": "令和7年度三沢市下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+      "name": "令和8年度三沢市一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+      "name": "三沢市行政手続条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+      "name": "三沢市一般職の任期付職員の採用に関する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+      "name": "三沢市介護保険条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+      "name": "三沢市衛生センター条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+      "name": "三沢市民いきいき農園条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+      "name": "三沢市魚市場条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+      "name": "三沢市道路占用料徴収条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20260319-153011.pdf",
+      "name": "三沢市火災予防条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20250124-133027.pdf",
+      "name": "令和6年度三沢市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20250317-094409.pdf",
+      "name": "三沢市営住宅条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20250317-094409.pdf",
+      "name": "令和7年度三沢市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20250317-094409.pdf",
+      "name": "令和7年度三沢市国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20250317-094409.pdf",
+      "name": "令和7年度三沢市介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20250317-094409.pdf",
+      "name": "令和7年度三沢市後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20250317-094409.pdf",
+      "name": "令和7年度三沢市水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20250317-094409.pdf",
+      "name": "令和7年度三沢市下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20250317-094409.pdf",
+      "name": "令和6年度三沢市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20250317-094409.pdf",
+      "name": "令和6年度三沢市介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20250317-094409.pdf",
+      "name": "令和6年度三沢市水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20250317-094409.pdf",
+      "name": "令和6年度三沢市下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20250317-094409.pdf",
+      "name": "三沢市斗南藩記念観光村条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20250317-094409.pdf",
+      "name": "三沢市水道事業給水条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20250317-094409.pdf",
+      "name": "職員の育児休業等に関する条例の一部を改正する条例",
+      "number": ""
+    },
     {
       "source": "https://www.city.misawa.lg.jp/index.cfm/24,15020,c,html/15020/20240502-100615.pdf",
       "name": "火葬場条例の一部改正",
@@ -72,6 +321,241 @@
     {
       "source": "https://www.city.misawa.lg.jp/index.cfm/24,15020,c,html/15020/20240502-100615.pdf",
       "name": "督促手数料廃止に伴う関係条例の整備に関する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20230317-105614.pdf",
+      "name": "三沢市営住宅条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20230317-105614.pdf",
+      "name": "令和5年度三沢市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20230317-105614.pdf",
+      "name": "令和5年度三沢市国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20230317-105614.pdf",
+      "name": "令和5年度三沢市介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20230317-105614.pdf",
+      "name": "令和5年度三沢市後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20230317-105614.pdf",
+      "name": "令和5年度三沢市水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20230317-105614.pdf",
+      "name": "令和5年度三沢市下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20230317-105614.pdf",
+      "name": "令和4年度三沢市一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20230317-105614.pdf",
+      "name": "令和4年度三沢市一般会計補正予算(第9号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20230317-105614.pdf",
+      "name": "令和4年度三沢市一般会計補正予算(第10号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20230317-105614.pdf",
+      "name": "令和4年度三沢市介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20230317-105614.pdf",
+      "name": "令和4年度三沢市一般会計補正予算(第11号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20230317-105614.pdf",
+      "name": "三沢市個人情報の保護に関する法律施行条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20230317-105614.pdf",
+      "name": "三沢市子ども・子育て会議条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20230317-105614.pdf",
+      "name": "三沢市子ども医療費給付条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20230317-105614.pdf",
+      "name": "三沢市国民健康保険条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20230317-105614.pdf",
+      "name": "三沢市道路占用料徴収条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20230317-105614.pdf",
+      "name": "三沢市議会の個人情報の保護に関する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220428-163521.pdf",
+      "name": "令和3年度三沢市一般会計補正予算(第12号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220428-163521.pdf",
+      "name": "令和4年度三沢市一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220428-163521.pdf",
+      "name": "三沢市税条例等の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220428-163521.pdf",
+      "name": "三沢市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220428-163521.pdf",
+      "name": "三沢市介護保険条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "三沢市公告式条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "三沢市部設置条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "三沢市障がい者施策推進審議会条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "三沢市消防団条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "常任委員会委員の選任",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "議会運営委員会委員の選任",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "広報広聴委員会委員の選任",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "令和4年度三沢市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "令和4年度三沢市国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "令和4年度三沢市介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "令和4年度三沢市後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "令和4年度三沢市水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "令和4年度三沢市下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "令和3年度三沢市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "令和3年度三沢市一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "令和3年度三沢市一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "令和3年度三沢市一般会計補正予算(第9号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "令和3年度三沢市一般会計補正予算(第10号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "令和3年度三沢市介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "令和3年度三沢市一般会計補正予算(第11号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "三沢市個人情報保護条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "三沢市国民健康保険税条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "三沢市水道委員会条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,31575,c,html/31575/20220320-180631.pdf",
+      "name": "三沢市議会委員会条例の一部を改正する条例の制定",
       "number": ""
     }
   ]

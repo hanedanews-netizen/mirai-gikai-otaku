@@ -4,6 +4,48 @@
   "url": "https://www.vill.yugawa.fukushima.jp/site/yugawa-gikai/",
   "sources": [
     {
+      "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4734.pdf",
+      "year": 2026,
+      "title": "第585回湯川村議会定例会(12月定例会)",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4673.pdf",
+      "year": 2026,
+      "title": "第584回湯川村議会臨時会(11月13日)",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4622.pdf",
+      "year": 2026,
+      "title": "第583回湯川村議会定例会(9月定例会)",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4621.pdf",
+      "year": 2026,
+      "title": "第582回湯川村議会臨時会(8月10日)",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4430.pdf",
+      "year": 2026,
+      "title": "第581回湯川村議会定例会(6月定例会)",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4220.pdf",
+      "year": 2026,
+      "title": "第580回湯川村議会3月定例会",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "議会だより 第133号(令和7年5月1日)",
       "url": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/3442.pdf",
@@ -111,6 +153,56 @@
   "bills": [],
   "checked": "2026-12-26",
   "titleIndex": [
+    {
+      "source": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4734.pdf",
+      "name": "令和8年度湯川村一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4673.pdf",
+      "name": "令和8年度一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4622.pdf",
+      "name": "令和8年度湯川村一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4622.pdf",
+      "name": "令和8年度湯川村国民健康保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4622.pdf",
+      "name": "令和8年度湯川村介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4621.pdf",
+      "name": "令和8年度一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4430.pdf",
+      "name": "令和8年度湯川村一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4430.pdf",
+      "name": "令和8年度湯川村国民健康保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4430.pdf",
+      "name": "令和8年度湯川村介護保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/4220.pdf",
+      "name": "令和8年度湯川村介護保険特別会計予算",
+      "number": ""
+    },
     {
       "source": "https://www.vill.yugawa.fukushima.jp/uploaded/attachment/3442.pdf",
       "name": "令和7年度一般会計予算",

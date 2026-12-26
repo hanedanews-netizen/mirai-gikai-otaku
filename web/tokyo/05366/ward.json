@@ -170,6 +170,13 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 30
+    },
+    {
+      "url": "https://www.town.ikawa.akita.jp/uploaded/attachment/1163.pdf#page=2",
+      "year": 2022,
+      "title": "2022年 井川町議会だより（PDF 2ページ）",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -284,6 +291,11 @@
       "name": "令和5年度一般会計補正予算",
       "number": "",
       "source": "https://www.town.ikawa.akita.jp/uploaded/attachment/1157.pdf"
+    },
+    {
+      "source": "https://www.town.ikawa.akita.jp/uploaded/attachment/1163.pdf#page=2",
+      "name": "井川町議会基本条例の制定",
+      "number": ""
     }
   ]
 }
