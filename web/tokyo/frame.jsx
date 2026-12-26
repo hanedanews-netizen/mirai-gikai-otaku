@@ -19,10 +19,10 @@ export default function Frame({ ward, pref = ward?.code.slice(0,2), children }) 
       <main>
         <section className="hero">
           <div>
-            <small>{ward ? regions[pref] + "　/　" + ward.code : pref ? "都道府県コード　" + pref : "北海道・東北・関東"}</small>
+            <small>{ward ? regions[pref] + "　/　" + ward.code : pref ? "都道府県コード　" + pref : "北海道・東北・関東・中部・北陸・信越・三重"}</small>
             <h1>{title}</h1>
             {ward ? (
-              <a href={ward.url}>{ward.name}{ward.municipal ? '' : '議会'} 公式サイト ↗</a>
+              <a href={ward.url}>{ward.name}{ward.municipal ? '' : ward.code === '23100' ? '会' : '議会'} 公式サイト ↗</a>
             ) : (
               <p>{pref ? "自治体名または5桁の自治体コードで検索できます。収録範囲は自治体ごとに異なります。" : "都道府県から市区町村を選んで、議案や議会資料を調べられます。"}</p>
             )}

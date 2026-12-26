@@ -24,8 +24,8 @@ with sync_playwright() as automation:
         page.locator(".name-hit small").filter(has_text=area).first.wait_for(timeout=8000)
         hits = page.locator(".name-hit").all_inner_texts()
         assert hits and all(area in t and "補正予算" in t for t in hits)
-    assert len(codes) == 722 and len(regions) == 14
-    assert page.locator(".prefectures a").count() == 14
+    assert len(codes) == 1067 and len(regions) == 24
+    assert page.locator(".prefectures a").count() == 24
     for pref in sorted(regions):
         link = page.locator(".prefectures a").filter(has_text=regions[pref])
         assert link.evaluate("a => a.href") == f"{base}{pref}/"
@@ -35,6 +35,15 @@ with sync_playwright() as automation:
         links = page.locator(".grid a").evaluate_all("els=>els.map(el=>[el.href, el.textContent])")
         expected = {f"{base}{c}/":json.loads((Path(__file__).parent/c/"ward.json").read_text())["name"] for c in codes if c.startswith(pref)}
         assert len(links)==len(expected) and all(expected[url] in text for url,text in links)
+        for district, district_code, city in {
+            "15": [("新潟市中央区", "１５１０３", "15100")],
+            "22": [("静岡市葵区", "２２１０１", "22100"), ("浜松市浜名区", "２２１３９", "22130")],
+            "23": [("名古屋市中区", "２３１０６", "23100")],
+        }.get(pref, []):
+            for query in (district, district_code):
+                page.fill("input", query)
+                page.wait_for_function("document.querySelectorAll('.grid a').length === 1")
+                assert page.locator(".grid a").evaluate("a => a.href") == base + city + "/"
         if pref in ("01","04"):
             for query in (("札幌市中央区", "０１１０１") if pref=="01" else ("仙台市青葉区", "０４１０１")):
                 page.fill("input",query)

@@ -1,0 +1,615 @@
+{
+  "code": "15202",
+  "name": "長岡市",
+  "url": "https://www.city.nagaoka.niigata.jp/shigikai/",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年12月定例会議案等議決の内容",
+      "url": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年9月定例会議案議決の内容",
+      "url": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-09.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年6月定例会議案等議決の内容",
+      "url": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-06.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年3月定例会議案議決の内容",
+      "url": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "令和8年2月臨時会議案議決の内容",
+      "url": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-02.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2026,
+      "title": "令和8年1月臨時会議案議決の内容",
+      "url": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-01.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 10
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "固定資産評価審査委員会委員の選任について",
+      "number": "163",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "公平委員会委員の選任について",
+      "number": "162",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "令和8年度長岡市簡易水道事業会計補正予算",
+      "number": "161",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "令和8年度長岡市水道事業会計補正予算",
+      "number": "160",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "令和8年度長岡市下水道事業会計補正予算",
+      "number": "159",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "令和8年度長岡市介護保険事業特別会計補正予算",
+      "number": "158",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "令和8年度長岡市国民健康保険寺泊診療所事業特別会計補正予算",
+      "number": "157",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "令和8年度長岡市国民健康保険事業特別会計補正予算",
+      "number": "156",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "令和8年度長岡市一般会計補正予算",
+      "number": "155",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "長岡市企業職員の給与の種類及び基準に関する条例の一部改正について",
+      "number": "154",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "長岡市会計年度任用職員の給与等に関する条例の一部改正について",
+      "number": "153",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "長岡市職員の給与に関する条例等の一部改正について",
+      "number": "152",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "新潟県市町村総合事務組合規約の変更について",
+      "number": "139",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "市道路線の認定、変更及び廃止について",
+      "number": "132",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "和解について",
+      "number": "131",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "長岡市火災予防条例の一部改正について",
+      "number": "130",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "長岡市景観条例の一部改正について",
+      "number": "129",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "長岡市越路ふれあいの家条例の廃止について",
+      "number": "128",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "長岡市福祉サービス事業費用徴収条例の一部改正について",
+      "number": "127",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "長岡市ゲートボール場条例の廃止について",
+      "number": "126",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "長岡市学校給食共同調理場条例の一部改正について",
+      "number": "125",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "長岡市立学校設置条例及び長岡市立学校使用条例の一部改正について",
+      "number": "124",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "長岡市職員の退職手当に関する条例の一部改正について",
+      "number": "123",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "長岡市職員の特殊勤務手当に関する条例の一部改正について",
+      "number": "122",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "長岡市原子力災害対策除排雪体制充実・強化基金条例の制定について",
+      "number": "121",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "令和8年度長岡市国民健康保険事業特別会計補正予算",
+      "number": "120",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "令和8年度長岡市一般会計補正予算",
+      "number": "119",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "持続可能な水田農業政策の確立に関する意見書",
+      "number": "6",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "北朝鮮による日本人拉致問題の早期解決を求める意見書",
+      "number": "4",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-12.html"
+    },
+    {
+      "name": "令和8年度長岡市一般会計補正予算",
+      "number": "118",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-09.html"
+    },
+    {
+      "name": "市道路線の廃止について",
+      "number": "106",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-09.html"
+    },
+    {
+      "name": "長岡市認可地縁団体印鑑条例の一部改正について",
+      "number": "105",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-09.html"
+    },
+    {
+      "name": "長岡市廃棄物の減量及び適正処理等に関する条例の一部改正について",
+      "number": "104",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-09.html"
+    },
+    {
+      "name": "長岡市保育園条例の一部改正について",
+      "number": "103",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-09.html"
+    },
+    {
+      "name": "長岡市市税条例の一部改正について",
+      "number": "102",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-09.html"
+    },
+    {
+      "name": "長岡市旧機那サフラン酒製造本舗建造物の公共施設等運営権に係る実施方針に関する条例の制定について",
+      "number": "101",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-09.html"
+    },
+    {
+      "name": "令和8年度長岡市介護保険事業特別会計補正予算",
+      "number": "100",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-09.html"
+    },
+    {
+      "name": "令和8年度長岡市一般会計補正予算",
+      "number": "99",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-09.html"
+    },
+    {
+      "name": "農業委員会委員の選任について",
+      "number": "98",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-06.html"
+    },
+    {
+      "name": "令和8年度長岡市一般会計補正予算",
+      "number": "97",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-06.html"
+    },
+    {
+      "name": "市道路線の認定、変更及び廃止について",
+      "number": "74",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-06.html"
+    },
+    {
+      "name": "和解について",
+      "number": "72",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-06.html"
+    },
+    {
+      "name": "長岡市水道事業の設置等に関する条例及び長岡市下水道事業の設置等に関する条例の一部改正について",
+      "number": "71",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-06.html"
+    },
+    {
+      "name": "長岡市農業集落排水施設条例の一部改正について",
+      "number": "70",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-06.html"
+    },
+    {
+      "name": "長岡市おぐに森林公園条例の一部改正について",
+      "number": "69",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-06.html"
+    },
+    {
+      "name": "長岡市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について",
+      "number": "68",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-06.html"
+    },
+    {
+      "name": "長岡市立学校設置条例及び長岡市立学校使用条例の一部改正について",
+      "number": "67",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-06.html"
+    },
+    {
+      "name": "長岡市市税条例の一部改正について",
+      "number": "66",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-06.html"
+    },
+    {
+      "name": "長岡市企業立地促進条例の廃止について",
+      "number": "65",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-06.html"
+    },
+    {
+      "name": "長岡市原子力発電施設等立地地域における固定資産税の特別措置に関する条例の制定について",
+      "number": "64",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-06.html"
+    },
+    {
+      "name": "令和8年度長岡市水道事業会計補正予算",
+      "number": "63",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-06.html"
+    },
+    {
+      "name": "令和8年度長岡市介護保険事業特別会計補正予算",
+      "number": "62",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-06.html"
+    },
+    {
+      "name": "令和8年度長岡市一般会計補正予算",
+      "number": "61",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-06.html"
+    },
+    {
+      "name": "専決処分について",
+      "number": "60",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-06.html"
+    },
+    {
+      "name": "専決処分事項の指定についての一部改正について",
+      "number": "3",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-06.html"
+    },
+    {
+      "name": "皇室の伝統に基づく安定的皇位継承の国会論議促進に関する意見書",
+      "number": "2",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-06.html"
+    },
+    {
+      "name": "固定資産評価員の選任について",
+      "number": "59",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "監査委員の選任について",
+      "number": "58",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "教育委員会委員の選任について",
+      "number": "57",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市及び三条市における公の施設の相互利用に関する協定の一部変更について",
+      "number": "55",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "公共施設の相互利用に関する協定の一部変更について",
+      "number": "54",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "公立大学法人長岡造形大学定款の一部変更について",
+      "number": "53",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市過疎地域持続的発展計画について",
+      "number": "52",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市総合計画の基本構想について",
+      "number": "51",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "市道路線の認定及び変更について",
+      "number": "46",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市火災予防条例の一部改正について",
+      "number": "45",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市消防管理条例の一部改正について",
+      "number": "44",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市準用河川流水占用料等徴収条例の一部改正について",
+      "number": "43",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市法定外公共物の管理に関する条例の一部改正について",
+      "number": "42",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市火入れに関する条例の一部改正について",
+      "number": "41",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市露店市場条例の一部改正について",
+      "number": "40",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市産業協創推進条例の一部改正について",
+      "number": "39",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市墓園条例の一部改正について",
+      "number": "38",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市印鑑条例の一部改正について",
+      "number": "37",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市健康センター条例の一部改正について",
+      "number": "36",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市介護保険条例の一部改正について",
+      "number": "35",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市国民健康保険条例の一部改正について",
+      "number": "34",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市子育ての駅条例の一部改正について",
+      "number": "33",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市保育園条例の一部改正について",
+      "number": "32",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市児童交流会館条例の一部改正について",
+      "number": "31",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市運動公園条例の一部改正について",
+      "number": "30",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市川口地域集会施設条例の一部改正について",
+      "number": "29",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市三波春夫顕彰事業基金条例の一部改正について",
+      "number": "28",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市国民健康保険財政調整基金条例の一部改正について",
+      "number": "27",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市減債基金条例等の一部改正について",
+      "number": "26",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市手数料条例の一部改正について",
+      "number": "25",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市コミュニティセンター条例の一部改正について",
+      "number": "24",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市米百俵プレイスミライエ長岡条例の一部改正について",
+      "number": "23",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市戦災資料館条例の制定について",
+      "number": "22",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "令和7年度長岡市水道事業会計補正予算",
+      "number": "21",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "令和7年度長岡市下水道事業会計補正予算",
+      "number": "20",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "令和7年度長岡市介護保険事業特別会計補正予算",
+      "number": "19",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "令和7年度長岡市後期高齢者医療事業特別会計補正予算",
+      "number": "18",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "令和7年度長岡市国民健康保険寺泊診療所事業特別会計補正予算",
+      "number": "17",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "令和7年度長岡市国民健康保険事業特別会計補正予算",
+      "number": "16",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "令和7年度長岡市一般会計補正予算",
+      "number": "15",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "令和8年度長岡市簡易水道事業会計予算",
+      "number": "14",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "令和8年度長岡市水道事業会計予算",
+      "number": "13",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "令和8年度長岡市下水道事業会計予算",
+      "number": "12",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "令和8年度長岡市介護保険事業特別会計予算",
+      "number": "11",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "令和8年度長岡市後期高齢者医療事業特別会計予算",
+      "number": "10",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "令和8年度長岡市国民健康保険寺泊診療所事業特別会計予算",
+      "number": "9",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "令和8年度長岡市国民健康保険事業特別会計予算",
+      "number": "8",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "令和8年度長岡市一般会計予算",
+      "number": "7",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市議会委員会条例の一部改正について",
+      "number": "1",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-03.html"
+    },
+    {
+      "name": "長岡市部制条例の一部改正について",
+      "number": "6",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-02.html"
+    },
+    {
+      "name": "令和7年度長岡市水道事業会計補正予算",
+      "number": "5",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-02.html"
+    },
+    {
+      "name": "令和7年度長岡市下水道事業会計補正予算",
+      "number": "4",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-02.html"
+    },
+    {
+      "name": "令和7年度長岡市一般会計補正予算",
+      "number": "3",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-02.html"
+    },
+    {
+      "name": "専決処分について",
+      "number": "2",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-02.html"
+    },
+    {
+      "name": "令和7年度長岡市一般会計補正予算",
+      "number": "1",
+      "source": "https://www.city.nagaoka.niigata.jp/shigikai/giketu/r08-01.html"
+    }
+  ]
+}
