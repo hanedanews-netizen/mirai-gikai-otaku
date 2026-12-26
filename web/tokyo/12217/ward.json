@@ -117,6 +117,22 @@
     },
     {
       "year": 2025,
+      "title": "令和7年第4回定例会議決結果一覧(議案)",
+      "url": "https://www.city.kashiwa.lg.jp/documents/44274/giantouhyoukekka.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第4回定例会提出議案一覧|柏市",
+      "url": "https://www.city.kashiwa.lg.jp/gyosei/assembly/regular_meeting/teireikai/r7teireikai4/gianichiran.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
       "title": "議会報「かしわ市議会だより」令和7年9月定例会",
       "url": "https://www.city.kashiwa.lg.jp/gikaigiji/assembly/pr/r07/gikaidayori11gatsu.html",
       "checked": "2026-12-26",
@@ -213,6 +229,30 @@
     },
     {
       "year": 2022,
+      "title": "令和4年第4回定例会議決結果一覧|柏市",
+      "url": "https://www.city.kashiwa.lg.jp/gikaigiji/assembly/regular_meeting/teireikai/r4teireikai4/giketsukekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会提出議案の説明資料",
+      "url": "https://www.city.kashiwa.lg.jp/documents/32616/teisyutsuyoteigian1.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会提出議案の説明資料(第3集)",
+      "url": "https://www.city.kashiwa.lg.jp/documents/32616/teisyutsuyoteigian3.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
       "title": "議会報「かしわ市議会だより」令和4年9月定例会",
       "url": "https://www.city.kashiwa.lg.jp/gikaigiji/assembly/pr/r04/gikaidayori11gatsu.html",
       "checked": "2026-12-26",
@@ -285,6 +325,71 @@
       "number": ""
     },
     {
+      "source": "https://www.city.kashiwa.lg.jp/documents/44274/giantouhyoukekka.pdf",
+      "name": "柏市行政組織条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/44274/giantouhyoukekka.pdf",
+      "name": "柏市職員分限条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/44274/giantouhyoukekka.pdf",
+      "name": "柏市行政組織条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/44274/giantouhyoukekka.pdf",
+      "name": "柏市特定児童福祉施設設備運営基準条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/44274/giantouhyoukekka.pdf",
+      "name": "柏市職員分限条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/44274/giantouhyoukekka.pdf",
+      "name": "柏市一般職職員給与条例等の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/gyosei/assembly/regular_meeting/teireikai/r7teireikai4/gianichiran.html",
+      "name": "柏市立高等学校の教育職員の給与等に関する特別措置に関する条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/gyosei/assembly/regular_meeting/teireikai/r7teireikai4/gianichiran.html",
+      "name": "柏市立保育園条例及び柏市子ども・子育て支援複合施設条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/gyosei/assembly/regular_meeting/teireikai/r7teireikai4/gianichiran.html",
+      "name": "柏市特定児童福祉施設設備運営基準条例及び柏市地域型保育事業設備運営基準条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/gyosei/assembly/regular_meeting/teireikai/r7teireikai4/gianichiran.html",
+      "name": "柏市特定児童福祉施設設備運営基準条例等の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/gyosei/assembly/regular_meeting/teireikai/r7teireikai4/gianichiran.html",
+      "name": "柏市幼保連携型認定こども園設備運営基準条例等の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/gyosei/assembly/regular_meeting/teireikai/r7teireikai4/gianichiran.html",
+      "name": "柏市特別職職員給与条例及び柏市議会議員報酬等支給条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/gikaigiji/assembly/pr/r07/gikaidayori8gatu.html",
+      "name": "柏市アフタースクール条例の制定",
+      "number": ""
+    },
+    {
       "source": "https://www.city.kashiwa.lg.jp/gikaigiji/assembly/pr/r06/gikaidayori11gatsu.html",
       "name": "柏市緊急通報システムサービス手数料条例の一部を改正する条例の制定",
       "number": ""
@@ -292,6 +397,106 @@
     {
       "source": "https://www.city.kashiwa.lg.jp/gikaigiji/assembly/pr/r05/gikaidayori2gatsu.html",
       "name": "柏市子ども・子育て支援複合施設条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/32616/teisyutsuyoteigian3.pdf",
+      "name": "柏市会計年度任用職員給与等条例の一部を改正する条例",
+      "number": "議案第28号"
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/32616/teisyutsuyoteigian3.pdf",
+      "name": "柏市会計年度任用職員給与等条例の一部を改正する条例の制定",
+      "number": "議案第28号"
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/32616/teisyutsuyoteigian1.pdf",
+      "name": "柏市職員定数条例の一部を改正する条例の制定について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/32616/teisyutsuyoteigian1.pdf",
+      "name": "柏市職員定数条例の一部を改正する条例",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/32616/teisyutsuyoteigian1.pdf",
+      "name": "柏市個人情報の保護に関する法律施行条例の制定について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/32616/teisyutsuyoteigian1.pdf",
+      "name": "柏市行政組織条例の一部を改正する条例の制定について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/32616/teisyutsuyoteigian1.pdf",
+      "name": "柏市行政組織条例の一部を改正する条例",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/gikaigiji/assembly/regular_meeting/teireikai/r4teireikai4/giketsukekka.html",
+      "name": "柏市議会議員及び柏市長の選挙公費負担条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/gikaigiji/assembly/regular_meeting/teireikai/r4teireikai4/giketsukekka.html",
+      "name": "柏市特別職職員給与条例及び柏市議会議員報酬等支給条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/gikaigiji/assembly/regular_meeting/teireikai/r4teireikai4/giketsukekka.html",
+      "name": "柏市一般職職員給与条例及び柏市職員高齢者部分休業条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/gikaigiji/assembly/regular_meeting/teireikai/r4teireikai4/giketsukekka.html",
+      "name": "柏市会計年度任用職員給与等条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/32616/teisyutsuyoteigian1.pdf",
+      "name": "柏市議会議員及び柏市長の選挙公費負担条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/32616/teisyutsuyoteigian1.pdf",
+      "name": "令和4年度柏市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/32616/teisyutsuyoteigian1.pdf",
+      "name": "令和4年度柏市公設総合地方卸売市場事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/32616/teisyutsuyoteigian1.pdf",
+      "name": "令和4年度柏市介護保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/32616/teisyutsuyoteigian1.pdf",
+      "name": "令和4年度柏市学校給食センター事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/32616/teisyutsuyoteigian1.pdf",
+      "name": "令和4年度柏市水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/32616/teisyutsuyoteigian1.pdf",
+      "name": "令和4年度柏市下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/32616/teisyutsuyoteigian3.pdf",
+      "name": "柏市特別職職員給与条例及び柏市議会議員報酬等支給条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kashiwa.lg.jp/documents/32616/teisyutsuyoteigian3.pdf",
+      "name": "柏市一般職職員給与条例及び柏市職員高齢者部分休業条例の一部を改正する条例",
       "number": ""
     }
   ]

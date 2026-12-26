@@ -28,6 +28,14 @@
       "sequence": 90
     },
     {
+      "year": 2026,
+      "title": "令和8年2月定例会議案表決態度一覧",
+      "url": "https://www.city.saitama.lg.jp/gikai/003/002/hyouketutaido/p129237_d/fil/0802hyouketutaido.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
       "year": 2025,
       "title": "令和7年12月定例会議案表決態度一覧",
       "url": "https://www.city.saitama.lg.jp/gikai/003/002/hyouketutaido/p071305_d/fil/0712hyouketutaido.pdf",
@@ -183,6 +191,11 @@
   "bills": [],
   "checked": "2026-12-26",
   "titleIndex": [
+    {
+      "source": "https://www.city.saitama.lg.jp/gikai/003/002/hyouketutaido/p129237_d/fil/0802hyouketutaido.pdf",
+      "name": "令和8年度さいたま市下水道事業会計予算",
+      "number": ""
+    },
     {
       "source": "https://www.city.saitama.lg.jp/gikai/003/002/hyouketutaido/p071305_d/fil/0712hyouketutaido.pdf",
       "name": "令和7年度さいたま市一般会計補正予算(第5号)",

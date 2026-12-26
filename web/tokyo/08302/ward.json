@@ -21,6 +21,14 @@
     },
     {
       "year": 2026,
+      "title": "議会だより 令和8年11月号(NO.242)(pdf4.42MB)",
+      "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/6ad70596e6ea1.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2026,
       "title": "令和8年第3回茨城町議会定例会",
       "url": "https://www.town.ibaraki.lg.jp/gyousei/gyousei/gikai/picture/r8gikaipicture/004058.html",
       "checked": "2026-12-26",
@@ -157,6 +165,14 @@
     },
     {
       "year": 2024,
+      "title": "議会だより 令和6年8月号(NO.233)(pdf6.72MB)",
+      "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/66a32313336b3.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 80
+    },
+    {
+      "year": 2024,
       "title": "令和6年第2回定例会(pdf73KB)",
       "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/66333dee362e1.pdf",
       "checked": "2026-12-26",
@@ -178,6 +194,14 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "議会だより 令和5年11月号(NO.230)(pdf4.74MB)",
+      "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/65373aa78bb91.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
     },
     {
       "year": 2023,
@@ -210,6 +234,14 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "議会だより 令和4年11月号(No.226)(pdf4.08MB)",
+      "url": "https://www.town.ibaraki.lg.jp/manage/contents/upload/63577cf03da1f.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
     },
     {
       "year": 2022,
@@ -248,6 +280,16 @@
   "checked": "2026-12-26",
   "titleIndex": [
     {
+      "source": "https://www.town.ibaraki.lg.jp/manage/contents/upload/6ad70596e6ea1.pdf",
+      "name": "茨城町特別職報酬等審議会条例の制定について",
+      "number": "議案第56号"
+    },
+    {
+      "source": "https://www.town.ibaraki.lg.jp/manage/contents/upload/6ad70596e6ea1.pdf",
+      "name": "茨城町印鑑条例の一部を改正する条例について",
+      "number": "議案第53号"
+    },
+    {
       "name": "R7茨城町文化交流会館太陽光発電設備工事の請負契約の締結について",
       "number": "議案第59号",
       "source": "https://www.town.ibaraki.lg.jp/manage/contents/upload/68f7117b81b57.pdf"
@@ -261,6 +303,31 @@
       "name": "茨城町職員の育児休業等に関する条例及び茨城町職員の勤務時間、休暇等に関する条例の一部を改正する条例について",
       "number": "議案第57号",
       "source": "https://www.town.ibaraki.lg.jp/manage/contents/upload/68f7117b81b57.pdf"
+    },
+    {
+      "source": "https://www.town.ibaraki.lg.jp/manage/contents/upload/66a32313336b3.pdf",
+      "name": "専決処分の承認を求めることについて（茨城町国民健康保険税条例の一部を改正する条例について）",
+      "number": "議案第47号"
+    },
+    {
+      "source": "https://www.town.ibaraki.lg.jp/manage/contents/upload/66a32313336b3.pdf",
+      "name": "専決処分の承認を求めることについて（茨城町税条例の一部を改正する条例について）",
+      "number": "議案第46号"
+    },
+    {
+      "source": "https://www.town.ibaraki.lg.jp/manage/contents/upload/65373aa78bb91.pdf",
+      "name": "茨城町新築住宅に対する固定資産税の課税免除に関する条例の一部を改正する条例について",
+      "number": "議案第48号"
+    },
+    {
+      "source": "https://www.town.ibaraki.lg.jp/manage/contents/upload/63577cf03da1f.pdf",
+      "name": "茨城町議会議員及び茨城町長の選挙における選挙公報の発行に関する条例の制定について",
+      "number": "議案第57号"
+    },
+    {
+      "source": "https://www.town.ibaraki.lg.jp/manage/contents/upload/63577cf03da1f.pdf",
+      "name": "茨城町議会議員及び茨城町長の選挙における選挙運動の公費負担に関する条例の制定について",
+      "number": "議案第56号"
     }
   ]
 }

@@ -41,9 +41,44 @@
       "topics": ""
     },
     {
+      "year": 2025,
+      "title": "令和7年矢板市議会定例会 提出議案説明書",
+      "url": "https://www.city.yaita.tochigi.jp/uploaded/attachment/23255.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年矢板市議会定例会 議案書",
+      "url": "https://www.city.yaita.tochigi.jp/uploaded/attachment/23254.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
       "year": 2024,
       "title": "令和6年定例会(定例会議・随時会議)",
       "url": "https://www.city.yaita.tochigi.jp/site/gikai/gikai00001-2024.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年矢板市議会定例会 追加議案書",
+      "url": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20761.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年矢板市議会定例会 提出議案説明書",
+      "url": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20577.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年矢板市議会定例会 議案書",
+      "url": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20576.pdf",
       "checked": "2026-12-26",
       "topics": ""
     },
@@ -62,9 +97,44 @@
       "topics": ""
     },
     {
+      "year": 2023,
+      "title": "令和5年矢板市議会定例会 議案書",
+      "url": "https://www.city.yaita.tochigi.jp/uploaded/attachment/18513.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年矢板市議会定例会 提出議案説明書",
+      "url": "https://www.city.yaita.tochigi.jp/uploaded/attachment/18514.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "令和4年定例会(定例会議・随時会議)・臨時会",
       "url": "https://www.city.yaita.tochigi.jp/site/gikai/gikai00008-2021.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年矢板市議会定例会 追加議案書",
+      "url": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16142.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年矢板市議会定例会 議案書",
+      "url": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年矢板市議会定例会 提出議案説明書",
+      "url": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16079.pdf",
       "checked": "2026-12-26",
       "topics": ""
     }
@@ -85,6 +155,346 @@
     {
       "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/25123.pdf",
       "name": "矢板市は基本条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/23255.pdf",
+      "name": "令和7年度矢板市一般会計補正予算(第7号)について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/23254.pdf",
+      "name": "令和7年度矢板市一般会計補正予算(第7号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20761.pdf",
+      "name": "矢板市長等の給与及び旅費に関する条例の一部改正",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20761.pdf",
+      "name": "矢板市長等の給与及び旅費に関する条例の一部改正について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20761.pdf",
+      "name": "矢板市議会議員の議員報酬及び費用弁償等に関する条例の一部改正",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20761.pdf",
+      "name": "令和6年度矢板市下水道事業会計補正予算(第2号)",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20761.pdf",
+      "name": "令和6年度矢板市水道事業会計補正予算(第2号)",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20577.pdf",
+      "name": "令和6年度矢板市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20761.pdf",
+      "name": "令和6年度矢板市国民健康保険特別会計補正予算(第4号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20577.pdf",
+      "name": "令和6年度矢板市国民健康保険特別会計補正予算(第3号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20761.pdf",
+      "name": "令和6年度矢板市介護保険特別会計補正予算(第3号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20577.pdf",
+      "name": "令和6年度矢板市介護保険特別会計補正予算(第2号)について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20576.pdf",
+      "name": "令和6年度矢板市介護保険特別会計補正予算(第2号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20761.pdf",
+      "name": "令和6年度矢板市一般会計補正予算(第8号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20577.pdf",
+      "name": "令和6年度矢板市一般会計補正予算(第7号)について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20576.pdf",
+      "name": "令和6年度矢板市一般会計補正予算(第7号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20761.pdf",
+      "name": "矢板市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20761.pdf",
+      "name": "矢板市長等の給与及び旅費に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20761.pdf",
+      "name": "矢板市議会議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20761.pdf",
+      "name": "矢板市条例第号矢板市長等の給与及び旅費に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20761.pdf",
+      "name": "矢板市職員の給与に関する条例及び一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20761.pdf",
+      "name": "矢板市職員の給与に関する条例及び一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20577.pdf",
+      "name": "令和6年度矢板市国民健康保険特別会計補正予算(第3号)について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/20577.pdf",
+      "name": "令和6年度矢板市後期高齢者医療特別会計補正予算(第1号)について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/18513.pdf",
+      "name": "令和5年度矢板市一般会計補正予算(第7号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/18514.pdf",
+      "name": "令和5年度矢板市一般会計補正予算(第7号)について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市こども医療費助成に関する条例の一部改正について",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市立図書館設置条例の一部改正について",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16079.pdf",
+      "name": "矢板市職員の給与に関する条例及び一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市職員の給与に関する条例等の一部改正",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市長等の給与及び旅費に関する条例の一部改正",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16079.pdf",
+      "name": "矢板市長等の給与及び旅費に関する条例の一部改正について",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市印鑑条例の一部改正について",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市行政組織条例の一部改正について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市景観条例の制定について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "令和4年度矢板市下水道事業会計補正予算(第2号)",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16079.pdf",
+      "name": "令和4年度矢板市下水道事業会計補正予算(第2号)について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "令和4年度矢板市水道事業会計補正予算(第3号)",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16079.pdf",
+      "name": "令和4年度矢板市水道事業会計補正予算(第3号)について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "令和4年度矢板市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "令和4年度矢板市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "令和4年度矢板市介護保険特別会計補正予算(第2号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16142.pdf",
+      "name": "令和4年度矢板市一般会計補正予算(第8号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "令和4年度矢板市一般会計補正予算(第7号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16079.pdf",
+      "name": "令和4年度矢板市一般会計補正予算(第7号)について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市行政組織条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市印鑑条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市議会議員の議員報酬及び費用弁償等に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市長等の給与及び旅費に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市職員の給与に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市企業職員の給与の種類及び基準に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市人事行政の運営等の状況の公表に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市職員の懲戒の手続及び効果に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市職員の育児休業等に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市職員の降給に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市立図書館設置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市こども医療費助成に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市条例第号矢板市行政組織条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市条例第号矢板市印鑑条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市議会議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市条例第号矢板市長等の給与及び旅費に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市職員の給与に関する条例及び一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市条例第号矢板市立図書館設置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16078.pdf",
+      "name": "矢板市条例第号矢板市こども医療費助成に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16079.pdf",
+      "name": "令和4年度矢板市介護保険特別会計補正予算(第2号)について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16079.pdf",
+      "name": "令和4年度矢板市国民健康保険特別会計補正予算(第2号)について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.yaita.tochigi.jp/uploaded/attachment/16079.pdf",
+      "name": "令和4年度矢板市後期高齢者医療特別会計補正予算(第1号)について",
       "number": ""
     }
   ]

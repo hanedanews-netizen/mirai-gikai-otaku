@@ -5,6 +5,22 @@
   "sources": [
     {
       "year": 2026,
+      "title": "2026年9月定例会 一括ダウンロード",
+      "url": "https://www.city.satte.lg.jp/material/files/group/31/SATT_GIKII120.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "2026年6月定例会 一括ダウンロード",
+      "url": "https://www.city.satte.lg.jp/material/files/group/31/gikai119.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
       "title": "2026年の定例会・臨時会について/幸手市",
       "url": "https://www.city.satte.lg.jp/parliament/1/r3teireirinjikai_5/15157.html",
       "checked": "2026-12-26",
@@ -14,6 +30,13 @@
       "year": 2026,
       "title": "令和8年の定例会・臨時会/幸手市",
       "url": "https://www.city.satte.lg.jp/parliament/1/r3teireirinjikai_5/index.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年・議決結果 一括ダウンロード",
+      "url": "https://www.city.satte.lg.jp/material/files/group/31/dayori118.pdf",
       "checked": "2026-12-26",
       "topics": ""
     },
@@ -85,6 +108,22 @@
     },
     {
       "year": 2022,
+      "title": "令和4年第2回(6月)定例会 議決結果",
+      "url": "https://www.city.satte.lg.jp/material/files/group/31/kekka2.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回(3月)定例会 議決結果",
+      "url": "https://www.city.satte.lg.jp/material/files/group/31/kekka0403.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
       "title": "令和4年の定例会・臨時会/幸手市",
       "url": "https://www.city.satte.lg.jp/parliament/1/r3teireirinjikai_1/index.html",
       "checked": "2026-12-26",
@@ -94,6 +133,206 @@
   "bills": [],
   "checked": "2026-12-26",
   "titleIndex": [
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/SATT_GIKII120.pdf",
+      "name": "令和8年度幸手市介護保険特別会計補正予算(第1号)",
+      "number": "議案第61号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/SATT_GIKII120.pdf",
+      "name": "令和8年度幸手市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第60号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/SATT_GIKII120.pdf",
+      "name": "令和8年度幸手市国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第59号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/SATT_GIKII120.pdf",
+      "name": "令和8年度幸手市一般会計補正予算（第2号）",
+      "number": "議案第58号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/SATT_GIKII120.pdf",
+      "name": "令和8年度幸手市一般会計補正予算(第2号)",
+      "number": "議案第58号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/SATT_GIKII120.pdf",
+      "name": "幸手市認可地縁団体印鑑条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/SATT_GIKII120.pdf",
+      "name": "幸手市印鑑登録及び証明に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/SATT_GIKII120.pdf",
+      "name": "幸手市子ども医療費支給に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/SATT_GIKII120.pdf",
+      "name": "令和8年度幸手市水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/SATT_GIKII120.pdf",
+      "name": "令和8年度幸手市公共下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/gikai119.pdf",
+      "name": "令和8年度幸手市一般会計補正予算(第1号)",
+      "number": "議案第40号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/gikai119.pdf",
+      "name": "幸手市税条例の一部を改正する条例",
+      "number": "議案第25号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/gikai119.pdf",
+      "name": "幸手市都市計画税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/gikai119.pdf",
+      "name": "幸手市手数料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/gikai119.pdf",
+      "name": "幸手市監査委員に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/gikai119.pdf",
+      "name": "幸手市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/gikai119.pdf",
+      "name": "幸手市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/gikai119.pdf",
+      "name": "令和8年度幸手市水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/dayori118.pdf",
+      "name": "令和7年度幸手市一般会計補正予算(第7号)",
+      "number": "議案第73号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/dayori118.pdf",
+      "name": "令和8年度幸手市農業集落排水事業会計予算",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/dayori118.pdf",
+      "name": "令和8年度幸手市公共下水道事業会計予算",
+      "number": "議案第21号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/dayori118.pdf",
+      "name": "令和8年度幸手市水道事業会計予算",
+      "number": "議案第20号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/dayori118.pdf",
+      "name": "令和8年度幸手市介護保険特別会計予算",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/dayori118.pdf",
+      "name": "令和8年度幸手市後期高齢者医療特別会計予算",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/dayori118.pdf",
+      "name": "令和8年度幸手市国民健康保険特別会計予算",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/dayori118.pdf",
+      "name": "令和8年度幸手市一般会計予算",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/dayori118.pdf",
+      "name": "幸手市水道事業給水条例の一部を改正する条例",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/dayori118.pdf",
+      "name": "幸手市国民健康保険税条例の一部を改正する条例",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/dayori118.pdf",
+      "name": "幸手市災害対策本部条例の一部を改正する条例",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/dayori118.pdf",
+      "name": "令和8年度特別会計・企業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/dayori118.pdf",
+      "name": "令和7年度幸手市会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/dayori118.pdf",
+      "name": "令和8年度幸手市一般会別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/dayori118.pdf",
+      "name": "令和8年度一般会計予算について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/dayori118.pdf",
+      "name": "令和7年度幸手市一般会計補正予算(第10号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/dayori118.pdf",
+      "name": "令和7年度幸手市一般会計補正予算(第11号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/dayori118.pdf",
+      "name": "令和7年度幸手市介護保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/dayori118.pdf",
+      "name": "令和7年度幸手市水道事業会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/dayori118.pdf",
+      "name": "令和7年度幸手市一般会計補正予算(第12号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/dayori118.pdf",
+      "name": "令和8年度区分予算額前年比特別会計・企業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/dayori118.pdf",
+      "name": "令和8年度一般会計予算",
+      "number": ""
+    },
     {
       "source": "https://www.city.satte.lg.jp/material/files/group/31/kekka0703.pdf",
       "name": "令和7年度幸手市水道事業会計予算",
@@ -123,6 +362,21 @@
       "source": "https://www.city.satte.lg.jp/material/files/group/31/kekka0503.pdf",
       "name": "令和5年度幸手市一般会計予算",
       "number": "議案第17号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/kekka2.pdf",
+      "name": "幸手市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/kekka0403.pdf",
+      "name": "令和4年度幸手市水道事業会計予算",
+      "number": "議案第20号"
+    },
+    {
+      "source": "https://www.city.satte.lg.jp/material/files/group/31/kekka0403.pdf",
+      "name": "令和4年度幸手市一般会計予算",
+      "number": "議案第14号"
     }
   ]
 }

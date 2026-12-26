@@ -4,6 +4,14 @@
   "url": "https://www.town.kanna.gunma.jp/gyouseijouhou/kannatyougikai/index.html",
   "sources": [
     {
+      "year": 2026,
+      "title": "2026年11月 広報かんな 議会だより 14ページ",
+      "url": "https://www.town.kanna.gunma.jp/material/files/group/2/R0811kouhoukanna.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
       "url": "https://www.town.kanna.gunma.jp/material/files/group/2/R0702kouhoukanna.pdf",
       "year": 2025,
       "title": "2025年2月 広報かんな 議会だより",
@@ -42,6 +50,21 @@
   "checked": "2026-12-26",
   "titleIndex": [
     {
+      "source": "https://www.town.kanna.gunma.jp/material/files/group/2/R0811kouhoukanna.pdf",
+      "name": "令和8年度一般会計補正予算（第3号）",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kanna.gunma.jp/material/files/group/2/R0702kouhoukanna.pdf",
+      "name": "神流町税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kanna.gunma.jp/material/files/group/2/R0702kouhoukanna.pdf",
+      "name": "神流町町営住宅条例の一部を改正する条例",
+      "number": ""
+    },
+    {
       "name": "神流町過疎対策のための町税（固定資産税）の課税の特例に関する条例の一部を改正する条例",
       "number": "",
       "source": "https://www.town.kanna.gunma.jp/material/files/group/2/R0611kouhoukanna.pdf"
@@ -60,6 +83,31 @@
       "name": "神流町道路線の廃止",
       "number": "",
       "source": "https://www.town.kanna.gunma.jp/material/files/group/2/R0611kouhoukanna.pdf"
+    },
+    {
+      "source": "https://www.town.kanna.gunma.jp/material/files/group/2/155_10.pdf",
+      "name": "神流町小口資金融資促進条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kanna.gunma.jp/material/files/group/2/155_10.pdf",
+      "name": "吊橋設置工事請負契約の変更",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kanna.gunma.jp/material/files/group/2/126_08.pdf",
+      "name": "神流町保健福祉センター条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kanna.gunma.jp/material/files/group/2/126_08.pdf",
+      "name": "神流町万場診療所運営協議会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kanna.gunma.jp/material/files/group/2/126_08.pdf",
+      "name": "神流町神流川公園条例の一部を改正する条例",
+      "number": ""
     }
   ]
 }

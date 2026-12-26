@@ -5,6 +5,14 @@
   "sources": [
     {
       "year": 2026,
+      "title": "令和8年11月11日 議会だより 全ページ",
+      "url": "https://www.city.gyoda.lg.jp/material/files/group/50/2611.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2026,
       "title": "ぎょうだ議会だより令和8年11月発行No.130/行田市",
       "url": "https://www.city.gyoda.lg.jp/soshiki/gikai_jimukyoku/gikai/gikai_koho/12894.html",
       "checked": "2026-12-26",
@@ -13,11 +21,27 @@
     },
     {
       "year": 2026,
+      "title": "令和8年8月12日発行3月6月9月12月定例会 全ページ",
+      "url": "https://www.city.gyoda.lg.jp/material/files/group/50/2608.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 80
+    },
+    {
+      "year": 2026,
       "title": "ぎょうだ議会だより令和8年8月発行No.129/行田市",
       "url": "https://www.city.gyoda.lg.jp/soshiki/gikai_jimukyoku/gikai/gikai_koho/12402.html",
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 80
+    },
+    {
+      "year": 2026,
+      "title": "令和8年5月13日発行3月6月9月12月定例会 全ページ",
+      "url": "https://www.city.gyoda.lg.jp/material/files/group/50/2605.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 50
     },
     {
       "year": 2026,
@@ -84,6 +108,14 @@
     },
     {
       "year": 2024,
+      "title": "令和6年8月14日 議会だより 全ページ",
+      "url": "https://www.city.gyoda.lg.jp/material/files/group/50/2408dayori.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 80
+    },
+    {
+      "year": 2024,
       "title": "ぎょうだ議会だより令和6年8月発行No.121/行田市",
       "url": "https://www.city.gyoda.lg.jp/soshiki/gikai_jimukyoku/gikai/gikai_koho/10365.html",
       "checked": "2026-12-26",
@@ -105,6 +137,21 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 20
+    },
+    {
+      "year": 2024,
+      "title": "ぎょうだ議会だより令和6年2月発行No.119/行田市 全ページ",
+      "url": "https://www.city.gyoda.lg.jp/material/files/group/50/2402.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2024,
+      "title": "2024年 全ページ（議会だより）",
+      "url": "https://www.city.gyoda.lg.jp/material/files/group/50/2405.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
     },
     {
       "year": 2023,
@@ -197,6 +244,46 @@
   "checked": "2026-12-26",
   "titleIndex": [
     {
+      "source": "https://www.city.gyoda.lg.jp/material/files/group/50/2611.pdf",
+      "name": "行田市景観条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.gyoda.lg.jp/material/files/group/50/2608.pdf",
+      "name": "行田市手数料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.gyoda.lg.jp/material/files/group/50/2605.pdf",
+      "name": "令和8年度一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.gyoda.lg.jp/material/files/group/50/2605.pdf",
+      "name": "令和8年度行田市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.gyoda.lg.jp/material/files/group/50/2605.pdf",
+      "name": "令和8年度の各種特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.gyoda.lg.jp/material/files/group/50/2605.pdf",
+      "name": "令和8年度行田市水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.gyoda.lg.jp/material/files/group/50/2605.pdf",
+      "name": "行田市印鑑条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.gyoda.lg.jp/material/files/group/50/2605.pdf",
+      "name": "行田市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
       "source": "https://www.city.gyoda.lg.jp/material/files/group/50/2505.pdf",
       "name": "令和7年度一般会計予算",
       "number": ""
@@ -219,6 +306,56 @@
     {
       "source": "https://www.city.gyoda.lg.jp/material/files/group/50/2505.pdf",
       "name": "行田市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.gyoda.lg.jp/material/files/group/50/2408dayori.pdf",
+      "name": "行田市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.gyoda.lg.jp/material/files/group/50/2408dayori.pdf",
+      "name": "行田市都市計画税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.gyoda.lg.jp/material/files/group/50/2408dayori.pdf",
+      "name": "行田市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.gyoda.lg.jp/material/files/group/50/2402.pdf",
+      "name": "令和5年度行田市一般会計補正予算(第6回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.gyoda.lg.jp/material/files/group/50/2402.pdf",
+      "name": "令和5年度行田市水道事業会計補正予算(第2回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.gyoda.lg.jp/material/files/group/50/2402.pdf",
+      "name": "令和5年度行田市一般会計補正予算(第7回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.gyoda.lg.jp/material/files/group/50/2402.pdf",
+      "name": "令和5年度行田市水道事業会計補正予算(第3回)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.gyoda.lg.jp/material/files/group/50/2405.pdf",
+      "name": "令和6年度一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.gyoda.lg.jp/material/files/group/50/2405.pdf",
+      "name": "令和6年度行田市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.gyoda.lg.jp/material/files/group/50/2405.pdf",
+      "name": "令和6年度行田市水道事業会計予算",
       "number": ""
     },
     {

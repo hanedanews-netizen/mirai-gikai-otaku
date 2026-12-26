@@ -770,6 +770,20 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "2022年 議会議案第7号鎌倉市議会の個人情報の保護に関する条例の制定について・・・原案可決(総員賛成)",
+      "url": "https://www.city.kamakura.kanagawa.jp/gikai/documents/20221222gikaigian7.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "2022年 議会議案第12号鎌倉市生涯学習センター条例の一部を改正する条例の一部を改正する条例の制定について・・・原案可決(賛成多数)",
+      "url": "https://www.city.kamakura.kanagawa.jp/gikai/documents/20220316gikaigian12.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -1049,6 +1063,36 @@
       "source": "https://www.city.kamakura.kanagawa.jp/soumu/documents/gianshusono20609.pdf",
       "name": "令和6年度鎌倉市下水道事業会計予算",
       "number": ""
+    },
+    {
+      "source": "https://www.city.kamakura.kanagawa.jp/soumu/documents/giannsyuu_r5-9-2.pdf",
+      "name": "鎌倉市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kamakura.kanagawa.jp/soumu/documents/giannsyuu_r5-9-2.pdf",
+      "name": "鎌倉市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kamakura.kanagawa.jp/soumu/documents/giannsyuu_r5-9-2.pdf",
+      "name": "鎌倉市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kamakura.kanagawa.jp/soumu/documents/07rinnjigiannsyu.pdf",
+      "name": "令和5年度鎌倉市一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kamakura.kanagawa.jp/gikai/documents/20220316gikaigian12.pdf",
+      "name": "鎌倉市生涯学習センター条例の一部を改正する条例",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.city.kamakura.kanagawa.jp/gikai/documents/20221222gikaigian7.pdf",
+      "name": "鎌倉市議会の個人情報の保護に関する条例の制定について",
+      "number": "議案第7号"
     }
   ]
 }

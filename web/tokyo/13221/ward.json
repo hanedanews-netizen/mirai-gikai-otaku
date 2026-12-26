@@ -893,5 +893,22 @@
     }
   ],
   "checked": "2026-12-26",
-  "pdfFocus": true
+  "pdfFocus": true,
+  "titleIndex": [
+    {
+      "source": "https://www.city.kiyose.lg.jp/_res/projects/default_project/_page_/001/011/565/r4.4iinnkaiteisyutu.pdf",
+      "name": "清瀬市議会委員会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kiyose.lg.jp/_res/projects/default_project/_page_/001/010/775/r4.2sichouteisyutu.pdf",
+      "name": "清瀬市市税承認条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kiyose.lg.jp/_res/projects/default_project/_page_/001/010/775/r4.2sichouteisyutu.pdf",
+      "name": "清瀬市市税条例の一部を改正する条例",
+      "number": ""
+    }
+  ]
 }

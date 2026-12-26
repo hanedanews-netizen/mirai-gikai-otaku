@@ -28,6 +28,14 @@
     },
     {
       "year": 2025,
+      "title": "令和7年(2025年)6月定例議会 予算決算常任委員長(議案第76号)",
+      "url": "https://www.city.yokosuka.kanagawa.jp/7860/council/result_report/giji/documents/20250613yoketu-gian2.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
       "title": "令和7年審議結果",
       "url": "https://www.city.yokosuka.kanagawa.jp/7860/council/result_report/giji/r07singikekka.html",
       "checked": "2026-12-26",
@@ -135,6 +143,11 @@
       "source": "https://www.city.yokosuka.kanagawa.jp/7860/council/result_report/giji/documents/20260227giketsukekka.pdf",
       "name": "令和7年度横須賀市病院事業会計補正予算(第1号)",
       "number": ""
+    },
+    {
+      "source": "https://www.city.yokosuka.kanagawa.jp/7860/council/result_report/giji/documents/20250613yoketu-gian2.pdf",
+      "name": "令和7年度横須賀市一般会計補正予算(第2号)",
+      "number": "議案第76号"
     },
     {
       "source": "https://www.city.yokosuka.kanagawa.jp/7860/council/result_report/giji/documents/240228giketsukekka.pdf",

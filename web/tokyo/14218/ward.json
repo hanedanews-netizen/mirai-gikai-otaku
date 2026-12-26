@@ -21,6 +21,38 @@
     },
     {
       "year": 2026,
+      "title": "令和8年12月定例会/綾瀬市 12月定例会議案等付託審査一覧表",
+      "url": "https://www.city.ayase.kanagawa.jp/material/files/group/42/R8-12hutakusinnsaitirann.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年綾瀬市議会12月定例会 第70号議案~第124号議案",
+      "url": "https://www.city.ayase.kanagawa.jp/material/files/group/42/R8-12giann.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年12月定例会/綾瀬市 議員提出議案第1号",
+      "url": "https://www.city.ayase.kanagawa.jp/material/files/group/42/R8-12gitei1.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年12月定例会/綾瀬市 議員提出議案第3号",
+      "url": "https://www.city.ayase.kanagawa.jp/material/files/group/42/R8-12gitei3.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
       "title": "令和8年9月定例会審議結果/綾瀬市",
       "url": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/shingikekka/8/24095.html",
       "checked": "2026-12-26",
@@ -196,6 +228,14 @@
       "sequence": 30
     },
     {
+      "year": 2023,
+      "title": "令和5年3月定例会審議結果/綾瀬市 3月定例会(最終日)審議結果一覧",
+      "url": "https://www.city.ayase.kanagawa.jp/material/files/group/42/r5-3-23sinngikekka.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
       "year": 2022,
       "title": "令和4年12月定例会/綾瀬市",
       "url": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/4/14074.html",
@@ -287,6 +327,81 @@
   "checked": "2026-12-26",
   "titleIndex": [
     {
+      "source": "https://www.city.ayase.kanagawa.jp/material/files/group/42/R8-12hutakusinnsaitirann.pdf",
+      "name": "令和8年度綾瀬市公共下水道事業会計補正予算(第2号)",
+      "number": "第128号議案"
+    },
+    {
+      "source": "https://www.city.ayase.kanagawa.jp/material/files/group/42/R8-12hutakusinnsaitirann.pdf",
+      "name": "令和8年度綾瀬市一般会計補正予算(第3号)",
+      "number": "第125号議案"
+    },
+    {
+      "source": "https://www.city.ayase.kanagawa.jp/material/files/group/42/R8-12hutakusinnsaitirann.pdf",
+      "name": "綾瀬市火災予防条例の一部を改正する条例",
+      "number": "第72号議案"
+    },
+    {
+      "source": "https://www.city.ayase.kanagawa.jp/material/files/group/42/R8-12hutakusinnsaitirann.pdf",
+      "name": "綾瀬市放課後児童クラブ条例の一部を改正する条例",
+      "number": "第71号議案"
+    },
+    {
+      "source": "https://www.city.ayase.kanagawa.jp/material/files/group/42/R8-12hutakusinnsaitirann.pdf",
+      "name": "綾瀬市高齢者デイサービスセンター条例を廃止する条例",
+      "number": "第70号議案"
+    },
+    {
+      "source": "https://www.city.ayase.kanagawa.jp/material/files/group/42/R8-12gitei3.pdf",
+      "name": "綾瀬市議会議員定数条例の一部を改正する条例",
+      "number": "議員提出議案第3号"
+    },
+    {
+      "source": "https://www.city.ayase.kanagawa.jp/material/files/group/42/R8-12gitei1.pdf",
+      "name": "綾瀬市議会政務活動費の交付に関する条例の一部を改正する条例",
+      "number": "議員提出議案第1号"
+    },
+    {
+      "source": "https://www.city.ayase.kanagawa.jp/material/files/group/42/R8-12giann.pdf",
+      "name": "令和8年度綾瀬市国民健康保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ayase.kanagawa.jp/material/files/group/42/R8-12giann.pdf",
+      "name": "令和8年度綾瀬市介護保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ayase.kanagawa.jp/material/files/group/42/R8-12giann.pdf",
+      "name": "綾瀬市認可地縁団体に関する印鑑条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ayase.kanagawa.jp/material/files/group/42/R8-12giann.pdf",
+      "name": "綾瀬市認可地縁団体に関する印鑑条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ayase.kanagawa.jp/material/files/group/42/R8-12giann.pdf",
+      "name": "綾瀬市下水道条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ayase.kanagawa.jp/material/files/group/42/R8-12giann.pdf",
+      "name": "綾瀬市下水道条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ayase.kanagawa.jp/material/files/group/42/R8-12giann.pdf",
+      "name": "綾瀬市下水道条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ayase.kanagawa.jp/material/files/group/42/R8-12giann.pdf",
+      "name": "綾瀬市認可地縁団体に関する印鑑条例の一部改正について",
+      "number": ""
+    },
+    {
       "source": "https://www.city.ayase.kanagawa.jp/material/files/group/42/R7_5sinngikekka.pdf",
       "name": "令和7年度綾瀬市一般会計補正予算(第1号)",
       "number": "第28号議案"
@@ -295,6 +410,36 @@
       "source": "https://www.city.ayase.kanagawa.jp/material/files/group/42/R6_5sinngikekka.pdf",
       "name": "令和6年度綾瀬市一般会計補正予算(第1号)",
       "number": "第31号議案"
+    },
+    {
+      "source": "https://www.city.ayase.kanagawa.jp/material/files/group/42/r5-3-23sinngikekka.pdf",
+      "name": "令和4年度綾瀬市一般会計補正予算(第8号)",
+      "number": "第14号議案"
+    },
+    {
+      "source": "https://www.city.ayase.kanagawa.jp/material/files/group/42/r5-3-23sinngikekka.pdf",
+      "name": "綾瀬市都市公園条例の一部を改正する条例",
+      "number": "第12号議案"
+    },
+    {
+      "source": "https://www.city.ayase.kanagawa.jp/material/files/group/42/r5-3-23sinngikekka.pdf",
+      "name": "綾瀬市国民健康保険条例の一部を改正する条例",
+      "number": "第7号議案"
+    },
+    {
+      "source": "https://www.city.ayase.kanagawa.jp/material/files/group/42/r5-3-23sinngikekka.pdf",
+      "name": "令和5年度綾瀬市公共下水道事業会計予算",
+      "number": "第5号議案"
+    },
+    {
+      "source": "https://www.city.ayase.kanagawa.jp/material/files/group/42/r5-3-23sinngikekka.pdf",
+      "name": "令和5年度綾瀬市介護保険事業特別会計予算",
+      "number": "第3号議案"
+    },
+    {
+      "source": "https://www.city.ayase.kanagawa.jp/material/files/group/42/r5-3-23sinngikekka.pdf",
+      "name": "令和5年度綾瀬市一般会計予算",
+      "number": "第1号議案"
     },
     {
       "source": "https://www.city.ayase.kanagawa.jp/gyoseijoho/shigikai/gijinitteiyagiannado/4/14074.html",

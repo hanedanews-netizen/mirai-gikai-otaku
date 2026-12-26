@@ -114,6 +114,91 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 20
+    },
+    {
+      "year": 2023,
+      "title": "令和5年12月定例会 表決結果",
+      "url": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0512.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年9月定例会 表決結果",
+      "url": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0509.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年6月定例会 表決結果",
+      "url": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0506.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回臨時会 表決結果",
+      "url": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/05.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回臨時羽生市議会 議決状況",
+      "url": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/2023rinnji.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年12月定例羽生市議会 議決状況",
+      "url": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/202312.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年3月定例羽生市議会 議決状況",
+      "url": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/202303.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年12月定例会 表決結果",
+      "url": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0412.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年9月定例会 表決結果",
+      "url": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0409.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年6月定例会 表決結果",
+      "url": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0406.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "令和4年3月定例会 表決結果",
+      "url": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0403.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
     }
   ],
   "bills": [],
@@ -657,6 +742,401 @@
     {
       "source": "https://www.city.hanyu.lg.jp/docs/2016051200045/file_contents/248.pdf",
       "name": "羽生市国民健康保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0512.pdf",
+      "name": "羽生市行政組織条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0512.pdf",
+      "name": "羽生市義務教育施設設置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0512.pdf",
+      "name": "羽生市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0512.pdf",
+      "name": "令和5年度羽生市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0512.pdf",
+      "name": "令和5年度羽生市水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0512.pdf",
+      "name": "令和5年度羽生市一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0512.pdf",
+      "name": "令和5年度羽生市一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0512.pdf",
+      "name": "令和5年度羽生市水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0512.pdf",
+      "name": "令和5年度羽生市国民健康保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0509.pdf",
+      "name": "令和5年度羽生市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0509.pdf",
+      "name": "羽生市火災予防条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0506.pdf",
+      "name": "羽生市印鑑条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0506.pdf",
+      "name": "令和5年度羽生市一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0506.pdf",
+      "name": "令和5年度羽生市一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0506.pdf",
+      "name": "令和5年度羽生市水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0506.pdf",
+      "name": "羽生市税条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0506.pdf",
+      "name": "羽生市火災予防条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/05.pdf",
+      "name": "羽生市市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/05.pdf",
+      "name": "令和4年度羽生市一般会計補正予算(第11号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/05.pdf",
+      "name": "令和5年度羽生市一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/05.pdf",
+      "name": "羽生市国民健康保険税条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/05.pdf",
+      "name": "令和5年度羽生市一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/2023rinnji.pdf",
+      "name": "羽生市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/202312.pdf",
+      "name": "羽生市議会委員会条例の一部を改正する条例",
+      "number": "第9号議案"
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/202303.pdf",
+      "name": "羽生市事務手数料徴収条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/202303.pdf",
+      "name": "羽生市国民健康保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/202303.pdf",
+      "name": "令和5年度羽生市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/202303.pdf",
+      "name": "令和5年度羽生市国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/202303.pdf",
+      "name": "令和5年度羽生市介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/202303.pdf",
+      "name": "令和5年度羽生市後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/202303.pdf",
+      "name": "令和5年度羽生市水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/202303.pdf",
+      "name": "令和5年度羽生市下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/202303.pdf",
+      "name": "令和4年度羽生市一般会計補正予算(第9号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/202303.pdf",
+      "name": "令和4年度羽生市一般会計補正予算(第10号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/202303.pdf",
+      "name": "令和4年度羽生市介護保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/202312.pdf",
+      "name": "令和5年度羽生市介護保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0412.pdf",
+      "name": "羽生市附属機関設置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0412.pdf",
+      "name": "羽生市一般職職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0412.pdf",
+      "name": "羽生市事務手数料徴収条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0412.pdf",
+      "name": "羽生市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0412.pdf",
+      "name": "羽生市三田ケ谷農林公園条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0412.pdf",
+      "name": "令和4年度羽生市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0412.pdf",
+      "name": "令和4年度羽生市一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0412.pdf",
+      "name": "令和4年度羽生市水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0412.pdf",
+      "name": "令和4年度羽生市一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0412.pdf",
+      "name": "令和4年度羽生市国民健康保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0412.pdf",
+      "name": "令和4年度羽生市介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0412.pdf",
+      "name": "令和4年度羽生市後期高齢者医療特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0409.pdf",
+      "name": "令和4年度羽生市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0409.pdf",
+      "name": "令和4年度羽生市水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0409.pdf",
+      "name": "羽生市事務手数料徴収条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0409.pdf",
+      "name": "羽生市女性センター条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0406.pdf",
+      "name": "羽生市議会政務活動費の交付に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0406.pdf",
+      "name": "羽生市都市計画税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0406.pdf",
+      "name": "令和3年度羽生市一般会計補正予算(第17号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0406.pdf",
+      "name": "令和4年度羽生市一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0406.pdf",
+      "name": "羽生市税条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0406.pdf",
+      "name": "令和4年度羽生市一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0406.pdf",
+      "name": "令和4年度羽生市一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0406.pdf",
+      "name": "令和4年度羽生市介護保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0406.pdf",
+      "name": "令和4年度羽生市一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0403.pdf",
+      "name": "羽生市入学準備金貸付条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0403.pdf",
+      "name": "羽生市公共下水道条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0403.pdf",
+      "name": "羽生市給水条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0403.pdf",
+      "name": "羽生市消防団条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0403.pdf",
+      "name": "令和4年度羽生市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0403.pdf",
+      "name": "令和4年度羽生市国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0403.pdf",
+      "name": "令和4年度羽生市中小企業従業員退職金等共済事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0403.pdf",
+      "name": "令和4年度羽生市介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0403.pdf",
+      "name": "令和4年度羽生市後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0403.pdf",
+      "name": "令和4年度羽生市水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0403.pdf",
+      "name": "令和4年度羽生市下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0403.pdf",
+      "name": "令和3年度羽生市一般会計補正予算(第12号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0403.pdf",
+      "name": "令和3年度羽生市一般会計補正予算(第13号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0403.pdf",
+      "name": "令和3年度羽生市一般会計補正予算(第14号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0403.pdf",
+      "name": "令和3年度羽生市一般会計補正予算(第15号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0403.pdf",
+      "name": "令和3年度羽生市国民健康保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0403.pdf",
+      "name": "令和3年度羽生市介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.hanyu.lg.jp/docs/2023092600031/file_contents/0403.pdf",
+      "name": "令和3年度羽生市一般会計補正予算(第16号)",
       "number": ""
     }
   ]

@@ -145,11 +145,57 @@
       "checked": "2026-12-26"
     },
     {
+      "year": 2025,
+      "title": "2025年 開成町議会だより（ギカイだより）",
+      "url": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20250718133614579.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "2025年 開成町議会だより（ギカイだより）",
+      "url": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20250120140536192.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年●開成町議会●\u0001ǺĐ8月1日発行No.220議会は本会議",
+      "url": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20240802091859864.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 80
+    },
+    {
+      "year": 2024,
+      "title": "令和6年令和6年3月定例会",
+      "url": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2024041918102482.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年2月1日 議会だより",
+      "url": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20240123152927480.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
       "year": 2024,
       "title": "2024年度 開成町議会だより",
       "url": "https://kaiseigikai.kanagawa.jp/newsletters/#unit-350003",
       "topics": "",
       "checked": "2026-12-26"
+    },
+    {
+      "year": 2023,
+      "title": "令和5年2月1日 議会だより",
+      "url": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20230123131712300.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
     },
     {
       "year": 2023,
@@ -164,6 +210,13 @@
       "url": "https://kaiseigikai.kanagawa.jp/newsletters/#unit-3947",
       "topics": "",
       "checked": "2026-12-26"
+    },
+    {
+      "year": 2022,
+      "title": "2022年 開成町議会だより（ギカイだより）",
+      "url": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2022082415015856.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -368,6 +421,261 @@
     {
       "source": "https://kaiseigikai.kanagawa.jp/global-image/units/upfiles/441173-1-20260513111251_b6a03de231b9f8.pdf",
       "name": "開成町介護保険条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20250718133614579.pdf",
+      "name": "令和7年度開成町一般会計補正予算（第1号）について",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20250120140536192.pdf",
+      "name": "令和6年度開成町一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20250120140536192.pdf",
+      "name": "開成町職員の給与に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20250120140536192.pdf",
+      "name": "令和6年度開成町一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20250120140536192.pdf",
+      "name": "令和6年度開成町一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20250120140536192.pdf",
+      "name": "令和6年度開成町水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20250718133614579.pdf",
+      "name": "開成町非常勤職員の報酬及び費用弁償に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20250718133614579.pdf",
+      "name": "令和7年度開成町一般会計補正予算(第1号)について",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20250718133614579.pdf",
+      "name": "令和7年度開成町一般会計補正予算(第2号)について",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20250718133614579.pdf",
+      "name": "令和7年度開成町水道事業会計補正予算(第1号)について",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20250718133614579.pdf",
+      "name": "令和7年度開成町一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20250718133614579.pdf",
+      "name": "令和7年度開成町水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20250718133614579.pdf",
+      "name": "令和7年度開成町一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20240802091859864.pdf",
+      "name": "令和6年度開成町一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20240802091859864.pdf",
+      "name": "令和6年度開成町給食事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2024041918102482.pdf",
+      "name": "開成町課設置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2024041918102482.pdf",
+      "name": "開成町介護保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2024041918102482.pdf",
+      "name": "開成町手数料徴収条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2024041918102482.pdf",
+      "name": "開成町消防団員等公務災害補償条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2024041918102482.pdf",
+      "name": "開成町議会委員会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2024041918102482.pdf",
+      "name": "令和5年度開成町一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2024041918102482.pdf",
+      "name": "令和5年度開成町介護保険事業特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2024041918102482.pdf",
+      "name": "開成町課設置条例の一部を改正する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2024041918102482.pdf",
+      "name": "令和5年度開成町水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2024041918102482.pdf",
+      "name": "令和5年度開成町下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2024041918102482.pdf",
+      "name": "令和6年度開成町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2024041918102482.pdf",
+      "name": "令和6年度開成町国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2024041918102482.pdf",
+      "name": "令和6年度開成町介護保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2024041918102482.pdf",
+      "name": "令和6年度開成町給食事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2024041918102482.pdf",
+      "name": "令和6年度開成町後期高齢者医療事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2024041918102482.pdf",
+      "name": "令和6年度開成町水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2024041918102482.pdf",
+      "name": "令和6年度開成町下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20240123152927480.pdf",
+      "name": "開成町税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20240123152927480.pdf",
+      "name": "開成町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20240123152927480.pdf",
+      "name": "令和5年度開成町一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20240123152927480.pdf",
+      "name": "令和5年度開成町国民健康保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20240123152927480.pdf",
+      "name": "令和5年度開成町介護保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20240123152927480.pdf",
+      "name": "令和5年度開成町水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20240123152927480.pdf",
+      "name": "令和5年度開成町一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20240123152927480.pdf",
+      "name": "令和5年度開成町下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20230123131712300.pdf",
+      "name": "令和4年度一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20230123131712300.pdf",
+      "name": "令和4年度一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/20230123131712300.pdf",
+      "name": "開成町職員の給与に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2022082415015856.pdf",
+      "name": "令和4年度開成町一般会計補正予算（第1号）",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2022082415015856.pdf",
+      "name": "開成町議会委員会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2022082415015856.pdf",
+      "name": "開成町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2022082415015856.pdf",
+      "name": "開成町職員定数条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2022082415015856.pdf",
+      "name": "令和4年度開成町一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2022082415015856.pdf",
+      "name": "令和4年度開成町一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2022082415015856.pdf",
+      "name": "開成町職員の再任用に関する条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://kaiseigikai.kanagawa.jp/global-data/news-letter/2022082415015856.pdf",
+      "name": "令和4年度開成町一般会計補正予算(第3号)",
       "number": ""
     }
   ]

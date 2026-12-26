@@ -1331,6 +1331,14 @@
     },
     {
       "year": 2022,
+      "title": "令和4年12月定例会|野田市ホームページ 発議第12号・第13号",
+      "url": "https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/036/356/hatugi0412.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
       "title": "令和4年11月臨時会|野田市ホームページ",
       "url": "https://www.city.noda.chiba.jp/gikai/1028233/1028234/1036289/index.html",
       "checked": "2026-12-26",
@@ -2474,6 +2482,11 @@
     {
       "source": "https://www.city.noda.chiba.jp/shisei/shisei/1007157/1036970/1036976.html",
       "name": "令和5年度野田市一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/036/356/hatugi0412.pdf",
+      "name": "野田市議会の個人情報の保護に関する条例の制定について",
       "number": ""
     }
   ]

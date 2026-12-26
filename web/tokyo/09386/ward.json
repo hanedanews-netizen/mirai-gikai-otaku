@@ -48,13 +48,6 @@
     },
     {
       "year": 2026,
-      "title": "2026年 議会だよりたかねざわNo.158",
-      "url": "https://www.town.takanezawa.tochigi.jp/gyosei/gikai/documents/gikaidayori158-hp-r040228.pdf",
-      "checked": "2026-12-26",
-      "topics": ""
-    },
-    {
-      "year": 2026,
       "title": "2026年 議会だよりたかねざわNo.157",
       "url": "https://www.town.takanezawa.tochigi.jp/gyosei/gikai/documents/gikaidayori157-hp-r040228.pdf",
       "checked": "2026-12-26",
@@ -161,6 +154,13 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 40
+    },
+    {
+      "year": 2022,
+      "title": "2022年 議会だよりたかねざわ",
+      "url": "https://www.town.takanezawa.tochigi.jp/gyosei/gikai/documents/gikaidayori158-hp-r040228.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -240,6 +240,11 @@
     {
       "source": "https://www.town.takanezawa.tochigi.jp/gyosei/gikai/documents/gikaidayori.pdf164gou-syuseigo.pdf",
       "name": "令和5年度一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.takanezawa.tochigi.jp/gyosei/gikai/documents/gikaidayori158-hp-r040228.pdf",
+      "name": "債権管理条例の制定",
       "number": ""
     }
   ]
