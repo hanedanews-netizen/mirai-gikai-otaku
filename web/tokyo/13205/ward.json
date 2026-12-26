@@ -1,0 +1,5670 @@
+{
+  "code": "13205",
+  "name": "青梅市",
+  "url": "https://www.city.ome.tokyo.jp/site/gikai/",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "議案審議結果一覧(令和8年市議会定例会12月定例議会)",
+      "url": "https://www.city.ome.tokyo.jp/site/gikai/128197.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "url": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "議案審議結果一覧(令和8年市議会定例会6月定例議会)",
+      "url": "https://www.city.ome.tokyo.jp/site/gikai/120709.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "url": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2025,
+      "title": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "url": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "議案審議結果一覧(令和7年市議会定例会9月定例議会)",
+      "url": "https://www.city.ome.tokyo.jp/site/gikai/108839.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "議案審議結果一覧(令和7年市議会定例会6月定例議会)",
+      "url": "https://www.city.ome.tokyo.jp/site/gikai/105623.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "url": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2024,
+      "title": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "url": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "url": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "議案審議結果一覧(令和6年市議会定例会6月定例議会)",
+      "url": "https://www.city.ome.tokyo.jp/site/gikai/76769.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "url": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2023,
+      "title": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "url": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "url": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "議案審議結果一覧(令和5年市議会定例会6月定例議会)",
+      "url": "https://www.city.ome.tokyo.jp/site/gikai/68346.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "url": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2022,
+      "title": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "url": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "url": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "議案審議結果一覧(令和4年市議会定例会6月定例議会)",
+      "url": "https://www.city.ome.tokyo.jp/site/gikai/58477.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "url": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    }
+  ],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会12月定例議会)",
+      "number": "議91",
+      "name": "青梅市組織条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/128197.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会12月定例議会)",
+      "number": "議90",
+      "name": "青梅市一般職の任期付職員の採用および給与の特例に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/128197.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会12月定例議会)",
+      "number": "議89",
+      "name": "青梅市議会議員の議員報酬および費用弁償等に関する条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/128197.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会12月定例議会)",
+      "number": "議88",
+      "name": "青梅市長等の給与に関する条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/128197.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会12月定例議会)",
+      "number": "議87",
+      "name": "青梅市一般職の職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/128197.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会12月定例議会)",
+      "number": "議84",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/128197.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会12月定例議会)",
+      "number": "議83",
+      "name": "青梅市総合体育館照明設備LED改修および受変電設備改修工事にかかる契約の変更について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/128197.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会12月定例議会)",
+      "number": "議82",
+      "name": "都市計画道路3・5・5号線整備工事にかかる契約の変更について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/128197.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会12月定例議会)",
+      "number": "議81",
+      "name": "青梅市沢2号橋外1橋橋りょう補修事業にかかる協定の変更について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/128197.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会12月定例議会)",
+      "number": "議80",
+      "name": "青梅市御岳交流センターの指定管理者の指定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/128197.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会12月定例議会)",
+      "number": "議79",
+      "name": "東京都市公平委員会共同設置規約の一部を変更する規約",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/128197.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会12月定例議会)",
+      "number": "議78",
+      "name": "青梅市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/128197.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会12月定例議会)",
+      "number": "議77",
+      "name": "青梅市準用河川流水占用料等徴収条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/128197.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会12月定例議会)",
+      "number": "議76",
+      "name": "青梅市道路占用料等徴収条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/128197.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会12月定例議会)",
+      "number": "議75",
+      "name": "青梅市放課後児童健全育成事業の設備および運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/128197.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会12月定例議会)",
+      "number": "議74",
+      "name": "青梅市市税条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/128197.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会12月定例議会)",
+      "number": "議73",
+      "name": "令和8年度青梅市病院事業会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/128197.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会12月定例議会)",
+      "number": "議72",
+      "name": "令和8年度青梅市一般会計補正予算(第6号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/128197.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会12月定例議会)",
+      "number": "委員会3",
+      "name": "青梅市議会の個人情報の保護に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/128197.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会12月定例議会)",
+      "number": "議員2",
+      "name": "青梅市議会議員定数条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/128197.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議71",
+      "name": "損害賠償額の決定について",
+      "result": "原案可決​​全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議69",
+      "name": "青梅市表彰条例にもとづく表彰の執行について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議68",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議67",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議66",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議65",
+      "name": "市道路線の一部廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議64",
+      "name": "市道路線の一部廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議63",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議62",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議61",
+      "name": "和解について",
+      "result": "原案可決​​全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議60",
+      "name": "物品の買入れについて",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議59",
+      "name": "物品の買入れについて",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議58",
+      "name": "物品の買入れについて",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議57",
+      "name": "青梅市新学校給食センター(仮称)新築機械設備工事にかかる契約の変更について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議56",
+      "name": "青梅市新学校給食センター(仮称)新築電気設備工事にかかる契約の変更について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議55",
+      "name": "青梅市新学校給食センター(仮称)新築工事にかかる契約の変更について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議54",
+      "name": "青梅市立学校給食センター条例の一部を改正する条例",
+      "result": "原案可決​​全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議53",
+      "name": "地方自治法の一部改正に伴う関係条例の整理に関する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議52",
+      "name": "青梅市家庭的保育事業等の設備および運営に関する基準を定める条例等の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議51",
+      "name": "青梅市文化交流センター条例等の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議50",
+      "name": "青梅市市民センター条例等の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議49",
+      "name": "青梅市情報公開条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議47",
+      "name": "令和8年度青梅市介護保険特別会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議46",
+      "name": "令和8年度青梅市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議45",
+      "name": "令和8年度青梅市国民健康保険特別会計補正予算(第1号)",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議44",
+      "name": "令和8年度青梅市一般会計補正予算(第5号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議42",
+      "name": "令和7年度青梅市モーターボート競走事業未処分利益剰余金の処分および決算",
+      "result": "原案可決原案認定賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "委2",
+      "name": "青梅市議会会議規則の一部を改正する規則",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会9月定例議会)",
+      "number": "議員1",
+      "name": "議案第50号「青梅市市民センター条例等の一部を改正する条例」及び議案第51号「青梅市文化交流センター条例等の一部を改正する条例」に対する付帯決議",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/124462.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会6月定例議会)",
+      "number": "議36",
+      "name": "和解および損害賠償額の決定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/120709.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会6月定例議会)",
+      "number": "議35",
+      "name": "令和8年度青梅市一般会計補正予算(第4号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/120709.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会6月定例議会)",
+      "number": "議34",
+      "name": "東青梅1丁目地内諸事業用地等整備基本計画《土地利用編》の策定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/120709.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会6月定例議会)",
+      "number": "議33",
+      "name": "市立青梅総合医療センター使用条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/120709.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会6月定例議会)",
+      "number": "議32",
+      "name": "青梅市印鑑条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/120709.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会6月定例議会)",
+      "number": "議31",
+      "name": "青梅市議会議員その他非常勤の職員の公務災害補償等に関する条例等の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/120709.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会6月定例議会)",
+      "number": "議16",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/120709.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会6月定例議会)",
+      "number": "議15",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/120709.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会6月定例議会)",
+      "number": "議14",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/120709.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会6月定例議会)",
+      "number": "議13",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/120709.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会6月定例議会)",
+      "number": "議12",
+      "name": "和解および損害賠償額の決定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/120709.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会6月定例議会)",
+      "number": "議11",
+      "name": "物品の買入れについて",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/120709.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会6月定例議会)",
+      "number": "議10",
+      "name": "青梅市公園条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/120709.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会6月定例議会)",
+      "number": "議9",
+      "name": "青梅市介護保険条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/120709.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会6月定例議会)",
+      "number": "議8",
+      "name": "青梅市家庭的保育事業等の設備および運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/120709.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会6月定例議会)",
+      "number": "議7",
+      "name": "青梅市特定教育・保育施設および特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/120709.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会6月定例議会)",
+      "number": "議6",
+      "name": "青梅市地域支援センター条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/120709.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会6月定例議会)",
+      "number": "議5",
+      "name": "青梅市市税条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/120709.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会6月定例議会)",
+      "number": "議4",
+      "name": "青梅市債権管理条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/120709.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会6月定例議会)",
+      "number": "議3",
+      "name": "青梅市行政手続における特定の個人を識別するための番号の利用等に関する法律にもとづく個人番号の利用および特定個人情報の提供に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/120709.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会6月定例議会)",
+      "number": "議2",
+      "name": "令和8年度青梅市一般会計補正予算(第3号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/120709.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和8年市議会定例会6月定例議会)",
+      "number": "委1",
+      "name": "青梅市議会傍聴規則の一部を改正する規則",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/120709.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議118",
+      "name": "令和7年度青梅市下水道事業会計補正予算(第3号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議117",
+      "name": "青梅市火葬場条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議116",
+      "name": "令和8年度青梅市一般会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議115",
+      "name": "令和7年度青梅市国民健康保険特別会計補正予算(第3号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議112",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議111",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議110",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議109",
+      "name": "物品の買入れにかかる納期限の変更について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議108",
+      "name": "青梅市新学校給食センター(仮称)新築機械設備工事にかかる契約の変更について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議107",
+      "name": "青梅市新学校給食センター(仮称)新築電気設備工事にかかる契約の変更について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議106",
+      "name": "青梅市新学校給食センター(仮称)新築工事にかかる契約の変更について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議105",
+      "name": "東京都後期高齢者医療広域連合規約の一部を変更する規約",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議104",
+      "name": "青梅市消防団員等公務災害補償条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議103",
+      "name": "青梅市営住宅条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議102",
+      "name": "青梅市公園条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議101",
+      "name": "青梅市融資資金利子補給条例の臨時特例に関する条例の一部を改正する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議100",
+      "name": "青梅市健康センター条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議99",
+      "name": "青梅市介護保険条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議98",
+      "name": "青梅市福祉センター条例を廃止する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議97",
+      "name": "青梅市特定乳児等通園支援事業の運営に関する基準を定める条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議96",
+      "name": "青梅市乳児等通園支援事業の設備および運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議95",
+      "name": "青梅市国民健康保険税条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議94",
+      "name": "青梅市市税条例等の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議93",
+      "name": "青梅市職員の旅費に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議92",
+      "name": "青梅市一般職の職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議91",
+      "name": "青梅市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議90",
+      "name": "青梅市行政手続条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議89",
+      "name": "青梅市公告式条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議88",
+      "name": "令和7年度青梅市病院事業会計補正予算(第3号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議87",
+      "name": "令和7年度青梅市モーターボート競走事業会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議86",
+      "name": "令和7年度青梅市下水道事業会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議85",
+      "name": "令和7年度青梅市介護保険特別会計補正予算(第3号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議84",
+      "name": "令和7年度青梅市後期高齢者医療特別会計補正予算(第3号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議83",
+      "name": "令和7年度青梅市国民健康保険特別会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議82",
+      "name": "令和7年度青梅市一般会計補正予算(第9号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議81",
+      "name": "令和8年度青梅市病院事業会計予算",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議80",
+      "name": "令和8年度青梅市モーターボート競走事業会計予算",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議79",
+      "name": "令和8年度青梅市下水道事業会計予算",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議78",
+      "name": "令和8年度青梅市介護保険特別会計予算",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議77",
+      "name": "令和8年度青梅市後期高齢者医療特別会計予算",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議76",
+      "name": "令和8年度青梅市国民健康保険特別会計予算",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "議案審議結果一覧(令和7年市議会定例会令和8年2月定例議会)",
+      "number": "議75",
+      "name": "令和8年度青梅市一般会計予算",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/115363.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議72",
+      "name": "令和7年度青梅市一般会計補正予算(第6号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議71",
+      "name": "解決金額の決定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議70",
+      "name": "和解および損害賠償額の決定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議69",
+      "name": "青梅市一般職の任期付職員の採用および給与の特例に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議68",
+      "name": "青梅市議会議員の議員報酬および費用弁償等に関する条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議67",
+      "name": "青梅市長等の給与に関する条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議66",
+      "name": "青梅市一般職の職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議65",
+      "name": "令和7年度青梅市介護保険特別会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議64",
+      "name": "令和7年度青梅市一般会計補正予算(第5号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議62",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議61",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議60",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議59",
+      "name": "和解について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議58",
+      "name": "訴えの提起について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議57",
+      "name": "青梅市立美術館空調設備改修工事にかかる契約の変更について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議56",
+      "name": "青梅市立美術館電気設備改修工事にかかる契約の変更について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議55",
+      "name": "青梅市新学校給食センター(仮称)新築機械設備工事にかかる契約の変更について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議54",
+      "name": "青梅市新学校給食センター(仮称)新築電気設備工事にかかる契約の変更について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議53",
+      "name": "青梅市新学校給食センター(仮称)新築工事にかかる契約の変更について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議52",
+      "name": "青梅市総合体育館照明設備LED改修および受変電設備改修工事にかかる契約の締結について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議51",
+      "name": "都市計画道路3・5・5号線整備工事にかかる契約の締結について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議50",
+      "name": "青梅市図書館の指定管理者の指定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議49",
+      "name": "青梅市御岳山ふれあいセンターの指定管理者の指定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議48",
+      "name": "青梅市子育て支援センターの指定管理者の指定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議47",
+      "name": "青梅市障がい者サポートセンターの指定管理者の指定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議46",
+      "name": "青梅市議会議員および青梅市長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議45",
+      "name": "青梅市病院事業の設置等に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議44",
+      "name": "青梅市家庭的保育事業等の設備および運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議43",
+      "name": "青梅市特定教育・保育施設および特定地域型保育事業の運営に関する基準を定める条例等の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議42",
+      "name": "青梅市立総合病院の建て替えに関する基本計画の変更について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議41",
+      "name": "令和7年度青梅市病院事業会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議40",
+      "name": "令和7年度青梅市下水道事業会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会12月定例議会)",
+      "number": "議39",
+      "name": "令和7年度青梅市一般会計補正予算(第4号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/112378.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会9月定例議会)",
+      "number": "議38",
+      "name": "青梅市自立センター条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/108839.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会9月定例議会)",
+      "number": "議34",
+      "name": "矢端川今井2丁目調節池整備工事にかかる契約の変更について",
+      "result": "原案可決​全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/108839.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会9月定例議会)",
+      "number": "議33",
+      "name": "青梅市下水道条例の一部を改正する条例",
+      "result": "原案可決​全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/108839.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会9月定例議会)",
+      "number": "議32",
+      "name": "青梅市乳児等通園支援事業の設備および運営に関する基準を定める条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/108839.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会9月定例議会)",
+      "number": "議31",
+      "name": "青梅市ひとり親家庭等の医療費の助成に関する条例等の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/108839.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会9月定例議会)",
+      "number": "議30",
+      "name": "青梅市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "原案可決​全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/108839.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会9月定例議会)",
+      "number": "議29",
+      "name": "青梅市職員の育児休業等に関する条例の一部を改正する条例",
+      "result": "原案可決​全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/108839.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会9月定例議会)",
+      "number": "議28",
+      "name": "令和7年度青梅市病院事業会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/108839.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会9月定例議会)",
+      "number": "議27",
+      "name": "令和7年度青梅市介護保険特別会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/108839.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会9月定例議会)",
+      "number": "議26",
+      "name": "令和7年度青梅市後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/108839.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会9月定例議会)",
+      "number": "議25",
+      "name": "令和7年度青梅市国民健康保険特別会計補正予算(第1号)",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/108839.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会9月定例議会)",
+      "number": "議24",
+      "name": "令和7年度青梅市一般会計補正予算(第3号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/108839.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会9月定例議会)",
+      "number": "議22",
+      "name": "令和6年度青梅市モーターボート競走事業未処分利益剰余金の処分および決算",
+      "result": "原案可決原案認定賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/108839.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会6月定例議会)",
+      "number": "議15",
+      "name": "令和7年度青梅市一般会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/105623.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会6月定例議会)",
+      "number": "議14",
+      "name": "青梅市議会議員その他非常勤の職員の公務災害補償等に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/105623.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会6月定例議会)",
+      "number": "議13",
+      "name": "青梅市表彰条例にもとづく表彰の執行について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/105623.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会6月定例議会)",
+      "number": "議12",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/105623.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会6月定例議会)",
+      "number": "議11",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/105623.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会6月定例議会)",
+      "number": "議10",
+      "name": "矢端川今井2丁目調節池整備工事にかかる契約の変更について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/105623.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会6月定例議会)",
+      "number": "議9",
+      "name": "市立青梅総合医療センター使用条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/105623.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会6月定例議会)",
+      "number": "議8",
+      "name": "青梅市いじめの防止に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/105623.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会6月定例議会)",
+      "number": "議7",
+      "name": "青梅市特定教育・保育施設および特定地域型保育事業の運営に関する基準を定める条例等の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/105623.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会6月定例議会)",
+      "number": "議6",
+      "name": "青梅市市税条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/105623.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会6月定例議会)",
+      "number": "議5",
+      "name": "青梅市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/105623.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会6月定例議会)",
+      "number": "議4",
+      "name": "青梅市行政手続における特定の個人を識別するための番号の利用等に関する法律にもとづく個人番号の利用および特定個人情報の提供に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/105623.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会6月定例議会)",
+      "number": "議3",
+      "name": "令和7年度青梅市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/105623.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会6月定例議会)",
+      "number": "議2",
+      "name": "令和7年度青梅市一般会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/105623.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和7年市議会定例会6月定例議会)",
+      "number": "議員1",
+      "name": "青梅市議会政務活動費の交付に関する条例に違反したぬのや和代議員に対し猛省を求める決議",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/105623.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議122",
+      "name": "青梅市消防団員等公務災害補償条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議119",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議118",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議117",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議116",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議115",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議114",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議113",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議112",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議111",
+      "name": "市道路線の認定について",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議110",
+      "name": "市道路線の一部廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議109",
+      "name": "市道路線の一部廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議108",
+      "name": "市道路線の一部廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議107",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議106",
+      "name": "物品の買入れについて",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議105",
+      "name": "青梅市吉川英治記念館の指定管理者の指定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議104",
+      "name": "青梅市非常勤消防団員にかかる退職報償金の支給に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議103",
+      "name": "青梅市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議102",
+      "name": "青梅市駐車場条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議101",
+      "name": "青梅市融資資金利子補給条例の臨時特例に関する条例の一部を改正する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議100",
+      "name": "青梅市地域包括支援センターの運営および職員に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議99",
+      "name": "青梅市介護保険条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議98",
+      "name": "青梅市家庭的保育事業等の設備および運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議97",
+      "name": "青梅市国民健康保険税条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議96",
+      "name": "青梅市職員退職手当支給条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議95",
+      "name": "青梅市一般職の任期付職員の採用および給与の特例に関する条例等の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議94",
+      "name": "青梅市一般職の職員の給与に関する条例等の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議93",
+      "name": "青梅市長等の損害賠償責任の一部免責に関する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議92",
+      "name": "行政手続における特定の個人を識別するための番号の利用等に関する法律の一部改正に伴う関係条例の整理に関する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議91",
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議90",
+      "name": "青梅市地域共生社会推進審議会条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議89",
+      "name": "青梅市障害者計画等審議会条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議88",
+      "name": "青梅市子ども・子育て会議条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議87",
+      "name": "青梅市立総合病院の建て替えに関する基本計画の変更について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議86",
+      "name": "令和6年度青梅市病院事業会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議85",
+      "name": "令和6年度青梅市モーターボート競走事業会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議84",
+      "name": "令和6年度青梅市下水道事業会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議83",
+      "name": "令和6年度青梅市介護保険特別会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議82",
+      "name": "令和6年度青梅市後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議81",
+      "name": "令和6年度青梅市国民健康保険特別会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議80",
+      "name": "令和6年度青梅市一般会計補正予算(第7号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議79",
+      "name": "令和7年度青梅市病院事業会計予算",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議78",
+      "name": "令和7年度青梅市モーターボート競走事業会計予算",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議77",
+      "name": "令和7年度青梅市下水道事業会計予算",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議76",
+      "name": "令和7年度青梅市介護保険特別会計予算",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議75",
+      "name": "令和7年度青梅市後期高齢者医療特別会計予算",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議74",
+      "name": "令和7年度青梅市国民健康保険特別会計予算",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "議案審議結果一覧(令和6年市議会定例会令和7年2月定例議会)",
+      "number": "議73",
+      "name": "令和7年度青梅市一般会計予算",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/100870.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議71",
+      "name": "青梅市立美術館空調設備改修工事にかかる契約の締結について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議70",
+      "name": "青梅市立美術館電気設備改修工事にかかる契約の締結について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議69",
+      "name": "青梅市一般職の任期付職員の採用および給与の特例に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議68",
+      "name": "青梅市議会議員の議員報酬および費用弁償等に関する条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議67",
+      "name": "青梅市長等の給与に関する条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議66",
+      "name": "青梅市一般職の職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議65",
+      "name": "青梅市表彰条例にもとづく表彰の執行について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議64",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議63",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議62",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議61",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議60",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議59",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議58",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議57",
+      "name": "青梅市新学校給食センター(仮称)新築機械設備工事にかかる契約の締結について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議56",
+      "name": "青梅市新学校給食センター(仮称)新築電気設備工事にかかる契約の締結について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議55",
+      "name": "青梅市新学校給食センター(仮称)新築工事にかかる契約の締結について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議54",
+      "name": "青梅市地域支援センター(仮称)新築設計・施工にかかる契約の締結について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議53",
+      "name": "釜の淵公園鮎美橋塗装塗替等工事にかかる契約の締結について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議52",
+      "name": "青梅エクストリームスポーツパークの指定管理者の指定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議51",
+      "name": "青梅市交通公園条例を廃止する等の条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議50",
+      "name": "青梅市公園条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議49",
+      "name": "青梅市個人番号カード利用条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議48",
+      "name": "令和6年度青梅市病院事業会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議47",
+      "name": "令和6年度青梅市一般会計補正予算(第5号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "委3",
+      "name": "青梅市議会会議規則の一部を改正する規則",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議員2",
+      "name": "ぬのや和代議員に対する問責決議",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "委2",
+      "name": "青梅市議会委員会条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会12月定例議会)",
+      "number": "議員1",
+      "name": "公営競技納付金制度の廃止に関する意見書",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/80941.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議45",
+      "name": "権利の放棄について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議43",
+      "name": "市道路線の認定について",
+      "result": "原案可決​全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議42",
+      "name": "市道路線の認定について",
+      "result": "原案可決​全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議41",
+      "name": "市道路線の認定について",
+      "result": "原案可決​全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議40",
+      "name": "市道路線の認定について",
+      "result": "原案可決​全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議39",
+      "name": "市道路線の認定について",
+      "result": "原案可決​全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議38",
+      "name": "市道路線の認定について",
+      "result": "原案可決​全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議37",
+      "name": "市道路線の認定について",
+      "result": "原案可決​全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議36",
+      "name": "市道路線の廃止について",
+      "result": "原案可決​全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議35",
+      "name": "市道路線の廃止について",
+      "result": "原案可決​全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議34",
+      "name": "物品の買入れについて",
+      "result": "原案可決​全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議33",
+      "name": "青梅市下水道条例の一部を改正する条例",
+      "result": "原案可決​全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議32",
+      "name": "青梅市防災基本条例",
+      "result": "原案可決​全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議31",
+      "name": "青梅市準用河川流水占用料等徴収条例の一部を改正する条例",
+      "result": "原案可決​全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議30",
+      "name": "青梅市道路占用料等徴収条例の一部を改正する条例",
+      "result": "原案可決​全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議29",
+      "name": "青梅市国民健康保険条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議28",
+      "name": "青梅市子ども・子育て支援法の一部を改正する法律附則第4条に規定する児童福祉法第59条の2第1項に規定する施設に関する経過措置に関する条例を廃止する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議27",
+      "name": "青梅市高校生等の医療費の助成に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議26",
+      "name": "青梅市行政手続における特定の個人を識別するための番号の利用等に関する法律にもとづく個人番号の利用および特定個人情報の提供に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議25",
+      "name": "青梅市役所の出張所設置条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議24",
+      "name": "令和6年度青梅市モーターボート競走事業会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議23",
+      "name": "令和6年度青梅市下水道事業会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議22",
+      "name": "令和6年度青梅市介護保険特別会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議21",
+      "name": "令和6年度青梅市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議20",
+      "name": "令和6年度青梅市国民健康保険特別会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議19",
+      "name": "令和6年度青梅市一般会計補正予算(第3号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会9月定例議会)",
+      "number": "議16",
+      "name": "令和5年度青梅市下水道事業未処理欠損金の処理および決算",
+      "result": "原案可決原案認定全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/78924.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会6月定例議会)",
+      "number": "議11",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/76769.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会6月定例議会)",
+      "number": "議10",
+      "name": "解決金額の決定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/76769.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会6月定例議会)",
+      "number": "議9",
+      "name": "青梅市沢2号橋外1橋橋りょう補修事業にかかる協定の締結について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/76769.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会6月定例議会)",
+      "number": "議8",
+      "name": "青梅市体育施設条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/76769.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会6月定例議会)",
+      "number": "議7",
+      "name": "市立青梅総合医療センター使用条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/76769.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会6月定例議会)",
+      "number": "議6",
+      "name": "青梅市開発行為等の基準および手続に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/76769.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会6月定例議会)",
+      "number": "議5",
+      "name": "青梅市家庭的保育事業等の設備および運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/76769.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会6月定例議会)",
+      "number": "議4",
+      "name": "青梅市市税条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/76769.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会6月定例議会)",
+      "number": "議3",
+      "name": "青梅市行政手続における特定の個人を識別するための番号の利用等に関する法律にもとづく個人番号の利用および特定個人情報の提供に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/76769.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会6月定例議会)",
+      "number": "議2",
+      "name": "令和6年度青梅市一般会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/76769.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和6年市議会定例会6月定例議会)",
+      "number": "委1",
+      "name": "青梅市議会の議決すべき事件等に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/76769.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議140",
+      "name": "令和6年度青梅市一般会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議​139",
+      "name": "青梅市市税条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議138",
+      "name": "令和5年度青梅市一般会計補正予算(第10号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議137",
+      "name": "青梅市こどもまんなか応援基金条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議133",
+      "name": "青梅市表彰条例にもとづく表彰の執行について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議132",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議131",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議130",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議129",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議128",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議127",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議126",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議125",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議124",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議123",
+      "name": "東京都後期高齢者医療広域連合規約の一部を変更する規約",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議122",
+      "name": "地方自治法の一部改正に伴う関係条例の整理に関する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議121",
+      "name": "青梅市消防団員等公務災害補償条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議120",
+      "name": "青梅市高齢者住宅条例を廃止する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議119",
+      "name": "青梅市営住宅条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議118",
+      "name": "青梅市融資資金利子補給条例の臨時特例に関する条例の一部を改正する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議117",
+      "name": "青梅市指定居宅介護支援等の事業の人員および運営に関する基準を定める条例等の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議116",
+      "name": "青梅市介護保険条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議115",
+      "name": "青梅市特定教育・保育施設および特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議114",
+      "name": "青梅市国民健康保険税条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議113",
+      "name": "青梅市新型コロナウイルス対策助け合い基金条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議112",
+      "name": "青梅市災害対策基金条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議111",
+      "name": "青梅市議会議員その他非常勤の職員の公務災害補償等に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議110",
+      "name": "青梅市一般職の職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議109",
+      "name": "青梅市会計年度任用職員の報酬、費用弁償および期末手当に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議108",
+      "name": "青梅市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議107",
+      "name": "昭和天皇の崩御に伴う職員の懲戒免除等に関する条例を廃止する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議106",
+      "name": "青梅市職員定数条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議105",
+      "name": "青梅市行政手続における特定の個人を識別するための番号の利用等に関する法律にもとづく個人番号の利用および特定個人情報の提供に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議104",
+      "name": "青梅市立総合病院の建て替えに関する基本計画の変更について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議103",
+      "name": "青梅市病院事業会計における資本剰余金の処分について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議102",
+      "name": "令和5年度青梅市病院事業会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議101",
+      "name": "令和5年度青梅市モーターボート競走事業会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議100",
+      "name": "令和5年度青梅市下水道事業会計補正予算(第3号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議99",
+      "name": "令和5年度青梅市介護保険特別会計補正予算(第3号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議98",
+      "name": "令和5年度青梅市後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議97",
+      "name": "令和5年度青梅市国民健康保険特別会計補正予算(第3号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議96",
+      "name": "令和5年度青梅市一般会計補正予算(第9号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議95",
+      "name": "令和6年度青梅市病院事業会計予算",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議94",
+      "name": "​​令和6年度青梅市モーターボート競走事業会計予算",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議93",
+      "name": "令和6年度青梅市下水道事業会計予算",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議92",
+      "name": "令和6年度青梅市介護保険特別会計予算",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議91",
+      "name": "令和6年度青梅市後期高齢者医療特別会計予算",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議90",
+      "name": "令和6年度青梅市国民健康保険特別会計予算",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議89",
+      "name": "令和6年度青梅市一般会計予算",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "議員2",
+      "name": "厚生年金への地方議会議員の加入を求める意見書",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "議案審議結果一覧(令和5年市議会定例会令和6年2月定例議会)",
+      "number": "委1",
+      "name": "青梅市議会会議規則等の一部を改正する規則",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/74240.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議87",
+      "name": "青梅市事務手数料条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議86",
+      "name": "令和5年度青梅市下水道事業会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議85",
+      "name": "令和5年度青梅市一般会計補正予算(第7号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議84",
+      "name": "青梅市国民健康保険税条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議82",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議81",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議80",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議79",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議78",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議77",
+      "name": "物品の買入れについて",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議76",
+      "name": "青梅市立学校給食センター根ヶ布調理場解体工事にかかる契約の締結について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議75",
+      "name": "青梅市総合体育館および青梅市体育施設の指定管理者の指定について",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議74",
+      "name": "青梅市民斎場および青梅市火葬場の指定管理者の指定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議73",
+      "name": "青梅市自立センターの指定管理者の指定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議72",
+      "name": "青梅市学童保育所の指定管理者の指定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議71",
+      "name": "青梅市学童保育所の指定管理者の指定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議70",
+      "name": "青梅市学童保育所の指定管理者の指定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議69",
+      "name": "青梅市学童保育所の指定管理者の指定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議68",
+      "name": "東京都市公平委員会を共同設置する地方公共団体の数の増加および東京都市公平委員会共同設置規約の変更について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議67",
+      "name": "青梅市病院事業の設置等に関する条例等の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議66",
+      "name": "青梅市空家等対策の推進に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議65",
+      "name": "青梅市印鑑条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議64",
+      "name": "青梅市市税条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議63",
+      "name": "青梅市一般職の任期付職員の採用および給与の特例に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議62",
+      "name": "​青梅市議会議員の議員報酬および費用弁償等に関する条例の一部を改正する条例​",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議61",
+      "name": "青梅市長等の給与に関する条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議60",
+      "name": "青梅市一般職の職員の給与に関する条例等の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議59",
+      "name": "令和5年度青梅市介護保険特別会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議58",
+      "name": "令和5年度青梅市国民健康保険特別会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議57",
+      "name": "令和5年度青梅市一般会計補正予算(第6号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会12月定例議会)",
+      "number": "議員1",
+      "name": "ガザ地区における平和の早期実現を求める決議",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/72371.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "number": "議56",
+      "name": "令和5年度青梅市一般会計補正予算(第5号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "number": "議54",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "number": "議53",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "number": "議52",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "number": "議51",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "number": "議50",
+      "name": "市道路線の一部廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "number": "議49",
+      "name": "矢端川今井2丁目調節池整備工事にかかる契約の締結について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "number": "議48",
+      "name": "青梅市と福生市、羽村市および瑞穂町との間の証明書の交付等の事務委託の廃止に関する協議について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "number": "議47",
+      "name": "市立青梅総合医療センター使用条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "number": "議46",
+      "name": "青梅市病院事業企業職員定数条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "number": "議45",
+      "name": "青梅市営住宅条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "number": "議44",
+      "name": "青梅市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "number": "議43",
+      "name": "青梅市特定教育・保育施設および特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "number": "議42",
+      "name": "青梅市市税条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "number": "議41",
+      "name": "令和5年度青梅市モーターボート競走事業会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "number": "議40",
+      "name": "令和5年度青梅市下水道事業会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "number": "議39",
+      "name": "令和5年度青梅市介護保険特別会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "number": "議38",
+      "name": "令和5年度青梅市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "number": "議37",
+      "name": "令和5年度青梅市国民健康保険特別会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "number": "議36",
+      "name": "令和5年度青梅市一般会計補正予算(第4号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "number": "議35",
+      "name": "令和4年度青梅市病院事業未処分利益剰余金の処分および決算",
+      "result": "原案可決原案認定全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "number": "議34",
+      "name": "​令和4年度青梅市モーターボート競走事業未処分利益剰余金の処分および決算",
+      "result": "原案可決原案認定賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会9月定例議会)",
+      "number": "議33",
+      "name": "令和4年度青梅市下水道事業未処理欠損金の処理および決算",
+      "result": "原案可決原案認定全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/70296.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会6月定例議会)",
+      "number": "議14",
+      "name": "青梅市表彰条例にもとづく表彰の執行について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/68346.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会6月定例議会)",
+      "number": "議13",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/68346.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会6月定例議会)",
+      "number": "議12",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/68346.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会6月定例議会)",
+      "number": "議11",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/68346.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会6月定例議会)",
+      "number": "議10",
+      "name": "青梅市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/68346.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会6月定例議会)",
+      "number": "議9",
+      "name": "青梅市虐待・配偶者暴力の防止に関する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/68346.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会6月定例議会)",
+      "number": "議8",
+      "name": "こども家庭庁設置法の施行に伴う関係法律の整備に関する法律の施行に伴う関係条例の整理に関する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/68346.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会6月定例議会)",
+      "number": "議7",
+      "name": "青梅市印鑑条例の一部を改正する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/68346.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会6月定例議会)",
+      "number": "議6",
+      "name": "青梅市恩給条例および青梅市恩給条例の退隠料等の支給に関する臨時特例に関する条例を廃止する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/68346.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会6月定例議会)",
+      "number": "議5",
+      "name": "青梅市職員の公益的法人等への派遣等に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/68346.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会6月定例議会)",
+      "number": "議4",
+      "name": "令和5年度青梅市病院事業会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/68346.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和5年市議会定例会6月定例議会)",
+      "number": "議3",
+      "name": "令和5年度青梅市一般会計補正予算(第3号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/68346.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議116",
+      "name": "令和5年度青梅市一般会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議115",
+      "name": "青梅市公の施設の指定管理者の指定の手続等に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議114",
+      "name": "青梅市印鑑条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議111",
+      "name": "青梅市表彰条例にもとづく表彰の執行について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議110",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議109",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議108",
+      "name": "市道路線の一部廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議107",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議106",
+      "name": "青梅市立学校施設のあり方審議会条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議105",
+      "name": "青梅市避難行動要支援者の情報の提供等に関する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議104",
+      "name": "青梅市空家等対策の推進に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議103",
+      "name": "青梅市営住宅条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議102",
+      "name": "青梅市公園条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議101",
+      "name": "青梅市融資資金利子補給条例の臨時特例に関する条例の一部を改正する条例等の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議100",
+      "name": "青梅市国民健康保険条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議99",
+      "name": "青梅市家庭的保育事業等の設備および運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議98",
+      "name": "青梅市特定教育・保育施設および特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議97",
+      "name": "青梅市放課後児童健全育成事業の設備および運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議96",
+      "name": "青梅市子ども・子育て会議条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議95",
+      "name": "青梅市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議94",
+      "name": "青梅市職員の懲戒に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議93",
+      "name": "青梅市個人情報の保護に関する法律施行条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議92",
+      "name": "青梅市成年後見制度利用促進審議会条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議91",
+      "name": "令和4年度青梅市病院事業会計補正予算(第4号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議90",
+      "name": "令和4年度青梅市モーターボート競走事業会計補正予算(第3号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議89",
+      "name": "令和4年度青梅市下水道事業会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議88",
+      "name": "令和4年度青梅市介護保険特別会計補正予算(第4号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議87",
+      "name": "令和4年度青梅市後期高齢者医療特別会計補正予算(第3号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議86",
+      "name": "令和4年度青梅市国民健康保険特別会計補正予算(第3号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議85",
+      "name": "令和4年度青梅市一般会計補正予算(第11号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議84",
+      "name": "令和5年度青梅市病院事業会計予算",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議83",
+      "name": "令和5年度青梅市モーターボート競走事業会計予算",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議82",
+      "name": "令和5年度青梅市下水道事業会計予算",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議81",
+      "name": "令和5年度青梅市介護保険特別会計予算",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議80",
+      "name": "令和5年度青梅市後期高齢者医療特別会計予算",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議79",
+      "name": "令和5年度青梅市国民健康保険特別会計予算",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "議78",
+      "name": "令和5年度一般会計予算",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "委2",
+      "name": "青梅市議会委員会条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "議案審議結果一覧(令和4年市議会定例会令和5年2月定例議会)",
+      "number": "委1",
+      "name": "青梅市議会の個人情報の保護に関する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/64109.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議77",
+      "name": "青梅市組織条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議76",
+      "name": "青梅市一般職の任期付職員の採用および給与の特例に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議75",
+      "name": "青梅市議会議員の議員報酬および費用弁償等に関する条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議74",
+      "name": "青梅市長等の給与に関する条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議73",
+      "name": "青梅市一般職の職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議72",
+      "name": "令和4年度青梅市病院事業会計補正予算(第3号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議71",
+      "name": "令和4年度青梅市モーターボート競走事業会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議70",
+      "name": "令和4年度青梅市下水道事業会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議69",
+      "name": "令和4年度青梅市介護保険特別会計補正予算(第3号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議68",
+      "name": "令和4年度青梅市後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議67",
+      "name": "令和4年度青梅市国民健康保険特別会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議66",
+      "name": "令和4年度青梅市一般会計補正予算(第10号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議64",
+      "name": "青梅市表彰条例にもとづく表彰の執行について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議63",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議62",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議61",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議60",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議59",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議58",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議57",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議56",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議55",
+      "name": "青梅市有料自転車等駐車場の指定管理者の指定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議54",
+      "name": "青梅市都市計画下水道事業受益者負担に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議53",
+      "name": "青梅市空家等対策の推進に関する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議52",
+      "name": "地方公務員法の一部を改正する法律の施行に伴う関係条例の整備に関する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議51",
+      "name": "青梅市議会議員および青梅市長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議50",
+      "name": "青梅市総合長期計画基本構想・基本計画の策定について",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議49",
+      "name": "令和4年度青梅市病院事業会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議48",
+      "name": "令和4年度青梅市一般会計補正予算(第9号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会12月定例議会)",
+      "number": "議員2",
+      "name": "東京都立高等学校入学者選抜への中学英語スピーキングテスト(ESAT-J)導入の見直しに関する意見書",
+      "result": "原案否決賛成少数",
+      "status": "rejected",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/62009.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "number": "議45",
+      "name": "令和4年度青梅市一般会計補正予算(第7号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "number": "議40",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "number": "議39",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "number": "議38",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "number": "議37",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "number": "議36",
+      "name": "市道路線の一部廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "number": "議35",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "number": "議34",
+      "name": "青梅市病院事業の設置等に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "number": "議33",
+      "name": "青梅市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "number": "議32",
+      "name": "青梅市公園条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "number": "議31",
+      "name": "青梅市準用河川流水占用料等徴収条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "number": "議30",
+      "name": "青梅市企業誘致条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "number": "議29",
+      "name": "青梅市高校生等の医療費の助成に関する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "number": "議28",
+      "name": "青梅市市税条例等の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "number": "議27",
+      "name": "青梅市会計年度任用職員の報酬、費用弁償および期末手当に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "number": "議26",
+      "name": "青梅市職員の育児休業等に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "number": "議25",
+      "name": "令和4年度青梅市モーターボート競走事業会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "number": "議24",
+      "name": "令和4年度青梅市介護保険特別会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "number": "議23",
+      "name": "令和4年度青梅市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "number": "議22",
+      "name": "令和4年度青梅市国民健康保険特別会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "number": "議21",
+      "name": "令和4年度青梅市一般会計補正予算(第6号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "number": "議20",
+      "name": "令和3年度青梅市病院事業未処分利益剰余金の処分および決算",
+      "result": "原案可決原案認定全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会9月定例議会)",
+      "number": "議19",
+      "name": "令和3年度青梅市モーターボート競走事業未処分利益剰余金の処分および決算",
+      "result": "原案可決原案認定賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/60444.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会6月定例議会)",
+      "number": "議12",
+      "name": "令和4年度青梅市一般会計補正予算(第4号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/58477.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会6月定例議会)",
+      "number": "議11",
+      "name": "令和4年度青梅市病院事業会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/58477.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会6月定例議会)",
+      "number": "議10",
+      "name": "令和4年度青梅市介護保険特別会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/58477.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会6月定例議会)",
+      "number": "議9",
+      "name": "令和4年度青梅市一般会計補正予算(第3号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/58477.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会6月定例議会)",
+      "number": "議8",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/58477.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会6月定例議会)",
+      "number": "議7",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/58477.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会6月定例議会)",
+      "number": "議6",
+      "name": "物品の買入れについて",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/58477.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会6月定例議会)",
+      "number": "議5",
+      "name": "青梅市立総合病院使用条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/58477.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会6月定例議会)",
+      "number": "議4",
+      "name": "青梅市義務教育就学児の医療費の助成に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/58477.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会6月定例議会)",
+      "number": "議3",
+      "name": "令和4年度青梅市一般会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/58477.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和4年市議会定例会6月定例議会)",
+      "number": "議員1",
+      "name": "選択的夫婦別姓制度の議論を求める意見書",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/58477.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議105",
+      "name": "青梅市恩給条例等の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議102",
+      "name": "青梅市表彰条例にもとづく表彰の執行について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議101",
+      "name": "市道路線の認定について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議100",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議99",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議98",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議97",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議96",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議95",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議94",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議93",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議92",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議91",
+      "name": "市道路線の廃止について",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議90",
+      "name": "東京都後期高齢者医療広域連合規約の一部を変更する規約",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議89",
+      "name": "青梅市体育施設条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議88",
+      "name": "青梅市モーターボート競走事業の設置等に関する条例の一部を改正する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議87",
+      "name": "青梅市融資資金利子補給条例の臨時特例に関する条例の一部を改正する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議86",
+      "name": "青梅市農林業近代化資金利子補給条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議85",
+      "name": "青梅市国民健康保険条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議84",
+      "name": "青梅市国民健康保険税条例の一部を改正する条例",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議83",
+      "name": "青梅市消防団員の給与ならびに費用弁償に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議82",
+      "name": "青梅市職員の育児休業等に関する条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議81",
+      "name": "青梅市職員定数条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議80",
+      "name": "青梅市個人情報保護条例等の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議79",
+      "name": "令和3年度青梅市病院事業会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議78",
+      "name": "令和3年度青梅市モーターボート競走事業会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議77",
+      "name": "令和3年度青梅市下水道事業会計補正予算(第1号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議76",
+      "name": "令和3年度青梅市介護保険特別会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議75",
+      "name": "令和3年度青梅市後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議74",
+      "name": "令和3年度青梅市国民健康保険特別会計補正予算(第2号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議73",
+      "name": "令和3年度青梅市一般会計補正予算(第12号)",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議72",
+      "name": "令和4年度青梅市病院事業会計予算",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議71",
+      "name": "令和4年度青梅市モーターボート競走事業会計予算",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議70",
+      "name": "令和4年度青梅市下水道事業会計予算",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議69",
+      "name": "令和4年度青梅市介護保険特別会計予算",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議68",
+      "name": "令和4年度青梅市後期高齢者医療特別会計予算",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議67",
+      "name": "令和4年度青梅市国民健康保険特別会計予算",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議66",
+      "name": "令和4年度青梅市一般会計予算",
+      "result": "原案可決賛成多数",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "委3",
+      "name": "青梅市議会会議規則等の一部を改正する規則",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "議員2",
+      "name": "ロシアによるウクライナへの軍事侵攻に抗議する決議",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "議案審議結果一覧(令和3年市議会定例会令和4年2月定例議会)",
+      "number": "委2",
+      "name": "青梅市議会委員会条例の一部を改正する条例",
+      "result": "原案可決全員賛成",
+      "status": "enacted",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/55363.html",
+      "tags": []
+    }
+  ],
+  "checked": "2026-12-26"
+}

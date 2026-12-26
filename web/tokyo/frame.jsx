@@ -3,7 +3,7 @@ import Link from "next/link";
 const source =
   "https://github.com/hanedanews-netizen/mirai-gikai-otaku/tree/haneda/tokyo23";
 export default function Frame({ ward, children }) {
-  const title = "みらい議会＠" + (ward?.name || "東京23区");
+  const title = "みらい議会＠" + (ward?.name || "東京都");
   return (
     <>
       <Head>
@@ -13,17 +13,17 @@ export default function Frame({ ward, children }) {
         <Link href="/">
           <b>羽</b> 羽田ゆきまさ版 <strong>みらい議会</strong>
         </Link>
-        {ward && <Link href="/">← 23区一覧</Link>}
+        {ward && <Link href="/">← 自治体一覧</Link>}
       </header>
       <main>
         <section className="hero">
           <div>
-            <small>TOKYO　/　{ward?.code || "23 WARDS"}</small>
+            <small>TOKYO　/　{ward?.code || "62 COUNCILS"}</small>
             <h1>{title}</h1>
             {ward ? (
-              <a href={ward.url}>{ward.name}議会 公式サイト ↗</a>
+              <a href={ward.url}>{ward.name}{ward.municipal ? '' : '議会'} 公式サイト ↗</a>
             ) : (
-              <p>2022〜2026年の議案と議決資料を区ごとに調べられます。</p>
+              <p>23区・多摩・島しょの議案と議会資料を調べられます。収録年と件数は自治体により異なります。</p>
             )}
           </div>
           <svg viewBox="0 0 400 180" aria-hidden="true">

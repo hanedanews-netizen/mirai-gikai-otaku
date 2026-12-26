@@ -37,9 +37,13 @@ class DailyTests(unittest.TestCase):
 
     def test_archive_is_stable(self):
         files = list(ROOT.glob("13???/ward.json"))
-        self.assertEqual(len(files),23)
+        self.assertEqual(len(files),62)
+        seeds = json.loads((ROOT/"councils.json").read_text())
+        self.assertEqual({p.parent.name for p in files}, set(seeds))
         for path in files:
             w = json.loads(path.read_text())
+            self.assertEqual(w["code"],path.parent.name)
+            self.assertIn(w["url"], seeds[w["code"]])
             self.assertEqual(sort_ward(copy.deepcopy(w)),w)
 
 if __name__=="__main__":

@@ -1,0 +1,3083 @@
+{
+  "code": "13225",
+  "name": "稲城市",
+  "url": "https://www.city.inagi.tokyo.jp/gikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年第4回稲城市議会定例会",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第3回稲城市議会定例会",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014314.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第2回稲城市議会定例会",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013956.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回稲城市議会定例会",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "令和8年いなぎ市議会だよりPDF版",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/shigikai_tayori/1009550/1013879.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第4回稲城市議会定例会",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1013296.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第3回稲城市議会定例会",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1012952.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回稲城市議会定例会",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1012439.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回稲城市議会定例会",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年いなぎ市議会だよりPDF版",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/shigikai_tayori/1009550/1012345.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第4回稲城市議会定例会",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010982.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第3回稲城市議会定例会",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010983.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第2回稲城市議会定例会",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010984.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回稲城市議会定例会",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年いなぎ市議会だよりPDF版",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/shigikai_tayori/1009550/1011705.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第4回稲城市議会定例会",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第3回稲城市議会定例会",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009568.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第2回稲城市議会定例会",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009569.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回稲城市議会臨時会",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009570.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回稲城市議会定例会",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009571.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年いなぎ市議会だよりPDF版",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/shigikai_tayori/1009550/1011704.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回稲城市議会定例会",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009573.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第3回稲城市議会定例会",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009574.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第2回稲城市議会定例会",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009575.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回稲城市議会定例会",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009576.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年いなぎ市議会だよりPDF版",
+      "url": "https://www.city.inagi.tokyo.jp/gikai/shigikai_tayori/1009550/1011703.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    }
+  ],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第99号議案",
+      "name": "調停の申立て及び訴えの提起について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第98号議案",
+      "name": "稲城市健康プラザの指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第97号議案",
+      "name": "稲城市発達支援センター分室の指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第96号議案",
+      "name": "稲城市重症心身障害児(者)等通所施設の指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第95号議案",
+      "name": "いなぎ発信基地ペアテラスの指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第94号議案",
+      "name": "稲城市道路線の廃止について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第93号議案",
+      "name": "稲城市道路線の認定について(坂浜における民間宅地開発関係・1路線)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第92号議案",
+      "name": "令和8年度東京都稲城市病院事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第91号議案",
+      "name": "令和8年度東京都稲城市下水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第90号議案",
+      "name": "令和8年度東京都稲城市後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第89号議案",
+      "name": "令和8年度東京都稲城市土地区画整理事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第88号議案",
+      "name": "令和8年度東京都稲城市国民健康保険事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第87号議案",
+      "name": "令和8年度東京都稲城市一般会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第86号議案",
+      "name": "稲城市火災予防条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第85号議案",
+      "name": "稲城市下水道条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第84号議案",
+      "name": "稲城市公共施設駐車場の管理等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第83号議案",
+      "name": "稲城市健康プラザ条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第82号議案",
+      "name": "稲城市乳児等通園支援事業の設備及び運営の基準に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第81号議案",
+      "name": "稲城市家庭的保育事業等の設備及び運営に関する認可基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第80号議案",
+      "name": "稲城市市税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第79号議案",
+      "name": "旅費制度の改正に伴う関係条例の整備に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第78号議案",
+      "name": "稲城市一般職の職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第77号議案",
+      "name": "稲城市会計年度任用職員の報酬、費用弁償、期末手当及び勤勉手当に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第76号議案",
+      "name": "稲城市特定乳児等通園支援事業の運営の基準に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回稲城市議会定例会",
+      "number": "第1号議案",
+      "name": "稲城市議会個人情報保護条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1014584.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回稲城市議会定例会",
+      "number": "第53号議案",
+      "name": "稲城市道路線の廃止について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013956.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回稲城市議会定例会",
+      "number": "第52号議案",
+      "name": "稲城市道路線の認定について(稲城南山東部土地区画整理事業地内・1路線)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013956.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回稲城市議会定例会",
+      "number": "第49号議案",
+      "name": "稲城市立稲城第三小学校校舎建替及び(仮称)稲城市第三小学校学童クラブ建設工事(電気)請負契約の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013956.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回稲城市議会定例会",
+      "number": "第48号議案",
+      "name": "高規格救急自動車の買入れについて",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013956.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回稲城市議会定例会",
+      "number": "第47号議案",
+      "name": "消防緊急通信指令設備の買入れについて",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013956.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回稲城市議会定例会",
+      "number": "第46号議案",
+      "name": "土地の取得について(多摩都市計画特別緑地保全地区第3号稲城ふれあいの森特別緑地保全地区内の土地の持分2分の1)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013956.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回稲城市議会定例会",
+      "number": "第33号議案",
+      "name": "令和8年度東京都稲城市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013956.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回稲城市議会定例会",
+      "number": "第32号議案",
+      "name": "令和8年度東京都稲城市一般会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013956.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回稲城市議会定例会",
+      "number": "第31号議案",
+      "name": "稲城市市税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013956.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回稲城市議会定例会",
+      "number": "第30号議案",
+      "name": "稲城市長等の損害賠償責任の一部免責に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013956.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回稲城市議会定例会",
+      "number": "第29号議案",
+      "name": "稲城市防災会議条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013956.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回稲城市議会定例会",
+      "number": "第28号議案",
+      "name": "稲城市印鑑条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013956.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回稲城市議会定例会",
+      "number": "第27号議案",
+      "name": "稲城市個人番号及び特定個人情報の利用に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013956.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回稲城市議会定例会",
+      "number": "第23号議案",
+      "name": "東京都後期高齢者医療広域連合規約の一部を変更する規約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回稲城市議会定例会",
+      "number": "第22号議案",
+      "name": "令和8年度東京都稲城市病院事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回稲城市議会定例会",
+      "number": "第21号議案",
+      "name": "令和8年度東京都稲城市下水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回稲城市議会定例会",
+      "number": "第20号議案",
+      "name": "令和8年度東京都稲城市後期高齢者医療特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回稲城市議会定例会",
+      "number": "第19号議案",
+      "name": "令和8年度東京都稲城市介護保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回稲城市議会定例会",
+      "number": "第18号議案",
+      "name": "令和8年度東京都稲城市土地区画整理事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回稲城市議会定例会",
+      "number": "第17号議案",
+      "name": "令和8年度東京都稲城市国民健康保険事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回稲城市議会定例会",
+      "number": "第16号議案",
+      "name": "令和8年度東京都稲城市一般会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回稲城市議会定例会",
+      "number": "第15号議案",
+      "name": "令和7年度東京都稲城市後期高齢者医療特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回稲城市議会定例会",
+      "number": "第14号議案",
+      "name": "令和7年度東京都稲城市土地区画整理事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回稲城市議会定例会",
+      "number": "第13号議案",
+      "name": "令和7年度東京都稲城市国民健康保険事業特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回稲城市議会定例会",
+      "number": "第12号議案",
+      "name": "令和7年度東京都稲城市一般会計補正予算(第6号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回稲城市議会定例会",
+      "number": "第11号議案",
+      "name": "稲城市火災予防条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回稲城市議会定例会",
+      "number": "第10号議案",
+      "name": "稲城市病院事業企業職員の給与の種類及び基準に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回稲城市議会定例会",
+      "number": "第9号議案",
+      "name": "稲城市立病院使用条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回稲城市議会定例会",
+      "number": "第8号議案",
+      "name": "稲城市特殊疾病患者見舞金の支給に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回稲城市議会定例会",
+      "number": "第7号議案",
+      "name": "稲城市心身障害者福祉手当に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回稲城市議会定例会",
+      "number": "第6号議案",
+      "name": "稲城市国民健康保険税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回稲城市議会定例会",
+      "number": "第5号議案",
+      "name": "稲城市一般職の職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回稲城市議会定例会",
+      "number": "第4号議案",
+      "name": "稲城市会計年度任用職員の報酬、費用弁償、期末手当及び勤勉手当に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回稲城市議会定例会",
+      "number": "第3号議案",
+      "name": "稲城市行政手続条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回稲城市議会定例会",
+      "number": "第2号議案",
+      "name": "稲城市企業誘致条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回稲城市議会定例会",
+      "number": "第1号議案",
+      "name": "稲城市特別職の指定等に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1013693/1013698.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回稲城市議会定例会",
+      "number": "第44号議案",
+      "name": "稲城市道路線の変更について(稲城南山東部土地区画整理事業関係・1路線)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1012439.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回稲城市議会定例会",
+      "number": "第43号議案",
+      "name": "稲城市道路線の認定について(稲城南山東部土地区画整理事業関係・11路線)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1012439.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回稲城市議会定例会",
+      "number": "第42号議案",
+      "name": "消防デジタル無線設備の買入れについて",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1012439.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回稲城市議会定例会",
+      "number": "第41号議案",
+      "name": "令和7年度東京都稲城市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1012439.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回稲城市議会定例会",
+      "number": "第40号議案",
+      "name": "令和7年度東京都稲城市一般会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1012439.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回稲城市議会定例会",
+      "number": "第39号議案",
+      "name": "稲城市病院事業の設置等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1012439.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回稲城市議会定例会",
+      "number": "第38号議案",
+      "name": "稲城市下水道事業の設置等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1012439.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回稲城市議会定例会",
+      "number": "第37号議案",
+      "name": "稲城市立公園における移動等円滑化の基準に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1012439.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回稲城市議会定例会",
+      "number": "第36号議案",
+      "name": "稲城市特定教育・保育施設及び特定地域型保育事業の利用者負担額に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1012439.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回稲城市議会定例会",
+      "number": "第35号議案",
+      "name": "稲城市市税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1012439.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回稲城市議会定例会",
+      "number": "第34号議案",
+      "name": "稲城市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1012439.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回稲城市議会定例会",
+      "number": "第33号議案",
+      "name": "稲城市一般職の職員の育児休業等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1012439.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回稲城市議会定例会",
+      "number": "第32号議案",
+      "name": "稲城市長等の損害賠償責任の一部免責に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1012439.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第27号議案",
+      "name": "損害賠償の額を定めることについて",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第26号議案",
+      "name": "負担付きの寄附の受納について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第25号議案",
+      "name": "稲城市道路線の廃止について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第23号議案",
+      "name": "稲城市立稲城第二小学校校舎増築工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第21号議案",
+      "name": "令和7年度東京都稲城市病院事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第20号議案",
+      "name": "令和7年度東京都稲城市下水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第19号議案",
+      "name": "令和7年度東京都稲城市後期高齢者医療特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第18号議案",
+      "name": "令和7年度東京都稲城市介護保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第17号議案",
+      "name": "令和7年度東京都稲城市土地区画整理事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第16号議案",
+      "name": "令和7年度東京都稲城市国民健康保険事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第15号議案",
+      "name": "令和7年度東京都稲城市一般会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第14号議案",
+      "name": "令和6年度東京都稲城市病院事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第13号議案",
+      "name": "令和6年度東京都稲城市後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第12号議案",
+      "name": "令和6年度東京都稲城市土地区画整理事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第11号議案",
+      "name": "令和6年度東京都稲城市国民健康保険事業特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第10号議案",
+      "name": "令和6年度東京都稲城市一般会計補正予算(第8号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第9号議案",
+      "name": "稲城市家庭的保育事業等の設備及び運営に関する認可基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第8号議案",
+      "name": "稲城市一般職の職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第7号議案",
+      "name": "稲城市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第6号議案",
+      "name": "刑法等の一部を改正する法律等の施行に伴う関係条例の整理に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第5号議案",
+      "name": "稲城市後期高齢者医療高額療養費貸付基金条例及び稲城市後期高齢者医療高額療養費資金貸付条例を廃止する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第4号議案",
+      "name": "稲城市まちづくり推進事業基金条例を廃止する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第3号議案",
+      "name": "稲城市国民健康保険高額療養費貸付基金条例及び稲城市国民健康保険高額療養費資金貸付条例を廃止する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第2号議案",
+      "name": "稲城市国民健康保険財政運営基金条例を廃止する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第1号議案",
+      "name": "稲城市まちづくり条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回稲城市議会定例会",
+      "number": "第1号議案",
+      "name": "稲城市議会個人情報保護条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1011878/1011882.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回稲城市議会定例会",
+      "number": "第79号議案",
+      "name": "稲城市道路線の廃止について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010982.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回稲城市議会定例会",
+      "number": "第78号議案",
+      "name": "稲城市道路線の廃止について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010982.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回稲城市議会定例会",
+      "number": "第77号議案",
+      "name": "稲城市道路線の認定について(稲城南山東部土地区画整理事業関係・7路線))",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010982.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回稲城市議会定例会",
+      "number": "第74号議案",
+      "name": "令和6年度東京都稲城市病院事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010982.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回稲城市議会定例会",
+      "number": "第73号議案",
+      "name": "令和6年度東京都稲城市下水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010982.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回稲城市議会定例会",
+      "number": "第72号議案",
+      "name": "令和6年度東京都稲城市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010982.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回稲城市議会定例会",
+      "number": "第71号議案",
+      "name": "令和6年度東京都稲城市土地区画整理事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010982.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回稲城市議会定例会",
+      "number": "第70号議案",
+      "name": "令和6年度東京都稲城市国民健康保険事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010982.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回稲城市議会定例会",
+      "number": "第69号議案",
+      "name": "令和6年度東京都稲城市一般会計補正予算(第6号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010982.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回稲城市議会定例会",
+      "number": "第68号議案",
+      "name": "稲城市下水道条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010982.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回稲城市議会定例会",
+      "number": "第67号議案",
+      "name": "稲城市公共施設駐車場の管理等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010982.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回稲城市議会定例会",
+      "number": "第66号議案",
+      "name": "稲城市手数料条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010982.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回稲城市議会定例会",
+      "number": "第65号議案",
+      "name": "稲城市市税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010982.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回稲城市議会定例会",
+      "number": "第64号議案",
+      "name": "稲城市一般職の職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010982.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回稲城市議会定例会",
+      "number": "第63号議案",
+      "name": "稲城市情報通信技術を活用した行政の手続等の推進に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010982.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回稲城市議会定例会",
+      "number": "第62号議案",
+      "name": "稲城市個人番号及び特定個人情報の利用に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010982.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回稲城市議会定例会",
+      "number": "第61号議案",
+      "name": "令和6年度東京都稲城市一般会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010983.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回稲城市議会定例会",
+      "number": "第60号議案",
+      "name": "損害賠償の額を定めることについて",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010983.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回稲城市議会定例会",
+      "number": "第53号議案",
+      "name": "令和6年度東京都稲城市介護保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010983.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回稲城市議会定例会",
+      "number": "第52号議案",
+      "name": "令和6年度東京都稲城市国民健康保険事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010983.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回稲城市議会定例会",
+      "number": "第51号議案",
+      "name": "令和6年度東京都稲城市一般会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010983.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回稲城市議会定例会",
+      "number": "第49号議案",
+      "name": "令和5年度東京都稲城市下水道事業会計決算の認定及び利益の処分について",
+      "result": "認定・原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010983.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回稲城市議会定例会",
+      "number": "第43号議案",
+      "name": "稲城市火災予防条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010983.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回稲城市議会定例会",
+      "number": "第42号議案",
+      "name": "稲城市国民健康保険条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010983.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回稲城市議会定例会",
+      "number": "第41号議案",
+      "name": "稲城市職員定数条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010983.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回稲城市議会定例会",
+      "number": "第40号議案",
+      "name": "稲城市個人番号及び特定個人情報の利用に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010983.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回稲城市議会定例会",
+      "number": "第1号議案",
+      "name": "多様な人材の地方議会への参画促進を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010983.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回稲城市議会定例会",
+      "number": "第39号議案",
+      "name": "令和6年度東京都稲城市一般会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010984.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回稲城市議会定例会",
+      "number": "第38号議案",
+      "name": "稲城市道路線の廃止について(坂浜における民間宅地開発関係・1路線)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010984.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回稲城市議会定例会",
+      "number": "第37号議案",
+      "name": "稲城市道路線の廃止について(坂浜における民間宅地開発関係・1路線)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010984.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回稲城市議会定例会",
+      "number": "第36号議案",
+      "name": "稲城市道路線の認定について(電線共同溝路線指定関係・1路線)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010984.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回稲城市議会定例会",
+      "number": "第33号議案",
+      "name": "剪定枝破砕処理車の買入れについて",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010984.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回稲城市議会定例会",
+      "number": "第32号議案",
+      "name": "令和6年度東京都稲城市一般会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010984.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回稲城市議会定例会",
+      "number": "第31号議案",
+      "name": "稲城市市税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010984.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回稲城市議会定例会",
+      "number": "第30号議案",
+      "name": "稲城市職員の公益的法人への派遣に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1010984.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第29号議案",
+      "name": "稲城市市税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第27号議案",
+      "name": "東京都後期高齢者医療広域連合規約の一部を変更する規約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第26号議案",
+      "name": "令和6年度東京都稲城市病院事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第25号議案",
+      "name": "令和6年度東京都稲城市下水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第24号議案",
+      "name": "令和6年度東京都稲城市後期高齢者医療特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第23号議案",
+      "name": "令和6年度東京都稲城市介護保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第22号議案",
+      "name": "令和6年度東京都稲城市土地区画整理事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第21号議案",
+      "name": "令和6年度東京都稲城市国民健康保険事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第20号議案",
+      "name": "令和6年度東京都稲城市一般会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第19号議案",
+      "name": "令和5年度東京都稲城市後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第18号議案",
+      "name": "令和5年度東京都稲城市土地区画整理事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第17号議案",
+      "name": "令和5年度東京都稲城市国民健康保険事業特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第16号議案",
+      "name": "令和5年度東京都稲城市一般会計補正予算(第8号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第15号議案",
+      "name": "稲城市火災予防条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第14号議案",
+      "name": "稲城市病院事業の設置等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第13号議案",
+      "name": "稲城市下水道事業の設置等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第12号議案",
+      "name": "稲城市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第11号議案",
+      "name": "稲城市介護保険条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第10号議案",
+      "name": "稲城市子ども・子育て会議条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第9号議案",
+      "name": "稲城市特定教育・保育施設及び特定地域型保育事業の運営に関する確認基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第8号議案",
+      "name": "稲城市立公民館条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第7号議案",
+      "name": "稲城市手数料条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第6号議案",
+      "name": "稲城市国民健康保険税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第5号議案",
+      "name": "稲城市特別職の職員の給与及び旅費に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第4号議案",
+      "name": "稲城市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第3号議案",
+      "name": "稲城市長等の損害賠償責任の一部免責に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第2号議案",
+      "name": "稲城市印鑑条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回稲城市議会定例会",
+      "number": "第1号議案",
+      "name": "稲城市個人番号及び特定個人情報の利用に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009564/1009565.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第95号議案",
+      "name": "令和5年度東京都稲城市一般会計補正予算(第6号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第94号議案",
+      "name": "損害賠償の額を定めることについて",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第93号議案",
+      "name": "稲城市コミュニティ防災センターの指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第92号議案",
+      "name": "稲城市立公園の指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第91号議案",
+      "name": "稲城市立公園に設置する体育施設の指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第90号議案",
+      "name": "稲城市道路線の廃止について(平尾における民間宅地開発関係・1路線)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第89号議案",
+      "name": "稲城市道路線の廃止について(坂浜における民間宅地開発関係・1路線)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第88号議案",
+      "name": "稲城市道路線の認定について(稲城南山東部土地区画整理事業関係・5路線)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第87号議案",
+      "name": "稲城市道路線の認定について(稲城稲城長沼駅周辺土地区画整理事業関係・3路線)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第86号議案",
+      "name": "令和5年度東京都稲城市下水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第85号議案",
+      "name": "令和5年度東京都稲城市土地区画整理事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第84号議案",
+      "name": "令和5年度東京都稲城市国民健康保険事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第83号議案",
+      "name": "令和5年度東京都稲城市一般会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第82号議案",
+      "name": "稲城市火災予防条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第81号議案",
+      "name": "稲城市学童クラブの設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第80号議案",
+      "name": "稲城市家庭的保育事業等の設備及び運営に関する認可基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第79号議案",
+      "name": "稲城市特定教育・保育施設及び特定地域型保育事業の運営に関する確認基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第78号議案",
+      "name": "稲城市体育施設条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第77号議案",
+      "name": "稲城市国民健康保険税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第76号議案",
+      "name": "稲城市市税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第75号議案",
+      "name": "稲城市一般職の職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第74号議案",
+      "name": "稲城市会計年度任用職員の報酬、費用弁償及び期末手当に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第73号議案",
+      "name": "稲城市職員の公益的法人への派遣に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回稲城市議会定例会",
+      "number": "第72号議案",
+      "name": "稲城市情報通信技術を活用した行政の手続等の推進に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009567.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回稲城市議会定例会",
+      "number": "第71号議案",
+      "name": "消防ポンプ自動車の買入れについて",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009568.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回稲城市議会定例会",
+      "number": "第70号議案",
+      "name": "稲城市立南山小学校校舎及び稲城市南山小学校学童クラブ増築工事請負契約の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009568.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回稲城市議会定例会",
+      "number": "第62号議案",
+      "name": "令和5年度東京都稲城市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009568.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回稲城市議会定例会",
+      "number": "第61号議案",
+      "name": "令和5年度東京都稲城市介護保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009568.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回稲城市議会定例会",
+      "number": "第60号議案",
+      "name": "令和5年度東京都稲城市国民健康保険事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009568.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回稲城市議会定例会",
+      "number": "第59号議案",
+      "name": "令和5年度東京都稲城市一般会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009568.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回稲城市議会定例会",
+      "number": "第58号議案",
+      "name": "令和4年度東京都稲城市病院事業会計決算の認定及び利益の処分について",
+      "result": "認定・原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009568.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回稲城市議会定例会",
+      "number": "第57号議案",
+      "name": "令和4年度東京都稲城市下水道事業会計決算の認定及び利益の処分について",
+      "result": "認定・原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009568.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回稲城市議会定例会",
+      "number": "第51号議案",
+      "name": "稲城市病院事業企業職員の給与の種類及び基準に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009568.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回稲城市議会定例会",
+      "number": "第50号議案",
+      "name": "稲城市立病院使用条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009568.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回稲城市議会定例会",
+      "number": "第49号議案",
+      "name": "稲城市特定教育・保育施設及び特定地域型保育事業の利用者負担額に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009568.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回稲城市議会定例会",
+      "number": "第48号議案",
+      "name": "災害派遣手当等の支給に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009568.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回稲城市議会定例会",
+      "number": "第47号議案",
+      "name": "稲城市一般職の職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009568.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回稲城市議会定例会",
+      "number": "第46号議案",
+      "name": "稲城市発達支援センター分室の指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009569.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回稲城市議会定例会",
+      "number": "第45号議案",
+      "name": "稲城市重症心身障害児(者)等通所施設の指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009569.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回稲城市議会定例会",
+      "number": "第32号議案",
+      "name": "令和5年度東京都稲城市一般会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009569.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回稲城市議会定例会",
+      "number": "第31号議案",
+      "name": "稲城市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009569.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回稲城市議会定例会",
+      "number": "第30号議案",
+      "name": "稲城市高校生等の医療費の助成に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009569.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回稲城市議会定例会",
+      "number": "第29号議案",
+      "name": "稲城市義務教育就学児の医療費の助成に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009569.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回稲城市議会定例会",
+      "number": "第28号議案",
+      "name": "稲城市市税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009569.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回稲城市議会定例会",
+      "number": "第27号議案",
+      "name": "稲城市発達支援センター条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009569.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回稲城市議会定例会",
+      "number": "第26号議案",
+      "name": "稲城市重症心身障害児(者)等通所施設条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009569.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回稲城市議会定例会",
+      "number": "第20号議案",
+      "name": "令和5年度東京都稲城市一般会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009571.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回稲城市議会定例会",
+      "number": "第19号議案",
+      "name": "損害賠償の額を定めることについて",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009571.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回稲城市議会定例会",
+      "number": "第18号議案",
+      "name": "稲城市立南山小学校校舎及び稲城市南山小学校学童クラブ増築工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009571.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回稲城市議会定例会",
+      "number": "第16号議案",
+      "name": "令和5年度東京都稲城市病院事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009571.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回稲城市議会定例会",
+      "number": "第15号議案",
+      "name": "令和5年度東京都稲城市下水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009571.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回稲城市議会定例会",
+      "number": "第14号議案",
+      "name": "令和5年度東京都稲城市後期高齢者医療特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009571.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回稲城市議会定例会",
+      "number": "第13号議案",
+      "name": "令和5年度東京都稲城市介護保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009571.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回稲城市議会定例会",
+      "number": "第12号議案",
+      "name": "令和5年度東京都稲城市土地区画整理事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009571.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回稲城市議会定例会",
+      "number": "第11号議案",
+      "name": "令和5年度東京都稲城市国民健康保険事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009571.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回稲城市議会定例会",
+      "number": "第10号議案",
+      "name": "令和5年度東京都稲城市一般会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009571.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回稲城市議会定例会",
+      "number": "第9号議案",
+      "name": "令和4年度東京都稲城市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009571.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回稲城市議会定例会",
+      "number": "第8号議案",
+      "name": "令和4年度東京都稲城市土地区画整理事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009571.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回稲城市議会定例会",
+      "number": "第7号議案",
+      "name": "令和4年度東京都稲城市国民健康保険事業特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009571.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回稲城市議会定例会",
+      "number": "第6号議案",
+      "name": "令和4年度東京都稲城市一般会計補正予算(第7号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009571.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回稲城市議会定例会",
+      "number": "第5号議案",
+      "name": "稲城市国民健康保険条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009571.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回稲城市議会定例会",
+      "number": "第4号議案",
+      "name": "稲城市特定教育・保育施設及び特定地域型保育事業の運営に関する確認基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009571.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回稲城市議会定例会",
+      "number": "第3号議案",
+      "name": "稲城市立学校設置条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009571.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回稲城市議会臨時会",
+      "number": "第2号議案",
+      "name": "稲城市議会委員会条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009570.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回稲城市議会定例会",
+      "number": "第2号議案",
+      "name": "稲城市手数料条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009571.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回稲城市議会定例会",
+      "number": "第1号議案",
+      "name": "稲城市一般職の職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009571.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回稲城市議会定例会",
+      "number": "第1号議案",
+      "name": "稲城市議会個人情報保護条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009566/1009571.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回稲城市議会定例会",
+      "number": "第67号議案",
+      "name": "稲城市道路線の廃止について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009573.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回稲城市議会定例会",
+      "number": "第66号議案",
+      "name": "稲城市道路線の認定について(稲城南山東部土地区画整理事業関係・1路線)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009573.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回稲城市議会定例会",
+      "number": "第65号議案",
+      "name": "稲城市道路線の変更について(稲城南山東部土地区画整理事業関係・1路線)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009573.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回稲城市議会定例会",
+      "number": "第64号議案",
+      "name": "稲城市道路線の認定について(坂浜における民間宅地開発関係・1路線)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009573.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回稲城市議会定例会",
+      "number": "第63号議案",
+      "name": "稲城市道路線の認定について(稲城小田良土地区画整理事業関係・2路線)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009573.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回稲城市議会定例会",
+      "number": "第62号議案",
+      "name": "稲城市道路線の廃止について(稲城小田良土地区画整理事業関係・32路線)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009573.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回稲城市議会定例会",
+      "number": "第61号議案",
+      "name": "令和4年度東京都稲城市下水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009573.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回稲城市議会定例会",
+      "number": "第60号議案",
+      "name": "令和4年度東京都稲城市土地区画整理事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009573.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回稲城市議会定例会",
+      "number": "第59号議案",
+      "name": "令和4年度東京都稲城市国民健康保険事業特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009573.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回稲城市議会定例会",
+      "number": "第58号議案",
+      "name": "令和4年度東京都稲城市一般会計補正予算(第6号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009573.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回稲城市議会定例会",
+      "number": "第57号議案",
+      "name": "稲城市病院事業企業職員の給与の種類及び基準に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009573.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回稲城市議会定例会",
+      "number": "第56号議案",
+      "name": "稲城市子ども・子育て会議条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009573.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回稲城市議会定例会",
+      "number": "第55号議案",
+      "name": "稲城市学童クラブ設置条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009573.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回稲城市議会定例会",
+      "number": "第54号議案",
+      "name": "稲城市立児童館設置条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009573.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回稲城市議会定例会",
+      "number": "第53号議案",
+      "name": "稲城市市税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009573.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回稲城市議会定例会",
+      "number": "第52号議案",
+      "name": "稲城市一般職の職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009573.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回稲城市議会定例会",
+      "number": "第51号議案",
+      "name": "職員の定年の引上げ等に伴う関係条例の整備に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009573.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回稲城市議会定例会",
+      "number": "第50号議案",
+      "name": "稲城市議会議員及び稲城市長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009573.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回稲城市議会定例会",
+      "number": "第49号議案",
+      "name": "稲城市組織条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009573.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回稲城市議会定例会",
+      "number": "第48号議案",
+      "name": "稲城市おやこ包括支援センター条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009573.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回稲城市議会定例会",
+      "number": "第47号議案",
+      "name": "稲城市個人情報保護法施行条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009573.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回稲城市議会定例会",
+      "number": "第46号議案",
+      "name": "令和4年度東京都稲城市一般会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009574.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回稲城市議会定例会",
+      "number": "第44号議案",
+      "name": "令和4年度東京都稲城市介護保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009574.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回稲城市議会定例会",
+      "number": "第43号議案",
+      "name": "令和4年度東京都稲城市国民健康保険事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009574.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回稲城市議会定例会",
+      "number": "第42号議案",
+      "name": "令和4年度東京都稲城市一般会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009574.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回稲城市議会定例会",
+      "number": "第34号議案",
+      "name": "稲城市病院事業の設置等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009574.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回稲城市議会定例会",
+      "number": "第33号議案",
+      "name": "稲城市廃棄物の処理及び再利用の促進に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009574.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回稲城市議会定例会",
+      "number": "第32号議案",
+      "name": "稲城市一般職の職員の育児休業等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009574.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回稲城市議会定例会",
+      "number": "第31号議案",
+      "name": "稲城市個人番号及び特定個人情報の利用に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009574.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回稲城市議会定例会",
+      "number": "第30号議案",
+      "name": "稲城市高校生等の医療費の助成に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009574.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回稲城市議会定例会",
+      "number": "第29号議案",
+      "name": "稲城市まち・ひと・しごと創生基金条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009574.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回稲城市議会定例会",
+      "number": "第28号議案",
+      "name": "稲城市長等の損害賠償責任の一部免責に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009574.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回稲城市議会定例会",
+      "number": "第27号議案",
+      "name": "令和4年度東京都稲城市一般会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009575.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回稲城市議会定例会",
+      "number": "第26号議案",
+      "name": "稲城市道路線の認定について(矢野口における民間宅地開発関係・1路線)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009575.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回稲城市議会定例会",
+      "number": "第22号議案",
+      "name": "循環バス車両の買入れについて",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009575.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回稲城市議会定例会",
+      "number": "第21号議案",
+      "name": "令和4年度東京都稲城市国民健康保険事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009575.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回稲城市議会定例会",
+      "number": "第20号議案",
+      "name": "令和4年度東京都稲城市一般会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009575.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回稲城市議会定例会",
+      "number": "第19号議案",
+      "name": "稲城市市税条例等の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009575.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回稲城市議会定例会",
+      "number": "第18号議案",
+      "name": "専決処分の承認を求めることについて(令和3年度東京都稲城市一般会計補正予算(第11号))",
+      "result": "承認可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009576.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回稲城市議会定例会",
+      "number": "第17号議案",
+      "name": "東京都後期高齢者医療広域連合規約の一部を変更する規約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009576.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回稲城市議会定例会",
+      "number": "第16号議案",
+      "name": "令和4年度東京都稲城市病院事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009576.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回稲城市議会定例会",
+      "number": "第15号議案",
+      "name": "令和4年度東京都稲城市下水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009576.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回稲城市議会定例会",
+      "number": "第14号議案",
+      "name": "令和4年度東京都稲城市後期高齢者医療特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009576.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回稲城市議会定例会",
+      "number": "第13号議案",
+      "name": "令和4年度東京都稲城市介護保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009576.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回稲城市議会定例会",
+      "number": "第12号議案",
+      "name": "令和4年度東京都稲城市土地区画整理事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009576.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回稲城市議会定例会",
+      "number": "第11号議案",
+      "name": "令和4年度東京都稲城市国民健康保険事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009576.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回稲城市議会定例会",
+      "number": "第10号議案",
+      "name": "令和4年度東京都稲城市一般会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009576.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回稲城市議会定例会",
+      "number": "第9号議案",
+      "name": "令和3年度東京都稲城市土地区画整理事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009576.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回稲城市議会定例会",
+      "number": "第8号議案",
+      "name": "令和3年度東京都稲城市国民健康保険事業特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009576.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回稲城市議会定例会",
+      "number": "第7号議案",
+      "name": "令和3年度東京都稲城市一般会計補正予算(第12号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009576.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回稲城市議会定例会",
+      "number": "第6号議案",
+      "name": "稲城市消防団条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009576.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回稲城市議会定例会",
+      "number": "第5号議案",
+      "name": "稲城市国民健康保険条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009576.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回稲城市議会定例会",
+      "number": "第4号議案",
+      "name": "稲城市国民健康保険税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009576.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回稲城市議会定例会",
+      "number": "第3号議案",
+      "name": "稲城市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009576.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回稲城市議会定例会",
+      "number": "第2号議案",
+      "name": "稲城市固定資産評価審査委員会条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009576.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回稲城市議会定例会",
+      "number": "第1号議案",
+      "name": "稲城市特定個人情報の保護に関する特例を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009576.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回稲城市議会定例会",
+      "number": "第1号議案",
+      "name": "ロシアによるウクライナ侵略に抗議する決議",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/ugoki/1009572/1009576.html",
+      "tags": []
+    }
+  ],
+  "checked": "2026-12-26"
+}

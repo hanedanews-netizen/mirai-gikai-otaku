@@ -62,5 +62,5 @@ def sort_ward(w):
 if __name__=="__main__":
     for path in sorted(ROOT.glob("13???/ward.json")):
         ward=sort_ward(json.loads(path.read_text()))
-        print(ward["code"],ward["sources"][0]["title"][:19],(ward["bills"] or [{}])[0].get("number",""))
+        print(ward["code"],(ward["sources"] or [{"title":"未収録"}])[0]["title"][:19],(ward["bills"] or [{}])[0].get("number",""))
         path.write_text(json.dumps(ward,ensure_ascii=False,indent=2)+"\n")

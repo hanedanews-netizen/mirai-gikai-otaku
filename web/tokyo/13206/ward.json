@@ -1,0 +1,5240 @@
+{
+  "code": "13206",
+  "name": "府中市",
+  "url": "https://www.city.fuchu.tokyo.jp/gikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年第4回定例会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第3回定例会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai3kaigiketukekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第2回定例会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回臨時会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8-rinjikaikekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回定例会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第4回定例会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第3回定例会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai3kaigiketukekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回定例会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai2kaigiketukekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回定例会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回臨時会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r71rinjikekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第4回定例会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第3回定例会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第2回定例会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai2kaiteireikaigiketukekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回臨時会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r61rinjikekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回定例会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第4回定例会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第3回定例会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第2回定例会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r5dai2kaigiketukekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回定例会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回臨時会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa5nendai1kaigikesukekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第3回定例会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai3kaiteireikaigiketsukekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第2回定例会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai2kaigiketukekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回臨時会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai1rinjikai.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回定例会議決結果",
+      "url": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    }
+  ],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "122",
+      "name": "府中市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "121",
+      "name": "府中市職員の給与に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "120",
+      "name": "府中市教育委員会教育長の給与、旅費及び職務に専念する義務の特例に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "119",
+      "name": "府中市長、副市長及び常勤監査委員の給与及び旅費支給条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "118",
+      "name": "府中市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "117",
+      "name": "府中市長及び副市長の給料の特例に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "116",
+      "name": "府中市立府中駅南自転車駐車場における指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "115",
+      "name": "府中市市民活動センターにおける指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "114",
+      "name": "府中市立府中第三小学校校舎等改築に伴う外構工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "113",
+      "name": "府中市立四谷文化センター改修等に伴う電気設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "112",
+      "name": "府中市立四谷文化センター改修等工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "111",
+      "name": "府中市民第一野球場及び府中市民庭球場電気設備改修工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "110",
+      "name": "防災行政無線固定系整備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "109",
+      "name": "府中市下水道条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "108",
+      "name": "府中市都市計画税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "107",
+      "name": "府中市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "106",
+      "name": "府中市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "105",
+      "name": "府中市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "104",
+      "name": "府中市基金条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "103",
+      "name": "路面のくぼみによる負傷事故に関する和解について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "17",
+      "name": "国立大学の学費値上げではなく学費値下げに踏み切ることを国に求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "16",
+      "name": "衆議院の比例代表のみの定数削減を行わず、幅広い合意による選挙制度改革を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "15",
+      "name": "国民健康保険への財政支援の拡充を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "14",
+      "name": "包括的性教育を公教育で実践し、子どもの学ぶ権利の保障を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "3",
+      "name": "府中市議会の個人情報の保護に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "96",
+      "name": "令和7年度府中市競走事業会計の剰余金の処分及び決算の認定について",
+      "result": "可決及び認定",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "90",
+      "name": "令和8年度府中市下水道事業会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "89",
+      "name": "令和8年度府中市介護保険特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "88",
+      "name": "令和8年度府中市一般会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "87",
+      "name": "府中市立府中第六小学校校舎等改築に伴う外構工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "86",
+      "name": "府中市立本町保育所移転・新設事業設計・施工業務一括契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "85",
+      "name": "府中市廃棄物の処理及び再生利用に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "84",
+      "name": "府中市議会議員及び府中市長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "83",
+      "name": "府中市道路線の廃止について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "82",
+      "name": "府中市道路線の認定及び廃止について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "81",
+      "name": "府中市道路線の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "13",
+      "name": "米国産生食用ジャガイモの全面輸入解禁の手続は中止し、食の安全と日本の農業を守ることを求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "12",
+      "name": "ICC赤根所長らへの米国制裁に抗議・撤回を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "11",
+      "name": "困難な問題を抱える女性への支援に関する法律の充実を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "10",
+      "name": "多摩地域を対象とした実効性ある民泊対策の推進を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "9",
+      "name": "愛の手帳3度、4度の知的障害者の医療費軽減の早期実施を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "59",
+      "name": "物品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "58",
+      "name": "物品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "57",
+      "name": "物品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "56",
+      "name": "物品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "55",
+      "name": "府中市新庁舎建設工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "54",
+      "name": "旧府中市立八ケ岳府中山荘解体工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "53",
+      "name": "防災行政無線固定系整備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "52",
+      "name": "府中市下水道事業の設置等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "51",
+      "name": "府中市都市計画税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "50",
+      "name": "府中市市税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "49",
+      "name": "府中市印鑑条例及び府中市手数料条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "48",
+      "name": "府中市立図書館条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "47",
+      "name": "府中市立ふるさと府中歴史館条例の一部を改正する等の条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "46",
+      "name": "府中市武蔵国府跡施設条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "45",
+      "name": "府中市長等の損害賠償責任の一部免責に関する条例及び府中市モーターボート競走条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "44",
+      "name": "府中市個人番号の利用に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "43",
+      "name": "自転車交通事故に関する和解について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "42",
+      "name": "東京都市公平委員会共同設置規約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "8",
+      "name": "外国人との共生・多様性社会の確立を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "7",
+      "name": "防衛装備移転三原則の運用指針の見直し及び厳格化を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "6",
+      "name": "質の高い公共サービスの提供を担う地方公共団体職員の人材確保に向けた今後の地方財政充実を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "5",
+      "name": "有人国境離島地域に対する支援拡充及び特別措置法の改正・延長を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "4",
+      "name": "学校給食費無償化に当たり、給食の質と量の確保及び十分な財政措置を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "37",
+      "name": "令和8年度府中市一般会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "34",
+      "name": "令和8年度府中市下水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "33",
+      "name": "令和8年度府中市競走事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "32",
+      "name": "令和8年度府中市公共用地特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "31",
+      "name": "令和8年度府中市介護保険特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "30",
+      "name": "令和8年度府中市後期高齢者医療特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "29",
+      "name": "令和8年度府中市国民健康保険特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "28",
+      "name": "令和8年度府中市一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "27",
+      "name": "令和7年度府中市下水道事業会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "26",
+      "name": "令和7年度府中市競走事業会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "25",
+      "name": "令和7年度府中市公共用地特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "24",
+      "name": "令和7年度府中市介護保険特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "23",
+      "name": "令和7年度府中市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "22",
+      "name": "令和7年度府中市国民健康保険特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "21",
+      "name": "令和7年度府中市一般会計補正予算(第5号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "20",
+      "name": "建物の無償譲渡について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "19",
+      "name": "府中市立府中第三小学校校舎等改築に伴う外構工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "18",
+      "name": "府中市地区計画の区域内における建築物の制限に関する条例及び府中市景観条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "17",
+      "name": "府中市介護保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "16",
+      "name": "府中市国民健康保険税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "15",
+      "name": "府中市後期高齢者医療に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "14",
+      "name": "府中市印鑑条例及び府中市手数料条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "13",
+      "name": "府中市立保育所条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "12",
+      "name": "府中市特定乳児等通園支援事業の運営に関する基準を定める条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "11",
+      "name": "府中市消防団に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "10",
+      "name": "府中市職員の給与に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "9",
+      "name": "府中市職員の勤務時間、休日、休暇等に関する条例等の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "8",
+      "name": "府中市行政手続条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "7",
+      "name": "府中市手数料条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "6",
+      "name": "府中市附属機関の設置等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "5",
+      "name": "府中市公契約条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "4",
+      "name": "東京都後期高齢者医療広域連合規約の一部を変更する規約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "3",
+      "name": "2027年度介護保険制度改正に向けた意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "2",
+      "name": "府中市議会委員会条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "2",
+      "name": "米国・イスラエルによるイランへの軍事攻撃及びそれに伴う報復の連鎖に対し、外交努力による即時停戦を求める決議",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "1",
+      "name": "府中市議会会議規則の一部を改正する規則",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "1",
+      "name": "診療録保存期間の延長を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r8dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "112",
+      "name": "府中市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "111",
+      "name": "府中市職員の給与に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "110",
+      "name": "府中市教育委員会教育長の給与、旅費及び職務に専念する義務の特例に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "109",
+      "name": "府中市長、副市長及び常勤監査委員の給与及び旅費支給条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "108",
+      "name": "府中市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "107",
+      "name": "令和7年度府中市競走事業会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "106",
+      "name": "令和7年度府中市一般会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "105",
+      "name": "府中市役所市営駐車場における指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "104",
+      "name": "府中駅南口市営駐車場における指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "103",
+      "name": "府中市立介護予防推進センターにおける指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "102",
+      "name": "府中市立よつや苑高齢者在宅サービスセンターにおける指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "101",
+      "name": "府中市立特別養護老人ホームよつや苑における指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "100",
+      "name": "府中市立あさひ苑高齢者在宅サービスセンターにおける指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "99",
+      "name": "府中市立特別養護老人ホームあさひ苑における指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "98",
+      "name": "府中市立心身障害者福祉センターにおける指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "97",
+      "name": "府中市立府中の森芸術劇場分館における指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "96",
+      "name": "府中市立府中の森芸術劇場における指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "95",
+      "name": "府中市生涯学習センターにおける指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "94",
+      "name": "府中市立本町保育所移転・新設事業設計・施工業務一括契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "93",
+      "name": "府中市立日吉保育所(仮称)新築に伴う電気設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "92",
+      "name": "府中市立日吉保育所(仮称)新築工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "91",
+      "name": "防災行政無線固定系整備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "90",
+      "name": "府中市下水道条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "89",
+      "name": "府中市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "88",
+      "name": "府中市立保育所条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "87",
+      "name": "府中市体育施設条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "86",
+      "name": "府中市職員旅費支給条例等の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "85",
+      "name": "府中市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "84",
+      "name": "府中市基金条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "83",
+      "name": "府中市組織条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "82",
+      "name": "府中市道路線の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "8",
+      "name": "日本政府に「非核三原則」の堅持を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "7",
+      "name": "消費税減税を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "6",
+      "name": "人身取引の厳罰化を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "5",
+      "name": "ゲノム編集食品の表示の義務化を国に求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "76",
+      "name": "令和6年度府中市競走事業会計の剰余金の処分及び決算の認定について",
+      "result": "可決及び認定",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "70",
+      "name": "令和7年度府中市下水道事業会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "69",
+      "name": "令和7年度府中市競走事業会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "68",
+      "name": "令和7年度府中市介護保険特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "67",
+      "name": "令和7年度府中市一般会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "66",
+      "name": "物品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "65",
+      "name": "物品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "64",
+      "name": "物品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "63",
+      "name": "府中市立府中第三小学校校舎等解体工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "62",
+      "name": "府中市立府中第六小学校校舎等改築に伴う外構工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "61",
+      "name": "府中市地区計画の区域内における建築物の制限に関する条例及び府中市景観条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "60",
+      "name": "府中市立自転車駐車場条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "59",
+      "name": "府中市営駐車場条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "58",
+      "name": "府中市ひとり親家庭等医療費助成条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "57",
+      "name": "府中市子ども医療費助成条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "56",
+      "name": "府中市乳児等通園支援事業の設備及び運営に関する基準を定める条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "55",
+      "name": "府中市職員退職手当条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "54",
+      "name": "府中市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "53",
+      "name": "府中市個人番号の利用に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "52",
+      "name": "府中市道路線の廃止について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "51",
+      "name": "府中市道路線の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "4",
+      "name": "最高裁判決に基づき、対象となる生活保護利用者への速やかな被害回復措置を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議決結果",
+      "number": "49",
+      "name": "絵画の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議決結果",
+      "number": "48",
+      "name": "府中市新庁舎建設工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議決結果",
+      "number": "47",
+      "name": "府中市立本町保育所移転・新設事業設計・施工業務一括契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議決結果",
+      "number": "46",
+      "name": "府中市民球場人工芝化等改修工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議決結果",
+      "number": "45",
+      "name": "府中市下水道条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議決結果",
+      "number": "44",
+      "name": "府中市道路占用料徴収条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議決結果",
+      "number": "43",
+      "name": "府中市市税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r7dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回臨時会議決結果",
+      "number": "40",
+      "name": "府中市長及び副市長の給料の特例に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r71rinjikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "33",
+      "name": "府中市立小学校における国家賠償請求事件に関する和解について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "32",
+      "name": "令和7年度府中市下水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "31",
+      "name": "令和7年度府中市競走事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "30",
+      "name": "令和7年度府中市公共用地特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "29",
+      "name": "令和7年度府中市介護保険特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "28",
+      "name": "令和7年度府中市後期高齢者医療特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "27",
+      "name": "令和7年度府中市国民健康保険特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "26",
+      "name": "令和7年度府中市一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "25",
+      "name": "令和6年度府中市下水道事業会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "24",
+      "name": "令和6年度府中市競走事業会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "23",
+      "name": "令和6年度府中市公共用地特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "22",
+      "name": "令和6年度府中市介護保険特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "21",
+      "name": "令和6年度府中市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "20",
+      "name": "令和6年度府中市国民健康保険特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "19",
+      "name": "令和6年度府中市一般会計補正予算(第5号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "18",
+      "name": "物品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "17",
+      "name": "府中市立府中第三小学校校舎等解体工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "16",
+      "name": "府中市地区計画の区域内における建築物の制限に関する条例等の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "15",
+      "name": "府中市下水道条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "14",
+      "name": "府中市介護保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "13",
+      "name": "府中市市税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "12",
+      "name": "府中市市民協働の推進に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "11",
+      "name": "府中市立学童クラブ条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "10",
+      "name": "府中市公告式条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "9",
+      "name": "府中市職員退職手当条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "8",
+      "name": "府中市職員の給与に関する条例等の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "7",
+      "name": "府中市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "6",
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "5",
+      "name": "府中市情報通信技術を活用した行政の推進に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "4",
+      "name": "府中市個人番号の利用に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "3",
+      "name": "府中市手数料条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "3",
+      "name": "高額療養費制度の自己負担上限額引上げの中止を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "2",
+      "name": "府中市附属機関の設置等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "2",
+      "name": "選択的夫婦別姓制度の法制化に向けた議論の促進を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "1",
+      "name": "府中市議会の個人情報の保護に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "1",
+      "name": "核兵器禁止条約締約国会議へのオブザーバー参加を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R7dai1kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "111",
+      "name": "府中市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "110",
+      "name": "府中市職員の給与に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "109",
+      "name": "府中市教育委員会教育長の給与、旅費及び職務に専念する義務の特例に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "108",
+      "name": "府中市長、副市長及び常勤監査委員の給与及び旅費支給条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "107",
+      "name": "府中市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "106",
+      "name": "令和6年度府中市国民健康保険特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "105",
+      "name": "物品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "104",
+      "name": "府中市立府中第六小学校校舎等改築に伴う空気調和設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "103",
+      "name": "府中市立府中第六小学校校舎等改築に伴う給排水衛生設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "102",
+      "name": "府中市立府中第六小学校校舎等改築に伴う電気設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "101",
+      "name": "府中市立府中第六小学校校舎等改築工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "100",
+      "name": "府中市立府中第三小学校校舎等改築に伴う空気調和設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "99",
+      "name": "府中市立府中第三小学校校舎等改築に伴う給排水衛生設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "98",
+      "name": "府中市立府中第三小学校校舎等改築に伴う電気設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "97",
+      "name": "府中市立府中第三小学校校舎等改築工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "96",
+      "name": "府中市立本町保育所移転・新設事業設計・施工業務一括契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "95",
+      "name": "府中市立府中の森芸術劇場改修に伴う舞台機構設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "94",
+      "name": "府中市立府中の森芸術劇場改修に伴う空気調和設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "93",
+      "name": "府中市立府中の森芸術劇場改修に伴う電気設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "92",
+      "name": "府中市立府中の森芸術劇場改修工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "91",
+      "name": "防災行政無線固定系整備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "90",
+      "name": "府中市国民健康保険税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "89",
+      "name": "府中市職員定数条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "10",
+      "name": "米軍横田基地からのPFOS等流出の可能性の通報を受け立入調査を国に求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "9",
+      "name": "公営競技納付金制度の廃止に関する意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R6dai4kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "85",
+      "name": "令和5年度府中市下水道事業会計の剰余金の処分及び決算の認定について",
+      "result": "可決及び認定",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "84",
+      "name": "令和5年度府中市競走事業会計の剰余金の処分及び決算の認定について",
+      "result": "可決及び認定",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "78",
+      "name": "令和6年度府中市介護保険特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "77",
+      "name": "令和6年度府中市一般会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "76",
+      "name": "物品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "75",
+      "name": "物品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "74",
+      "name": "府中市立教育センター移転整備に伴う空気調和設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "73",
+      "name": "府中市立教育センター移転整備に伴う給排水衛生設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "72",
+      "name": "府中市立教育センター移転整備に伴う電気設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "71",
+      "name": "府中市立教育センター移転整備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "70",
+      "name": "府中市立日吉保育所(仮称)新築に伴う電気設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "69",
+      "name": "府中市立日吉保育所(仮称)新築工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "68",
+      "name": "府中市国民健康保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "67",
+      "name": "府中市立教育センター条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "66",
+      "name": "府中市立八ケ岳府中山荘条例を廃止する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "65",
+      "name": "府中市道路線の廃止について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "64",
+      "name": "府中市道路線の認定及び廃止について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "63",
+      "name": "府中市道路線の認定及び廃止について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "62",
+      "name": "府中市道路線の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "61",
+      "name": "府中市道路線の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "60",
+      "name": "府中市道路線の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "59",
+      "name": "府中市道路線の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "8",
+      "name": "「性犯罪・性暴力被害者のためのワンストップ支援センター」の存続・強化のための安定財源を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "7",
+      "name": "沖縄米空軍兵による少女誘拐・暴行事件に抗議する意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "6",
+      "name": "「土地利用規制法」施行に関して住民への周知、説明を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai3kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "57",
+      "name": "府中市長及び府中市教育委員会教育長の給料の特例に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai2kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "56",
+      "name": "物品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai2kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "55",
+      "name": "物品の買入れの追認について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai2kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "54",
+      "name": "物品の買入れの追認について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai2kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "53",
+      "name": "府中市長及び府中市教育委員会教育長の給料の特例に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai2kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "52",
+      "name": "令和6年度府中市一般会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai2kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "51",
+      "name": "府中市郷土の森博物館本館改修工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai2kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "50",
+      "name": "府中市市税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai2kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "49",
+      "name": "府中市国民健康保険税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai2kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "48",
+      "name": "府中市けやき並木を守り育てる条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai2kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "47",
+      "name": "落枝による車両の損傷に係る損害賠償額の決定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai2kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "5",
+      "name": "自民党による裏金問題の徹底解明と金権腐敗政治の一掃を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai2kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "4",
+      "name": "「共同親権」の運用に関し、子どもの最善の利益の観点に基づいた十分な議論を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai2kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "3",
+      "name": "令和6年度障害福祉サービス等報酬改定の見直しを求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai2kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "2",
+      "name": "地方自治の自主性・自立性が守られることを求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai2kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "38",
+      "name": "府中市市税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "37",
+      "name": "令和6年度府中市下水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "36",
+      "name": "令和6年度府中市競走事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "35",
+      "name": "令和6年度府中市公共用地特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "34",
+      "name": "令和6年度府中市介護保険特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "33",
+      "name": "令和6年度府中市後期高齢者医療特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "32",
+      "name": "令和6年度府中市国民健康保険特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "31",
+      "name": "令和6年度府中市一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "30",
+      "name": "令和5年度府中市下水道事業会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "29",
+      "name": "令和5年度府中市競走事業会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "28",
+      "name": "令和5年度府中市公共用地特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "27",
+      "name": "令和5年度府中市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "26",
+      "name": "令和5年度府中市国民健康保険特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "25",
+      "name": "令和5年度府中市一般会計補正予算(第7号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "24",
+      "name": "府中市の特定の事務を取り扱う郵便局の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "23",
+      "name": "権利の放棄について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "22",
+      "name": "府中市立府中第三小学校校舎等改築に伴う空気調和設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "21",
+      "name": "府中市立府中第三小学校校舎等改築に伴う給排水衛生設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "20",
+      "name": "府中市立府中第三小学校校舎等改築に伴う電気設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "19",
+      "name": "府中市立府中第三小学校校舎等改築工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "18",
+      "name": "府中市立本町保育所移転・新設事業設計・施工業務一括契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "17",
+      "name": "府中市営住宅条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "16",
+      "name": "府中市娯楽・レクリエーション地区建築条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "15",
+      "name": "府中市手話の普及及び障害者の意思疎通の促進に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "14",
+      "name": "府中市介護保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "13",
+      "name": "府中市国民健康保険税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "12",
+      "name": "府中市印鑑条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "11",
+      "name": "府中市学校給食費の徴収に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "10",
+      "name": "府中市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "9",
+      "name": "府中市長等の損害賠償責任の一部免責に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "8",
+      "name": "非常勤職員の報酬、費用弁償、期末手当等に関する条例等の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "7",
+      "name": "府中市基金条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "6",
+      "name": "府中市手数料条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "5",
+      "name": "府中市手数料条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "4",
+      "name": "府中市附属機関の設置等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "3",
+      "name": "下水道使用料の消費税等の納付遅滞に係る損害賠償額の決定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "2",
+      "name": "東京都後期高齢者医療広域連合規約の一部を変更する規約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "1",
+      "name": "訪問介護の処遇改善を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r6dai1kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "133",
+      "name": "令和5年度府中市一般会計補正予算(第5号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "132",
+      "name": "府中市国民健康保険税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "131",
+      "name": "府中市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "130",
+      "name": "府中市職員の給与に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "129",
+      "name": "府中市教育委員会教育長の給与、旅費及び職務に専念する義務の特例に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "128",
+      "name": "府中市長、副市長及び常勤監査委員の給与及び旅費支給条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "127",
+      "name": "府中市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "126",
+      "name": "令和5年度府中市下水道事業会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "125",
+      "name": "府中市郷土の森博物館本館改修に伴う空気調和設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "124",
+      "name": "府中市郷土の森博物館本館改修に伴う給排水衛生設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "123",
+      "name": "府中市郷土の森博物館本館改修に伴う電気設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "122",
+      "name": "府中市郷土の森博物館本館改修工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "121",
+      "name": "防災行政無線固定系整備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "120",
+      "name": "府中市下水道事業の設置等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "119",
+      "name": "府中市都市計画税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "118",
+      "name": "府中市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "117",
+      "name": "府中市災害派遣手当等の支給に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "116",
+      "name": "府中市長等の損害賠償責任の一部免責に関する条例及び府中市モーターボート競走条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "115",
+      "name": "府中市個人番号の利用に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "114",
+      "name": "東京都市公平委員会を共同設置する地方公共団体の数の増加及び東京都市公平委員会共同設置規約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "8",
+      "name": "パレスチナ自治区ガザ地区における即時かつ持続的な人道的休戦を求める決議",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "7",
+      "name": "調布飛行場のさらなる厳格かつ適正な管理運営等を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "6",
+      "name": "旧統一教会による被害救済を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai4kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "111",
+      "name": "令和4年度府中市下水道事業会計の剰余金の処分及び決算の認定について",
+      "result": "可決及び認定",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "110",
+      "name": "令和4年度府中市競走事業会計の剰余金の処分及び決算の認定について",
+      "result": "可決及び認定",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "104",
+      "name": "令和5年度府中市介護保険特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "103",
+      "name": "令和5年度府中市一般会計補正予算(第4号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "102",
+      "name": "建物の譲渡について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "101",
+      "name": "府中市立府中第一中学校渡り廊下等改築工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "100",
+      "name": "府中市立府中第一中学校校舎等改築に伴う外構工事(その2)請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "99",
+      "name": "府中市立府中第六小学校校舎等改築に伴う空気調和設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "98",
+      "name": "府中市立府中第六小学校校舎等改築に伴う給排水衛生設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "97",
+      "name": "府中市立府中第六小学校校舎等改築に伴う電気設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "96",
+      "name": "府中市立府中第六小学校校舎等改築工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "95",
+      "name": "府中市児童発達支援センター(仮称)新築に伴う空気調和設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "94",
+      "name": "府中市児童発達支援センター(仮称)新築に伴う電気設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "93",
+      "name": "府中市児童発達支援センター(仮称)新築工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "92",
+      "name": "府中市立府中の森芸術劇場改修に伴う舞台音響設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "91",
+      "name": "府中市立府中の森芸術劇場改修に伴う舞台照明設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "90",
+      "name": "府中市立府中の森芸術劇場改修に伴う舞台機構設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "89",
+      "name": "府中市立府中の森芸術劇場改修に伴う空気調和設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "88",
+      "name": "府中市立府中の森芸術劇場改修に伴う電気設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "87",
+      "name": "府中市立府中の森芸術劇場改修工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "86",
+      "name": "府中市空家等対策協議会条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "85",
+      "name": "府中市民保養所条例を廃止する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "84",
+      "name": "府中市子ども発達支援センター条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "83",
+      "name": "府中市学校給食費の徴収に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "82",
+      "name": "府中市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "81",
+      "name": "府中市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "80",
+      "name": "府中市職員の給与に関する条例等の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "79",
+      "name": "府中市道路線の認定及び廃止について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "78",
+      "name": "府中市道路線の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "77",
+      "name": "府中市道路線の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai3kaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "54",
+      "name": "令和5年度府中市一般会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r5dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "53",
+      "name": "令和5年度府中市一般会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r5dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "52",
+      "name": "府中市立府中第八小学校校舎等改築に伴う外構工事(その2)請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r5dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "51",
+      "name": "府中市立府中第三小学校校舎等改築に伴う空気調和設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r5dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "50",
+      "name": "府中市立府中第三小学校校舎等改築に伴う給排水衛生設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r5dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "49",
+      "name": "府中市立府中第三小学校校舎等改築に伴う電気設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r5dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "48",
+      "name": "府中市立府中第三小学校校舎等改築工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r5dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "47",
+      "name": "府中市立教育センター移転整備に伴う空気調和設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r5dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "46",
+      "name": "府中市立教育センター移転整備に伴う給排水衛生設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r5dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "45",
+      "name": "府中市立教育センター移転整備に伴う電気設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r5dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "44",
+      "name": "府中市立教育センター移転整備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r5dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "43",
+      "name": "府中市市税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r5dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "42",
+      "name": "府中市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r5dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "41",
+      "name": "府中市手数料条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r5dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "5",
+      "name": "出入国管理及び難民認定法及び日本国との平和条約に基づき日本の国籍を離脱した者等の出入国管理に関する特例法の一部を改正する法律に対し、附帯決議に基づいて見直しを求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r5dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "3",
+      "name": "府中市議会会議規則の一部を改正する規則",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/r5dai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "33",
+      "name": "府中市国民健康保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "32",
+      "name": "令和5年度府中市下水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "31",
+      "name": "令和5年度府中市競走事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "30",
+      "name": "令和5年度府中市公共用地特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "29",
+      "name": "令和5年度府中市介護保険特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "28",
+      "name": "令和5年度府中市後期高齢者医療特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "27",
+      "name": "令和5年度府中市国民健康保険特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "26",
+      "name": "令和5年度府中市一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "25",
+      "name": "令和4年度府中市下水道事業会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "24",
+      "name": "令和4年度府中市競走事業会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "23",
+      "name": "令和4年度府中市公共用地特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "22",
+      "name": "令和4年度府中市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "21",
+      "name": "令和4年度府中市国民健康保険特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "20",
+      "name": "令和4年度府中市一般会計補正予算(第7号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "19",
+      "name": "府中市の特定の事務を取り扱う郵便局の指定の取消しについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "18",
+      "name": "権利の放棄について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "17",
+      "name": "府中市立府中第一中学校渡り廊下等改築工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "16",
+      "name": "府中市立府中第一中学校校舎等改築に伴う外構工事(その2)請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "15",
+      "name": "府中市郷土の森博物館本館改修に伴う空気調和設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "14",
+      "name": "府中市郷土の森博物館本館改修に伴う給排水衛生設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "13",
+      "name": "府中市郷土の森博物館本館改修に伴う電気設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "12",
+      "name": "府中市郷土の森博物館本館改修工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "11",
+      "name": "府中市営住宅条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "10",
+      "name": "府中市民保養所条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "9",
+      "name": "府中市立心身障害者福祉センター条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "8",
+      "name": "府中市国民健康保険税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "7",
+      "name": "府中市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "6",
+      "name": "府中市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "5",
+      "name": "府中市子ども・子育て審議会条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "4",
+      "name": "府中市美術館条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "4",
+      "name": "府中市議会政治倫理条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "3",
+      "name": "府中市いじめ防止対策推進条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "3",
+      "name": "府中市議会政治倫理条例",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "2",
+      "name": "府中市ボートレース企業局職員の給与の種類及び基準に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "2",
+      "name": "府中市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "2",
+      "name": "府中市議会の個人情報の保護に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "1",
+      "name": "府中市附属機関の設置等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "1",
+      "name": "府中市議会委員会条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "1",
+      "name": "府中市議会の個人情報の保護に関する条例",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R5dai1kaiteireikaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "107",
+      "name": "令和4年度府中市一般会計補正予算(第6号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "106",
+      "name": "府中市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "105",
+      "name": "府中市職員の給与に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "104",
+      "name": "府中市教育委員会教育長の給与、旅費及び職務に専念する義務の特例に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "103",
+      "name": "府中市長、副市長及び常勤監査委員の給与及び旅費支給条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "102",
+      "name": "府中市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "101",
+      "name": "物品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "100",
+      "name": "物品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "99",
+      "name": "物品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "98",
+      "name": "物品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "97",
+      "name": "物品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "96",
+      "name": "令和4年度府中市一般会計補正予算(第5号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "95",
+      "name": "令和4年度府中市一般会計補正予算(第4号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "94",
+      "name": "令和4年度府中市競走事業会計における利益積立金及び建設改良積立金の目的外使用について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "93",
+      "name": "府中市立公園における指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "92",
+      "name": "府中市立ふれあい会館における指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "91",
+      "name": "府中市生涯学習センターにおける指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "90",
+      "name": "府中市立府中第一中学校校舎等改築に伴う空気調和設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "89",
+      "name": "府中市立府中第一中学校校舎等改築に伴う給排水衛生設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "88",
+      "name": "府中市立府中第一中学校校舎等改築に伴う電気設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "87",
+      "name": "府中市立府中第一中学校校舎等改築工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "86",
+      "name": "府中市立府中第八小学校校舎等改築に伴う空気調和設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "85",
+      "name": "府中市立府中第八小学校校舎等改築に伴う給排水衛生設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "84",
+      "name": "府中市立府中第八小学校校舎等改築に伴う電気設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "83",
+      "name": "府中市立府中第八小学校校舎等改築工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "82",
+      "name": "府中市立府中第八小学校校舎等改築に伴う外構工事(その2)請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "81",
+      "name": "府中市立府中第六小学校校舎等解体工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "80",
+      "name": "防災行政無線固定系整備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "79",
+      "name": "府中市個人情報の保護に関する法律施行条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "78",
+      "name": "府中市立保育所条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "77",
+      "name": "府中市子ども医療費助成条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "76",
+      "name": "府中市議会議員及び府中市長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "75",
+      "name": "府中市モーターボート競走条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "74",
+      "name": "非常勤職員の報酬、費用弁償、期末手当等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "73",
+      "name": "府中市ボートレース企業局従事員の給与の種類及び基準に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "72",
+      "name": "府中市ボートレース企業局職員の給与の種類及び基準に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "3",
+      "name": "府中市議会会議規則の一部を改正する規則",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "3",
+      "name": "子どもへの新型コロナワクチン接種について、保護者が適切な判断ができるよう十分な情報提供を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai4kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "66",
+      "name": "令和3年度府中市下水道事業会計の剰余金の処分及び決算の認定について",
+      "result": "可決及び認定",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai3kaiteireikaigiketsukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "65",
+      "name": "令和3年度府中市競走事業会計の剰余金の処分及び決算の認定について",
+      "result": "可決及び認定",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai3kaiteireikaigiketsukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "59",
+      "name": "令和4年度府中市介護保険特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai3kaiteireikaigiketsukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "58",
+      "name": "令和4年度府中市一般会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai3kaiteireikaigiketsukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "57",
+      "name": "物品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai3kaiteireikaigiketsukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "51",
+      "name": "府中市立府中第一中学校校舎等改築に伴う空気調和設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai3kaiteireikaigiketsukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "50",
+      "name": "府中市立府中第一中学校校舎等改築に伴う給排水衛生設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai3kaiteireikaigiketsukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "49",
+      "name": "府中市立府中第一中学校校舎等改築に伴う電気設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai3kaiteireikaigiketsukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "48",
+      "name": "府中市立府中第一中学校校舎等改築工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai3kaiteireikaigiketsukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "47",
+      "name": "府中市立府中第八小学校校舎等改築に伴う空気調和設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai3kaiteireikaigiketsukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "46",
+      "name": "府中市立府中第八小学校校舎等改築に伴う給排水衛生設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai3kaiteireikaigiketsukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "45",
+      "name": "府中市立府中第八小学校校舎等改築に伴う電気設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai3kaiteireikaigiketsukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "44",
+      "name": "府中市立府中第八小学校校舎等改築工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai3kaiteireikaigiketsukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "43",
+      "name": "府中市職員退職手当条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai3kaiteireikaigiketsukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "42",
+      "name": "府中市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai3kaiteireikaigiketsukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "41",
+      "name": "地方公務員法の一部を改正する法律の施行に伴う関係条例の整備に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai3kaiteireikaigiketsukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "40",
+      "name": "府中市個人番号の利用に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai3kaiteireikaigiketsukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "39",
+      "name": "府中市手数料条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai3kaiteireikaigiketsukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "38",
+      "name": "府中市情報通信技術を活用した行政の推進に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai3kaiteireikaigiketsukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "37",
+      "name": "府中市道路線の認定及び廃止について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai3kaiteireikaigiketsukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "36",
+      "name": "府中市道路線の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai3kaiteireikaigiketsukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "2",
+      "name": "アスベスト建材製造企業の補償基金への参加・協力に向けた環境整備、建設アスベスト被害全面解決を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/R4dai3kaiteireikaigiketsukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議決結果",
+      "number": "32",
+      "name": "令和4年度府中市一般会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議決結果",
+      "number": "31",
+      "name": "府中市児童発達支援センター(仮称)新築に伴う空気調和設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議決結果",
+      "number": "30",
+      "name": "府中市児童発達支援センター(仮称)新築に伴う電気設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議決結果",
+      "number": "29",
+      "name": "府中市児童発達支援センター(仮称)新築工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議決結果",
+      "number": "28",
+      "name": "府中市市税条例等の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai2kaigiketukekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "23",
+      "name": "府中市職員の給与に関する条例等の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "22",
+      "name": "府中市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "21",
+      "name": "令和4年度府中市下水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "20",
+      "name": "令和4年度府中市競走事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "19",
+      "name": "令和4年度府中市公共用地特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "18",
+      "name": "令和4年度府中市介護保険特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "17",
+      "name": "令和4年度府中市後期高齢者医療特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "16",
+      "name": "令和4年度府中市国民健康保険特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "15",
+      "name": "令和4年度府中市一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "14",
+      "name": "令和3年度府中市下水道事業会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "13",
+      "name": "令和3年度府中市競走事業会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "12",
+      "name": "令和3年度府中市公共用地特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "11",
+      "name": "令和3年度府中市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "10",
+      "name": "令和3年度府中市国民健康保険特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "9",
+      "name": "令和3年度府中市一般会計補正予算(第7号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "8",
+      "name": "西武鉄道多摩川線多磨駅における自由通路整備及び鉄道施設改良に関する施工協定の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "7",
+      "name": "府中市国民健康保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "6",
+      "name": "府中市子育て世代包括支援センター条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "5",
+      "name": "府中市基金条例等の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "4",
+      "name": "府中市附属機関の設置等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "3",
+      "name": "第7次府中市総合計画基本構想の策定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "2",
+      "name": "東京都後期高齢者医療広域連合規約の一部を変更する規約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "2",
+      "name": "「土地利用規制法」の施行に先立ち、丁寧な情報提供と意見聴取を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "1",
+      "name": "府中市議会委員会条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "1",
+      "name": "ロシアによるウクライナ侵攻に対して断固抗議する決議",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/reiwa4nendai1kaiteireikaikekka.html",
+      "tags": []
+    }
+  ],
+  "checked": "2026-12-26"
+}

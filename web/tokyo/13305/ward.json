@@ -1,0 +1,2195 @@
+{
+  "code": "13305",
+  "name": "日の出町",
+  "url": "https://www.town.hinode.tokyo.jp/category/10-0-0-0-0-0-0-0-0-0.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年第1回定例会議案結果",
+      "url": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回臨時会議案結果",
+      "url": "https://www.town.hinode.tokyo.jp/0000004699.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 10
+    },
+    {
+      "year": 2026,
+      "title": "令和8年度議会だより",
+      "url": "https://www.town.hinode.tokyo.jp/0000004702.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第4回定例会議案結果",
+      "url": "https://www.town.hinode.tokyo.jp/0000004698.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第3回定例会議案結果",
+      "url": "https://www.town.hinode.tokyo.jp/0000004468.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回臨時会議案結果",
+      "url": "https://www.town.hinode.tokyo.jp/0000004328.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回定例会議案結果",
+      "url": "https://www.town.hinode.tokyo.jp/0000004329.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回定例会議案結果",
+      "url": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年度議会だより",
+      "url": "https://www.town.hinode.tokyo.jp/0000004279.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第4回定例会議案結果",
+      "url": "https://www.town.hinode.tokyo.jp/0000004136.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第3回定例会議案結果",
+      "url": "https://www.town.hinode.tokyo.jp/0000004135.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第2回定例会議案結果",
+      "url": "https://www.town.hinode.tokyo.jp/0000004134.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回定例会議案結果",
+      "url": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年度議会だより",
+      "url": "https://www.town.hinode.tokyo.jp/0000003932.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第4回定例会議案結果",
+      "url": "https://www.town.hinode.tokyo.jp/0000003801.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第3回定例会議案結果",
+      "url": "https://www.town.hinode.tokyo.jp/0000003800.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第2回定例会議案結果",
+      "url": "https://www.town.hinode.tokyo.jp/0000003602.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回定例会議案結果",
+      "url": "https://www.town.hinode.tokyo.jp/0000003474.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回臨時会議案結果",
+      "url": "https://www.town.hinode.tokyo.jp/0000003799.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年度議会だより",
+      "url": "https://www.town.hinode.tokyo.jp/0000003555.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会議案結果",
+      "url": "https://www.town.hinode.tokyo.jp/0000003373.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第3回定例会議案結果",
+      "url": "https://www.town.hinode.tokyo.jp/0000003355.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第2回定例会議案結果",
+      "url": "https://www.town.hinode.tokyo.jp/0000003188.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回定例会議案結果",
+      "url": "https://www.town.hinode.tokyo.jp/0000003144.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年度議会だより",
+      "url": "https://www.town.hinode.tokyo.jp/0000003162.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    }
+  ],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号20",
+      "name": "令和7年度日の出町下水道事業会計予算",
+      "result": "予算決算常任委員会に付託(3月12日審査)原案可決(3月17日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号19",
+      "name": "令和8年度日の出町後期高齢者医療特別会計予算",
+      "result": "予算決算常任委員会に付託(3月12日審査)原案可決(3月17日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号18",
+      "name": "令和8年度日の出町介護保険特別会計予算",
+      "result": "予算決算常任委員会に付託(3月12日審査)原案可決(3月17日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号17",
+      "name": "令和8年度日の出町国民健康保険特別会計予算",
+      "result": "予算決算常任委員会に付託(3月12日審査)原案可決(3月17日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号16",
+      "name": "令和8年度日の出町一般会計予算",
+      "result": "予算決算常任委員会に付託(3月11日、12日審査)原案可決(3月17日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号15",
+      "name": "令和7年度日の出町下水道事業会計補正予算(第3号)",
+      "result": "予算決算常任委員会に付託(2月27日)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号14",
+      "name": "令和7年度日の出町後期高齢者医療特別会計補正予算(第3号)",
+      "result": "予算決算常任委員会に付託(2月27日)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号13",
+      "name": "令和7年度日の出町介護保険特別会計補正予算(第3号)",
+      "result": "予算決算常任委員会に付託(2月27日)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号12",
+      "name": "令和7年度日の出町国民健康保険特別会計補正予算(第3号)",
+      "result": "予算決算常任委員会に付託(2月27日)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号11",
+      "name": "令和7年度日の出町一般会計補正予算(第6号)",
+      "result": "予算決算常任委員会に付託(2月27日)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号37",
+      "name": "町立平井小学校屋内運動場・特別教室棟改修工事(屋上防水・外壁補修)請負契約の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号36",
+      "name": "財産の取得について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号35",
+      "name": "東京都後期高齢者医療広域連合規約の一部を変更する規約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号34",
+      "name": "あきる野市・日の出町学校給食センター協議会の設置について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号33",
+      "name": "日の出町消防団員の報酬及び費用弁償に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号32",
+      "name": "日の出町消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号31",
+      "name": "日の出町営住宅管理条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号30",
+      "name": "日の出町職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号29",
+      "name": "日の出町職員の給与に関する条例の一部を改正する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号28",
+      "name": "日の出町特別職の職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号27",
+      "name": "日の出町議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号26",
+      "name": "日の出町職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号25",
+      "name": "日の出町青少年問題協議会条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号24",
+      "name": "日の出町組織条例の改正に伴う関係条例の整理に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号23",
+      "name": "日の出町議会政務活動費の交付に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号22",
+      "name": "日の出町道路線の認定について日の出町道路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号21",
+      "name": "西の入・ホオバ沢林道災害復旧工事(令和元年台風19号)請負契約の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号10",
+      "name": "日の出町介護保険条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号9",
+      "name": "日の出町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号8",
+      "name": "日の出町立児童館設置及び管理に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号7",
+      "name": "日の出町国民健康保険税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "議案番号6",
+      "name": "日の出町特定乳児等通園支援事業の運営に関する基準を定める条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案結果",
+      "number": "(議員提出議案第1号)",
+      "name": "日の出町議会委員会条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004700.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回臨時会議案結果",
+      "number": "議案番号2",
+      "name": "日の出町組織条例の全部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004699.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回臨時会議案結果",
+      "number": "議案番号1",
+      "name": "第六次日の出町長期総合計画(基本構想及び前期基本計画)の策定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004699.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案結果",
+      "number": "議案番号76",
+      "name": "令和7年度日の出町下水道事業会計補正予算(第2号)",
+      "result": "予算決算常任委員会に付託(11月28日)原案可決(11月28日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004698.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案結果",
+      "number": "議案番号75",
+      "name": "令和7年度日の出町後期高齢者医療特別会計補正予算(第2号)",
+      "result": "予算決算常任委員会に付託(11月28日)原案可決(11月28日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004698.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案結果",
+      "number": "議案番号74",
+      "name": "令和7年度日の出町介護保険特別会計補正予算(第2号)",
+      "result": "予算決算常任委員会に付託(11月28日)原案可決(11月28日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004698.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案結果",
+      "number": "議案番号73",
+      "name": "令和7年度日の出町国民健康保険特別会計補正予算(第2号)",
+      "result": "予算決算常任委員会に付託(11月28日)原案可決(11月28日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004698.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案結果",
+      "number": "議案番号72",
+      "name": "令和7年度日の出町一般会計補正予算(第3号)",
+      "result": "予算決算常任委員会に付託(11月28日)原案可決(11月28日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004698.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案結果",
+      "number": "議案番号71",
+      "name": "日の出町後期高齢者医療に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004698.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案結果",
+      "number": "議案番号69",
+      "name": "日の出町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004698.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案結果",
+      "number": "議案番号68",
+      "name": "生涯青春の湯・ひので三ツ沢つるつる温泉センター設置及び管理に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004698.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案結果",
+      "number": "議案番号67",
+      "name": "日の出町立学校施設の使用に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004698.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案結果",
+      "number": "議案番号65",
+      "name": "日の出町職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004698.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案結果",
+      "number": "議案番号64",
+      "name": "日の出町特別職の職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004698.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案結果",
+      "number": "議案番号63",
+      "name": "日の出町議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004698.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案結果",
+      "number": "議案番号62",
+      "name": "日の出町議会議員及び日の出町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004698.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案結果",
+      "number": "議案番号61",
+      "name": "日の出町乳児等通園支援事業の設備及び運営に関する基準を定める条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004698.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議案結果",
+      "number": "議案番号54",
+      "name": "令和6年度日の出町下水道事業会計利益の処分及び決算の認定について",
+      "result": "予算決算常任委員会に付託(9月9・10日)原案可決及び認定(9月18日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004468.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議案結果",
+      "number": "議案番号49",
+      "name": "令和7年度日の出町下水道事業会計補正予算(第1号)",
+      "result": "予算決算常任委員会に付託(8月29日)原案可決(8月29日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004468.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議案結果",
+      "number": "議案番号48",
+      "name": "令和7年度日の出町後期高齢者医療特別会計補正予算(第1号)",
+      "result": "予算決算常任委員会に付託(8月29日)原案可決(8月29日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004468.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議案結果",
+      "number": "議案番号47",
+      "name": "令和7年度日の出町介護保険特別会計補正予算(第1号)",
+      "result": "予算決算常任委員会に付託(8月29日)原案可決(8月29日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004468.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議案結果",
+      "number": "議案番号46",
+      "name": "令和7年度日の出町国民健康保険特別会計補正予算(第1号)",
+      "result": "予算決算常任委員会に付託(8月29日)原案可決(8月29日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004468.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議案結果",
+      "number": "議案番号45",
+      "name": "令和7年度日の出町一般会計補正予算(第2号)",
+      "result": "予算決算常任委員会に付託(8月29日)原案可決(8月29日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004468.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議案結果",
+      "number": "議案番号58",
+      "name": "消防ポンプ自動車(第1分団第2部)購入契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004468.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議案結果",
+      "number": "議案番号55",
+      "name": "町立平井小学校屋内運動場・特別教室棟改修工事(屋上防水・外壁補修)請負契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004468.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議案結果",
+      "number": "議案番号44",
+      "name": "日の出町下水道条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004468.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議案結果",
+      "number": "議案番号43",
+      "name": "日の出町こどもの医療費の助成に関する条例等の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004468.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議案結果",
+      "number": "議案番号42",
+      "name": "日の出町職員の育児休業等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004468.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議案結果",
+      "number": "議案番号41",
+      "name": "日の出町職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004468.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議案結果",
+      "number": "議案番号40",
+      "name": "日の出町公共下水道事業審議会条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004468.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案結果",
+      "number": "議案番号36",
+      "name": "日の出町道路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004329.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案結果",
+      "number": "議案番号35",
+      "name": "庁舎等電灯設備・屋外照明設備(LED化)改修工事請負契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004329.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案結果",
+      "number": "議案番号34",
+      "name": "町立小中学校LED照明器具賃貸借契約の締結に伴う財産の取得について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004329.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案結果",
+      "number": "議案番号33",
+      "name": "町立小中学校屋内運動場空調機器賃貸借契約の締結に伴う財産の取得について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004329.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案結果",
+      "number": "議案番号31",
+      "name": "日の出町体育施設の設置及び管理に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004329.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号21",
+      "name": "令和7年度日の出町下水道事業会計予算",
+      "result": "予算決算常任委員会に付託(3月5・6日審査)原案可決(3月11日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号20",
+      "name": "令和7年度日の出町後期高齢者医療特別会計予算",
+      "result": "予算決算常任委員会に付託(3月5・6日審査)原案可決(3月11日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号19",
+      "name": "令和7年度日の出町介護保険特別会計予算",
+      "result": "予算決算常任委員会に付託(3月5・6日審査)原案可決(3月11日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号18",
+      "name": "令和7年度日の出町国民健康保険特別会計予算",
+      "result": "予算決算常任委員会に付託(3月5・6日審査)原案可決(3月11日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号17",
+      "name": "令和7年度日の出町一般会計予算",
+      "result": "予算決算常任委員会に付託(3月5・6日審査)原案可決(3月11日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号16",
+      "name": "令和6年度日の出町下水道事業会計補正予算(第2号)",
+      "result": "予算決算常任委員会に付託(2月26日審査)原案可決(2月26日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号15",
+      "name": "令和6年度日の出町後期高齢者医療特別会計補正予算(第3号)",
+      "result": "予算決算常任委員会に付託(2月26日審査)原案可決(2月26日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号14",
+      "name": "令和6年度日の出町介護保険特別会計補正予算(第3号)",
+      "result": "予算決算常任委員会に付託(2月26日審査)原案可決(2月26日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号13",
+      "name": "令和6年度日の出町国民健康保険特別会計補正予算(第4号)",
+      "result": "予算決算常任委員会に付託(2月26日審査)原案可決(2月26日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号12",
+      "name": "令和6年度日の出町一般会計補正予算(第7号)",
+      "result": "予算決算常任委員会に付託(2月26日審査)原案可決(2月26日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号25",
+      "name": "日の出町家庭的保育事業等の設備及び運営に関する基準を定める条例及び日の出町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号24",
+      "name": "日の出町職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号23",
+      "name": "日の出町職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号22",
+      "name": "日の出町道路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号11",
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号10",
+      "name": "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号9",
+      "name": "日の出町公共物管理条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号8",
+      "name": "日の出町道路占用料等徴収条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号7",
+      "name": "日の出町下水道条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号6",
+      "name": "日の出町都市公園条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号5",
+      "name": "日の出町指定地域密着型サービスの事業の人員、設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号4",
+      "name": "日の出町非常勤特別職の職員の報酬及び費用弁償に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号3",
+      "name": "日の出町国民健康保険税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議案番号2",
+      "name": "日の出町個人情報保護法施行条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案結果",
+      "number": "議員提出議案第1号",
+      "name": "日の出町議会の個人情報の保護に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004234.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案結果",
+      "number": "議案番号67",
+      "name": "令和6年度日の出町下水道事業会計補正予算(第1号)",
+      "result": "予算決算常任委員会に付託(11月29日)原案可決(11月29日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004136.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案結果",
+      "number": "議案番号66",
+      "name": "令和6年度日の出町後期高齢者医療特別会計補正予算(第2号)",
+      "result": "予算決算常任委員会に付託(11月29日)原案可決(11月29日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004136.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案結果",
+      "number": "議案番号65",
+      "name": "令和6年度日の出町介護保険特別会計補正予算(第2号)",
+      "result": "予算決算常任委員会に付託(11月29日)原案可決(11月29日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004136.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案結果",
+      "number": "議案番号64",
+      "name": "令和6年度日の出町国民健康保険特別会計補正予算(第3号)",
+      "result": "予算決算常任委員会に付託(11月29日)原案可決(11月29日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004136.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案結果",
+      "number": "議案番号63",
+      "name": "令和6年度日の出町一般会計補正予算(第5号)",
+      "result": "予算決算常任委員会に付託(11月29日)原案可決(11月29日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004136.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案結果",
+      "number": "議案番号68",
+      "name": "日の出町特別職の職員の給与の特例に関する条例を廃止する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004136.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案結果",
+      "number": "議案番号62",
+      "name": "日の出町職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004136.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案結果",
+      "number": "議案番号61",
+      "name": "日の出町特別職の職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004136.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案結果",
+      "number": "議案番号60",
+      "name": "日の出町議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004136.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案結果",
+      "number": "議員提出議案第2号",
+      "name": "再審法(刑事訴訟法の再審規定)の改正を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004136.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案結果",
+      "number": "議案番号55",
+      "name": "令和5年度日の出町下水道事業会計利益の処分及び決算の認定について",
+      "result": "予算決算常任委員会に付託(8月30日)可決及び認定(9月18日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004135.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案結果",
+      "number": "議案番号50",
+      "name": "令和6年度日の出町後期高齢者医療特別会計補正予算(第1号)",
+      "result": "予算決算常任委員会に付託(8月30日)原案可決(8月30日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004135.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案結果",
+      "number": "議案番号49",
+      "name": "令和6年度日の出町介護保険特別会計補正予算(第1号)",
+      "result": "予算決算常任委員会に付託(8月30日)原案可決(8月30日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004135.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案結果",
+      "number": "議案番号48",
+      "name": "令和6年度日の出町国民健康保険特別会計補正予算(第2号)",
+      "result": "予算決算常任委員会に付託(8月30日)原案可決(8月30日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004135.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案結果",
+      "number": "議案番号47",
+      "name": "令和6年度日の出町一般会計補正予算(第3号)",
+      "result": "予算決算常任委員会に付託(8月30日)原案可決(8月30日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004135.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案結果",
+      "number": "議案番号56",
+      "name": "日の出町職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004135.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案結果",
+      "number": "議案番号46",
+      "name": "日の出町包括的支援事業の実施に関する基準を定める条例等の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004135.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案結果",
+      "number": "議案番号45",
+      "name": "日の出町未来わくわく支援金の支給に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004135.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案結果",
+      "number": "議案番号44",
+      "name": "日の出町国民健康保険条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004135.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案結果",
+      "number": "議案番号43",
+      "name": "日の出町総合計画審議会条例等の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004135.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案結果",
+      "number": "議案番号42",
+      "name": "行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004135.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議案結果",
+      "number": "議案番号39",
+      "name": "令和6年度日の出町一般会計補正予算(第2号)",
+      "result": "予算決算常任委員会に付託(6月17日)原案可決(6月17日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004134.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議案結果",
+      "number": "議案番号36",
+      "name": "令和6年度日の出町一般会計補正予算(第1号)",
+      "result": "予算決算常任委員会に付託(6月3日)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004134.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議案結果",
+      "number": "議案番号38",
+      "name": "庁舎非常用発電機等改修工事請負契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004134.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議案結果",
+      "number": "議案番号37",
+      "name": "令和6年度日の出町国民健康保険特別会計補正予算(第1号)",
+      "result": "予算決算常任委員会に付託(6月日)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004134.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議案結果",
+      "number": "議案番号35",
+      "name": "生涯青春の湯・ひので三ツ沢つるつる温泉センター設置及び管理に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004134.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議案結果",
+      "number": "議案番号34",
+      "name": "ひので三ツ沢つるつる温泉スタンドの設置及び管理に関する条例を廃止する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000004134.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号24",
+      "name": "令和6年度日の出町下水道事業会計予算",
+      "result": "予算決算常任委員会に付託(3月13日審査)原案可決(3月17日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号23",
+      "name": "令和6年度日の出町後期高齢者医療特別会計予算",
+      "result": "予算決算常任委員会に付託(3月13日審査)原案可決(3月17日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号22",
+      "name": "令和6年度日の出町介護保険特別会計予算",
+      "result": "予算決算常任委員会に付託(3月13日審査)原案可決(3月17日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号21",
+      "name": "令和6年度日の出町国民健康保険特別会計予算",
+      "result": "予算決算常任委員会に付託(3月13日審査)原案可決(3月17日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号20",
+      "name": "令和6年度日の出町一般会計予算",
+      "result": "予算決算常任委員会に付託(3月12日、13日審査)原案可決(3月19日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号19",
+      "name": "令和5年度日の出町下水道事業会計補正予算(第4号)",
+      "result": "予算決算常任委員会に付託(2月29日)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号18",
+      "name": "令和5年度日の出町後期高齢者医療特別会計補正予算(第3号)",
+      "result": "予算決算常任委員会に付託(2月29日)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号17",
+      "name": "令和5年度日の出町介護保険特別会計補正予算(第3号)",
+      "result": "予算決算常任委員会に付託(2月29日)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号16",
+      "name": "令和5年度日の出町国民健康保険特別会計補正予算(第3号)",
+      "result": "予算決算常任委員会に付託(2月29日)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号15",
+      "name": "令和5年度日の出町一般会計補正予算(第7号)",
+      "result": "予算決算常任委員会に付託(2月29日)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号28",
+      "name": "日の出町組織条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号27",
+      "name": "あきる野市の公の施設の利用に関する協議について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号26",
+      "name": "東京都後期高齢者医療広域連合規約の一部を変更する規約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号25",
+      "name": "日の出町こども家庭センター整備及び保健センター改修工事請負契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号14",
+      "name": "日の出町長寿化対策人間ドック事業の実施に関する条例を廃止する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号13",
+      "name": "日の出町営住宅管理条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号12",
+      "name": "日の出町下水道事業の設置等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号11",
+      "name": "日の出町指定地域密着型サービスの事業の人員、設備及び運営に関する基準を定める条例等の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号10",
+      "name": "日の出町介護保険条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号9",
+      "name": "日の出町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号8",
+      "name": "日の出町社会福祉委員設置条例及び日の出町子ども・子育て会議条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号7",
+      "name": "日の出町体育施設設置及び管理条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号6",
+      "name": "日の出町事務手数料条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号5",
+      "name": "日の出町国民健康保険税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号4",
+      "name": "日の出町職員の育児休業等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号3",
+      "name": "日の出町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案結果",
+      "number": "議案番号2",
+      "name": "日の出町印鑑条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003892.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議案結果",
+      "number": "議案番号55",
+      "name": "日の出町道路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003800.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議案結果",
+      "number": "議案番号54",
+      "name": "令和5年度町立大久野中学校屋内運動場・特別教室及び特別教室棟屋根改修工事請負契約の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003800.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議案結果",
+      "number": "議案番号53",
+      "name": "小型動力ポンプ積載車(第1分団第1部)購入契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003800.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議案結果",
+      "number": "議案番号52",
+      "name": "生涯青春の湯・ひので三ツ沢つるつる温泉センター外壁等改修工事請負契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003800.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議案結果",
+      "number": "議案番号41",
+      "name": "こども家庭庁設置法の施行に伴う関係法律の整備に関する法律等の施行に伴う関係条例の整備に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003800.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議案結果",
+      "number": "議案番号40",
+      "name": "日の出町長期継続契約を締結することができる契約を定める条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003800.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議案結果",
+      "number": "議員提出議案第3号",
+      "name": "女性差別撤廃条約選択議定書の速やかな批准を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.town.hinode.tokyo.jp/0000003602.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案結果",
+      "number": "議案番号26",
+      "name": "令和5年度日の出町一般会計補正予算(第1号)",
+      "result": "予算決算常任委員会に付託(3月23日審査)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003474.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案結果",
+      "number": "議案番号24",
+      "name": "令和5年度日の出町下水道事業会計予算・付託先予算決算常任委員会に付託(3月14日審査)",
+      "result": "原案可決(3月23日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003474.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案結果",
+      "number": "議案番号22",
+      "name": "令和5年度日の出町介護保険特別会計予算・付託先予算決算常任委員会に付託(3月14日審査)",
+      "result": "原案可決(3月23日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003474.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案結果",
+      "number": "議案番号21",
+      "name": "令和5年度日の出町国民健康保険特別会計予算・付託先予算決算常任委員会に付託(3月14日審査)",
+      "result": "原案可決(3月23日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003474.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案結果",
+      "number": "議案番号20",
+      "name": "令和5年度日の出町一般会計予算・付託先予算決算常任委員会に付託(3月13・14日審査)",
+      "result": "原案可決(3月23日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003474.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案結果",
+      "number": "議案番号23",
+      "name": "令和4年度日の出町後期高齢者医療特別会計予算",
+      "result": "予算決算常任委員会に付託(3月14日審査)・審議結果原案可決(3月23日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003474.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案結果",
+      "number": "議案番号19",
+      "name": "令和4年度日の出町後期高齢者医療特別会計補正予算(第3号)",
+      "result": "予算決算常任委員会に付託(2月28日審査)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003474.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案結果",
+      "number": "議案番号18",
+      "name": "令和4年度日の出町介護保険特別会計補正予算(第3号)",
+      "result": "予算決算常任委員会に付託(2月28日審査)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003474.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案結果",
+      "number": "議案番号17",
+      "name": "令和4年度日の出町下水道事業特別会計補正予算(第3号)",
+      "result": "予算決算常任委員会に付託(2月28日審査)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003474.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案結果",
+      "number": "議案番号16",
+      "name": "令和4年度日の出町国民健康保険特別会計補正予算(第3号)",
+      "result": "予算決算常任委員会に付託(2月28日審査)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003474.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案結果",
+      "number": "議案番号15",
+      "name": "令和4年度日の出町一般会計補正予算(第6号)",
+      "result": "予算決算常任委員会に付託(2月28日審査)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003474.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回臨時会議案結果",
+      "number": "議案番号37",
+      "name": "議場音響システム等購入契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003799.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案結果",
+      "number": "議案番号25",
+      "name": "日の出町道路線の認定について(塩田20号線)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003474.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案結果",
+      "number": "議員提出議案第2号",
+      "name": "敵基地攻撃能力の保有の撤回と対話の外交を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.town.hinode.tokyo.jp/0000003474.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案結果",
+      "number": "議案番号1",
+      "name": "第五次日の出町長期総合計画(後期基本計画)の策定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003474.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案結果",
+      "number": "議員提出議案第1号",
+      "name": "日の出町議会の個人情報の保護に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議案結果",
+      "number": "議案番号73",
+      "name": "令和4年度日の出町後期高齢者医療特別会計補正予算(第2号)",
+      "result": "予算決算常任委員会に付託(11月30日審査)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003373.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議案結果",
+      "number": "議案番号72",
+      "name": "令和4年度日の出町介護保険特別会計補正予算(第2号)",
+      "result": "予算決算常任委員会に付託(11月30日審査)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003373.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議案結果",
+      "number": "議案番号70",
+      "name": "日の出町監査委員条例の全部を改正する条例",
+      "result": "予算決算常任委員会に付託(11月30日審査)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003373.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議案結果",
+      "number": "議案番号74",
+      "name": "舎南側外壁等改修工事請負契約の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003373.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議案結果",
+      "number": "議案番号71",
+      "name": "令和4年度日の出町下水道事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003373.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議案結果",
+      "number": "議案番号68",
+      "name": "日の出町高齢者元気で健康に長生き医療費の助成に関する条例を廃止する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003373.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議案結果",
+      "number": "議案番号65",
+      "name": "日の出町高齢者の医療費の助成に関する条例の全部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003373.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議案結果",
+      "number": "議案番号62",
+      "name": "日の出町議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003373.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議案結果",
+      "number": "議案番号58",
+      "name": "日の出町未来旅立ち支援金の支給に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003373.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議案結果",
+      "number": "議案番号56",
+      "name": "日の出町個人情報保護法施行条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003373.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議案結果",
+      "number": "議案番号47",
+      "name": "令和4年度日の出町後期高齢者医療特別会計補正予算(第1号)",
+      "result": "予算決算常任委員会に付託(8月31日審査)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003355.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議案結果",
+      "number": "議案番号46",
+      "name": "令和4年度日の出町介護保険特別会計補正予算(第1号)",
+      "result": "予算決算常任委員会に付託(8月31日審査)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003355.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議案結果",
+      "number": "議案番号45",
+      "name": "令和4年度日の出町下水道事業特別会計補正予算(第1号)",
+      "result": "予算決算常任委員会に付託(8月31日審査)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003355.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議案結果",
+      "number": "議案番号44",
+      "name": "令和4年度日の出町国民健康保険特別会計補正予算(第1号)",
+      "result": "予算決算常任委員会に付託(8月31日審査)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003355.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議案結果",
+      "number": "議案番号43",
+      "name": "令和4年度日の出町一般会計補正予算(第3号)",
+      "result": "予算決算常任委員会に付託(8月31日審査)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003355.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議案結果",
+      "number": "議員提出議案3号",
+      "name": "日の出町議会会議規則の一部を改正する規則",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003355.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議案結果",
+      "number": "議案番号33",
+      "name": "令和4年度日の出町国民健康保険特別会計補正予算(第1号)",
+      "result": "予算決算常任委員会に付託(5月31日審査)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003188.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議案結果",
+      "number": "議案番号32",
+      "name": "令和4年度日の出町一般会計補正予算(第1号)",
+      "result": "予算決算常任委員会に付託(5月31日審査)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003188.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議案結果",
+      "number": "議案番号35",
+      "name": "日の出町立本宿小学校改修工事(第三期工事)の請負契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003188.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議案結果",
+      "number": "議案番号34",
+      "name": "庁舎南側外壁等改修工事の請負契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003188.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議案結果",
+      "number": "議員提出議案2号",
+      "name": "東京電力福島第一原子力発電所処理水の海洋放出見直しを求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.town.hinode.tokyo.jp/0000003188.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案結果",
+      "number": "議案番号12",
+      "name": "令和4年度日の出町一般会計予算",
+      "result": "予算決算常任委員会に付託(3月10・11日審査)原案可決(3月16日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003144.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案結果",
+      "number": "議案番号14",
+      "name": "令和4年度日の出町下水道事業特別会計予算",
+      "result": "予算決算常任委員会に付託(3月11日審査)原案可決(3月16日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003144.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案結果",
+      "number": "議案番号13",
+      "name": "令和4年度日の出町国民健康保険特別会計予算",
+      "result": "予算決算常任委員会に付託(3月11日審査)原案可決(3月16日)",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003144.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案結果",
+      "number": "議案番号11",
+      "name": "令和3年度日の出町後期高齢者医療特別会計補正予算(第2号)",
+      "result": "予算決算常任委員会に付託(2月28日審査)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003144.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案結果",
+      "number": "議案番号10",
+      "name": "令和3年度日の出町介護保険特別会計補正予算(第3号)",
+      "result": "予算決算常任委員会に付託(2月28日審査)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003144.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案結果",
+      "number": "議案番号9",
+      "name": "令和3年度日の出町下水道事業特別会計補正予算(第3号)",
+      "result": "予算決算常任委員会に付託(2月28日審査)原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003144.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案結果",
+      "number": "議案番号3",
+      "name": "日の出町国民健康保険税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003144.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案結果",
+      "number": "議案番号2",
+      "name": "日の出町職員の育児休業等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003144.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案結果",
+      "number": "議員提出議案1号",
+      "name": "ロシアによるウクライナ侵略を非難する決議",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hinode.tokyo.jp/0000003144.html",
+      "tags": []
+    }
+  ],
+  "checked": "2026-12-26"
+}

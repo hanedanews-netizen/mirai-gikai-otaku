@@ -15,8 +15,8 @@ SEEDS = json.loads((ROOT/"councils.json").read_text())
 NOW = datetime.now(ZoneInfo("Asia/Tokyo"))
 UA = "HanedaNews-CouncilIndex/1.0 (+https://hanedanews.com/)"
 PENDING = re.compile("提出予定|付議予定|上程予定|審議中|審査中|継続審査|審査継続")
-RELATED = re.compile("提出議案|審議案件|議案等|議案一覧|議案の内容|議決|採決表|審議結果|会議結果|定例会|臨時会|定例議会|議案の概要|議案賛否|会議の結果|議案書|付議案件|提出案件")
-EXCLUDE = re.compile("中継|録画|議事録|会議録|陳情|請願|一般質問|傍聴|委員会日程|会議日程|会議予定|通告|だより|カレンダー|動画")
+RELATED = re.compile(r"提出議案|審議案件|議案等|議案一覧|議案の内容|議決|採決表|審議結果|会議結果|定例会|臨時会|定例議会|議案の概要|議案賛否|会議の結果|議案書|付議案件|提出案件|議会だより|議会報|会議録|議事録|議案件名|議案の審議|議案結果|本会議の結果|審査結果一覧|議会の動き|議会臨時会|議会定例会|定\([0-9]+号")
+EXCLUDE = re.compile("中継|録画|陳情|請願|一般質問|傍聴|委員会日程|会議日程|会議予定|通告|カレンダー|動画")
 STATE = re.compile("可決|否決|撤回|廃案|取下|審議中|審査中|継続審査|審査継続|提出予定|付議予定|上程予定")
 
 def clean(t):
@@ -84,6 +84,16 @@ def collect(code):
                 pages.append(item)
                 continue
             soup=BeautifulSoup(body,"html.parser")
+            if code=="13402" and url.endswith("/php/press.php"):
+                item.update(title="広報あおがしま", links={}, rows=[], notices=[])
+                for a in soup.select('a[href]'):
+                    if re.fullmatch(r"koho[0-9]{4}\.pdf",a["href"]):
+                        dest=urljoin(url,"/press/"+a["href"])
+                        item["links"][dest]=clean(a.text)
+                        queue.append((2,dest,clean(a.text)))
+                if not item["links"]:raise ValueError("missing bulletin links")
+                pages.append(item)
+                continue
             if not soup.title:raise ValueError("no title")
             title=clean(soup.title.get_text())[:160]
             item.update(title=title,links={},rows=[],notices=[])
@@ -93,7 +103,9 @@ def collect(code):
                 dest=urldefrag(urljoin(url,a["href"]))[0]
                 t=clean(a.get_text(strip=True) or "".join(i.get("alt","") for i in a.select("img")))
                 if not t or len(t)>155 or not allowed(dest) or not recent(t) or EXCLUDE.search(t):continue
-                if PENDING.search(t) or 'yoteianken' in dest:
+                if code=="13213" and t in {"議会","市議会","東村山市議会","議会事務局"}:
+                    rank=1
+                elif PENDING.search(t) or 'yoteianken' in dest:
                     rank=1
                 elif re.fullmatch(r"令和\d+年度?",t) and str(NOW.year-2018) in t:
                     rank=2
@@ -106,6 +118,13 @@ def collect(code):
                 if re.search("令和"+str(NOW.year-2019)+"年",t):rank+=5
                 if re.search("令和"+str(NOW.year-2018)+"年",t) and "会議結果" in t:rank=2
                 queue.append((rank,dest,t))
+            if code=="13209":
+                for option in soup.select("option[value]"):
+                    value=option["value"]
+                    if re.fullmatch(r"20[0-9]{2}/[0-9]{2}/[0-9]{2},20[0-9]{2}/[0-9]{2}/[0-9]{2},[0-9]+",value) and recent(clean(option.text)):
+                        dest=urljoin(url,"/g07_giketsu.asp?Sflg=2&KAIGI="+value)
+                        item["links"][dest]=clean(option.text)
+                        queue.append((2,dest,clean(option.text)))
             if code in ("13103","13121"):
                 for opt in soup.select('select[name=kaigi] option[value]')[1:4]:
                     val=opt.get("value","")
@@ -116,9 +135,9 @@ def collect(code):
                 row=[clean(c.get_text(" ",strip=True))[:350] for c in tr.find_all(["th","td"],recursive=False)]
                 if row and (re.match("令和[0-9]+年第",row[0]) or STATE.search("".join(row)) or PENDING.search(title) or re.search("第[0-9]+号","".join(row)[:32])):
                     item["rows"].append(row)
-            for tag in soup.select("h2,h3,h4,p,li"):
+            for tag in soup.select("h2,h3,h4,p,li,dd"):
                 text=clean(tag.get_text(strip=True))
-                if 3<len(text)<190 and (PENDING.search(text) or PENDING.search(title) or (code=="13102" and tag.name=="h4")):
+                if 3<len(text)<190 and (PENDING.search(text) or PENDING.search(title) or (code>="13200" and STATE.search(text)) or (code=="13102" and tag.name=="h4")):
                     item["notices"].append(text)
         except Exception as e:
             pages[:] = [p for p in pages if p["url"] != url]

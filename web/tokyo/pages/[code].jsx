@@ -62,7 +62,8 @@ export default function Council({ ward, entries }) {
   const years = [...new Set(ward.sources.map((s) => s.year))];
   const [year, choose] = useState(years[0]);
   const [limit, expand] = useState(20);
-  const [view, show] = useState(records.length ? "bills" : "sources");
+  const latestBills = records.some(b => b.year === years[0]);
+  const [view, show] = useState(latestBills ? "bills" : "sources");
   const bills = view === "bills";
   const inYear = (x) => !year || x.year === year;
   const docs = ward.sources.filter(inYear);
@@ -96,6 +97,7 @@ export default function Council({ ward, entries }) {
               type="button"
               aria-pressed={bills}
               onClick={() => {
+                if (!records.some(inYear)) choose(0);
                 show("bills");
                 reset();
               }}
@@ -111,7 +113,7 @@ export default function Council({ ward, entries }) {
               reset();
             }}
           >
-            議決資料
+            議会資料
           </button>
         </nav>
       </div>
@@ -121,7 +123,7 @@ export default function Council({ ward, entries }) {
           aria-pressed={!active}
           onClick={() => {
             reset();
-            show(records.length ? "bills" : "sources");
+            show(latestBills ? "bills" : "sources");
             choose(years[0]);
           }}
         >
@@ -138,7 +140,7 @@ export default function Council({ ward, entries }) {
           </button>
         ))}
       </nav>
-      {!active && (
+      {!active && years.length > 0 && (
         <nav aria-label="対象年" className="years">
           {[...years, 0].map((y) => (
             <button
@@ -159,10 +161,10 @@ export default function Council({ ward, entries }) {
         </nav>
       )}
       <p className="notice">
-        {active
+        {!years.length ? "議会資料は未収録です。公式サイトをご確認ください。" : active
           ? "公式資料で状況を確認できた議案を、会期をまたいで表示します。"
-          : "新しい会期から表示しています。件数は収録分です。"}
-        {ward.pdfFocus && " 議案一覧はPDFから確認できた一部です。全体は「議決資料」でご覧ください。"}
+          : "新しい会期から表示しています。件数は収録分です。議案ごとの掲載がない会期もあります。"}
+        {ward.pdfFocus && " 議案一覧はPDFから確認できた一部です。全体は「議会資料」でご覧ください。"}
         {ward.checked && (
           <>
             <br />
@@ -170,6 +172,12 @@ export default function Council({ ward, entries }) {
           </>
         )}
       </p>
+      {bills && !active && docs.length > 0 && (
+        <a className="record" href={docs[0].url}>
+          <small>選択した期間の最新資料</small>
+          <strong>{docs[0].title} ↗</strong>
+        </a>
+      )}
       <div className="bar">
         <h2>
           {bills ? "議案" : "資料"}{" "}
@@ -258,7 +266,7 @@ export default function Council({ ward, entries }) {
             <a href={active && ward.agenda ? ward.agenda : ward.url}>
               {active && ward.agenda
                 ? "公式の提出予定案件を見る"
-                : ward.name + "議会で確認する"}{" "}
+                : ward.name + "公式サイトで確認する"}{" "}
               ↗
             </a>
           </p>

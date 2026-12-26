@@ -12,8 +12,12 @@ with sync_playwright() as automation:
     page.on("pageerror", lambda error: errors.append(str(error)))
     page.on("response", lambda r: errors.append(r.url) if r.status >= 400 else None)
     page.goto(base, wait_until="networkidle")
-    assert page.locator(".grid a").count() == 23
-    for code in range(13101, 13124):
+    codes = json.loads((Path(__file__).parent / "councils.json").read_text())
+    assert page.locator(".grid a").count() == len(codes) == 62
+    for label,count in [("島しょ",9),("多摩の町村",4),("多摩の市",26),("23区",23),("すべて",62)]:
+        page.get_by_role("button",name=label).click()
+        assert page.locator(".grid a").count() == count
+    for code in codes:
         ward = json.loads((Path(__file__).parent / str(code) / "ward.json").read_text())
         link = page.locator(".grid a").filter(has_text=ward["name"])
         assert link.evaluate("a => a.href") == f"{base}{code}/"
@@ -29,12 +33,13 @@ with sync_playwright() as automation:
     page.get_by_role("button", name="否決").click()
     page.get_by_text("該当する議案はありません。").wait_for(timeout=3000)
     page.set_viewport_size({"width": 360, "height": 780})
-    for code in range(13101, 13124):
+    for code in codes:
         ward = json.loads((Path(__file__).parent / str(code) / "ward.json").read_text())
         assert page.goto(f"{base}{code}/").status == 200
         assert page.locator("h1").inner_text() == "みらい議会＠" + ward["name"]
         page.wait_for_function("window.next?.router?.isReady")
-        latest = ward["sources"][0]["year"]
+        print(code, flush=True)
+        latest = ward["sources"][0]["year"] if ward["sources"] else None
         current = [b for b in ward["bills"] if b["year"] == latest]
         if current:
             page.wait_for_selector("summary")
@@ -45,7 +50,7 @@ with sync_playwright() as automation:
             page.get_by_role("button", name=label).click()
             assert page.locator("details").count()==min(20,sum(x["status"]==status for x in ward["bills"]))
         page.get_by_role("button", name="最新順").click()
-        page.get_by_role("button", name="議決資料").click()
+        page.get_by_role("button", name="議会資料").click()
         for y in sorted({s["year"] for s in ward["sources"]}, reverse=True):
             page.locator(".years button").filter(has_text=str(y)).click()
             expected = [s["url"] for s in ward["sources"] if s["year"] == y]
@@ -57,8 +62,8 @@ with sync_playwright() as automation:
             page.get_by_role("button",name="さらに表示").click()
             assert page.locator("details").count() == 40
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
-    page.get_by_text("← 23区一覧").click()
+    page.get_by_text("← 自治体一覧").click()
     page.wait_for_url(base)
     assert not errors, errors
     browser.close()
-    print(base, "23 wards OK")
+    print(base, "62 councils OK")
