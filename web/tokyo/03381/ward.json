@@ -10,8 +10,22 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "2026年 議会資料 議会だより第159号",
+      "url": "https://www.town.kanegasaki.iwate.jp/gikai/files/gikaidayori/dayori159.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.kanegasaki.iwate.jp/gikai/files/gikaidayori/dayori159.pdf",
+      "name": "金ケ崎町議会基本条例の制定",
+      "number": ""
+    }
+  ]
 }

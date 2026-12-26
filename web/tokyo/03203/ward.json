@@ -298,6 +298,41 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 70
+    },
+    {
+      "year": 2024,
+      "title": "2024年 大船渡市議会資料（PDF）",
+      "url": "https://www.city.ofunato.iwate.jp/uploads/contents/archive_0000002914_00/34113_65202_misc.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年5月 議会だより",
+      "url": "https://www.city.ofunato.iwate.jp/uploads/contents/archive_0000002929_00/33250_63159_misc.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "2023年 大船渡市議会資料（PDF）",
+      "url": "https://www.city.ofunato.iwate.jp/uploads/contents/archive_0000002952_00/30375_55680_misc.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "2023年 大船渡市議会資料（PDF）",
+      "url": "https://www.city.ofunato.iwate.jp/uploads/contents/archive_0000002958_00/29289_53151_misc.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "2022年 大船渡市議会資料（PDF）",
+      "url": "https://www.city.ofunato.iwate.jp/uploads/contents/archive_0000002988_00/25753_46567_misc.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [
@@ -433,6 +468,51 @@
       "source": "https://www.city.ofunato.iwate.jp/archive/p20250826095400",
       "name": "令和7年度大船渡市一般会計補正予算(第6号)",
       "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.ofunato.iwate.jp/uploads/contents/archive_0000002914_00/34113_65202_misc.pdf",
+      "name": "令和6年度大船渡市後期高齢者医療特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ofunato.iwate.jp/uploads/contents/archive_0000002914_00/34113_65202_misc.pdf",
+      "name": "令和6年度大船渡市一般会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ofunato.iwate.jp/uploads/contents/archive_0000002914_00/34113_65202_misc.pdf",
+      "name": "大船渡市ふるさと納税基金条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ofunato.iwate.jp/uploads/contents/archive_0000002929_00/33250_63159_misc.pdf",
+      "name": "大船渡市議会委員会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ofunato.iwate.jp/uploads/contents/archive_0000002952_00/30375_55680_misc.pdf",
+      "name": "令和5年度一般会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ofunato.iwate.jp/uploads/contents/archive_0000002958_00/29289_53151_misc.pdf",
+      "name": "大船渡市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ofunato.iwate.jp/uploads/contents/archive_0000002958_00/29289_53151_misc.pdf",
+      "name": "令和5年度大船渡市一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ofunato.iwate.jp/uploads/contents/archive_0000002958_00/29289_53151_misc.pdf",
+      "name": "令和4年度大船渡市一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.ofunato.iwate.jp/uploads/contents/archive_0000002988_00/25753_46567_misc.pdf",
+      "name": "令和4年度一般会計補正予算",
+      "number": ""
     }
   ]
 }

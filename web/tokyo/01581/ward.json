@@ -98,6 +98,13 @@
       "topics": ""
     },
     {
+      "year": 2025,
+      "title": "2025年 厚真町議会資料（PDF）",
+      "url": "https://www.town.atsuma.lg.jp/uploaded/attachment/3875.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2024,
       "title": "令和6年第9回厚真町議会臨時会 議決結果",
       "url": "https://www.town.atsuma.lg.jp/uploaded/attachment/3897.pdf",
@@ -184,6 +191,13 @@
       "topics": ""
     },
     {
+      "year": 2023,
+      "title": "2023年 厚真町議会資料（PDF）",
+      "url": "https://www.town.atsuma.lg.jp/uploaded/attachment/3907.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "令和4年版-厚真町議会-北海道厚真町(議会事務局)",
       "url": "https://www.town.atsuma.lg.jp/site/gikai/1572.html",
@@ -192,5 +206,22 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.atsuma.lg.jp/uploaded/attachment/5977.pdf",
+      "name": "査委員会委員の選任",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.atsuma.lg.jp/uploaded/attachment/3875.pdf",
+      "name": "令和7年度厚真町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.atsuma.lg.jp/uploaded/attachment/3907.pdf",
+      "name": "営基金条例の一部改正",
+      "number": ""
+    }
+  ]
 }

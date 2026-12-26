@@ -162,6 +162,48 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会 会議録",
+      "url": "https://www.niikappu.jp/gyose/gikai/pdf/4.12.16gijiroku.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会 会議録",
+      "url": "https://www.niikappu.jp/gyose/gikai/pdf/4.12.13gijiroku.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第3回定例会 会議録",
+      "url": "https://www.niikappu.jp/gyose/gikai/pdf/R4.9.16gijiroku.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第3回定例会 会議録",
+      "url": "https://www.niikappu.jp/gyose/gikai/pdf/R4.9.13gijiroku.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第2回定例会 会議録",
+      "url": "https://www.niikappu.jp/gyose/gikai/pdf/R4.6.21gijiroku.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "2022年 新冠町議会資料（PDF）",
+      "url": "https://www.niikappu.jp/gyose/gikai/pdf/227.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -505,6 +547,86 @@
     {
       "source": "https://www.niikappu.jp/gyose/gikai/pdf/5.12.12gijiroku.pdf",
       "name": "新冠町簡易水道事業の設置等に関する条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.niikappu.jp/gyose/gikai/pdf/4.12.16gijiroku.pdf",
+      "name": "令和4年度新冠町後期高齢者医療特別会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.niikappu.jp/gyose/gikai/pdf/4.12.13gijiroku.pdf",
+      "name": "令和4年度一般会計補正予算について",
+      "number": ""
+    },
+    {
+      "source": "https://www.niikappu.jp/gyose/gikai/pdf/4.12.13gijiroku.pdf",
+      "name": "新冠町職員の給与に関する条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.niikappu.jp/gyose/gikai/pdf/4.12.13gijiroku.pdf",
+      "name": "新冠町特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.niikappu.jp/gyose/gikai/pdf/4.12.13gijiroku.pdf",
+      "name": "新冠町職員の定年等に関する条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.niikappu.jp/gyose/gikai/pdf/4.12.13gijiroku.pdf",
+      "name": "新冠町職員の定年等に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.niikappu.jp/gyose/gikai/pdf/4.12.13gijiroku.pdf",
+      "name": "地方公務員法の一部を改正する法律の施行に伴う関係条例の整備に関する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.niikappu.jp/gyose/gikai/pdf/R4.9.16gijiroku.pdf",
+      "name": "新冠町議会の議員の定数を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.niikappu.jp/gyose/gikai/pdf/R4.9.13gijiroku.pdf",
+      "name": "新冠町職員の育児休業等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.niikappu.jp/gyose/gikai/pdf/R4.9.13gijiroku.pdf",
+      "name": "新冠町公の施設に係る指定管理者の指定",
+      "number": ""
+    },
+    {
+      "source": "https://www.niikappu.jp/gyose/gikai/pdf/R4.9.13gijiroku.pdf",
+      "name": "指定管理者の指定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.niikappu.jp/gyose/gikai/pdf/R4.6.21gijiroku.pdf",
+      "name": "新冠町教育委員会委員の任命について",
+      "number": ""
+    },
+    {
+      "source": "https://www.niikappu.jp/gyose/gikai/pdf/R4.6.21gijiroku.pdf",
+      "name": "令和4年度新冠町一般会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.niikappu.jp/gyose/gikai/pdf/R4.6.21gijiroku.pdf",
+      "name": "新冠町税条例等の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.niikappu.jp/gyose/gikai/pdf/R4.6.21gijiroku.pdf",
+      "name": "新冠町税条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.niikappu.jp/gyose/gikai/pdf/227.pdf",
+      "name": "新冠町生活館条例の一部改正",
       "number": ""
     }
   ]

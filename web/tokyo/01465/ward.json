@@ -40,6 +40,13 @@
       "topics": ""
     },
     {
+      "year": 2023,
+      "title": "2023年 議会資料 →議会だより145号",
+      "url": "https://www.town.kembuchi.hokkaido.jp/wp-content/uploads/f52e54bd24c2f7ac565ba0c7d312e16b.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "絵本の里けんぶち町/人・夢・大地やさしさ奏でる絵本の里けんぶち-→2022年議会だより",
       "url": "https://www.town.kembuchi.hokkaido.jp/%E2%86%92%E3%80%802022%E5%B9%B4%E8%AD%B0%E4%BC%9A%E3%81%A0%E3%82%88%E3%82%8A/",
@@ -48,5 +55,17 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.kembuchi.hokkaido.jp/wp-content/uploads/f52e54bd24c2f7ac565ba0c7d312e16b.pdf",
+      "name": "剣淵町手数料徴収条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kembuchi.hokkaido.jp/wp-content/uploads/f52e54bd24c2f7ac565ba0c7d312e16b.pdf",
+      "name": "剣淵町内水面漁場管理条例の廃止",
+      "number": ""
+    }
+  ]
 }

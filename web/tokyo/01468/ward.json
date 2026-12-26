@@ -138,6 +138,27 @@
       "topics": ""
     },
     {
+      "year": 2023,
+      "title": "2023年 議会資料 議案審議",
+      "url": "https://www.town.shimokawa.hokkaido.jp/section/.assets/230509kaigiroku.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "2023年 下川町議会資料（PDF）",
+      "url": "https://www.town.shimokawa.hokkaido.jp/section/.assets/230606kaigiroku.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "2023年 下川町議会資料（PDF）",
+      "url": "https://www.town.shimokawa.hokkaido.jp/section/.assets/230619kaigiroku.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "しもかわ議会だより第198号(2022年11月発行)",
       "url": "https://www.town.shimokawa.hokkaido.jp/section/2022/11/187-20202.html",
@@ -164,6 +185,27 @@
       "title": "【下川町議会白書-令和4(2022)年定例会版-】.pdf",
       "url": "https://www.town.shimokawa.hokkaido.jp/section/.assets/%E3%80%90%E4%B8%8B%E5%B7%9D%E7%94%BA%E8%AD%B0%E4%BC%9A%E7%99%BD%E6%9B%B8-%EF%BC%8D%E4%BB%A4%E5%92%8C4%282022%29%E5%B9%B4%E5%AE%9A%E4%BE%8B%E4%BC%9A%E7%89%88%EF%BC%8D%E3%80%91-555a78ff.pdf",
       "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "2022年 議会資料 議案審議",
+      "url": "https://www.town.shimokawa.hokkaido.jp/section/.assets/220502kaigiroku.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "2022年 下川町議会資料（PDF）",
+      "url": "https://www.town.shimokawa.hokkaido.jp/section/.assets/220516kaigiroku.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "2022年 下川町議会資料（PDF）",
+      "url": "https://www.town.shimokawa.hokkaido.jp/section/.assets/220524kaigiroku.pdf",
+      "checked": "2026-12-27",
       "topics": ""
     }
   ],
@@ -454,6 +496,76 @@
       "name": "下川町公共下水道の管理等に関する条例の一部を改正する条例",
       "number": "",
       "source": "https://www.town.shimokawa.hokkaido.jp/section/.assets/R06_%E4%B8%8B%E5%B7%9D%E7%94%BA%E8%AD%B0%E4%BC%9A%E7%99%BD%E6%9B%B8.pdf"
+    },
+    {
+      "source": "https://www.town.shimokawa.hokkaido.jp/section/.assets/230509kaigiroku.pdf",
+      "name": "下川町税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimokawa.hokkaido.jp/section/.assets/230509kaigiroku.pdf",
+      "name": "下川町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimokawa.hokkaido.jp/section/.assets/230606kaigiroku.pdf",
+      "name": "令和5年度下川町一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimokawa.hokkaido.jp/section/.assets/230619kaigiroku.pdf",
+      "name": "令和5年度下川町一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimokawa.hokkaido.jp/section/.assets/230619kaigiroku.pdf",
+      "name": "令和5年度下川町介護保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimokawa.hokkaido.jp/section/.assets/230619kaigiroku.pdf",
+      "name": "令和5年度下川町国民健康保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimokawa.hokkaido.jp/section/.assets/230619kaigiroku.pdf",
+      "name": "令和5年度下川町後期高齢者医療特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimokawa.hokkaido.jp/section/.assets/230619kaigiroku.pdf",
+      "name": "令和5年度下川町病院事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimokawa.hokkaido.jp/section/.assets/230619kaigiroku.pdf",
+      "name": "下川町課設置条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimokawa.hokkaido.jp/section/.assets/230619kaigiroku.pdf",
+      "name": "下川町職員特殊勤務手当支給条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimokawa.hokkaido.jp/section/.assets/220502kaigiroku.pdf",
+      "name": "下川町税条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimokawa.hokkaido.jp/section/.assets/220502kaigiroku.pdf",
+      "name": "下川町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimokawa.hokkaido.jp/section/.assets/220516kaigiroku.pdf",
+      "name": "令和4年度下川町一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimokawa.hokkaido.jp/section/.assets/220524kaigiroku.pdf",
+      "name": "下川町特別職の職員の給与等に関する条例の一部を改正する条例",
+      "number": ""
     }
   ]
 }

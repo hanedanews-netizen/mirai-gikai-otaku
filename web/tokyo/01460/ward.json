@@ -2,8 +2,98 @@
   "code": "01460",
   "name": "上富良野町",
   "url": "https://www.town.kamifurano.hokkaido.jp/index.php?id=26",
-  "sources": [],
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年第6回町議会臨時会の開催",
+      "url": "https://www.town.kamifurano.hokkaido.jp/contents/08gikai/0810gikai/topik/20261130rinji6.pdf?updt=20221013",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第4回町議会臨時会の開催",
+      "url": "https://www.town.kamifurano.hokkaido.jp/contents/08gikai/0810gikai/topik/20260715rinji4.pdf?updt=20200228",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第3回町議会臨時会の開催",
+      "url": "https://www.town.kamifurano.hokkaido.jp/contents/08gikai/0810gikai/topik/20260511rinji3.pdf?updt=20211210",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第6回町議会定例会の開催",
+      "url": "https://www.town.kamifurano.hokkaido.jp/contents/08gikai/0810gikai/topik/20251021rinji6.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第5回町議会臨時会の開催",
+      "url": "https://www.town.kamifurano.hokkaido.jp/contents/08gikai/0810gikai/topik/20250715rinji5.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第4回町議会臨時会の開催",
+      "url": "https://www.town.kamifurano.hokkaido.jp/contents/08gikai/0810gikai/topik/20250501rinji4.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    }
+  ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.kamifurano.hokkaido.jp/contents/08gikai/0810gikai/topik/20261130rinji6.pdf?updt=20221013",
+      "name": "令和8年度上富良野町一般会計補正予算(第15号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kamifurano.hokkaido.jp/contents/08gikai/0810gikai/topik/20261130rinji6.pdf?updt=20221013",
+      "name": "令和8年度上富良野町一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kamifurano.hokkaido.jp/contents/08gikai/0810gikai/topik/20261130rinji6.pdf?updt=20221013",
+      "name": "令和8年度上富良野町病院事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kamifurano.hokkaido.jp/contents/08gikai/0810gikai/topik/20260715rinji4.pdf?updt=20200228",
+      "name": "令和8年度上富良野町一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kamifurano.hokkaido.jp/contents/08gikai/0810gikai/topik/20260511rinji3.pdf?updt=20211210",
+      "name": "令和8年度上富良野町一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kamifurano.hokkaido.jp/contents/08gikai/0810gikai/topik/20251021rinji6.pdf",
+      "name": "令和7年度上富良野町一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kamifurano.hokkaido.jp/contents/08gikai/0810gikai/topik/20251021rinji6.pdf",
+      "name": "令和7年度上富良野町一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kamifurano.hokkaido.jp/contents/08gikai/0810gikai/topik/20250715rinji5.pdf",
+      "name": "令和7年度上富良野町一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.kamifurano.hokkaido.jp/contents/08gikai/0810gikai/topik/20250501rinji4.pdf",
+      "name": "令和7年度上富良野町病院事業会計補正予算(第1号)",
+      "number": ""
+    }
+  ]
 }

@@ -12,6 +12,27 @@
       "sequence": 110
     },
     {
+      "year": 2026,
+      "title": "2026年 議会資料 全ページ",
+      "url": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/kotokoto147.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 議会資料 全ページ",
+      "url": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/148gou.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 議会資料 議会だより145号",
+      "url": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/145gou.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "令和7年第2回町議会臨時会議決結果(5月1日)",
       "url": "https://www.town.saroma.hokkaido.jp/gikai/hongikai/giketsukekka/files/01/R70501rinnjigiketu.pdf",
@@ -287,6 +308,146 @@
   "bills": [],
   "checked": "2026-12-26",
   "titleIndex": [
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/kotokoto147.pdf",
+      "name": "令和7年度佐呂間町一般会計補正予算(第12号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/kotokoto147.pdf",
+      "name": "令和7年度佐呂間町国民健康保険特別会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/kotokoto147.pdf",
+      "name": "令和8年度佐呂間町一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/kotokoto147.pdf",
+      "name": "令和8年度佐呂間町一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/kotokoto147.pdf",
+      "name": "令和8年度佐呂間町一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/kotokoto147.pdf",
+      "name": "令和8年度佐呂間町簡易水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/kotokoto147.pdf",
+      "name": "佐呂間町税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/kotokoto147.pdf",
+      "name": "佐呂間町議会議員の議員報酬及び費用弁償等に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/kotokoto147.pdf",
+      "name": "佐呂間町国民健康保険税条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/148gou.pdf",
+      "name": "令和8年度佐呂間町一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/148gou.pdf",
+      "name": "令和8年度佐呂間町国民健康保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/148gou.pdf",
+      "name": "令和8年度佐呂間町介護保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/148gou.pdf",
+      "name": "令和8年度佐呂間町簡易水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/148gou.pdf",
+      "name": "令和8年度佐呂間町公共下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/145gou.pdf",
+      "name": "特別職の給料額及び旅費額並びにその支給条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/145gou.pdf",
+      "name": "職員の給与に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/145gou.pdf",
+      "name": "佐呂間町税条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/145gou.pdf",
+      "name": "令和7年度佐呂間町一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/145gou.pdf",
+      "name": "令和7年度佐呂間町介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/145gou.pdf",
+      "name": "令和7年度佐呂間町簡易水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/145gou.pdf",
+      "name": "令和7年度佐呂間町一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/145gou.pdf",
+      "name": "令和7年度佐呂間町国民健康保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/145gou.pdf",
+      "name": "令和7年度佐呂間町介護保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/145gou.pdf",
+      "name": "令和7年度佐呂間町後期高齢者医療特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/145gou.pdf",
+      "name": "令和7年度佐呂間町簡易水道事業会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/145gou.pdf",
+      "name": "令和7年度佐呂間町公共下水道事業会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/145gou.pdf",
+      "name": "令和7年度佐呂間町一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.saroma.hokkaido.jp/gikai/gikaidayori/gikaidayori2026/files/01/145gou.pdf",
+      "name": "令和7年度佐呂間町簡易水道事業会計補正予算(第2号)",
+      "number": ""
+    },
     {
       "source": "https://www.town.saroma.hokkaido.jp/gikai/hongikai/giketsukekka/files/01/R70501rinnjigiketu.pdf",
       "name": "令和6年度佐呂間町一般会計補正予算(第10号)",

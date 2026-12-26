@@ -4,6 +4,34 @@
   "url": "https://www.vill.fudai.iwate.jp/soshiki/gikai/",
   "sources": [
     {
+      "year": 2026,
+      "title": "令和8年4月 議会だより",
+      "url": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年7月 議会だより",
+      "url": "https://www.vill.fudai.iwate.jp/fs/7/7/0/8/_/_________176____.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年11月 議会だより",
+      "url": "https://www.vill.fudai.iwate.jp/fs/7/8/6/5/_/_________177_.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年2月 議会だより",
+      "url": "https://www.vill.fudai.iwate.jp/fs/6/9/4/9/_/_________174.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "第2回定例会(令和7年3月5日).pdf",
       "url": "https://www.vill.fudai.iwate.jp/fs/7/1/9/2/_/_2_______7_3_5__.pdf",
@@ -87,6 +115,236 @@
   "bills": [],
   "checked": "2026-12-26",
   "titleIndex": [
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "普代村ふるさと応援基金条例の一部を改正する条例",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "令和7年度普代村魚市場事業特別会計補正予算(第1号)",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "令和7年度普代村後期高齢者医療事業特別会計補正予算(第1号)",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "令和7年度普代村国民健康保険特別会計補正予算(第3号)",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "令和7年度普代村一般会計補正予算(第12号)",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "令和8年度普代村下水道事業会計予算",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "令和8年度普代村簡易水道事業会計予算",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "令和8年度普代村休養施設事業特別会計予算",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "令和8年度普代村国民健康保険診療施設特別会計予算",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "令和8年度普代村一般会計予算",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "普代村立義務教育学校設置条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "普代村行政手続条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "令和8年度普代村国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "令和8年度普代村後期高齢者医療事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "令和7年度普代村一般会計補正予算(第11号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "令和7年度普代村一般会計補正予算(第9号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "令和7年度普代村一般会計補正予算(第10号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "令和7年度普代村簡易水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "令和8年度一般会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "令和7年度普代村一般会計補正予算(第13号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "令和7年度普代村国民健康保険特別会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "令和8年度普代村一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "普代村乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "普代村村税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "普代村地域包括支援センターの職員等の基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "普代村火入れに関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "普代村高齢者活動施設及び緑区ふれあい公園に係る指定管理者の指定",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "普代村郷土文化保存伝習施設に係る指定管理者の指定",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/4/7/9/_/_________175_.pdf",
+      "name": "普代村看護・介護・保育職養成奨学資金貸付条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/7/0/8/_/_________176____.pdf",
+      "name": "令和8年度普代村一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/7/0/8/_/_________176____.pdf",
+      "name": "令和8年度普代村下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/7/0/8/_/_________176____.pdf",
+      "name": "令和8年度普代村一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/7/0/8/_/_________176____.pdf",
+      "name": "令和7年度普代村一般会計補正予算(第14号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/8/6/5/_/_________177_.pdf",
+      "name": "令和8年度普代村一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/8/6/5/_/_________177_.pdf",
+      "name": "令和8年度普代村簡易水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/8/6/5/_/_________177_.pdf",
+      "name": "令和8年度普代村下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/7/8/6/5/_/_________177_.pdf",
+      "name": "令和8年度普代村一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/6/9/4/9/_/_________174.pdf",
+      "name": "令和7年度普代村一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/6/9/4/9/_/_________174.pdf",
+      "name": "令和7年度普代村国民健康保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/6/9/4/9/_/_________174.pdf",
+      "name": "令和7年度普代村簡易水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/6/9/4/9/_/_________174.pdf",
+      "name": "令和7年度普代村下水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/6/9/4/9/_/_________174.pdf",
+      "name": "令和7年度普代村一般会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/6/9/4/9/_/_________174.pdf",
+      "name": "令和7年度普代村一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/6/9/4/9/_/_________174.pdf",
+      "name": "令和7年度普代村下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/6/9/4/9/_/_________174.pdf",
+      "name": "普代村議会議員の議員報酬等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill.fudai.iwate.jp/fs/6/9/4/9/_/_________174.pdf",
+      "name": "普代村会計年度任用職員の給与等に関する条例の一部を改正する条例",
+      "number": ""
+    },
     {
       "source": "https://www.vill.fudai.iwate.jp/fs/7/1/9/2/_/_2_______7_3_5__.pdf",
       "name": "令和6年度普代村下水道事業会計補正予算(第1号)",

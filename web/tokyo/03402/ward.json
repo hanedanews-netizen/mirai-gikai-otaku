@@ -82,8 +82,27 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "2025年 平泉町議会資料",
+      "url": "https://www.town.hiraizumi.iwate.jp/%e4%bb%a4%e5%92%8c7%e5%b9%b4%e5%ae%9a%e4%be%8b%e4%bc%9a%ef%bc%97%e6%9c%88%e4%bc%9a%e8%ad%b0-29708/",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.hiraizumi.iwate.jp/%e4%bb%a4%e5%92%8c7%e5%b9%b4%e5%ae%9a%e4%be%8b%e4%bc%9a%ef%bc%97%e6%9c%88%e4%bc%9a%e8%ad%b0-29708/",
+      "name": "令和7年度平泉町一般会計補正予算(第3号)",
+      "number": "議案第34号"
+    },
+    {
+      "source": "https://www.town.hiraizumi.iwate.jp/%e4%bb%a4%e5%92%8c7%e5%b9%b4%e5%ae%9a%e4%be%8b%e4%bc%9a%ef%bc%97%e6%9c%88%e4%bc%9a%e8%ad%b0-29708/",
+      "name": "平泉町行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用等に関する条例の一部を改正する条例",
+      "number": "議案第33号"
+    }
+  ]
 }

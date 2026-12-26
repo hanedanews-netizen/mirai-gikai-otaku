@@ -28,6 +28,13 @@
       "sequence": 60
     },
     {
+      "year": 2026,
+      "title": "2026年 北見市議会資料",
+      "url": "https://www.city.kitami.lg.jp/administration/town/detail.php?content=14110",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "第79号(令和7年第3回定例会)令和7年12月発行",
       "url": "https://www.city.kitami.lg.jp/common/img/content/content_20260824_095138.pdf",
@@ -129,8 +136,77 @@
       "url": "https://www.city.kitami.lg.jp/administration/town/detail.php?content=10718",
       "checked": "2026-12-26",
       "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "2022年 北見市議会資料",
+      "url": "https://www.city.kitami.lg.jp/administration/town/detail.php?content=10859",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.kitami.lg.jp/administration/town/detail.php?content=14110",
+      "name": "常任委員会委員の選任",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kitami.lg.jp/administration/town/detail.php?content=14110",
+      "name": "議会運営委員会委員の選任",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kitami.lg.jp/administration/town/detail.php?content=10859",
+      "name": "北見市職員の給与等に関する条例及び北見市特別職の職員の給与に関する条例の一部を改正する条例",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.kitami.lg.jp/administration/town/detail.php?content=10859",
+      "name": "令和4年度北見市介護保険特別会計補正予算について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.kitami.lg.jp/administration/town/detail.php?content=10859",
+      "name": "令和4年度北見市国民健康保険特別会計補正予算について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.kitami.lg.jp/administration/town/detail.php?content=10859",
+      "name": "令和4年度北見市水道事業会計補正予算について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.kitami.lg.jp/administration/town/detail.php?content=10859",
+      "name": "監査委員の選任について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.kitami.lg.jp/administration/town/detail.php?content=10859",
+      "name": "令和3年度北見市一般会計補正予算について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.kitami.lg.jp/administration/town/detail.php?content=10859",
+      "name": "令和4年度北見市一般会計補正予算について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.kitami.lg.jp/administration/town/detail.php?content=10859",
+      "name": "北見市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kitami.lg.jp/administration/town/detail.php?content=10859",
+      "name": "北見市議会委員会条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kitami.lg.jp/administration/town/detail.php?content=10859",
+      "name": "北見市税条例の一部を改正する条例",
+      "number": ""
+    }
+  ]
 }

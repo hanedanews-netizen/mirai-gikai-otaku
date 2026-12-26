@@ -76,6 +76,27 @@
       "sequence": 20
     },
     {
+      "year": 2025,
+      "title": "令和7年第4回定例会 議会資料",
+      "url": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R7.12teireikai_kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回臨時会 議会資料",
+      "url": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R7.4rinjikai_kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回定例会 議会資料",
+      "url": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R7.3teireikai_kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2024,
       "title": "議会だより 第111号:令和6年11月",
       "url": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/hongi111.pdf",
@@ -106,6 +127,34 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 20
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第4回定例会 議会資料",
+      "url": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R6.12teireikai_kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第3回定例会 議会資料",
+      "url": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R6.9teireikai_kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第2回定例会 議会資料",
+      "url": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R6.6teireikai_kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回定例会 議会資料",
+      "url": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R6.3-1teireikai_kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
     },
     {
       "year": 2023,
@@ -140,6 +189,27 @@
       "sequence": 20
     },
     {
+      "year": 2023,
+      "title": "令和5年第4回定例会 議会資料",
+      "url": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R5.12-1teireikai_kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第3回定例会 議会資料",
+      "url": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R5.9teireikai_kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回臨時会 議会資料",
+      "url": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R5.1rinjikai_kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "議会だより 第103号:令和4年11月",
       "url": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/hongi103.pdf",
@@ -170,6 +240,34 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 20
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会 議会資料",
+      "url": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R4.12teireikai_kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第3回定例会 議会資料",
+      "url": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R4.9teireikai_kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第2回定例会 議会資料",
+      "url": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R4.6-1teireikai_kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回定例会 議会資料",
+      "url": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R4.3teireikai_kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -239,6 +337,186 @@
       "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R8.3.3定例会議案１.pdf",
       "name": "令和7年度本別町一般会計補正予算(第15回)について",
       "number": "議案第10号"
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R7.12teireikai_kekka.pdf",
+      "name": "令和7年度本別町一般会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R7.12teireikai_kekka.pdf",
+      "name": "本別町公営住宅管理条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R7.4rinjikai_kekka.pdf",
+      "name": "本別町税条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R7.4rinjikai_kekka.pdf",
+      "name": "本別町国民健康保険税条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R7.3teireikai_kekka.pdf",
+      "name": "令和6年度本別町一般会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R7.3teireikai_kekka.pdf",
+      "name": "令和7年度本別町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R7.3teireikai_kekka.pdf",
+      "name": "令和7年度本別町水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R7.3teireikai_kekka.pdf",
+      "name": "令和7年度本別町下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R6.12teireikai_kekka.pdf",
+      "name": "本別町立学校設置条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R6.12teireikai_kekka.pdf",
+      "name": "本別町国民健康保険条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R6.9teireikai_kekka.pdf",
+      "name": "地方財政の充実・強化に関する意見書",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R6.6teireikai_kekka.pdf",
+      "name": "令和6年度本別町一般会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R6.3-1teireikai_kekka.pdf",
+      "name": "令和5年度本別町一般会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R6.3-1teireikai_kekka.pdf",
+      "name": "令和6年度本別町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R6.3-1teireikai_kekka.pdf",
+      "name": "令和6年度本別町水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R6.3-1teireikai_kekka.pdf",
+      "name": "令和6年度本別町下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R6.3-1teireikai_kekka.pdf",
+      "name": "本別町介護保険条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R6.3-1teireikai_kekka.pdf",
+      "name": "本別町議会委員会条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R5.12-1teireikai_kekka.pdf",
+      "name": "本別町静山研修センター条例の廃止",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R5.9teireikai_kekka.pdf",
+      "name": "地方財政の充実・強化に関する意見書",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R5.9teireikai_kekka.pdf",
+      "name": "令和5年度本別町一般会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R5.1rinjikai_kekka.pdf",
+      "name": "令和4年度本別町一般会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R5.1rinjikai_kekka.pdf",
+      "name": "本別町役場課設置条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R4.12teireikai_kekka.pdf",
+      "name": "本別町企業誘致条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R4.9teireikai_kekka.pdf",
+      "name": "地方財政の充実・強化に関する意見書",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R4.9teireikai_kekka.pdf",
+      "name": "本別町野田永述育英基金条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R4.9teireikai_kekka.pdf",
+      "name": "本別町の休日を定める条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R4.6-1teireikai_kekka.pdf",
+      "name": "算確保と国民への理解醸成を図る意見書",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R4.6-1teireikai_kekka.pdf",
+      "name": "令和4年度本別町水道事業会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R4.3teireikai_kekka.pdf",
+      "name": "令和3年度本別町水道事業会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R4.3teireikai_kekka.pdf",
+      "name": "令和4年度本別町一般会計予算について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R4.3teireikai_kekka.pdf",
+      "name": "令和4年度本別町国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R4.3teireikai_kekka.pdf",
+      "name": "令和4年度本別町介護保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R4.3teireikai_kekka.pdf",
+      "name": "令和4年度本別町水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R4.3teireikai_kekka.pdf",
+      "name": "本別町国民健康保険税条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.honbetsu.hokkaido.jp/web/parliament/img/R4.3teireikai_kekka.pdf",
+      "name": "本別町小規模企業振興基本条例の制定",
+      "number": ""
     }
   ]
 }

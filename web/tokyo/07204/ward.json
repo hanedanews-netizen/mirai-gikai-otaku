@@ -68,6 +68,34 @@
       "sequence": 100
     },
     {
+      "year": 2025,
+      "title": "令和7年10月提出議案 議会資料",
+      "url": "https://www.city.iwaki.lg.jp/www/contents/1760591491108/simple/giann.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "2025年 いわき市議会資料（PDF）",
+      "url": "https://www.city.iwaki.lg.jp/www/contents/1760591491108/simple/gianntouitirann.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年いわき市議会10月定例会 議会資料",
+      "url": "https://www.city.iwaki.lg.jp/www/contents/1760591491108/simple/teisyutugiann.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "2025年 いわき市議会資料（PDF）",
+      "url": "https://www.city.iwaki.lg.jp/www/contents/1748486105865/simple/gianntouitirann.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2024,
       "title": "令和6年12月定例会の日程",
       "url": "https://www.city.iwaki.lg.jp/www/contents/1733127073716/index.html",
@@ -186,6 +214,13 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 10
+    },
+    {
+      "year": 2022,
+      "title": "令和4年いわき市議会12月定例会 議会資料",
+      "url": "https://www.city.iwaki.lg.jp/www/contents/1001000004942/simple/R412giketukekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -284,6 +319,126 @@
     {
       "source": "https://www.city.iwaki.lg.jp/www/contents/1795668356903/simple/giantouitiran.pdf",
       "name": "令和8年度いわき市下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1760591491108/simple/giann.pdf",
+      "name": "財産取得について",
+      "number": "議案第42号"
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1760591491108/simple/giann.pdf",
+      "name": "工事請負契約の変更について",
+      "number": "議案第41号"
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1760591491108/simple/giann.pdf",
+      "name": "工事請負契約について",
+      "number": "議案第39号"
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1760591491108/simple/gianntouitirann.pdf",
+      "name": "令和7年度いわき市一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1760591491108/simple/gianntouitirann.pdf",
+      "name": "令和7年度いわき市国民健康保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1760591491108/simple/gianntouitirann.pdf",
+      "name": "令和7年度いわき市後期高齢者医療特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1760591491108/simple/gianntouitirann.pdf",
+      "name": "令和7年度いわき市介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1760591491108/simple/gianntouitirann.pdf",
+      "name": "いわき市へき地保育所条例及びいわき市桶売福祉館条例の廃止",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1760591491108/simple/teisyutugiann.pdf",
+      "name": "いわき市市営住宅管理条例の改正売福祉館条例の廃止",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1760591491108/simple/giann.pdf",
+      "name": "いわき市へき地保育所条例及びいわき市桶売福祉館条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1760591491108/simple/giann.pdf",
+      "name": "いわき市重度心身障害児童福祉金支給条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1760591491108/simple/giann.pdf",
+      "name": "いわき市重度心身障害児童福祉金支給条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1760591491108/simple/giann.pdf",
+      "name": "いわき市重度心身障害者福祉金支給条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1760591491108/simple/giann.pdf",
+      "name": "いわき市身体障害者奨学資金支給条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1760591491108/simple/giann.pdf",
+      "name": "いわき市マンションの管理の適正化の推進に関する法律関係手数料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1760591491108/simple/giann.pdf",
+      "name": "いわき市マンションの建替え等の円滑化に関する法律関係手数料条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1760591491108/simple/giann.pdf",
+      "name": "いわき市マンションの管理の適正化の推進に関する法律関係手数料条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1760591491108/simple/giann.pdf",
+      "name": "いわき市市営住宅管理条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1748486105865/simple/gianntouitirann.pdf",
+      "name": "令和7年度いわき市一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1748486105865/simple/gianntouitirann.pdf",
+      "name": "令和7年度いわき市国民健康保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1748486105865/simple/gianntouitirann.pdf",
+      "name": "令和7年度いわき市介護保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1748486105865/simple/gianntouitirann.pdf",
+      "name": "令和7年度いわき市水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1748486105865/simple/gianntouitirann.pdf",
+      "name": "令和7年度いわき市下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1748486105865/simple/gianntouitirann.pdf",
+      "name": "令和7年度いわき市一般会計補正予算(第2号)",
       "number": ""
     },
     {
@@ -534,6 +689,86 @@
     {
       "source": "https://www.city.iwaki.lg.jp/www/contents/1700799707488/simple/gianntoumeiitirann.pdf",
       "name": "令和5年度いわき市下水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1675057759313/files/hourensou200.pdf",
+      "name": "いわき市個人情報の保護に関する法律施行条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1001000004942/simple/R412giketukekka.pdf",
+      "name": "いわき市個人情報の保護に関する法律施行条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1001000004942/simple/R412giketukekka.pdf",
+      "name": "いわき市職員の修学部分休業に関する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1001000004942/simple/R412giketukekka.pdf",
+      "name": "いわき市職員の高齢者部分休業に関する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1001000004942/simple/R412giketukekka.pdf",
+      "name": "いわき市職員の自己啓発等休業に関する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1001000004942/simple/R412giketukekka.pdf",
+      "name": "いわき市職員の配偶者同行休業に関する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1001000004942/simple/R412giketukekka.pdf",
+      "name": "令和4年度いわき市一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1001000004942/simple/R412giketukekka.pdf",
+      "name": "令和4年度いわき市国民健康保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1001000004942/simple/R412giketukekka.pdf",
+      "name": "令和4年度いわき市後期高齢者医療特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1001000004942/simple/R412giketukekka.pdf",
+      "name": "令和4年度いわき市介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1001000004942/simple/R412giketukekka.pdf",
+      "name": "令和4年度いわき市水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1001000004942/simple/R412giketukekka.pdf",
+      "name": "令和4年度いわき市病院事業会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1001000004942/simple/R412giketukekka.pdf",
+      "name": "令和4年度いわき市下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1001000004942/simple/R412giketukekka.pdf",
+      "name": "令和4年度いわき市一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1001000004942/simple/R412giketukekka.pdf",
+      "name": "いわき市議会の個人情報の保護に関する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.iwaki.lg.jp/www/contents/1001000004942/simple/R412giketukekka.pdf",
+      "name": "指定管理者の指定について",
       "number": ""
     }
   ]

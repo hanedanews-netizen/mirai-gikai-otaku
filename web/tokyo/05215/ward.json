@@ -4,6 +4,69 @@
   "url": "https://www.city.semboku.akita.jp/government/assembly/",
   "sources": [
     {
+      "year": 2026,
+      "title": "令和8年第3回仙北市議会臨時会 議会資料",
+      "url": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20260512.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回仙北市議会臨時会 議会資料",
+      "url": "https://www.city.semboku.akita.jp/government/assembly/documents/R8_01_kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 仙北市議会資料（PDF）",
+      "url": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20261221.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 仙北市議会資料（PDF）",
+      "url": "https://www.city.semboku.akita.jp/government/assembly/documents/sanpi_20260626.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 仙北市議会資料（PDF）",
+      "url": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20260930.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 仙北市議会資料（PDF）",
+      "url": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 仙北市議会資料（PDF）",
+      "url": "https://www.city.semboku.akita.jp/government/assembly/documents/sanpi260317.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 仙北市議会資料（PDF）",
+      "url": "https://www.city.semboku.akita.jp/government/assembly/documents/sanpi_20261221.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 仙北市議会資料（PDF）",
+      "url": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20260626.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "令和7年第3回仙北市議会定例会 第3回定例会議員の賛否公表",
       "url": "https://www.city.semboku.akita.jp/government/assembly/documents/sanpi250225.pdf",
@@ -140,6 +203,276 @@
   "bills": [],
   "checked": "2026-12-26",
   "titleIndex": [
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20260512.pdf",
+      "name": "令和7年度仙北市一般会計補正予算(第22号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20260512.pdf",
+      "name": "令和8年度仙北市一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/R8_01_kekka.pdf",
+      "name": "令和7年度仙北市一般会計補正予算(第15号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/R8_01_kekka.pdf",
+      "name": "令和7年度仙北市一般会計補正予算(第16号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/R8_01_kekka.pdf",
+      "name": "令和7年度仙北市一般会計補正予算(第17号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/R8_01_kekka.pdf",
+      "name": "令和7年度仙北市一般会計補正予算(第18号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20261221.pdf",
+      "name": "令和8年度仙北市一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20261221.pdf",
+      "name": "令和8年度仙北市介護保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20261221.pdf",
+      "name": "令和8年度仙北市一般会計補正予算(第9号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20261221.pdf",
+      "name": "令和8年度仙北市介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20261221.pdf",
+      "name": "令和8年度仙北市病院事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20261221.pdf",
+      "name": "令和8年度仙北市水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20261221.pdf",
+      "name": "令和8年度仙北市下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20261221.pdf",
+      "name": "令和8年度仙北市一般会計補正予算(第10号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20261221.pdf",
+      "name": "令和8年度仙北市病院事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20261221.pdf",
+      "name": "仙北市行政組織条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20261221.pdf",
+      "name": "仙北市認可地縁団体印鑑条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20261221.pdf",
+      "name": "仙北市立小中学校条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/sanpi_20260626.pdf",
+      "name": "仙北市公民館条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20260930.pdf",
+      "name": "令和8年度仙北市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20260930.pdf",
+      "name": "令和8年度仙北市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20260930.pdf",
+      "name": "令和8年度仙北市病院事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20260930.pdf",
+      "name": "令和8年度仙北市一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20260930.pdf",
+      "name": "仙北市印鑑条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20260930.pdf",
+      "name": "仙北市総合開発センター条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20260930.pdf",
+      "name": "仙北市福祉センター条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf",
+      "name": "令和7年度仙北市一般会計補正予算(第19号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf",
+      "name": "令和8年度仙北市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf",
+      "name": "令和8年度仙北市国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf",
+      "name": "令和8年度仙北市後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf",
+      "name": "令和8年度仙北市介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf",
+      "name": "令和8年度仙北市病院事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf",
+      "name": "令和8年度仙北市水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf",
+      "name": "令和8年度仙北市下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf",
+      "name": "令和7年度仙北市一般会計補正予算(第20号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf",
+      "name": "令和7年度仙北市後期高齢者医療特別会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf",
+      "name": "令和7年度仙北市病院事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf",
+      "name": "令和7年度仙北市水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf",
+      "name": "令和7年度仙北市下水道事業会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf",
+      "name": "令和7年度仙北市一般会計補正予算(第21号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf",
+      "name": "令和8年度仙北市一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf",
+      "name": "仙北市国民健康保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf",
+      "name": "仙北市企業立地促進条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf",
+      "name": "仙北市道路占用料徴収条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf",
+      "name": "仙北市立図書館条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf",
+      "name": "仙北市都市農村交流施設条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka260317.pdf",
+      "name": "公の施設の指定管理者の指定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/sanpi260317.pdf",
+      "name": "令和7年度仙北市介護保険特別会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/sanpi260317.pdf",
+      "name": "令和7年度仙北市下水道事業会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/sanpi_20261221.pdf",
+      "name": "令和8年度仙北市介護保険特別会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/sanpi_20261221.pdf",
+      "name": "令和8年度仙北市下水道事業会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20260626.pdf",
+      "name": "令和8年度仙北市一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20260626.pdf",
+      "name": "令和8年度仙北市一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.semboku.akita.jp/government/assembly/documents/kekka_20260626.pdf",
+      "name": "仙北市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
     {
       "source": "https://www.city.semboku.akita.jp/government/assembly/documents/sanpi250225.pdf",
       "name": "令和7年度仙北市一般会計補正予算(第1号)",

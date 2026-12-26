@@ -2,7 +2,77 @@
   "code": "02207",
   "name": "三沢市",
   "url": "https://www.city.misawa.lg.jp/index.cfm/24,html",
-  "sources": [],
+  "sources": [
+    {
+      "year": 2024,
+      "title": "令和6年3月 議会だより",
+      "url": "https://www.city.misawa.lg.jp/index.cfm/24,15020,c,html/15020/20240502-100615.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    }
+  ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,15020,c,html/15020/20240502-100615.pdf",
+      "name": "火葬場条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,15020,c,html/15020/20240502-100615.pdf",
+      "name": "令和6年度一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,15020,c,html/15020/20240502-100615.pdf",
+      "name": "手数料条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,15020,c,html/15020/20240502-100615.pdf",
+      "name": "奨学金条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,15020,c,html/15020/20240502-100615.pdf",
+      "name": "アメリカ広場条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,15020,c,html/15020/20240502-100615.pdf",
+      "name": "市民の森条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,15020,c,html/15020/20240502-100615.pdf",
+      "name": "犯罪被害者等支援条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,15020,c,html/15020/20240502-100615.pdf",
+      "name": "水道事業給水条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,15020,c,html/15020/20240502-100615.pdf",
+      "name": "消防本部手数料条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,15020,c,html/15020/20240502-100615.pdf",
+      "name": "市議会委員会条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,15020,c,html/15020/20240502-100615.pdf",
+      "name": "職員の特殊勤務手当に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.misawa.lg.jp/index.cfm/24,15020,c,html/15020/20240502-100615.pdf",
+      "name": "督促手数料廃止に伴う関係条例の整備に関する条例の制定",
+      "number": ""
+    }
+  ]
 }

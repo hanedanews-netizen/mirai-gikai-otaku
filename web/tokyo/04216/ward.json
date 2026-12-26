@@ -195,6 +195,13 @@
       "topics": ""
     },
     {
+      "year": 2024,
+      "title": "とみや議会だより32号",
+      "url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a1025ab7ab8ab02990fb0272872e0723b8ce81c.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2023,
       "title": "議会だより令和5年一覧",
       "url": "https://www.tomiya-city.miyagi.jp/shisei/shigikai/gikaidayori/2023/",
@@ -202,10 +209,24 @@
       "topics": ""
     },
     {
+      "year": 2023,
+      "title": "とみや議会だより28号",
+      "url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/00483c76fd061ba3cb0fbb0308d907f6c0254cbb.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "議会だより令和4年一覧",
       "url": "https://www.tomiya-city.miyagi.jp/shisei/shigikai/gikaidayori/2022/",
       "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "とみや議会だより23号",
+      "url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a7eaeac94eb3c4db7509de1df569c38cfad00e.pdf",
+      "checked": "2026-12-27",
       "topics": ""
     }
   ],
@@ -446,6 +467,56 @@
       "source": "https://www.tomiya-city.miyagi.jp/uploads/pdf/f4489d1014f8567812edb43f704703cb46a757d1.pdf",
       "name": "富谷市市民センター条例の制定について",
       "number": "議案第1号"
+    },
+    {
+      "name": "富谷市都市公園条例の一部改正について",
+      "number": "",
+      "source": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a1025ab7ab8ab02990fb0272872e0723b8ce81c.pdf"
+    },
+    {
+      "name": "富谷市下水道条例の一部改正について",
+      "number": "",
+      "source": "https://www.tomiya-city.miyagi.jp/uploads/pdf/0a1025ab7ab8ab02990fb0272872e0723b8ce81c.pdf"
+    },
+    {
+      "name": "富谷市営墓地条例の制定について",
+      "number": "",
+      "source": "https://www.tomiya-city.miyagi.jp/uploads/pdf/00483c76fd061ba3cb0fbb0308d907f6c0254cbb.pdf"
+    },
+    {
+      "name": "富谷市営愛玩動物霊園条例の制定について",
+      "number": "",
+      "source": "https://www.tomiya-city.miyagi.jp/uploads/pdf/00483c76fd061ba3cb0fbb0308d907f6c0254cbb.pdf"
+    },
+    {
+      "name": "富谷市営墓地等管理運営基金条例の制定について",
+      "number": "",
+      "source": "https://www.tomiya-city.miyagi.jp/uploads/pdf/00483c76fd061ba3cb0fbb0308d907f6c0254cbb.pdf"
+    },
+    {
+      "name": "富谷市後期高齢者医療に関する条例の一部改正",
+      "number": "",
+      "source": "https://www.tomiya-city.miyagi.jp/uploads/pdf/00483c76fd061ba3cb0fbb0308d907f6c0254cbb.pdf"
+    },
+    {
+      "name": "富谷市犯罪被害者等支援条例の制定について",
+      "number": "",
+      "source": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a7eaeac94eb3c4db7509de1df569c38cfad00e.pdf"
+    },
+    {
+      "name": "富谷市個人情報の保護に関する条例の一部改正",
+      "number": "",
+      "source": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a7eaeac94eb3c4db7509de1df569c38cfad00e.pdf"
+    },
+    {
+      "name": "富谷市下水道条例の一部改正について",
+      "number": "",
+      "source": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a7eaeac94eb3c4db7509de1df569c38cfad00e.pdf"
+    },
+    {
+      "name": "富谷市犯罪被害者等支援条例の制定",
+      "number": "",
+      "source": "https://www.tomiya-city.miyagi.jp/uploads/pdf/e3a7eaeac94eb3c4db7509de1df569c38cfad00e.pdf"
     }
   ]
 }

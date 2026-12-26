@@ -36,6 +36,34 @@
       "sequence": 20
     },
     {
+      "year": 2026,
+      "title": "令和8年留萌市議会第4回定例会 議会資料",
+      "url": "https://www.e-rumoi.jp/content/000083254.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年留萌市議会第3回定例会 議会資料",
+      "url": "https://www.e-rumoi.jp/content/000082349.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年留萌市議会第2回定例会 議会資料",
+      "url": "https://www.e-rumoi.jp/content/000081407.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年留萌市議会第1回定例会 議会資料",
+      "url": "https://www.e-rumoi.jp/content/000080476.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "令和7年留萌市議会第4回定例会 第4回定例会議決結果",
       "url": "https://www.e-rumoi.jp/content/000079230.pdf",
@@ -164,6 +192,34 @@
       "sequence": 20
     },
     {
+      "year": 2023,
+      "title": "令和5年留萌市議会第4回定例会 議会資料",
+      "url": "https://www.e-rumoi.jp/content/000070965.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年留萌市議会第2回定例会 議会資料",
+      "url": "https://www.e-rumoi.jp/content/000069580.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年留萌市議会第1回臨時会 議会資料",
+      "url": "https://www.e-rumoi.jp/content/000068658.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年留萌市議会第1回定例会 議会資料",
+      "url": "https://www.e-rumoi.jp/content/000067884.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "議会だより 第146号(令和4年11月号)",
       "url": "https://www.e-rumoi.jp/content/000067377.pdf",
@@ -194,11 +250,284 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 20
+    },
+    {
+      "year": 2022,
+      "title": "令和4年留萌市議会第4回定例会 議会資料",
+      "url": "https://www.e-rumoi.jp/content/000066835.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年留萌市議会第3回定例会 議会資料",
+      "url": "https://www.e-rumoi.jp/content/000066032.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年留萌市議会第2回定例会 議会資料",
+      "url": "https://www.e-rumoi.jp/content/000064609.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年留萌市議会第1回定例会 議会資料",
+      "url": "https://www.e-rumoi.jp/content/000063703.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
   "checked": "2026-12-26",
   "titleIndex": [
+    {
+      "source": "https://www.e-rumoi.jp/content/000081814.pdf",
+      "name": "令和8年度一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081814.pdf",
+      "name": "令和7年度留萌市病院事業会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081814.pdf",
+      "name": "令和8年度留萌市病院事業会計予算について",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081814.pdf",
+      "name": "令和7年度留萌市一般会計補正予算(第11号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081814.pdf",
+      "name": "令和7年度留萌市国民健康保険事業特別会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081814.pdf",
+      "name": "令和7年度留萌市介護保険事業特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081814.pdf",
+      "name": "令和7年度留萌市下水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081814.pdf",
+      "name": "令和7年度留萌市病院事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081814.pdf",
+      "name": "令和8年度留萌市一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081814.pdf",
+      "name": "令和7年度留萌市一般会計補正予算(第10号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081814.pdf",
+      "name": "令和8年度留萌市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081814.pdf",
+      "name": "令和8年度留萌市国民健康保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081814.pdf",
+      "name": "令和8年度留萌市後期高齢者医療事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081814.pdf",
+      "name": "令和8年度留萌市介護保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081814.pdf",
+      "name": "令和8年度留萌市下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081814.pdf",
+      "name": "令和8年度留萌市水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081814.pdf",
+      "name": "留萌市一般職員給与条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081814.pdf",
+      "name": "留萌市暴力追放運動推進協議会街頭啓発運動を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081814.pdf",
+      "name": "留萌市水道事業給水条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081814.pdf",
+      "name": "留萌市都市公園条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081814.pdf",
+      "name": "留萌市観光施設条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081101.pdf",
+      "name": "令和7年度留萌市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081101.pdf",
+      "name": "令和7年度留萌市介護保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081101.pdf",
+      "name": "令和7年度留萌市水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081101.pdf",
+      "name": "令和7年度留萌市病院事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081101.pdf",
+      "name": "令和7年度留萌市一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081101.pdf",
+      "name": "留萌市一般職員給与条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081101.pdf",
+      "name": "留萌市港南コミュニティセンターの指定管理者の指定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081101.pdf",
+      "name": "留萌市観光拠点施設の指定管理者の指定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081101.pdf",
+      "name": "留萌市児童館条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081101.pdf",
+      "name": "留萌市看護師等修学資金貸付条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081101.pdf",
+      "name": "留萌市老人デイサービスセンターの指定管理者の指定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000083254.pdf",
+      "name": "措置の拡充を求める意見書",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000083254.pdf",
+      "name": "婦別姓制度の導入を求める意見書",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000083254.pdf",
+      "name": "キュリティ対策の強化を求める意見書",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000083254.pdf",
+      "name": "令和8年度留萌市下水道事業会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000083254.pdf",
+      "name": "留萌市文化センター等の指定管理者の指定",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000082349.pdf",
+      "name": "留萌市教育委員会委員の任命について",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000082349.pdf",
+      "name": "留萌市行政手続条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081407.pdf",
+      "name": "留萌市公平委員会委員の選任について",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081407.pdf",
+      "name": "留萌市農業委員会委員の任命について",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081407.pdf",
+      "name": "地方財政の充実・強化に関する意見書",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081407.pdf",
+      "name": "ドナーミルクの利用拡大を求める意見書",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081407.pdf",
+      "name": "留萌市事務分掌条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081407.pdf",
+      "name": "留萌市情報公開条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000081407.pdf",
+      "name": "留萌市住宅改修促進助成条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000080476.pdf",
+      "name": "令和7年度留萌市下水道事業会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000080476.pdf",
+      "name": "留萌市家庭的保育事業等の設備及び運営に関議案する基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000080476.pdf",
+      "name": "留萌市下水道条例の一部を改正する条例",
+      "number": ""
+    },
     {
       "source": "https://www.e-rumoi.jp/content/000079230.pdf",
       "name": "留萌市手数料条例の一部を改正する条例",
@@ -297,6 +626,291 @@
     {
       "source": "https://www.e-rumoi.jp/content/000076280.pdf",
       "name": "留萌市学校給食センター設置条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000071422.pdf",
+      "name": "留萌市公平委員会委員の選任について",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000071422.pdf",
+      "name": "令和5年度留萌市一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000071422.pdf",
+      "name": "令和5年度留萌市国民健康保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000071422.pdf",
+      "name": "令和5年度留萌市介護保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000070542.pdf",
+      "name": "留萌市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000069561.pdf",
+      "name": "令和5年度一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000069561.pdf",
+      "name": "令和4年度留萌市一般会計補正予算(第17号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000069561.pdf",
+      "name": "令和4年度留萌市水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000069561.pdf",
+      "name": "令和4年度留萌市病院事業会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000069561.pdf",
+      "name": "令和5年度留萌市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000069561.pdf",
+      "name": "令和5年度留萌市国民健康保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000069561.pdf",
+      "name": "令和5年度留萌市後期高齢者医療事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000069561.pdf",
+      "name": "令和5年度留萌市介護保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000069561.pdf",
+      "name": "令和5年度留萌市病院事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000069563.pdf",
+      "name": "令和4年度一般会計補正予算(第13号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000069563.pdf",
+      "name": "令和4年度留萌市病院事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000069563.pdf",
+      "name": "令和4年度留萌市一般会計補正予算(第9号)について",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000069563.pdf",
+      "name": "令和4年度留萌市一般会計補正予算(第8号)について",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000069563.pdf",
+      "name": "令和4年度一般会計補正予算(第11号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000069563.pdf",
+      "name": "留萌市一般職員給与条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000070965.pdf",
+      "name": "留萌市教育委員会教育委員の任命について",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000070965.pdf",
+      "name": "善等を求める意見書",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000070965.pdf",
+      "name": "認知症との共生社会の実現を求める意見書",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000070965.pdf",
+      "name": "留萌市観光施設等の指定管理者の指定",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000070965.pdf",
+      "name": "留萌市文化センター等の指定管理者の指定",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000069580.pdf",
+      "name": "留萌市農業委員会委員の任命について",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000069580.pdf",
+      "name": "対策の強化を求める意見書",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000069580.pdf",
+      "name": "制の強化を求める意見書",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000069580.pdf",
+      "name": "留萌市介護保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000068658.pdf",
+      "name": "常任委員会委員の選任について",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000068658.pdf",
+      "name": "議会運営委員会委員の選任について",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000068658.pdf",
+      "name": "留萌市国民健康保報告険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000067884.pdf",
+      "name": "日常を守る取組の強化を求める意見書",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000067884.pdf",
+      "name": "令和4年度留萌市下水道事業会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000067884.pdf",
+      "name": "令和5年度留萌市水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000067884.pdf",
+      "name": "留萌市家庭的保育事業等の設備及び運営に関議案する基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000065593.pdf",
+      "name": "令和4年度一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000065593.pdf",
+      "name": "令和3年度留萌市一般会計補正予算(第19号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000065593.pdf",
+      "name": "令和3年度留萌市国民健康保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000065593.pdf",
+      "name": "令和3年度留萌市介護保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000065593.pdf",
+      "name": "令和3年度留萌市水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000065593.pdf",
+      "name": "令和3年度留萌市病院事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000065593.pdf",
+      "name": "令和4年度留萌市一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000065593.pdf",
+      "name": "令和3年度留萌市一般会計補正予算(第17号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000065593.pdf",
+      "name": "令和4年度留萌市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000065593.pdf",
+      "name": "令和3年度留萌市一般会計補正予算(第18号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000066835.pdf",
+      "name": "案留萌市議会委員会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000066835.pdf",
+      "name": "留萌市情報公開条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000066835.pdf",
+      "name": "留萌市議会委員会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000066032.pdf",
+      "name": "留萌市教育委員会委員の任命について",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000064609.pdf",
+      "name": "留萌市公平委員会委員の選任について",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000064609.pdf",
+      "name": "地方財政の充実・強化に関する意見書",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000064609.pdf",
+      "name": "向けた施策の充実・強化を求める意見書",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000063703.pdf",
+      "name": "生活困窮者への支援拡充を求める意見書",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000063703.pdf",
+      "name": "地方財政の充実・強化を求める意見書",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000063703.pdf",
+      "name": "少人数学級の推進を求める意見書",
+      "number": ""
+    },
+    {
+      "source": "https://www.e-rumoi.jp/content/000063703.pdf",
+      "name": "推進を求める意見書",
       "number": ""
     }
   ]

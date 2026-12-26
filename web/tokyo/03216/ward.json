@@ -10,8 +10,94 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 110
+    },
+    {
+      "year": 2026,
+      "title": "2026年 滝沢市議会資料（PDF）",
+      "url": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000002580_00/１２月会議_会議日程表、議事日程（第１号）.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 滝沢市議会資料（PDF）",
+      "url": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000002580_00/１２月会議_議事日程（第５号）_　　　　　　　　　　　←更新お願いします。.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000002580_00/１２月会議_議事日程（第５号）_　　　　　　　　　　　←更新お願いします。.pdf",
+      "name": "令和8年度滝沢市介護保険特別会計補正予算(第4号)",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000002580_00/１２月会議_議事日程（第５号）_　　　　　　　　　　　←更新お願いします。.pdf",
+      "name": "令和8年度滝沢市一般会計補正予算(第4号)",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000002580_00/１２月会議_会議日程表、議事日程（第１号）.pdf",
+      "name": "滝沢総合公園等に関する指定管理者の指定について",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000002580_00/１２月会議_会議日程表、議事日程（第１号）.pdf",
+      "name": "滝沢ふるさと交流館に関する指定管理者の指定について",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000002580_00/１２月会議_会議日程表、議事日程（第１号）.pdf",
+      "name": "滝沢市立学校設置条例の一部を改正することについて",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000002580_00/１２月会議_会議日程表、議事日程（第１号）.pdf",
+      "name": "令和8年度滝沢市下水道事業会計補正予算(第2号)",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000002580_00/１２月会議_会議日程表、議事日程（第１号）.pdf",
+      "name": "令和8年度滝沢市介護保険特別会計補正予算(第3号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000002580_00/１２月会議_会議日程表、議事日程（第１号）.pdf",
+      "name": "令和8年度滝沢市一般会計補正予算(第3号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000002580_00/１２月会議_会議日程表、議事日程（第１号）.pdf",
+      "name": "令和8年度滝沢市後期高齢者医療特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000002580_00/１２月会議_会議日程表、議事日程（第１号）.pdf",
+      "name": "滝沢市交流拠点複合施設に関する指定管理者の指定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000002580_00/１２月会議_会議日程表、議事日程（第１号）.pdf",
+      "name": "滝沢市巣子駅複合交通施設に関する指定管理者の指定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000002580_00/１２月会議_議事日程（第５号）_　　　　　　　　　　　←更新お願いします。.pdf",
+      "name": "令和8年度滝沢市国民健康保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000002580_00/１２月会議_議事日程（第５号）_　　　　　　　　　　　←更新お願いします。.pdf",
+      "name": "令和8年度滝沢市後期高齢者医療特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.takizawa.iwate.jp/uploads/public/pages_0000002580_00/１２月会議_議事日程（第５号）_　　　　　　　　　　　←更新お願いします。.pdf",
+      "name": "滝沢市下水道条例の一部を改正する条例",
+      "number": ""
+    }
+  ]
 }

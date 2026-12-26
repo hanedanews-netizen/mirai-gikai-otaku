@@ -21,9 +21,37 @@
     },
     {
       "year": 2026,
+      "title": "令和8年第1回美郷町議会臨時会 会議録",
+      "url": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/r08-1r-01-0113.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
       "title": "令和8年議会会議録",
       "url": "https://www.town.misato.akita.jp/archive/p20260319102059",
       "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 美郷町議会資料（PDF）",
+      "url": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-01-0226.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 美郷町議会資料（PDF）",
+      "url": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-02-0303.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 美郷町議会資料（PDF）",
+      "url": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-03-0305.pdf",
+      "checked": "2026-12-27",
       "topics": ""
     },
     {
@@ -118,6 +146,151 @@
   "bills": [],
   "checked": "2026-12-26",
   "titleIndex": [
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/r08-1r-01-0113.pdf",
+      "name": "令和7年度美郷町一般会計補正予算第10号",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-01-0226.pdf",
+      "name": "美郷町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-02-0303.pdf",
+      "name": "令和8年度美郷町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-02-0303.pdf",
+      "name": "令和8年度美郷町国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-02-0303.pdf",
+      "name": "令和8年度美郷町後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-02-0303.pdf",
+      "name": "令和8年度美郷町水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-02-0303.pdf",
+      "name": "令和8年度美郷町下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-02-0303.pdf",
+      "name": "令和8年度一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-03-0305.pdf",
+      "name": "美郷町職員の特殊勤務手当に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-03-0305.pdf",
+      "name": "美郷町文化財保護に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-03-0305.pdf",
+      "name": "令和7年度美郷町一般会計補正予算第12号",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-03-0305.pdf",
+      "name": "令和7年度美郷町国民健康保険特別会計補正予算第4号",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-03-0305.pdf",
+      "name": "令和7年度美郷町農業集落排水事業特別会計補正予算第4号",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-03-0305.pdf",
+      "name": "令和7年度美郷町後期高齢者医療特別会計補正予算第3号",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-03-0305.pdf",
+      "name": "令和7年度美郷町水道事業会計補正予算第4号",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-03-0305.pdf",
+      "name": "美郷町公文書管理条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-03-0305.pdf",
+      "name": "美郷町建築協定条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-03-0305.pdf",
+      "name": "美郷町特別職の職員で非常勤の者の報酬及び費用弁償に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-03-0305.pdf",
+      "name": "美郷町職員等の旅費に関する条例及び美郷町町長及び副町長の給料及び旅費に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-03-0305.pdf",
+      "name": "美郷町宿泊施設の料金改定等に伴う関係条例の整備に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-03-0305.pdf",
+      "name": "美郷町道路占用料徴収条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-03-0305.pdf",
+      "name": "美郷町社会教育委員に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-03-0305.pdf",
+      "name": "美郷町職員等の旅費に関する条例及び美郷町町長及び副町長の給与及び旅費に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-01-0226.pdf",
+      "name": "美郷町特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-01-0226.pdf",
+      "name": "秋田県市町村総合事務組合規約の一部変更について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-01-0226.pdf",
+      "name": "令和7年度美郷町一般会計補正予算第11号について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-01-0226.pdf",
+      "name": "美郷町職員等の旅費に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-01-0226.pdf",
+      "name": "美郷町町長及び副町長の給与及び旅費に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000002990_00/令和８年第２回定例会/r08-02t-01-0226.pdf",
+      "name": "美郷町議会議員の議員報酬及び費用弁償等に関する条例及び美郷町教育委員会教育長の給与及び勤務時間等に関する条例の一部改正",
+      "number": ""
+    },
     {
       "source": "https://www.town.misato.akita.jp/uploads/public/archive_0000000153_00/r07-9r-gijinittei.pdf",
       "name": "美郷町火入れに関する条例の一部改正について",

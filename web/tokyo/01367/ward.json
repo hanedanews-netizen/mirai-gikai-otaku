@@ -160,6 +160,20 @@
     },
     {
       "year": 2022,
+      "title": "2022年 議会資料 第4回定例会(補正予算、条例など)",
+      "url": "https://www.town.okushiri.lg.jp/gikai/pdf/875_15442335.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回定例会 議会資料",
+      "url": "https://www.town.okushiri.lg.jp/gikai/pdf/880_75148048.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
       "title": "おくしり議会だより(2022年)",
       "url": "https://www.town.okushiri.lg.jp/gikai/4.html",
       "checked": "2026-12-26",
@@ -169,6 +183,21 @@
   "bills": [],
   "checked": "2026-12-26",
   "titleIndex": [
+    {
+      "source": "https://www.town.okushiri.lg.jp/gikai/pdf/991_09149740.pdf",
+      "name": "き上げを求める意見書",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.okushiri.lg.jp/gikai/pdf/991_09149740.pdf",
+      "name": "令和7年度奥尻町後期高齢者医療事業特別会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.okushiri.lg.jp/gikai/pdf/985_49412873.pdf",
+      "name": "奥尻町過疎地域持続的発る指定管理者の指定",
+      "number": ""
+    },
     {
       "source": "https://www.town.okushiri.lg.jp/gikai/pdf/980_27789442.pdf",
       "name": "令和7年度奥尻町バス交康保険事業勘定特別会計補別会計補正予算(第1号)",
@@ -197,6 +226,26 @@
     {
       "source": "https://www.town.okushiri.lg.jp/gikai/pdf/907_29210203.pdf",
       "name": "令和4年度奥尻町国民健別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.okushiri.lg.jp/gikai/pdf/894_24548546.pdf",
+      "name": "資本整備等に関する意見書",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.okushiri.lg.jp/gikai/pdf/894_24548546.pdf",
+      "name": "奥尻町一般会の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.okushiri.lg.jp/gikai/pdf/875_15442335.pdf",
+      "name": "奥尻町国民健例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.okushiri.lg.jp/gikai/pdf/880_75148048.pdf",
+      "name": "奥尻町公の施設に係る指定管理者の指定",
       "number": ""
     }
   ]

@@ -108,6 +108,13 @@
       "sequence": 10
     },
     {
+      "year": 2026,
+      "title": "2026年 議会資料 議会だより5月号(No.160)",
+      "url": "https://www.vill-nakajima.jp/data/doc/1777512281_doc_10_0.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "令和7年第4回定例会(12月)の議決結果",
       "url": "https://www.vill-nakajima.jp/page/page001507.html",
@@ -140,6 +147,13 @@
       "sequence": 90
     },
     {
+      "year": 2025,
+      "title": "2025年 議会資料 『議会だよりNo156』の画像",
+      "url": "https://www.vill-nakajima.jp/data/doc/1745475953_doc_10_0.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2024,
       "title": "令和6年第4回定例会(12月)の議決結果",
       "url": "https://www.vill-nakajima.jp/page/page001345.html",
@@ -162,6 +176,13 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 110
+    },
+    {
+      "year": 2024,
+      "title": "2024年 議会資料 『議会だよりNo152』の画像",
+      "url": "https://www.vill-nakajima.jp/data/doc/1714623317_doc_10_0.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
     },
     {
       "year": 2023,
@@ -194,11 +215,43 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 10
+    },
+    {
+      "year": 2022,
+      "title": "2022年 議会資料 『議会だより144サムネイル』の画像",
+      "url": "https://www.vill-nakajima.jp/data/doc/1652175002_doc_10_0.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
   "checked": "2026-12-26",
   "titleIndex": [
+    {
+      "source": "https://www.vill-nakajima.jp/data/doc/1777512281_doc_10_0.pdf",
+      "name": "中島村税条例の一部を改例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill-nakajima.jp/data/doc/1745475953_doc_10_0.pdf",
+      "name": "査委員会委員の選任",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill-nakajima.jp/data/doc/1714623317_doc_10_0.pdf",
+      "name": "査委員会委員の選任",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill-nakajima.jp/data/doc/1714623317_doc_10_0.pdf",
+      "name": "中島村指定地域密着型介の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.vill-nakajima.jp/data/doc/1714623317_doc_10_0.pdf",
+      "name": "中島村固定資産評価審の一部を改正する条例",
+      "number": ""
+    },
     {
       "source": "https://www.vill-nakajima.jp/data/doc/1678959741_doc_10_0.pdf",
       "name": "令和5年度中島村墓地特別会計予算",
@@ -208,6 +261,11 @@
       "source": "https://www.vill-nakajima.jp/data/doc/1678959741_doc_10_0.pdf",
       "name": "令和5年度中島村一般会計予算",
       "number": "議案第18号"
+    },
+    {
+      "source": "https://www.vill-nakajima.jp/data/doc/1652175002_doc_10_0.pdf",
+      "name": "査委員会委員の選任",
+      "number": ""
     }
   ]
 }

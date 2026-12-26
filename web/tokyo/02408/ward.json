@@ -122,6 +122,13 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年5月 議会だより",
+      "url": "https://www.town.tohoku.lg.jp/chousei/gikai/file/dayori_vol68.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -700,6 +707,11 @@
     {
       "source": "https://www.town.tohoku.lg.jp/chousei/gikai/file/gikai_gian-01.pdf",
       "name": "令和5年度東北町介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tohoku.lg.jp/chousei/gikai/file/dayori_vol68.pdf",
+      "name": "令和4年度一般会計予算",
       "number": ""
     }
   ]

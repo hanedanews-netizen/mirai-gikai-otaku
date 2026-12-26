@@ -42,6 +42,34 @@
       "checked": "2026-12-26",
       "topics": "",
       "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "2025年 岩手町議会資料",
+      "url": "https://town.iwate.iwate.jp/gikai/r7r1kekka/",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "2025年 岩手町議会資料",
+      "url": "https://town.iwate.iwate.jp/gikai/r7t4kekka/",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "2025年 岩手町議会資料",
+      "url": "https://town.iwate.iwate.jp/gikai/r7t3kekka/",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "2024年 岩手町議会資料",
+      "url": "https://town.iwate.iwate.jp/gikai/r6t4-kekka/",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [
@@ -571,6 +599,211 @@
     {
       "source": "https://town.iwate.iwate.jp/gikai/r8t2kekka/",
       "name": "岩手町国民懸鼓お保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7t4kekka/",
+      "name": "岩手町水道給水条例の一部を改正する条例の制定について",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7t4kekka/",
+      "name": "岩手町乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7t3kekka/",
+      "name": "岩手町立学校給食センター条例の一部を改正する条例の制定について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7t4kekka/",
+      "name": "一般職の職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7t3kekka/",
+      "name": "岩手町立学校設置条例の一部を改正する条例の制定について",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7t4kekka/",
+      "name": "議会議員の議員報酬及び費用弁償等に関する条例及び常勤特別職の職員の給与及び旅費に関する条例の一部を改正する条例の制定について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7t3kekka/",
+      "name": "国家公務員等の旅費に関する法律の一部を改正する法律の施行に伴う関係条例の整備に関する条例の一部を改正する条例の制定について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7t4kekka/",
+      "name": "岩手町議会議員及び岩手町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例の制定について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7t3kekka/",
+      "name": "職員の育児休業に関する条例及び職員の勤務時間、休日及び休暇に関する条例の一部を改正する条例の制定について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7t4kekka/",
+      "name": "令和7年度岩手町水道事業会計補正予算(第3号)",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7t3kekka/",
+      "name": "令和7年度岩手町水道事業会計補正予算(第2号)",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7t4kekka/",
+      "name": "令和7年度岩手町下水道事業会計補正予算(第3号)",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7t3kekka/",
+      "name": "令和7年度岩手町下水道事業会計補正予算(第2号)",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7r1kekka/",
+      "name": "令和6年度岩手町水道事業会計補正予算(第4号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7t4kekka/",
+      "name": "令和7年度岩手町後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7t3kekka/",
+      "name": "令和7年度岩手町後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7r1kekka/",
+      "name": "令和6年度岩手町下水道事業会計補正予算(第4号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7t4kekka/",
+      "name": "令和7年度岩手町国民健康保険特別会計補正予算(第3号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7t3kekka/",
+      "name": "令和7年度岩手町国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7t3kekka/",
+      "name": "教育委員会教育長の任命に関し同意を求めることについて",
+      "number": "同意第2号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7r1kekka/",
+      "name": "令和6年度岩手町一般会計補正予算(第7号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7t4kekka/",
+      "name": "令和7年度岩手町一般会計補正予算(第4号)の専決処分に関し承認を求めることについて",
+      "number": "承認第1号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7t4kekka/",
+      "name": "令和7年度岩手町一般会計補正予算(第5号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7t3kekka/",
+      "name": "令和7年度岩手町一般会計補正予算(第3号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r7t4kekka/",
+      "name": "令和7年度岩手町一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r6t4-kekka/",
+      "name": "岩手町国民保護協議会条例の一部を改正する条例の制定について",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r6t4-kekka/",
+      "name": "岩手町防災会議条例の一部を改正する条例の制定について",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r6t4-kekka/",
+      "name": "岩手町水道給水条例の一部を改正する条例の制定について",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r6t4-kekka/",
+      "name": "岩手町下水道事業の設置等に関する条例の一部を改正する条例の制定について",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r6t4-kekka/",
+      "name": "一般職の職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r6t4-kekka/",
+      "name": "議会議員の議員報酬及び費用弁償等に関する条例及び常勤特別職の職員の給与及び旅費関する条例の一部を改正する条例の制定について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r6t4-kekka/",
+      "name": "岩手町フューチャーセンター条例の一部を改正する条例の制定について",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r6t4-kekka/",
+      "name": "令和6年度岩手町水道事業会計補正予算(第3号)",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r6t4-kekka/",
+      "name": "令和6年度岩手町下水道事業会計補正予算(第3号)",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r6t4-kekka/",
+      "name": "令和6年度岩手町後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r6t4-kekka/",
+      "name": "令和6年度岩手町国民健康保険特別会計補正予算(第3号)",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r6t4-kekka/",
+      "name": "令和6年度岩手町一般会計補正予算(第6号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r6t4-kekka/",
+      "name": "岩手町ひとり親家庭医療費給付条例の一部を改正する条例の専決処分に関し承認を求めることについて",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r6t4-kekka/",
+      "name": "令和6年度岩手町一般会計補正予算(第5号)の専決処分に関し承認を求めることについて",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r6t4-kekka/",
+      "name": "令和6年度岩手町一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://town.iwate.iwate.jp/gikai/r6t4-kekka/",
+      "name": "岩手町ひとり親家庭医療費給付条例の一部を改正する条例",
       "number": ""
     }
   ]

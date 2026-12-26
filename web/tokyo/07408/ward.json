@@ -5,6 +5,13 @@
   "sources": [
     {
       "year": 2026,
+      "title": "令和8年第4回6月定例会 議案審議",
+      "url": "https://www.town.inawashiro.fukushima.jp/uploaded/attachment/7622.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
       "title": "令和8年議会だより",
       "url": "https://www.town.inawashiro.fukushima.jp/site/gikai/list13-49.html",
       "checked": "2026-12-26",
@@ -40,5 +47,12 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "name": "猪苗代町国民健康保険税条例の一部を改正する条例",
+      "number": "",
+      "source": "https://www.town.inawashiro.fukushima.jp/uploaded/attachment/7622.pdf"
+    }
+  ]
 }

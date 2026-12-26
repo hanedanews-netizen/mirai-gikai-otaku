@@ -36,6 +36,13 @@
       "sequence": 20
     },
     {
+      "year": 2026,
+      "title": "2026年 議会資料 ◆PDFでご覧いただけます。",
+      "url": "https://www.vill.otoineppu.hokkaido.jp/kakuka/gikaijimu/oshirase/files/No.75.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "おといねっぷ議会だより第71号(令和7年11月21日発行)",
       "url": "https://www.vill.otoineppu.hokkaido.jp/kakuka/gikaijimu/oshirase/2025-1203-0930-25.html",
@@ -61,5 +68,12 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.vill.otoineppu.hokkaido.jp/kakuka/gikaijimu/oshirase/files/No.75.pdf",
+      "name": "音威子府村の休日を定める条例の一部改正",
+      "number": ""
+    }
+  ]
 }

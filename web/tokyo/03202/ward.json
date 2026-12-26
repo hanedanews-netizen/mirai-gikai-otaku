@@ -89,6 +89,20 @@
       "topics": ""
     },
     {
+      "year": 2024,
+      "title": "令和6年3月定例会 議会資料",
+      "url": "https://www.city.miyako.iwate.jp/material/files/group/35/R0603_sanpi.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年6月定例会 議会資料",
+      "url": "https://www.city.miyako.iwate.jp/material/files/group/35/R0606_sanpi.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2023,
       "title": "令和5年12月定例会議議案書/岩手県宮古市ホームページMiyakoCity",
       "url": "https://www.city.miyako.iwate.jp/gyosei/soshiki/gikai/1/2/1/R5gian/2211.html",
@@ -112,6 +126,13 @@
       "topics": ""
     },
     {
+      "year": 2023,
+      "title": "令和5年5月開会会議結果【賛否一覧】",
+      "url": "https://www.city.miyako.iwate.jp/material/files/group/35/R0505sanpi.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "令和4年12月定例会議議案書/岩手県宮古市ホームページMiyakoCity",
       "url": "https://www.city.miyako.iwate.jp/gyosei/soshiki/gikai/1/2/1/R4gian/8574.html",
@@ -124,6 +145,20 @@
       "title": "令和4年度議案書/岩手県宮古市ホームページMiyakoCity",
       "url": "https://www.city.miyako.iwate.jp/gyosei/soshiki/gikai/1/2/1/R4gian/index.html",
       "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年5月開会会議結果【賛否一覧】",
+      "url": "https://www.city.miyako.iwate.jp/material/files/group/35/R0405sannpi.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年12月定例会 議会資料",
+      "url": "https://www.city.miyako.iwate.jp/material/files/group/35/R0412_sanpi.pdf",
+      "checked": "2026-12-27",
       "topics": ""
     }
   ],
@@ -164,6 +199,86 @@
       "source": "https://www.city.miyako.iwate.jp/material/files/group/35/09_202512giann03.pdf",
       "name": "令和7年度宮古市一般会計補正予算(第8号)",
       "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.miyako.iwate.jp/material/files/group/35/R0603_sanpi.pdf",
+      "name": "宮古市介護保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miyako.iwate.jp/material/files/group/35/R0603_sanpi.pdf",
+      "name": "宮古市手数料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miyako.iwate.jp/material/files/group/35/R0603_sanpi.pdf",
+      "name": "市道路線の認定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miyako.iwate.jp/material/files/group/35/R0603_sanpi.pdf",
+      "name": "令和6年度宮古市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miyako.iwate.jp/material/files/group/35/R0603_sanpi.pdf",
+      "name": "令和6年度宮古市水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miyako.iwate.jp/material/files/group/35/R0603_sanpi.pdf",
+      "name": "令和6年度宮古市下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miyako.iwate.jp/material/files/group/35/R0603_sanpi.pdf",
+      "name": "令和5年度宮古市下水道事業会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miyako.iwate.jp/material/files/group/35/R0606_sanpi.pdf",
+      "name": "宮古市市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miyako.iwate.jp/material/files/group/35/R0505sanpi.pdf",
+      "name": "令和5年度宮古市一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miyako.iwate.jp/material/files/group/35/R0405sannpi.pdf",
+      "name": "令和4年度宮古市一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miyako.iwate.jp/material/files/group/35/R0412_sanpi.pdf",
+      "name": "宮古市情報公開条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miyako.iwate.jp/material/files/group/35/R0412_sanpi.pdf",
+      "name": "宮古市墓地条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miyako.iwate.jp/material/files/group/35/R0412_sanpi.pdf",
+      "name": "市道路線の廃止について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miyako.iwate.jp/material/files/group/35/R0412_sanpi.pdf",
+      "name": "市道路線の認定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miyako.iwate.jp/material/files/group/35/R0412_sanpi.pdf",
+      "name": "令和4年度宮古市水道事業会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.miyako.iwate.jp/material/files/group/35/R0412_sanpi.pdf",
+      "name": "令和4年度宮古市下水道事業会計補正予算",
+      "number": ""
     }
   ]
 }
