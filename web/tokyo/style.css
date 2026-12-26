@@ -246,3 +246,25 @@ summary {
     font-size: 14px;
   }
 }
+.current {
+  margin: 16px 0;
+  display: flex;
+  gap: 8px;
+}
+.current button {
+  flex: 1;
+  font-weight: 700;
+  border-radius: 10px;
+}
+.current button[aria-pressed="true"] {
+  background: #153b79;
+}
+@media (max-width: 440px) {
+  .current button {
+    font-size: 13px;
+    padding: 11px 3px;
+  }
+  .current {
+    gap: 4px;
+  }
+}

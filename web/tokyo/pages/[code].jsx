@@ -24,37 +24,53 @@ export function getStaticProps({ params }) {
     b.name,
     b.result,
     b.tags[0]?.label || "",
+    b.status,
+    b.evidence || "",
+    b.verified || "",
   ]);
   return { props: { ward, entries } };
 }
-const labels = { ...BILL_STATUS_GROUP_LABELS, enacted: "可決" };
+const labels = {
+  ...BILL_STATUS_GROUP_LABELS,
+  enacted: "可決",
+  waiting: "提出予定",
+};
 export default function Council({ ward, entries }) {
   const records = useMemo(
     () =>
-      entries.map(([id, number, name, result, label]) => {
-        const source = ward.sources[id];
-        return {
-          year: source.year,
-          session: source.title,
-          number,
-          name,
-          result,
-          status: result.includes("否決") ? "rejected" : "enacted",
-          source: source.url,
-          tags: label ? [{ label }] : [],
-        };
-      }),
+      entries.map(
+        ([id, number, name, result, label, status, evidence, verified]) => {
+          const source = ward.sources[id];
+          return {
+            year: source.year,
+            session: source.title,
+            number,
+            name,
+            result,
+            status,
+            evidence,
+            verified,
+            source: source.url,
+            tags: label ? [{ label }] : [],
+          };
+        },
+      ),
     [ward, entries],
   );
   const [q, set] = useState("");
   const [group, select] = useState("all");
-  const [year, choose] = useState(2026);
+  const years = [...new Set(ward.sources.map((s) => s.year))];
+  const [year, choose] = useState(years[0]);
   const [limit, expand] = useState(20);
   const [view, show] = useState(records.length ? "bills" : "sources");
   const bills = view === "bills";
   const inYear = (x) => !year || x.year === year;
   const docs = ward.sources.filter(inYear);
-  const found = searchBills(records.filter(inYear), q);
+  const active = group === "deliberating" || group === "waiting";
+  const inProgress = records.filter((b) =>
+    ["introduced", "preparing"].includes(b.status),
+  );
+  const found = searchBills(active ? inProgress : records.filter(inYear), q);
   const counts = countByStatusGroup(found);
   const results = filterByStatusGroup(found, group);
   const sources = docs.filter((s) =>
@@ -64,6 +80,11 @@ export default function Council({ ward, entries }) {
     select("all");
     expand(20);
     set("");
+  }
+  function pending(k) {
+    reset();
+    select(k);
+    show("bills");
   }
   return (
     <Frame ward={ward}>
@@ -94,31 +115,60 @@ export default function Council({ ward, entries }) {
           </button>
         </nav>
       </div>
-      <nav aria-label="対象年" className="years">
-        {[2026, 2025, 2024, 2023, 2022, 0].map((y) => (
+      <nav aria-label="最新の状況" className="current">
+        <button
+          type="button"
+          aria-pressed={!active}
+          onClick={() => {
+            reset();
+            show(records.length ? "bills" : "sources");
+            choose(years[0]);
+          }}
+        >
+          最新順
+        </button>
+        {["deliberating", "waiting"].map((k) => (
           <button
-            key={y}
             type="button"
-            aria-pressed={year === y}
-            onClick={() => {
-              choose(y);
-              reset();
-            }}
+            key={k}
+            aria-pressed={group === k}
+            onClick={() => pending(k)}
           >
-            {y
-              ? y +
-                ([7, 18].includes(Number(ward.code) - 13100) ? "年度" : "年")
-              : "5年分"}
+            {labels[k]} {countByStatusGroup(inProgress)[k]}
           </button>
         ))}
       </nav>
+      {!active && (
+        <nav aria-label="対象年" className="years">
+          {[...years, 0].map((y) => (
+            <button
+              key={y}
+              type="button"
+              aria-pressed={year === y}
+              onClick={() => {
+                choose(y);
+                reset();
+              }}
+            >
+              {y
+                ? y +
+                  ([7, 18].includes(Number(ward.code) - 13100) ? "年度" : "年")
+                : years.length + "年分"}
+            </button>
+          ))}
+        </nav>
+      )}
       <p className="notice">
-        {bills
-          ? "公式資料から可決・否決を抽出できた議案を掲載しています。件数は収録分です。"
-          : "会期ごとの公式資料を開けます。"}
-        {!records.length &&
-          " この区はPDF資料を掲載しています。議案別の集計は未収録です。"}{" "}
-        原文は各区議会の資料でご確認ください。
+        {active
+          ? "公式資料で状況を確認できた議案を、会期をまたいで表示します。"
+          : "新しい会期から表示しています。件数は収録分です。"}
+        {ward.pdfFocus && " 議案一覧はPDFから確認できた一部です。全体は「議決資料」でご覧ください。"}
+        {ward.checked && (
+          <>
+            <br />
+            公式サイト巡回日　{ward.checked}
+          </>
+        )}
       </p>
       <div className="bar">
         <h2>
@@ -138,9 +188,11 @@ export default function Council({ ward, entries }) {
           }}
         />
       </div>
-      {bills && (
+      {bills && !active && (
         <nav aria-label="審議状況">
-          {BILL_STATUS_GROUPS.map((k) => (
+          {BILL_STATUS_GROUPS.filter(
+            (k) => !["deliberating", "waiting"].includes(k),
+          ).map((k) => (
             <button
               type="button"
               key={k}
@@ -168,6 +220,11 @@ export default function Council({ ward, entries }) {
             <p>
               {b.result}　{b.tags.map((t) => t.label).join("・")}
             </p>
+            {b.evidence && (
+              <p>
+                <a href={b.evidence}>審議状況の出典（{b.verified}確認）↗</a>
+              </p>
+            )}
             <a href={b.source}>議会の原資料を見る ↗</a>
           </details>
         ))}
@@ -192,7 +249,19 @@ export default function Council({ ward, entries }) {
         ))}
       {!(bills ? results : sources).length && (
         <section className="empty">
-          {bills ? "該当する議案はありません。" : "該当する資料はありません。"}
+          {active && !q
+            ? "現在、" + labels[group] + "と確認できた議案はありません。"
+            : bills
+              ? "該当する議案はありません。"
+              : "該当する資料はありません。"}
+          <p>
+            <a href={active && ward.agenda ? ward.agenda : ward.url}>
+              {active && ward.agenda
+                ? "公式の提出予定案件を見る"
+                : ward.name + "議会で確認する"}{" "}
+              ↗
+            </a>
+          </p>
         </section>
       )}
     </Frame>

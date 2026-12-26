@@ -12,31 +12,10 @@
     },
     {
       "year": 2026,
-      "title": "令和8年1月臨時議会",
-      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka080126.pdf",
+      "title": "令和8年9月定例議会",
+      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka081022.pdf",
       "checked": "2026-12-26",
-      "topics": "予算"
-    },
-    {
-      "year": 2026,
-      "title": "令和8年2月定例議会",
-      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka080317.pdf",
-      "checked": "2026-12-26",
-      "topics": "予算・条例・学校・子育て・教育・医療・介護・公園・道路・災害・防災・税・国民健康保険"
-    },
-    {
-      "year": 2026,
-      "title": "令和8年3月臨時議会",
-      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka080331.pdf",
-      "checked": "2026-12-26",
-      "topics": "条例・税"
-    },
-    {
-      "year": 2026,
-      "title": "令和8年6月定例議会",
-      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka080625.pdf",
-      "checked": "2026-12-26",
-      "topics": "予算・条例・保育・学校・教育・公園・防災・環境・税"
+      "topics": "予算・決算・条例・保育・学校・教育・福祉・医療・介護・住宅・公園・災害・環境・国民健康保険"
     },
     {
       "year": 2026,
@@ -47,10 +26,31 @@
     },
     {
       "year": 2026,
-      "title": "令和8年9月定例議会",
-      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka081022.pdf",
+      "title": "令和8年6月定例議会",
+      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka080625.pdf",
       "checked": "2026-12-26",
-      "topics": "予算・決算・条例・保育・学校・教育・福祉・医療・介護・住宅・公園・災害・環境・国民健康保険"
+      "topics": "予算・条例・保育・学校・教育・公園・防災・環境・税"
+    },
+    {
+      "year": 2026,
+      "title": "令和8年3月臨時議会",
+      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka080331.pdf",
+      "checked": "2026-12-26",
+      "topics": "条例・税"
+    },
+    {
+      "year": 2026,
+      "title": "令和8年2月定例議会",
+      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka080317.pdf",
+      "checked": "2026-12-26",
+      "topics": "予算・条例・学校・子育て・教育・医療・介護・公園・道路・災害・防災・税・国民健康保険"
+    },
+    {
+      "year": 2026,
+      "title": "令和8年1月臨時議会",
+      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka080126.pdf",
+      "checked": "2026-12-26",
+      "topics": "予算"
     },
     {
       "year": 2025,
@@ -61,17 +61,10 @@
     },
     {
       "year": 2025,
-      "title": "令和7年2月定例議会",
-      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka070317.pdf",
+      "title": "令和7年9月定例議会",
+      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka071020.pdf",
       "checked": "2026-12-26",
-      "topics": "予算・条例・保育・学校・子育て・教育・福祉・医療・介護・公園・道路・災害・防災・国民健康保険"
-    },
-    {
-      "year": 2025,
-      "title": "令和7年4月臨時議会",
-      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka070403.pdf",
-      "checked": "2026-12-26",
-      "topics": "条例・子育て・税"
+      "topics": "予算・決算・条例・学校・福祉・医療・介護・公園・税・国民健康保険"
     },
     {
       "year": 2025,
@@ -82,10 +75,17 @@
     },
     {
       "year": 2025,
-      "title": "令和7年9月定例議会",
-      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka071020.pdf",
+      "title": "令和7年4月臨時議会",
+      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka070403.pdf",
       "checked": "2026-12-26",
-      "topics": "予算・決算・条例・学校・福祉・医療・介護・公園・税・国民健康保険"
+      "topics": "条例・子育て・税"
+    },
+    {
+      "year": 2025,
+      "title": "令和7年2月定例議会",
+      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka070317.pdf",
+      "checked": "2026-12-26",
+      "topics": "予算・条例・保育・学校・子育て・教育・福祉・医療・介護・公園・道路・災害・防災・国民健康保険"
     },
     {
       "year": 2024,
@@ -96,17 +96,10 @@
     },
     {
       "year": 2024,
-      "title": "令和6年2月定例議会",
-      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka060321syusei.pdf",
+      "title": "令和6年9月定例議会",
+      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka061016syusei.pdf",
       "checked": "2026-12-26",
-      "topics": "予算・条例・保育・学校・子育て・教育・医療・介護・公園・道路・災害・環境・税・国民健康保険"
-    },
-    {
-      "year": 2024,
-      "title": "令和6年4月臨時議会",
-      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka060403syusei.pdf",
-      "checked": "2026-12-26",
-      "topics": "条例・子育て・税"
+      "topics": "予算・決算・条例・学校・子育て・医療・介護・公園・環境・国民健康保険"
     },
     {
       "year": 2024,
@@ -117,10 +110,17 @@
     },
     {
       "year": 2024,
-      "title": "令和6年9月定例議会",
-      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka061016syusei.pdf",
+      "title": "令和6年4月臨時議会",
+      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka060403syusei.pdf",
       "checked": "2026-12-26",
-      "topics": "予算・決算・条例・学校・子育て・医療・介護・公園・環境・国民健康保険"
+      "topics": "条例・子育て・税"
+    },
+    {
+      "year": 2024,
+      "title": "令和6年2月定例議会",
+      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka060321syusei.pdf",
+      "checked": "2026-12-26",
+      "topics": "予算・条例・保育・学校・子育て・教育・医療・介護・公園・道路・災害・環境・税・国民健康保険"
     },
     {
       "year": 2023,
@@ -131,10 +131,10 @@
     },
     {
       "year": 2023,
-      "title": "令和5年2月定例議会",
-      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka050313syuusei2.pdf",
+      "title": "令和5年9月定例議会",
+      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka051013.pdf",
       "checked": "2026-12-26",
-      "topics": "予算・条例・保育・学校・子育て・教育・医療・介護・公園・国民健康保険"
+      "topics": "予算・決算・条例・保育・子育て・教育・医療・介護・公園・国民健康保険"
     },
     {
       "year": 2023,
@@ -145,10 +145,10 @@
     },
     {
       "year": 2023,
-      "title": "令和5年9月定例議会",
-      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka051013.pdf",
+      "title": "令和5年2月定例議会",
+      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka050313syuusei2.pdf",
       "checked": "2026-12-26",
-      "topics": "予算・決算・条例・保育・子育て・教育・医療・介護・公園・国民健康保険"
+      "topics": "予算・条例・保育・学校・子育て・教育・医療・介護・公園・国民健康保険"
     },
     {
       "year": 2022,
@@ -159,17 +159,10 @@
     },
     {
       "year": 2022,
-      "title": "令和4年1月臨時議会",
-      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka040127.pdf",
+      "title": "令和4年9月定例議会",
+      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka041014.pdf",
       "checked": "2026-12-26",
-      "topics": "予算・子育て"
-    },
-    {
-      "year": 2022,
-      "title": "令和4年2月定例議会",
-      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka040324.pdf",
-      "checked": "2026-12-26",
-      "topics": "予算・条例・保育・学校・子育て・教育・医療・介護・公園・道路・国民健康保険"
+      "topics": "予算・決算・条例・学校・子育て・教育・医療・介護・国民健康保険"
     },
     {
       "year": 2022,
@@ -180,11 +173,41 @@
     },
     {
       "year": 2022,
-      "title": "令和4年9月定例議会",
-      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka041014.pdf",
+      "title": "令和4年2月定例議会",
+      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka040324.pdf",
       "checked": "2026-12-26",
-      "topics": "予算・決算・条例・学校・子育て・教育・医療・介護・国民健康保険"
+      "topics": "予算・条例・保育・学校・子育て・教育・医療・介護・公園・道路・国民健康保険"
+    },
+    {
+      "year": 2022,
+      "title": "令和4年1月臨時議会",
+      "url": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka040127.pdf",
+      "checked": "2026-12-26",
+      "topics": "予算・子育て"
     }
   ],
-  "bills": []
+  "bills": [
+    {
+      "number": "第65号",
+      "name": "文京区教育委員会教育長の給与及び勤務に関する条例の一部を改正する条例",
+      "result": "可決",
+      "year": 2026,
+      "session": "令和8年11月定例議会",
+      "source": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka081211.pdf",
+      "status": "enacted",
+      "tags": []
+    },
+    {
+      "number": "第64号",
+      "name": "文京区長及び副区長給与条例の一部を改正する条例",
+      "result": "可決",
+      "year": 2026,
+      "session": "令和8年11月定例議会",
+      "source": "https://www.city.bunkyo.lg.jp/documents/6766/giketukekka081211.pdf",
+      "status": "enacted",
+      "tags": []
+    }
+  ],
+  "checked": "2026-12-26",
+  "pdfFocus": true
 }

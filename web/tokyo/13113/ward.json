@@ -5,34 +5,6 @@
   "sources": [
     {
       "year": 2026,
-      "title": "令和8年第1回定例会/議案等の概要と結果",
-      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20261_0323.pdf",
-      "checked": "2026-12-26",
-      "topics": "予算・決算・条例・保育・子育て・教育・福祉・医療・介護・住宅・公園・道路・環境・税・国民健康保険"
-    },
-    {
-      "year": 2026,
-      "title": "令和8年第1回臨時会/議案等の概要と結果",
-      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents2026a_0116.pdf",
-      "checked": "2026-12-26",
-      "topics": "予算"
-    },
-    {
-      "year": 2026,
-      "title": "令和8年第2回定例会/議案等の概要と結果",
-      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20262_0617.pdf",
-      "checked": "2026-12-26",
-      "topics": "予算・条例・学校・子育て・教育・福祉・道路・環境・税"
-    },
-    {
-      "year": 2026,
-      "title": "令和8年第3回定例会/議案等の概要と結果",
-      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20263_1015.pdf",
-      "checked": "2026-12-26",
-      "topics": "予算・決算・条例・学校・福祉・医療・介護・住宅・税"
-    },
-    {
-      "year": 2026,
       "title": "令和8年第4回定例会/議案等の概要と結果",
       "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20264_1210.pdf",
       "checked": "2026-12-26",
@@ -46,32 +18,39 @@
       "topics": "予算・条例・教育・福祉・医療・公園"
     },
     {
-      "year": 2025,
-      "title": "令和7年第1回定例会/議案等の概要と結果",
-      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20251_0321.pdf",
+      "year": 2026,
+      "title": "令和8年第3回定例会/議案等の概要と結果",
+      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20263_1015.pdf",
       "checked": "2026-12-26",
-      "topics": "予算・決算・条例・保育・子育て・教育・福祉・医療・介護・住宅・公園・道路・税・国民健康保険"
+      "topics": "予算・決算・条例・学校・福祉・医療・介護・住宅・税"
     },
     {
-      "year": 2025,
-      "title": "令和7年第1回臨時会/議案等の概要と結果",
-      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents2025a_0116.pdf",
+      "year": 2026,
+      "title": "令和8年第2回定例会/議案等の概要と結果",
+      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20262_0617.pdf",
+      "checked": "2026-12-26",
+      "topics": "予算・条例・学校・子育て・教育・福祉・道路・環境・税"
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回臨時会/議案等の概要と結果",
+      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents2026a_0116.pdf",
       "checked": "2026-12-26",
       "topics": "予算"
     },
     {
-      "year": 2025,
-      "title": "令和7年第2回定例会/議案等の概要と結果",
-      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20252_0617.pdf",
+      "year": 2026,
+      "title": "令和8年第1回定例会/議案等の概要と結果",
+      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20261_0323.pdf",
       "checked": "2026-12-26",
-      "topics": "予算・条例・保育・学校・教育・福祉・介護・住宅・公園・税"
+      "topics": "予算・決算・条例・保育・子育て・教育・福祉・医療・介護・住宅・公園・道路・環境・税・国民健康保険"
     },
     {
       "year": 2025,
-      "title": "令和7年第2回臨時会/議案等の概要と結果",
-      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents2025b_0522.pdf",
+      "title": "令和7年第4回定例会/議案等の概要と結果",
+      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20254_1210.pdf",
       "checked": "2026-12-26",
-      "topics": "条例・税"
+      "topics": "予算・条例・教育・福祉・医療・税"
     },
     {
       "year": 2025,
@@ -82,38 +61,38 @@
     },
     {
       "year": 2025,
-      "title": "令和7年第4回定例会/議案等の概要と結果",
-      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20254_1210.pdf",
+      "title": "令和7年第2回臨時会/議案等の概要と結果",
+      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents2025b_0522.pdf",
       "checked": "2026-12-26",
-      "topics": "予算・条例・教育・福祉・医療・税"
+      "topics": "条例・税"
     },
     {
-      "year": 2024,
-      "title": "令和6年第1回定例会/議案等の概要と結果",
-      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20241_0321.pdf",
+      "year": 2025,
+      "title": "令和7年第2回定例会/議案等の概要と結果",
+      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20252_0617.pdf",
       "checked": "2026-12-26",
-      "topics": "予算・決算・条例・保育・子育て・教育・福祉・医療・介護・道路・税・国民健康保険"
+      "topics": "予算・条例・保育・学校・教育・福祉・介護・住宅・公園・税"
     },
     {
-      "year": 2024,
-      "title": "令和6年第1回臨時会/議案等の概要と結果",
-      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents2024a_0124.pdf",
+      "year": 2025,
+      "title": "令和7年第1回臨時会/議案等の概要と結果",
+      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents2025a_0116.pdf",
       "checked": "2026-12-26",
       "topics": "予算"
     },
     {
-      "year": 2024,
-      "title": "令和6年第2回定例会/議案等の概要と結果",
-      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20242_0617_.pdf",
+      "year": 2025,
+      "title": "令和7年第1回定例会/議案等の概要と結果",
+      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20251_0321.pdf",
       "checked": "2026-12-26",
-      "topics": "予算・条例・保育・住宅・道路・防災・環境・税"
+      "topics": "予算・決算・条例・保育・子育て・教育・福祉・医療・介護・住宅・公園・道路・税・国民健康保険"
     },
     {
       "year": 2024,
-      "title": "令和6年第2回臨時会/議案等の概要と結果",
-      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents2024b_0417.pdf",
+      "title": "令和6年第4回定例会/議案等の概要と結果",
+      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20244_1207.pdf",
       "checked": "2026-12-26",
-      "topics": "条例・災害・税"
+      "topics": "予算・条例・学校・子育て・教育・福祉・住宅・公園・道路・税・国民健康保険"
     },
     {
       "year": 2024,
@@ -124,31 +103,38 @@
     },
     {
       "year": 2024,
-      "title": "令和6年第4回定例会/議案等の概要と結果",
-      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20244_1207.pdf",
+      "title": "令和6年第2回臨時会/議案等の概要と結果",
+      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents2024b_0417.pdf",
       "checked": "2026-12-26",
-      "topics": "予算・条例・学校・子育て・教育・福祉・住宅・公園・道路・税・国民健康保険"
+      "topics": "条例・災害・税"
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第2回定例会/議案等の概要と結果",
+      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20242_0617_.pdf",
+      "checked": "2026-12-26",
+      "topics": "予算・条例・保育・住宅・道路・防災・環境・税"
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回臨時会/議案等の概要と結果",
+      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents2024a_0124.pdf",
+      "checked": "2026-12-26",
+      "topics": "予算"
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回定例会/議案等の概要と結果",
+      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20241_0321.pdf",
+      "checked": "2026-12-26",
+      "topics": "予算・決算・条例・保育・子育て・教育・福祉・医療・介護・道路・税・国民健康保険"
     },
     {
       "year": 2023,
-      "title": "令和5年第1回定例会/議案等の概要と結果",
-      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20231_0322.pdf",
+      "title": "令和5年第4回定例会/議案等の概要と結果",
+      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20234_1212.pdf",
       "checked": "2026-12-26",
-      "topics": "予算・決算・条例・保育・学校・子育て・教育・福祉・医療・介護・住宅・道路・税・国民健康保険"
-    },
-    {
-      "year": 2023,
-      "title": "令和5年第1回臨時会/議案等の概要と結果",
-      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents2023a_0524.pdf",
-      "checked": "2026-12-26",
-      "topics": "予算・条例"
-    },
-    {
-      "year": 2023,
-      "title": "令和5年第2回定例会/議案等の概要と結果",
-      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20232_0620.pdf",
-      "checked": "2026-12-26",
-      "topics": "予算・条例・学校・子育て・教育・住宅・防災・環境・税"
+      "topics": "予算・条例・保育・学校・子育て・教育・税・国民健康保険"
     },
     {
       "year": 2023,
@@ -159,31 +145,31 @@
     },
     {
       "year": 2023,
-      "title": "令和5年第4回定例会/議案等の概要と結果",
-      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20234_1212.pdf",
+      "title": "令和5年第2回定例会/議案等の概要と結果",
+      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20232_0620.pdf",
       "checked": "2026-12-26",
-      "topics": "予算・条例・保育・学校・子育て・教育・税・国民健康保険"
+      "topics": "予算・条例・学校・子育て・教育・住宅・防災・環境・税"
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回臨時会/議案等の概要と結果",
+      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents2023a_0524.pdf",
+      "checked": "2026-12-26",
+      "topics": "予算・条例"
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回定例会/議案等の概要と結果",
+      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20231_0322.pdf",
+      "checked": "2026-12-26",
+      "topics": "予算・決算・条例・保育・学校・子育て・教育・福祉・医療・介護・住宅・道路・税・国民健康保険"
     },
     {
       "year": 2022,
-      "title": "令和4年第1回定例会/議案等の概要と結果",
-      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20221_0325.pdf",
+      "title": "令和4年第4回定例会/議案等の概要と結果",
+      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20224_1207_2.pdf",
       "checked": "2026-12-26",
-      "topics": "予算・決算・条例・保育・学校・子育て・教育・福祉・医療・介護・住宅・公園・道路・環境・税・国民健康保険"
-    },
-    {
-      "year": 2022,
-      "title": "令和4年第1回臨時会/議案等の概要と結果",
-      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents2022a_0112.pdf",
-      "checked": "2026-12-26",
-      "topics": "予算"
-    },
-    {
-      "year": 2022,
-      "title": "令和4年第2回定例会/議案等の概要と結果",
-      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20222_0615.pdf",
-      "checked": "2026-12-26",
-      "topics": "予算・条例・教育・住宅・公園・道路・税"
+      "topics": "予算・条例・教育・医療・国民健康保険"
     },
     {
       "year": 2022,
@@ -194,11 +180,38 @@
     },
     {
       "year": 2022,
-      "title": "令和4年第4回定例会/議案等の概要と結果",
-      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20224_1207_2.pdf",
+      "title": "令和4年第2回定例会/議案等の概要と結果",
+      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20222_0615.pdf",
       "checked": "2026-12-26",
-      "topics": "予算・条例・教育・医療・国民健康保険"
+      "topics": "予算・条例・教育・住宅・公園・道路・税"
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回臨時会/議案等の概要と結果",
+      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents2022a_0112.pdf",
+      "checked": "2026-12-26",
+      "topics": "予算"
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回定例会/議案等の概要と結果",
+      "url": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20221_0325.pdf",
+      "checked": "2026-12-26",
+      "topics": "予算・決算・条例・保育・学校・子育て・教育・福祉・医療・介護・住宅・公園・道路・環境・税・国民健康保険"
     }
   ],
-  "bills": []
+  "bills": [
+    {
+      "number": "",
+      "name": "渋谷区犯罪被害者等支援条例（制定）",
+      "result": "可決",
+      "year": 2026,
+      "session": "令和8年第4回定例会/議案等の概要と結果",
+      "source": "https://shibukugi.tokyo/kaigi_kekka/2023020600027/file_contents/contents20264_1210.pdf",
+      "status": "enacted",
+      "tags": []
+    }
+  ],
+  "checked": "2026-12-26",
+  "pdfFocus": true
 }

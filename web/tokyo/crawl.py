@@ -1,0 +1,131 @@
+"""Collect public records for review. Never execute content from a council."""
+import concurrent.futures, hashlib, json, re, sys, time, unicodedata
+from datetime import datetime
+from pathlib import Path
+from urllib.parse import urljoin, urlsplit, urldefrag, urlencode
+from urllib.robotparser import RobotFileParser
+from zoneinfo import ZoneInfo
+
+import requests
+from pdf_review import extract
+from bs4 import BeautifulSoup
+
+ROOT = Path(__file__).resolve().parent
+SEEDS = json.loads((ROOT/"councils.json").read_text())
+NOW = datetime.now(ZoneInfo("Asia/Tokyo"))
+UA = "HanedaNews-CouncilIndex/1.0 (+https://hanedanews.com/)"
+PENDING = re.compile("提出予定|付議予定|上程予定|審議中|審査中|継続審査|審査継続")
+RELATED = re.compile("提出議案|審議案件|議案等|議案一覧|議案の内容|議決|採決表|審議結果|会議結果|定例会|臨時会|定例議会|議案の概要|議案賛否|会議の結果|議案書|付議案件|提出案件")
+EXCLUDE = re.compile("中継|録画|議事録|会議録|陳情|請願|一般質問|傍聴|委員会日程|会議日程|会議予定|通告|だより|カレンダー|動画")
+STATE = re.compile("可決|否決|撤回|廃案|取下|審議中|審査中|継続審査|審査継続|提出予定|付議予定|上程予定")
+
+def clean(t):
+    return re.sub(r"\s+", "", unicodedata.normalize("NFKC", t))
+
+def recent(label):
+    match = re.search(r"令和(\d+)年|(20\d\d)年",label)
+    if not match:
+        return not re.search("平成|昭和|令和元",label)
+    y = int(match[1])+2018 if match[1] else int(match[2])
+    return NOW.year-1 <= y <= NOW.year+1
+
+def collect(code):
+    urls = SEEDS[code]
+    hosts = {urlsplit(x).netloc for x in urls}
+    session = requests.Session()
+    session.headers.update({"User-Agent": UA})
+    robots, seen, errors, pages = {}, set(), [], []
+    queue = [(0,x,"入口") for x in urls]
+    archive=json.loads((ROOT/code/"ward.json").read_text())
+    queue.extend((0,s["url"],s["title"]) for s in archive["sources"][:2])
+    def allowed(url):
+        p=urlsplit(url)
+        return p.scheme=="https" and p.netloc in hosts and not p.username
+    def read(url):
+        host=urlsplit(url).netloc
+        if host not in robots:
+            r=session.get("https://"+host+"/robots.txt",timeout=12,allow_redirects=False)
+            bot=RobotFileParser()
+            if r.status_code not in (200,404,410):
+                raise ValueError("robots unavailable")
+            bot.parse(r.text.splitlines() if r.ok else [])
+            robots[host]=bot
+        bot=robots[host]
+        if not bot.can_fetch(UA,url):
+            raise ValueError("robots excluded")
+        time.sleep(max(1,bot.crawl_delay(UA) or bot.crawl_delay("*") or 0))
+        with session.get(url,timeout=17,stream=True,allow_redirects=False) as r:
+            if r.is_redirect:
+                raise ValueError("redirect")
+            r.raise_for_status()
+            data=bytearray()
+            for chunk in r.iter_content(65536):
+                data.extend(chunk)
+                if len(data)>12582912:
+                    raise ValueError("size limit")
+            return bytes(data)
+    while queue and len(seen)<18:
+        queue.sort(key=lambda row:row[0])
+        priority,url,label=queue.pop(0)
+        if url in seen or not allowed(url):continue
+        seen.add(url)
+        try:
+            body=read(url)
+            item=dict(url=url,label=label,digest=hashlib.sha256(body).hexdigest())
+            if body.startswith(b"%PDF"):
+                item["pdf"]=True
+                pages.append(item)
+                previous=ROOT/"fingerprints.json"
+                known=json.loads(previous.read_text()) if previous.exists() else {}
+                fingerprint=hashlib.sha256(json.dumps({"url":url,"pdf":True,"digest":item["digest"]},sort_keys=True).encode()).hexdigest()
+                if known.get(hashlib.sha256(url.encode()).hexdigest())!=fingerprint:
+                    item["method"], item["text"]=extract(body)
+                continue
+            soup=BeautifulSoup(body,"html.parser")
+            if not soup.title:raise ValueError("no title")
+            title=clean(soup.title.get_text())[:160]
+            item.update(title=title,links={},rows=[],notices=[])
+            pages.append(item)
+            if not recent(title):continue
+            for a in soup.select("a[href]"):
+                dest=urldefrag(urljoin(url,a["href"]))[0]
+                t=clean(a.get_text(strip=True) or "".join(i.get("alt","") for i in a.select("img")))
+                if not t or len(t)>155 or not allowed(dest) or not recent(t) or EXCLUDE.search(t):continue
+                if PENDING.search(t) or 'yoteianken' in dest:
+                    rank=1
+                elif re.fullmatch(r"令和\d+年度?",t) and str(NOW.year-2018) in t:
+                    rank=2
+                elif "委員会審査案件" in t:
+                    continue
+                elif RELATED.search(t):
+                    rank=3 if re.search("提出議案|議案の内容|議案一覧|議決結果|審議結果|議案賛否",t) else 4
+                else:continue
+                item["links"][dest]=t
+                if re.search("令和"+str(NOW.year-2019)+"年",t):rank+=5
+                if re.search("令和"+str(NOW.year-2018)+"年",t) and "会議結果" in t:rank=2
+                queue.append((rank,dest,t))
+            if code in ("13103","13121"):
+                for opt in soup.select('select[name=kaigi] option[value]')[1:4]:
+                    val=opt.get("value","")
+                    if re.fullmatch(r"[0-9/,]+",val):
+                        dest=url.split("?")[0]+"?Sflg=2&smode=3&"+urlencode({"kaigi":val},safe="")
+                        queue.append((2,dest,clean(opt.text)))
+            for tr in soup.select("tr"):
+                row=[clean(c.get_text(" ",strip=True))[:350] for c in tr.find_all(["th","td"],recursive=False)]
+                if row and (re.match("令和[0-9]+年第",row[0]) or STATE.search("".join(row)) or PENDING.search(title) or re.search("第[0-9]+号","".join(row)[:32])):
+                    item["rows"].append(row)
+            for tag in soup.select("h2,h3,h4,p,li"):
+                text=clean(tag.get_text(strip=True))
+                if 3<len(text)<190 and (PENDING.search(text) or PENDING.search(title) or (code=="13102" and tag.name=="h4")):
+                    item["notices"].append(text)
+        except Exception as e:
+            errors.append([url,str(e)[:150]])
+    return dict(code=code,checked=NOW.isoformat(timespec="seconds"),pages=pages,errors=errors)
+
+if __name__=="__main__":
+    out=Path(sys.argv[1])
+    out.mkdir(parents=True,exist_ok=True)
+    with concurrent.futures.ThreadPoolExecutor(8) as pool:
+        for data in pool.map(collect,SEEDS):
+            (out/(data["code"]+".json")).write_text(json.dumps(data,ensure_ascii=False))
+            print(data["code"],len(data["pages"]),len(data["errors"]),flush=True)

@@ -5,10 +5,10 @@ import { wards } from "../data";
 export function getStaticProps() {
   return {
     props: {
-      list: wards().map(({ name, code, bills }) => ({
+      list: wards().map(({ name, code, bills, pdfFocus }) => ({
         name,
         code,
-        searchable: bills.length > 0,
+        searchable: bills.length > 0 && !pdfFocus,
       })),
     },
   };
@@ -37,7 +37,7 @@ export default function Home({ list }) {
           <Link key={w.code} href={"/" + w.code + "/"} prefetch={false}>
             <small>{w.code}</small>
             {w.name}
-            <em>{w.searchable ? "議案検索" : "議決資料"}</em>
+            <em>{w.searchable ? "議案検索" : "PDF中心"}</em>
             <span>→</span>
           </Link>
         ))}
