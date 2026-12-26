@@ -34,8 +34,13 @@ with sync_playwright() as automation:
         assert page.goto(f"{base}{code}/").status == 200
         assert page.locator("h1").inner_text() == "みらい議会＠" + ward["name"]
         page.wait_for_function("window.next?.router?.isReady")
-        page.wait_for_selector("summary")
-        assert ward["bills"][0]["name"] in page.locator("summary").first.inner_text()
+        latest = ward["sources"][0]["year"]
+        current = [b for b in ward["bills"] if b["year"] == latest]
+        if current:
+            page.wait_for_selector("summary")
+            assert current[0]["name"] in page.locator("summary").first.inner_text()
+        else:
+            assert page.locator("details").count() == 0
         for label,status in [("審議中","introduced"),("提出予定","preparing")]:
             page.get_by_role("button", name=label).click()
             assert page.locator("details").count()==min(20,sum(x["status"]==status for x in ward["bills"]))

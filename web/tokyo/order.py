@@ -48,7 +48,10 @@ def sort_ward(w):
     def billkey(b):
         s=sources[b["source"]]
         if b["year"]!=s["year"] or b["status"] not in ACTIVE|FINAL:raise ValueError(b)
-        if b["status"] in ACTIVE and not b.get("verified"):raise ValueError("unverified status")
+        if b["status"] in ACTIVE:
+            evidence=urlsplit(b.get("evidence") or "")
+            if not b.get("verified") or evidence.scheme!="https" or evidence.netloc not in approved:
+                raise ValueError("unverified status")
         date=re.search(r"(\d+)月(\d+)日",b["result"])
         return (*key(s),int(date[1])*100+int(date[2]) if date else 0,number(b["number"]))
     w["sources"].sort(key=key,reverse=True)

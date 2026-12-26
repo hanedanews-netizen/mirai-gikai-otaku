@@ -74,12 +74,14 @@ def collect(code):
             item=dict(url=url,label=label,digest=hashlib.sha256(body).hexdigest())
             if body.startswith(b"%PDF"):
                 item["pdf"]=True
-                pages.append(item)
                 previous=ROOT/"fingerprints.json"
                 known=json.loads(previous.read_text()) if previous.exists() else {}
                 fingerprint=hashlib.sha256(json.dumps({"url":url,"pdf":True,"digest":item["digest"]},sort_keys=True).encode()).hexdigest()
                 if known.get(hashlib.sha256(url.encode()).hexdigest())!=fingerprint:
                     item["method"], item["text"]=extract(body)
+                    if not item["text"].strip():
+                        raise ValueError("PDF text unavailable")
+                pages.append(item)
                 continue
             soup=BeautifulSoup(body,"html.parser")
             if not soup.title:raise ValueError("no title")
@@ -119,6 +121,7 @@ def collect(code):
                 if 3<len(text)<190 and (PENDING.search(text) or PENDING.search(title) or (code=="13102" and tag.name=="h4")):
                     item["notices"].append(text)
         except Exception as e:
+            pages[:] = [p for p in pages if p["url"] != url]
             errors.append([url,str(e)[:150]])
     return dict(code=code,checked=NOW.isoformat(timespec="seconds"),pages=pages,errors=errors)
 
