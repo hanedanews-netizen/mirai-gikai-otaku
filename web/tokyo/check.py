@@ -13,14 +13,28 @@ with sync_playwright() as automation:
     page.on("response", lambda r: errors.append(r.url) if r.status >= 400 else None)
     page.goto(base, wait_until="networkidle")
     codes = json.loads((Path(__file__).parent / "councils.json").read_text())
-    assert page.locator(".grid a").count() == len(codes) == 62
+    regions = json.loads((Path(__file__).parent / "regions.json").read_text())
+    assert len(codes) == 316 and len(regions) == 7
+    assert page.locator(".prefectures a").count() == 7
+    for pref in sorted(regions):
+        link = page.locator(".prefectures a").filter(has_text=regions[pref])
+        assert link.evaluate("a => a.href") == f"{base}{pref}/"
+        link.click()
+        page.wait_for_url(f"{base}{pref}/")
+        links = page.locator(".grid a").evaluate_all("els=>els.map(el=>[el.href, el.textContent])")
+        expected = {f"{base}{c}/":json.loads((Path(__file__).parent/c/"ward.json").read_text())["name"] for c in codes if c.startswith(pref)}
+        assert len(links)==len(expected) and all(expected[url] in text for url,text in links)
+        if pref=="14":
+            for query in ("横浜市中区","１４１０４"):
+                page.fill("input", query)
+                assert page.locator(".grid a").evaluate("a => a.href") == base+"14100/"
+        page.get_by_text("← 都県一覧").click()
+        page.wait_for_url(base)
+    page.locator(".prefectures a").filter(has_text="東京都").click()
+    page.wait_for_url(base+"13/")
     for label,count in [("島しょ",9),("多摩の町村",4),("多摩の市",26),("23区",23),("すべて",62)]:
         page.get_by_role("button",name=label).click()
         assert page.locator(".grid a").count() == count
-    for code in codes:
-        ward = json.loads((Path(__file__).parent / str(code) / "ward.json").read_text())
-        link = page.locator(".grid a").filter(has_text=ward["name"])
-        assert link.evaluate("a => a.href") == f"{base}{code}/"
     page.fill("input", "１３１１１")
     page.locator(".grid a").click()
     page.wait_for_url(base + "13111/")
@@ -33,12 +47,17 @@ with sync_playwright() as automation:
     page.get_by_role("button", name="否決").click()
     page.get_by_text("該当する議案はありません。").wait_for(timeout=3000)
     page.set_viewport_size({"width": 360, "height": 780})
-    for code in codes:
+    for code in sys.argv[2:] or codes:
         ward = json.loads((Path(__file__).parent / str(code) / "ward.json").read_text())
         assert page.goto(f"{base}{code}/").status == 200
         assert page.locator("h1").inner_text() == "みらい議会＠" + ward["name"]
         page.wait_for_function("window.next?.router?.isReady")
         print(code, flush=True)
+        assert page.locator("header a").last.evaluate("a=>a.href") == base+code[:2]+"/"
+        assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"),code
+        if not ward["sources"]:
+            assert "未収録" in page.locator(".notice").inner_text()
+            continue
         latest = ward["sources"][0]["year"] if ward["sources"] else None
         current = [b for b in ward["bills"] if b["year"] == latest]
         if current:
@@ -62,8 +81,10 @@ with sync_playwright() as automation:
             page.get_by_role("button",name="さらに表示").click()
             assert page.locator("details").count() == 40
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
-    page.get_by_text("← 自治体一覧").click()
+    page.locator("header a").last.click()
+    page.wait_for_url(base+code[:2]+"/")
+    page.get_by_text("← 都県一覧").click()
     page.wait_for_url(base)
     assert not errors, errors
     browser.close()
-    print(base, "62 councils OK")
+    print(base, "councils OK")

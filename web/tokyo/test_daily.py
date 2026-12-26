@@ -36,10 +36,11 @@ class DailyTests(unittest.TestCase):
             sort_ward(w)
 
     def test_archive_is_stable(self):
-        files = list(ROOT.glob("13???/ward.json"))
-        self.assertEqual(len(files),62)
+        files = list(ROOT.glob("[0-9][0-9][0-9][0-9][0-9]/ward.json"))
+        self.assertEqual(len(files),316)
         seeds = json.loads((ROOT/"councils.json").read_text())
         self.assertEqual({p.parent.name for p in files}, set(seeds))
+        self.assertEqual([sum(c.startswith(p) for c in seeds) for p in sorted(json.loads((ROOT/"regions.json").read_text()))], [44,25,35,63,54,62,33])
         for path in files:
             w = json.loads(path.read_text())
             self.assertEqual(w["code"],path.parent.name)

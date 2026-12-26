@@ -1,9 +1,10 @@
+import regions from "./regions.json";
 import Head from "next/head";
 import Link from "next/link";
 const source =
   "https://github.com/hanedanews-netizen/mirai-gikai-otaku/tree/haneda/tokyo23";
-export default function Frame({ ward, children }) {
-  const title = "みらい議会＠" + (ward?.name || "東京都");
+export default function Frame({ ward, pref = ward?.code.slice(0,2), children }) {
+  const title = "みらい議会＠" + (ward?.name || regions[pref] || "関東");
   return (
     <>
       <Head>
@@ -13,17 +14,17 @@ export default function Frame({ ward, children }) {
         <Link href="/">
           <b>羽</b> 羽田ゆきまさ版 <strong>みらい議会</strong>
         </Link>
-        {ward && <Link href="/">← 自治体一覧</Link>}
+        {pref && <Link href={ward ? "/" + pref + "/" : "/"}>← {ward ? regions[pref] + "一覧" : "都県一覧"}</Link>}
       </header>
       <main>
         <section className="hero">
           <div>
-            <small>TOKYO　/　{ward?.code || "62 COUNCILS"}</small>
+            <small>関東　/　{ward ? regions[pref] + "　" + ward.code : pref || "1都6県"}</small>
             <h1>{title}</h1>
             {ward ? (
               <a href={ward.url}>{ward.name}{ward.municipal ? '' : '議会'} 公式サイト ↗</a>
             ) : (
-              <p>23区・多摩・島しょの議案と議会資料を調べられます。収録年と件数は自治体により異なります。</p>
+              <p>{pref ? "自治体名または5桁の自治体コードで検索できます。収録範囲は自治体ごとに異なります。" : "都県から市区町村を選んで、議案や議会資料を調べられます。"}</p>
             )}
           </div>
           <svg viewBox="0 0 400 180" aria-hidden="true">

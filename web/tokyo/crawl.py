@@ -15,7 +15,7 @@ SEEDS = json.loads((ROOT/"councils.json").read_text())
 NOW = datetime.now(ZoneInfo("Asia/Tokyo"))
 UA = "HanedaNews-CouncilIndex/1.0 (+https://hanedanews.com/)"
 PENDING = re.compile("提出予定|付議予定|上程予定|審議中|審査中|継続審査|審査継続")
-RELATED = re.compile(r"提出議案|審議案件|議案等|議案一覧|議案の内容|議決|採決表|審議結果|会議結果|定例会|臨時会|定例議会|議案の概要|議案賛否|会議の結果|議案書|付議案件|提出案件|議会だより|議会報|会議録|議事録|議案件名|議案の審議|議案結果|本会議の結果|審査結果一覧|議会の動き|議会臨時会|議会定例会|定\([0-9]+号")
+RELATED = re.compile(r"提出議案|審議案件|議案等|議案一覧|議案の内容|議決|採決表|審議結果|会議結果|定例会|臨時会|定例議会|議案の概要|議案賛否|会議の結果|議案書|付議案件|提出案件|議会だより|議会報|会議録|議事録|議案件名|議案の審議|会議の概要|議会の日程と結果|議会の結果|会議の記録|採決結果|付議事件|議案審議|議会情報|市会だより|議案書|議案結果|本会議の結果|審査結果一覧|議会の動き|議会臨時会|議会定例会|定\([0-9]+号")
 EXCLUDE = re.compile("中継|録画|陳情|請願|一般質問|傍聴|委員会日程|会議日程|会議予定|通告|カレンダー|動画")
 STATE = re.compile("可決|否決|撤回|廃案|取下|審議中|審査中|継続審査|審査継続|提出予定|付議予定|上程予定")
 
@@ -103,7 +103,7 @@ def collect(code):
                 dest=urldefrag(urljoin(url,a["href"]))[0]
                 t=clean(a.get_text(strip=True) or "".join(i.get("alt","") for i in a.select("img")))
                 if not t or len(t)>155 or not allowed(dest) or not recent(t) or EXCLUDE.search(t):continue
-                if code=="13213" and t in {"議会","市議会","東村山市議会","議会事務局"}:
+                if archive.get("municipal") and t in {"議会","市議会","町議会","村議会",archive["name"]+"議会","議会事務局"}:
                     rank=1
                 elif PENDING.search(t) or 'yoteianken' in dest:
                     rank=1
@@ -137,7 +137,7 @@ def collect(code):
                     item["rows"].append(row)
             for tag in soup.select("h2,h3,h4,p,li,dd"):
                 text=clean(tag.get_text(strip=True))
-                if 3<len(text)<190 and (PENDING.search(text) or PENDING.search(title) or (code>="13200" and STATE.search(text)) or (code=="13102" and tag.name=="h4")):
+                if 3<len(text)<190 and (PENDING.search(text) or PENDING.search(title) or (not code.startswith("131") and STATE.search(text)) or (code=="13102" and tag.name=="h4")):
                     item["notices"].append(text)
         except Exception as e:
             pages[:] = [p for p in pages if p["url"] != url]

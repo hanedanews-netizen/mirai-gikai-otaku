@@ -1,0 +1,4311 @@
+{
+  "code": "14203",
+  "name": "平塚市",
+  "url": "https://www.city.hiratsuka.kanagawa.jp/gikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年12月市議会定例会の追加提出案件",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/press/page02_e00001_03412.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "ひらつか議会だより令和8年9月定例会号",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02388.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年の議決状況",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年の議決状況",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年の議決状況",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年の議決状況",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年の議決状況",
+      "url": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    }
+  ],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第91号",
+      "name": "名誉市民の称号贈呈について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第90号",
+      "name": "功労者の表彰について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第86号",
+      "name": "令和8年度平塚市病院事業会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第85号",
+      "name": "令和8年度平塚市介護保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第84号",
+      "name": "令和8年度平塚市水産物地方卸売市場事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第83号",
+      "name": "令和8年度平塚市競輪事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第82号",
+      "name": "令和8年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第81号",
+      "name": "利益の処分について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第80号",
+      "name": "市道路線の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第79号",
+      "name": "市道路線の廃止について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第78号",
+      "name": "損害の賠償について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第77号",
+      "name": "物品購入契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第76号",
+      "name": "物品購入契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第75号",
+      "name": "製造請負契約の締結について〔消防指令システム及び消防救急デジタル無線設備〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第74号",
+      "name": "工事請負変更契約の締結について〔金田公民館大規模改修工事(建築)〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第73号",
+      "name": "工事請負変更契約の締結について〔松原公民館大規模改修工事(建築)〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第72号",
+      "name": "工事請負契約の締結について〔平塚総合体育館第2体育室空調設備設置工事〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第71号",
+      "name": "平塚市景観条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第70号",
+      "name": "平塚市廃棄物の減量化、資源化及び適正処理等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第69号",
+      "name": "平塚市保育所設置条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第68号",
+      "name": "地方税法第314条の7第1項第4号に掲げる寄附金を受け入れる特定非営利活動法人等を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第67号",
+      "name": "平塚市一般職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第66号",
+      "name": "平塚市認可地縁団体印鑑条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第65号",
+      "name": "平塚市附属機関設置条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第64号",
+      "name": "平塚市行政手続における特定の個人を識別するための番号の利用等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第63号",
+      "name": "平塚市乳児等通園支援事業の設備及び運営に関する基準を定める条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第62号",
+      "name": "平塚市特定乳児等通園支援事業の運営に関する基準等を定める条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第61号",
+      "name": "平塚市家庭的保育事業等の設備及び運営に関する基準を定める条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第60号",
+      "name": "平塚市特定教育・保育施設及び特定地域型保育事業の運営に関する基準等を定める条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第59号",
+      "name": "平塚市放課後児童健全育成事業の設備及び運営に関する基準を定める条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第58号",
+      "name": "令和8年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第42号",
+      "name": "平塚市印鑑条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第41号",
+      "name": "令和8年度平塚市介護保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第40号",
+      "name": "令和8年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第39号",
+      "name": "和解契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第38号",
+      "name": "訴えの提起について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第37号",
+      "name": "訴えの提起について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第36号",
+      "name": "工事請負契約の締結について〔平塚市中央図書館改修工事〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第35号",
+      "name": "地方税法第314条の7第1項第4号に掲げる寄附金を受け入れる特定非営利活動法人等を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第34号",
+      "name": "平塚市行政手続条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第33号",
+      "name": "令和8年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第25号",
+      "name": "平塚市国民健康保険税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第24号",
+      "name": "令和8年度平塚市下水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第23号",
+      "name": "令和8年度平塚市病院事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第22号",
+      "name": "令和8年度平塚市後期高齢者医療事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第21号",
+      "name": "令和8年度平塚市介護保険事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第20号",
+      "name": "令和8年度平塚市水産物地方卸売市場事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第19号",
+      "name": "令和8年度平塚市国民健康保険事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第18号",
+      "name": "令和8年度平塚市競輪事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第17号",
+      "name": "令和8年度平塚市一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第16号",
+      "name": "平塚市火災予防条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第15号",
+      "name": "平塚市病院事業の設置等に関する条例及び平塚市下水道事業の設置等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第14号",
+      "name": "平塚市地方卸売市場業務条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第13号",
+      "name": "平塚市農業集落排水処理施設条例及び平塚市下水道条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第12号",
+      "name": "平塚市営住宅条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第11号",
+      "name": "平塚市手数料条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第10号",
+      "name": "平塚市一般職員の勤務時間及び休暇等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第8号",
+      "name": "令和7年度平塚市下水道事業会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第7号",
+      "name": "令和7年度平塚市病院事業会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第6号",
+      "name": "令和7年度平塚市後期高齢者医療事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第5号",
+      "name": "令和7年度平塚市介護保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第4号",
+      "name": "令和7年度平塚市水産物地方卸売市場事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第3号",
+      "name": "令和7年度平塚市国民健康保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第2号",
+      "name": "令和7年度平塚市競輪事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第2号",
+      "name": "子どもたちに豊かな学びを保障するために、教職員定数改善と教育予算の増額、義務教育費国庫負担制度の堅持・拡充を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第1号",
+      "name": "令和7年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年の議決状況",
+      "number": "第1号",
+      "name": "平塚市議会委員会条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02383.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第105号",
+      "name": "令和7年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第103号",
+      "name": "平塚市特定乳児等通園支援事業の運営に関する基準等を定める条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第102号",
+      "name": "平塚市乳児等通園支援事業の設備及び運営に関する基準を定める条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第101号",
+      "name": "令和7年度平塚市介護保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第100号",
+      "name": "令和7年度平塚市競輪事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第99号",
+      "name": "令和7年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第98号",
+      "name": "指定管理者の指定について〔平塚市南図書館〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第97号",
+      "name": "指定管理者の指定について〔馬入ふれあい公園〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第96号",
+      "name": "指定管理者の指定について〔平塚栗原ホーム〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第95号",
+      "name": "指定管理者の指定について〔平塚市南部福祉会館及び平塚市西部福祉会館〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第94号",
+      "name": "和解契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第93号",
+      "name": "工事請負契約の締結について〔金田公民館大規模改修工事(建築)〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第92号",
+      "name": "工事請負契約の締結について〔松原公民館大規模改修工事(建築)〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第91号",
+      "name": "平塚市火災予防条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第90号",
+      "name": "平塚漁港管理条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第89号",
+      "name": "平塚市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第88号",
+      "name": "平塚市小学校就学前子どもの教育及び保育に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第87号",
+      "name": "平塚市特定教育・保育施設及び特定地域型保育事業の運営に関する基準等を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第86号",
+      "name": "平塚市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第85号",
+      "name": "平塚市市税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第84号",
+      "name": "平塚市行政手続における特定の個人を識別するための番号の利用等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第83号",
+      "name": "平塚市の議会の議員及び長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第82号",
+      "name": "令和7年度平塚市下水道事業会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第81号",
+      "name": "令和7年度平塚市後期高齢者医療事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第80号",
+      "name": "令和7年度平塚市介護保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第79号",
+      "name": "令和7年度平塚市水産物地方卸売市場事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第78号",
+      "name": "令和7年度平塚市国民健康保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第77号",
+      "name": "令和7年度平塚市競輪事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第76号",
+      "name": "令和7年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第75号",
+      "name": "平塚市一般職員の給与に関する条例等の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第69号",
+      "name": "令和7年度平塚市介護保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第68号",
+      "name": "令和7年度平塚市水産物地方卸売市場事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第67号",
+      "name": "令和7年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第66号",
+      "name": "利益の処分について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第65号",
+      "name": "市道路線の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第64号",
+      "name": "施設整備変更契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第63号",
+      "name": "特定公園施設等譲渡変更契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第62号",
+      "name": "物品購入契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第61号",
+      "name": "工事請負変更契約の締結について〔平塚市保健センターGHP空調機修繕〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第60号",
+      "name": "工事請負変更契約の締結について〔なぎさふれあいセンター改修工事(機械)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第59号",
+      "name": "工事請負変更契約の締結について〔なぎさふれあいセンター改修工事(電気)〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第58号",
+      "name": "工事請負変更契約の締結について〔なぎさふれあいセンター改修工事(建築)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第57号",
+      "name": "工事請負契約の締結について〔(仮称)土沢認定こども園新築工事(建築)〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第56号",
+      "name": "平塚市民病院職員の給与の種類及び基準に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第55号",
+      "name": "旭地区第2次住居表示整備事業の実施に伴う関係条例の整理に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第54号",
+      "name": "平塚市職員の育児休業等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第53号",
+      "name": "平塚市一般職員の勤務時間及び休暇等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第52号",
+      "name": "平塚市旅費支給条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第50号",
+      "name": "令和7年度平塚市介護保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第49号",
+      "name": "令和7年度平塚市国民健康保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第48号",
+      "name": "令和7年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第47号",
+      "name": "平塚市市税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第46号",
+      "name": "功労者の表彰について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第45号",
+      "name": "功労者の表彰について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第44号",
+      "name": "功労者の表彰について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第43号",
+      "name": "功労者の表彰について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第36号",
+      "name": "工事請負契約の締結について〔平塚市保健センターGHP空調機修繕〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第34号",
+      "name": "平塚市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第33号",
+      "name": "平塚市特定教育・保育施設及び特定地域型保育事業の運営に関する基準等を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第32号",
+      "name": "令和7年度平塚市下水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第31号",
+      "name": "令和7年度平塚市病院事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第30号",
+      "name": "令和7年度平塚市後期高齢者医療事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第29号",
+      "name": "令和7年度平塚市介護保険事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第28号",
+      "name": "令和7年度平塚市水産物地方卸売市場事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第27号",
+      "name": "令和7年度平塚市国民健康保険事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第26号",
+      "name": "令和7年度平塚市競輪事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第25号",
+      "name": "令和7年度平塚市一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第24号",
+      "name": "工事請負契約の締結について〔なぎさふれあいセンター改修工事(機械)〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第23号",
+      "name": "工事請負契約の締結について〔なぎさふれあいセンター改修工事(電気)〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第22号",
+      "name": "工事請負契約の締結について〔なぎさふれあいセンター改修工事(建築)〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第21号",
+      "name": "平塚市民病院職員の給与の種類及び基準に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第20号",
+      "name": "平塚市屋外広告物条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第19号",
+      "name": "平塚市都市公園条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第18号",
+      "name": "重度障害者の医療費の助成に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第17号",
+      "name": "平塚市こども発達支援室の設置及び管理等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第16号",
+      "name": "平塚市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第15号",
+      "name": "平塚市の福祉会館の設置及び管理等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第14号",
+      "name": "平塚市営住宅条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第13号",
+      "name": "特別職の職員で非常勤のものの報酬及び費用弁償に関する条例及び平塚市消防団員の任免、給与、定員、服務等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第12号",
+      "name": "平塚市一般職員の給与に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第11号",
+      "name": "平塚市特別職員の給与に関する条例及び議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第10号",
+      "name": "平塚市一般職員の勤務時間及び休暇等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第9号",
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理及び経過措置に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第8号",
+      "name": "平塚市文化公園会館の設置及び管理等に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第7号",
+      "name": "令和6年度平塚市下水道事業会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第6号",
+      "name": "令和6年度平塚市病院事業会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第6号",
+      "name": "自動車関係諸税等の抜本的見直しを求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第5号",
+      "name": "令和6年度平塚市後期高齢者医療事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第5号",
+      "name": "子どもたちに豊かな学びを保障するために、教職員定数改善と教育予算の増額、義務教育費国庫負担制度の堅持・拡充を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第4号",
+      "name": "令和6年度平塚市介護保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第4号",
+      "name": "女性差別撤廃条約選択議定書の批准を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第3号",
+      "name": "令和6年度平塚市国民健康保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第3号",
+      "name": "平塚市議会委員会条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第2号",
+      "name": "令和6年度平塚市競輪事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第2号",
+      "name": "平塚市議会委員会条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第1号",
+      "name": "令和6年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年の議決状況",
+      "number": "第1号",
+      "name": "平塚市議会の個人情報の保護に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02373.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第101号",
+      "name": "令和6年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第100号",
+      "name": "令和6年度平塚市下水道事業会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第99号",
+      "name": "令和6年度平塚市介護保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第98号",
+      "name": "令和6年度平塚市競輪事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第97号",
+      "name": "令和6年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第96号",
+      "name": "町の区域の新設等について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第95号",
+      "name": "指定管理者の指定について〔平塚市西部福祉会館〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第94号",
+      "name": "指定管理者の指定について〔平塚市福祉会館〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第93号",
+      "name": "製造請負契約の締結について〔はしご付消防自動車〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第92号",
+      "name": "平塚市埋立て等の規制に関する条例を廃止する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第91号",
+      "name": "平塚市立公民館の設置及び管理等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第90号",
+      "name": "平塚市建築基準条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第89号",
+      "name": "平塚都市計画下水道事業受益者負担金及び下水道事業分担金条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第88号",
+      "name": "平塚市廃棄物の減量化、資源化及び適正処理等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第87号",
+      "name": "平塚市地域包括支援センターの人員及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第86号",
+      "name": "平塚市手数料条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第85号",
+      "name": "平塚市市税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第84号",
+      "name": "平塚市行政手続における特定の個人を識別するための番号の利用等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第83号",
+      "name": "平塚市犯罪被害者等支援条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第81号",
+      "name": "令和6年度平塚市下水道事業会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第80号",
+      "name": "令和6年度平塚市後期高齢者医療事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第79号",
+      "name": "令和6年度平塚市介護保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第78号",
+      "name": "令和6年度平塚市水産物地方卸売市場事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第77号",
+      "name": "令和6年度平塚市国民健康保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第76号",
+      "name": "令和6年度平塚市競輪事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第75号",
+      "name": "令和6年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第74号",
+      "name": "平塚市一般職員の給与に関する条例等の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第71号",
+      "name": "平塚市国民健康保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第70号",
+      "name": "令和6年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第69号",
+      "name": "令和6年度平塚市病院事業会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第68号",
+      "name": "令和6年度平塚市介護保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第67号",
+      "name": "令和6年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第66号",
+      "name": "利益の処分について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第65号",
+      "name": "市道路線の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第64号",
+      "name": "指定管理者の指定期間の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第63号",
+      "name": "損害の賠償について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第62号",
+      "name": "工事請負契約の締結について〔教育会館耐震補強工事(建築)〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第61号",
+      "name": "平塚市七国荘の設置及び管理等に関する条例を廃止する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第60号",
+      "name": "平塚市袖ケ浜デイサービスセンターの設置及び管理等に関する条例を廃止する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第59号",
+      "name": "平塚市立の学校の設置に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第58号",
+      "name": "平塚市びわ青少年の家の設置および管理等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第57号",
+      "name": "平塚市一般職員の勤務時間及び休暇等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第56号",
+      "name": "平塚市附属機関設置条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第54号",
+      "name": "令和6年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第53号",
+      "name": "令和6年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第52号",
+      "name": "市道路線の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第51号",
+      "name": "市道路線の廃止について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第50号",
+      "name": "都市公園を設置すべき区域の決定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第49号",
+      "name": "指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第48号",
+      "name": "特定公園施設等譲渡契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第47号",
+      "name": "平塚市地区計画建築物条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第46号",
+      "name": "平塚市都市公園条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第45号",
+      "name": "平塚市こども発達支援室の設置及び管理等に関する条例及び平塚市心身障害者福祉手当条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第44号",
+      "name": "平塚市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第36号",
+      "name": "平塚市一般職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第35号",
+      "name": "令和6年度平塚市下水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第34号",
+      "name": "令和6年度平塚市病院事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第33号",
+      "name": "令和6年度平塚市後期高齢者医療事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第32号",
+      "name": "令和6年度平塚市介護保険事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第31号",
+      "name": "令和6年度平塚市水産物地方卸売市場事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第30号",
+      "name": "令和6年度平塚市国民健康保険事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第29号",
+      "name": "令和6年度平塚市競輪事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第28号",
+      "name": "令和6年度平塚市一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第27号",
+      "name": "事業変更契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第26号",
+      "name": "平塚市病院事業の設置等に関する条例及び平塚市下水道事業の設置等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第25号",
+      "name": "平塚市立学校の学校医、学校歯科医及び学校薬剤師の公務災害補償に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第24号",
+      "name": "平塚市建築基準条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第23号",
+      "name": "平塚市自転車競走実施条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第22号",
+      "name": "平塚漁港管理条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第21号",
+      "name": "平塚市指定介護予防支援等の事業の人員及び運営並びに指定介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準等を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第20号",
+      "name": "平塚市指定居宅介護支援等の事業の人員及び運営に関する基準等を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第19号",
+      "name": "平塚市介護保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第18号",
+      "name": "平塚市国民健康保険税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第17号",
+      "name": "平塚市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第16号",
+      "name": "平塚市小学校就学前子どもの教育及び保育に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第15号",
+      "name": "平塚市特定教育・保育施設及び特定地域型保育事業の運営に関する基準等を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第14号",
+      "name": "平塚市手数料条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第13号",
+      "name": "平塚市子ども・子育て基金条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第12号",
+      "name": "平塚市一般職員の給与に関する条例等の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第11号",
+      "name": "平塚市附属機関設置条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第10号",
+      "name": "平塚市行政手続における特定の個人を識別するための番号の利用等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第9号",
+      "name": "平塚市学校給食センターの設置等に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第8号",
+      "name": "平塚市農地等災害復旧事業分担金条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第7号",
+      "name": "令和5年度平塚市下水道事業会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第6号",
+      "name": "令和5年度平塚市後期高齢者医療事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第5号",
+      "name": "令和5年度平塚市介護保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第5号",
+      "name": "厚生年金への地方議会議員の加入を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第4号",
+      "name": "令和5年度平塚市国民健康保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第4号",
+      "name": "選択的夫婦別姓制度の法制化を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第3号",
+      "name": "令和5年度平塚市競輪事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第3号",
+      "name": "平塚市議会会議規則の一部を改正する規則",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第2号",
+      "name": "令和5年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第2号",
+      "name": "子どもたちに豊かな学びを保障するために、教職員定数改善と教育予算の増額、義務教育費国庫負担制度の堅持・拡充を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第1号",
+      "name": "平塚市手数料条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年の議決状況",
+      "number": "第1号",
+      "name": "パレスチナ自治区ガザ地区の平和の実現を求める決議",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02366.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第108号",
+      "name": "令和5年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第106号",
+      "name": "令和5年度平塚市病院事業会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第105号",
+      "name": "令和5年度平塚市後期高齢者医療事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第104号",
+      "name": "令和5年度平塚市国民健康保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第103号",
+      "name": "令和5年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第102号",
+      "name": "住居表示に関する法律第3条第1項の規定による本市における市街地の区域及び当該区域における住居表示の方法について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第101号",
+      "name": "指定管理者の指定について〔湘南ひらつかパークゴルフ場・土沢野球場・土沢多目的広場〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第100号",
+      "name": "指定管理者の指定について〔平塚市立軟式庭球場・平塚市立桃浜町庭球場・大神スポーツ広場〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第99号",
+      "name": "指定管理者の指定について〔旧横浜ゴム平塚製造所記念館〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第98号",
+      "name": "指定管理者の指定について〔平塚市営住宅及び共同施設〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第97号",
+      "name": "指定管理者の指定について〔平塚市土屋霊園〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第96号",
+      "name": "指定管理者の指定について〔平塚市勤労会館〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第95号",
+      "name": "施設整備契約の締結について〔市営中原上宿住宅建替整備〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第94号",
+      "name": "平塚市火災予防条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第93号",
+      "name": "平塚市民病院の診療費その他の費用の徴収に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第92号",
+      "name": "平塚市民病院職員の給与の種類及び基準に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第91号",
+      "name": "平塚市学校給食費の管理に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第90号",
+      "name": "平塚市国民健康保険税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第89号",
+      "name": "平塚市市税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第88号",
+      "name": "平塚市みどり基金条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第87号",
+      "name": "平塚市パートタイム会計年度任用職員の報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第86号",
+      "name": "令和5年度平塚市介護保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第85号",
+      "name": "令和5年度平塚市国民健康保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第84号",
+      "name": "令和5年度平塚市競輪事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第83号",
+      "name": "令和5年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第82号",
+      "name": "平塚市一般職員の給与に関する条例等の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第81号",
+      "name": "功労者の表彰について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第80号",
+      "name": "功労者の表彰について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第77号",
+      "name": "令和5年度平塚市下水道事業会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第76号",
+      "name": "令和5年度平塚市後期高齢者医療事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第75号",
+      "name": "令和5年度平塚市介護保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第74号",
+      "name": "令和5年度平塚市水産物地方卸売市場事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第73号",
+      "name": "令和5年度平塚市国民健康保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第72号",
+      "name": "令和5年度平塚市競輪事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第71号",
+      "name": "令和5年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第70号",
+      "name": "利益の処分について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第69号",
+      "name": "市道路線の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第68号",
+      "name": "工事請負契約の締結について〔四之宮公民館新築工事(建築)〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第67号",
+      "name": "平塚市火災予防条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第66号",
+      "name": "平塚市特定教育・保育施設及び特定地域型保育事業の運営に関する基準等を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第65号",
+      "name": "大神・吉際地区住居表示整備事業の実施に伴う関係条例の整理に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第64号",
+      "name": "地方税法第314条の7第1項第4号に掲げる寄附金を受け入れる特定非営利活動法人等を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第63号",
+      "name": "平塚市災害派遣手当等の支給に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第62号",
+      "name": "平塚市一般職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第61号",
+      "name": "平塚市印鑑条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第43号",
+      "name": "令和5年度平塚市下水道事業会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第42号",
+      "name": "令和5年度平塚市後期高齢者医療事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第41号",
+      "name": "令和5年度平塚市介護保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第40号",
+      "name": "令和5年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第39号",
+      "name": "和解契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第38号",
+      "name": "国際姉妹都市の提携について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第37号",
+      "name": "平塚市病院事業の設置等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第36号",
+      "name": "平塚市屋外広告物条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第35号",
+      "name": "平塚市小児の医療費の助成に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第34号",
+      "name": "平塚市手数料条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第33号",
+      "name": "平塚市市税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第25号",
+      "name": "令和5年度平塚市下水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第24号",
+      "name": "令和5年度平塚市病院事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第23号",
+      "name": "令和5年度平塚市後期高齢者医療事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第22号",
+      "name": "令和5年度平塚市介護保険事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第21号",
+      "name": "令和5年度平塚市水産物地方卸売市場事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第20号",
+      "name": "令和5年度平塚市国民健康保険事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第19号",
+      "name": "令和5年度平塚市競輪事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第18号",
+      "name": "令和5年度平塚市一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第17号",
+      "name": "平塚市病院事業の設置等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第16号",
+      "name": "平塚市立公民館の設置及び管理等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第15号",
+      "name": "平塚市建築基準条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第14号",
+      "name": "平塚市国民健康保険税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第13号",
+      "name": "平塚市国民健康保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第12号",
+      "name": "平塚市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第11号",
+      "name": "平塚市特定教育・保育施設及び特定地域型保育事業の運営に関する基準等を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第10号",
+      "name": "平塚市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第9号",
+      "name": "平塚市子ども・子育て会議条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第8号",
+      "name": "平塚市情報公開条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第7号",
+      "name": "令和4年度平塚市下水道事業会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第6号",
+      "name": "令和4年度平塚市後期高齢者医療事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第5号",
+      "name": "令和4年度平塚市介護保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第4号",
+      "name": "令和4年度平塚市水産物地方卸売市場事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第3号",
+      "name": "令和4年度平塚市国民健康保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第3号",
+      "name": "子どもたちにゆたかな学びを保障するために、教職員定数改善と教育予算の増額、義務教育費国庫負担制度の堅持・拡充を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第2号",
+      "name": "令和4年度平塚市競輪事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第2号",
+      "name": "刑事訴訟法の再審規定(再審法)の改正を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第1号",
+      "name": "令和4年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年の議決状況",
+      "number": "第1号",
+      "name": "平塚市議会委員会条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02360.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第91号",
+      "name": "令和4年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第88号",
+      "name": "令和4年度平塚市下水道事業会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第87号",
+      "name": "令和4年度平塚市介護保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第86号",
+      "name": "令和4年度平塚市国民健康保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第85号",
+      "name": "令和4年度平塚市競輪事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第84号",
+      "name": "令和4年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第83号",
+      "name": "町の区域の新設等について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第82号",
+      "name": "指定管理者の指定について〔湘南ひらつかビーチセンター〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第81号",
+      "name": "指定管理者の指定について〔平塚市聖苑〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第80号",
+      "name": "平塚市個人情報保護条例を廃止する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第79号",
+      "name": "平塚市民病院職員の給与の種類及び基準に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第78号",
+      "name": "平塚市手数料条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第77号",
+      "name": "平塚市市税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第76号",
+      "name": "平塚市職員の定年等に関する条例等の一部を改正する等の条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第75号",
+      "name": "平塚市職員定数条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第74号",
+      "name": "平塚市の議会の議員及び長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第73号",
+      "name": "平塚市職員の降給に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第72号",
+      "name": "平塚市個人情報の保護に関する法律施行条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第70号",
+      "name": "令和4年度平塚市後期高齢者医療事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第69号",
+      "name": "令和4年度平塚市介護保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第68号",
+      "name": "令和4年度平塚市水産物地方卸売市場事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第67号",
+      "name": "令和4年度平塚市国民健康保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第66号",
+      "name": "令和4年度平塚市競輪事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第65号",
+      "name": "令和4年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第64号",
+      "name": "平塚市一般職員の給与に関する条例等の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第63号",
+      "name": "功労者の表彰について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第62号",
+      "name": "功労者の表彰について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第56号",
+      "name": "令和4年度平塚市下水道事業会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第55号",
+      "name": "令和4年度平塚市病院事業会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第54号",
+      "name": "令和4年度平塚市介護保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第53号",
+      "name": "令和4年度平塚市国民健康保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第52号",
+      "name": "令和4年度平塚市競輪事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第51号",
+      "name": "令和4年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第50号",
+      "name": "利益の処分について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第49号",
+      "name": "市道路線の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第48号",
+      "name": "市道路線の廃止について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第47号",
+      "name": "工事請負契約の締結について〔平塚総合体育館受変電設備等改修工事(電気)〕",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第46号",
+      "name": "平塚市建築基準条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第45号",
+      "name": "旭地区第1次住居表示整備事業の実施に伴う関係条例の整理に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第44号",
+      "name": "平塚市手数料条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第43号",
+      "name": "地方税法第314条の7第1項第4号に掲げる寄附金を受け入れる特定非営利活動法人等を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第42号",
+      "name": "平塚市職員の育児休業等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第40号",
+      "name": "令和4年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第38号",
+      "name": "平塚市民病院の診療費その他の費用の徴収に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第37号",
+      "name": "平塚市附属機関設置条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第32号",
+      "name": "令和3年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第31号",
+      "name": "令和4年度平塚市下水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第30号",
+      "name": "令和4年度平塚市病院事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第29号",
+      "name": "令和4年度平塚市後期高齢者医療事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第28号",
+      "name": "令和4年度平塚市介護保険事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第27号",
+      "name": "令和4年度平塚市水産物地方卸売市場事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第26号",
+      "name": "令和4年度平塚市国民健康保険事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第25号",
+      "name": "令和4年度平塚市競輪事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第24号",
+      "name": "令和4年度平塚市一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第23号",
+      "name": "平塚市の特定の事務を取り扱う郵便局の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第22号",
+      "name": "事業契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第21号",
+      "name": "和解契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第20号",
+      "name": "平塚市水防団条例を廃止する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第19号",
+      "name": "平塚市都市公園条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第18号",
+      "name": "平塚市国民健康保険税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第17号",
+      "name": "平塚市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第16号",
+      "name": "平塚市営住宅条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第15号",
+      "name": "平塚市手数料条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第14号",
+      "name": "地方税法第314条の7第1項第4号に掲げる寄附金を受け入れる特定非営利活動法人等を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第13号",
+      "name": "特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第12号",
+      "name": "平塚市職員の育児休業等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第11号",
+      "name": "平塚市一般職員の勤務時間及び休暇等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第10号",
+      "name": "平塚市都市計画審議会条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第9号",
+      "name": "平塚市個人情報保護条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第8号",
+      "name": "令和3年度平塚市下水道事業会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第7号",
+      "name": "令和3年度平塚市病院事業会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第6号",
+      "name": "令和3年度平塚市後期高齢者医療事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第5号",
+      "name": "令和3年度平塚市介護保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第5号",
+      "name": "平塚市議会の個人情報の保護に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第4号",
+      "name": "令和3年度平塚市水産物地方卸売市場事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第4号",
+      "name": "子どもたちにゆたかな学びを保障するために、教職員定数改善と教育予算の増額、義務教育費国庫負担制度の堅持・拡充を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第3号",
+      "name": "令和3年度平塚市国民健康保険事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第3号",
+      "name": "婚外子差別撤廃のための戸籍法改正を国に求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第2号",
+      "name": "令和3年度平塚市競輪事業特別会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第2号",
+      "name": "平塚市議会会議規則の一部を改正する規則",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第1号",
+      "name": "令和3年度平塚市一般会計補正予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年の議決状況",
+      "number": "第1号",
+      "name": "ロシアによるウクライナ侵略を非難し、抗議する決議",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02353.html",
+      "tags": []
+    }
+  ],
+  "checked": "2026-12-26"
+}

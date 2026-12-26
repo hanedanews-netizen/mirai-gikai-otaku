@@ -1,6 +1,8 @@
 import { useMemo, useState } from "react";
 import Frame from "../frame";
-import { wards } from "../data";
+import { codes, loadWard, directory } from "../data";
+import regions from "../regions.json";
+import Directory from "../directory";
 import { searchBills } from "../../src/features/bills/shared/utils/search-bills";
 import {
   BILL_STATUS_GROUPS,
@@ -11,12 +13,13 @@ import {
 } from "../../src/features/bills/shared/utils/bill-status-group";
 export function getStaticPaths() {
   return {
-    paths: wards().map(({ code }) => ({ params: { code } })),
+    paths: [...Object.keys(regions), ...codes()].map((code) => ({ params: { code } })),
     fallback: false,
   };
 }
 export function getStaticProps({ params }) {
-  const { bills, ...ward } = wards().find((w) => w.code === params.code);
+  if (regions[params.code]) return { props: { pref: params.code, list: directory(params.code) } };
+  const { bills, ...ward } = loadWard(params.code);
   const refs = new Map(ward.sources.map((s, i) => [s.url, i]));
   const entries = bills.map((b) => [
     refs.get(b.source),
@@ -35,7 +38,10 @@ const labels = {
   enacted: "可決",
   waiting: "提出予定",
 };
-export default function Council({ ward, entries }) {
+export default function Page(props) {
+  return props.pref ? <Directory key={props.pref} {...props} /> : <Council key={props.ward.code} {...props} />;
+}
+function Council({ ward, entries }) {
   const records = useMemo(
     () =>
       entries.map(
@@ -161,9 +167,9 @@ export default function Council({ ward, entries }) {
         </nav>
       )}
       <p className="notice">
-        {!years.length ? "議会資料は未収録です。公式サイトをご確認ください。" : active
+        {!years.length ? "年別の議会資料は未収録です。公式サイトをご確認ください。" : active
           ? "公式資料で状況を確認できた議案を、会期をまたいで表示します。"
-          : "新しい会期から表示しています。件数は収録分です。議案ごとの掲載がない会期もあります。"}
+          : "新しい会期から表示しています。件数は収録分です。議案ごとの掲載がない会期もあります。PDFなどのリンクは各議会の掲載情報に基づきます。"}
         {ward.pdfFocus && " 議案一覧はPDFから確認できた一部です。全体は「議会資料」でご覧ください。"}
         {ward.checked && (
           <>
@@ -177,6 +183,12 @@ export default function Council({ ward, entries }) {
           <small>選択した期間の最新資料</small>
           <strong>{docs[0].title} ↗</strong>
         </a>
+      )}
+      {!years.length && !active && ward.guides?.length > 0 && (
+        <section>
+          <h2>公式サイトの資料案内</h2>
+          {ward.guides.map(g => <a key={g.url} className="record" href={g.url}>{g.title} ↗</a>)}
+        </section>
       )}
       <div className="bar">
         <h2>

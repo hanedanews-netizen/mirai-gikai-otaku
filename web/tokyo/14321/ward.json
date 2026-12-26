@@ -1,0 +1,3471 @@
+{
+  "code": "14321",
+  "name": "寒川町",
+  "url": "https://www.town.samukawa.kanagawa.jp/choseijoho/chogikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "議会だより220号(令和8年11月1日号)(音声版)/寒川町ホームページ",
+      "url": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/gikai_dayori/gikaidayori_onsei/20915.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2026,
+      "title": "令和8年審議結果/寒川町ホームページ",
+      "url": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "議会だより216号(令和7年11月1日号)(音声版)/寒川町ホームページ",
+      "url": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/gikai_dayori/gikaidayori_onsei/20335.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2025,
+      "title": "令和7年審議結果/寒川町ホームページ",
+      "url": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年審議結果/寒川町ホームページ",
+      "url": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年審議結果/寒川町ホームページ",
+      "url": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年審議結果/寒川町ホームページ",
+      "url": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    }
+  ],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第90号",
+      "name": "南小学校体育館空調機設置工事請負契約に係る変更契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第89号",
+      "name": "小谷小学校体育館空調機設置工事請負契約に係る変更契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第88号",
+      "name": "財産の処分について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第87号",
+      "name": "寒川総合図書館及び寒川文書館の指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第86号",
+      "name": "寒川町立公民館及び寒川町立文化福祉会館の指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第85号",
+      "name": "宮山地域集会所ほか11施設の指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第84号",
+      "name": "寒川町消防団員の定員、任免、給与、服務等に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第83号",
+      "name": "寒川町下水道条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第82号",
+      "name": "寒川町ひとり親家庭等の医療費助成に関する条例及び寒川町小児の医療費の助成に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第81号",
+      "name": "寒川町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第80号",
+      "name": "寒川町家庭的保育事業等の設備及び運営に関する基準を定める条例及び寒川町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第79号",
+      "name": "寒川町立学校施設使用条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第78号",
+      "name": "寒川町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第77号",
+      "name": "寒川町議会議員の議員報酬、費用弁償及び期末手当に関する条例及び寒川町特別職の職員の給与に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第76号",
+      "name": "寒川町一般職の職員の給与に関する条例及び寒川町一般職の任期付職員の採用等に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第75号",
+      "name": "令和8年度寒川町下水道事業特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第74号",
+      "name": "令和8年度寒川町介護保険事業特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第73号",
+      "name": "令和8年度寒川町後期高齢者医療事業特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第72号",
+      "name": "令和8年度寒川町国民健康保険事業特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第71号",
+      "name": "令和8年度寒川町一般会計補正予算(第4号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第61号",
+      "name": "寒川町地域公共交通会議設置条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第60号",
+      "name": "寒川町国民健康保険条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第59号",
+      "name": "寒川町町税条例の一部を改正する条例について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第58号",
+      "name": "寒川町認可地縁団体印鑑条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第57号",
+      "name": "令和8年度寒川町介護保険事業特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第56号",
+      "name": "令和8年度寒川町後期高齢者医療事業特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第55号",
+      "name": "令和8年度寒川町国民健康保険事業特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第54号",
+      "name": "令和8年度寒川町一般会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第53号",
+      "name": "寒川町美化センター受変電設備更新工事請負契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第52号",
+      "name": "財産の取得について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第51号",
+      "name": "財産の取得について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第50号",
+      "name": "寒川東中学校体育館空調機設置工事請負契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第49号",
+      "name": "旭が丘中学校体育館空調機設置工事請負契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第48号",
+      "name": "寒川中学校体育館空調機設置工事請負契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第47号",
+      "name": "南小学校体育館空調機設置工事請負契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第46号",
+      "name": "小谷小学校体育館空調機設置工事請負契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第45号",
+      "name": "旭小学校体育館空調機設置工事請負契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第44号",
+      "name": "一之宮小学校体育館空調機設置工事請負契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第43号",
+      "name": "寒川小学校体育館空調機設置工事請負契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第42号",
+      "name": "寒川町印鑑条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第41号",
+      "name": "寒川町消防団員等公務災害補償条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第40号",
+      "name": "寒川町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第39号",
+      "name": "寒川町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第38号",
+      "name": "寒川町行政手続条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第27号",
+      "name": "令和8年度寒川町下水道事業特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第26号",
+      "name": "令和8年度寒川町一般会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第25号",
+      "name": "(仮称)寒川町ストリートスポーツパーク及び(仮称)相模川一之宮公園整備事業請負契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第24号",
+      "name": "令和8年度寒川町一般会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第23号",
+      "name": "寒川町町税条例及び寒川町アメリカ合衆国軍隊の構成員等の所有する軽自動車等に対する種別割の特例に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第22号",
+      "name": "令和7年度寒川町一般会計補正予算(第9号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第21号",
+      "name": "寒川町健康管理センター代替施設整備事業請負契約に係る変更契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第20号",
+      "name": "町道路線の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第19号",
+      "name": "町道路線の廃止について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第18号",
+      "name": "寒川町消防団員等公務災害補償条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第17号",
+      "name": "寒川町企業等の立地促進に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第16号",
+      "name": "寒川町健康管理センター条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第15号",
+      "name": "寒川町歯及び口腔の健康づくり推進条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第14号",
+      "name": "寒川町国民健康保険条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第13号",
+      "name": "寒川町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第12号",
+      "name": "寒川町青少年問題協議会条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第11号",
+      "name": "寒川町一般職の職員の給与に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第10号",
+      "name": "令和8年度寒川町下水道事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第9号",
+      "name": "令和8年度寒川町介護保険事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第8号",
+      "name": "令和8年度寒川町後期高齢者医療事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第7号",
+      "name": "令和8年度寒川町国民健康保険事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第6号",
+      "name": "令和8年度寒川町一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第5号",
+      "name": "令和7年度寒川町介護保険事業特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第4号",
+      "name": "令和7年度寒川町後期高齢者医療事業特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第3号",
+      "name": "令和7年度寒川町国民健康保険事業特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第2号",
+      "name": "令和7年度寒川町一般会計補正予算(第8号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果/寒川町ホームページ",
+      "number": "第1号",
+      "name": "令和7年度寒川町一般会計補正予算(第7号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/20475.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第82号",
+      "name": "町道路線の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第81号",
+      "name": "田端スポーツ公園の指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第80号",
+      "name": "寒川町ふれあいセンターの指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第79号",
+      "name": "寒川総合体育館及びパンプトラックさむかわの指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第78号",
+      "name": "寒川町営プール及び寒川町営さむかわテニスコートの指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第77号",
+      "name": "寒川町下水道条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第76号",
+      "name": "寒川町乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第75号",
+      "name": "寒川町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第74号",
+      "name": "寒川町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第73号",
+      "name": "寒川町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第72号",
+      "name": "寒川町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第71号",
+      "name": "寒川町議会議員の議員報酬、費用弁償及び期末手当に関する条例及び寒川町特別職の職員の給与に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第70号",
+      "name": "寒川町一般職の職員の給与に関する条例及び寒川町一般職の任期付職員の採用等に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第69号",
+      "name": "寒川町議会議員及び寒川町長の選挙における選挙運動の公費負担に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第68号",
+      "name": "令和7年度寒川町下水道事業特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第67号",
+      "name": "令和7年度寒川町介護保険事業特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第66号",
+      "name": "令和7年度寒川町後期高齢者医療事業特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第65号",
+      "name": "令和7年度寒川町国民健康保険事業特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第64号",
+      "name": "令和7年度寒川町一般会計補正予算(第6号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第62号",
+      "name": "令和7年度寒川町一般会計補正予算(第5号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第61号",
+      "name": "寒川町健康管理センター代替施設整備事業請負契約に係る変更契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第58号",
+      "name": "令和7年度寒川町一般会計補正予算(第4号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第52号",
+      "name": "町道路線の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第51号",
+      "name": "町道路線の廃止及び変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第50号",
+      "name": "寒川町職員の育児休業等に関する条例及び寒川町職員の勤務時間、休暇等に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第49号",
+      "name": "寒川町行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用等に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第48号",
+      "name": "令和7年度寒川町介護保険事業特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第47号",
+      "name": "令和7年度寒川町後期高齢者医療事業特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第46号",
+      "name": "令和7年度寒川町国民健康保険事業特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第45号",
+      "name": "令和7年度寒川町一般会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第44号",
+      "name": "庁舎トイレ(本庁舎東側・別館・分庁舎)改修工事請負契約の締結について)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第43号",
+      "name": "財産の取得について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第42号",
+      "name": "寒川町都市公園条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第41号",
+      "name": "都市公園を設置すべき区域の決定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第39号",
+      "name": "令和7年度寒川町下水道事業特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第38号",
+      "name": "令和7年度寒川町一般会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第37号",
+      "name": "茅ヶ崎市消防署宮山出張所整備事業請負契約に係る変更契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第36号",
+      "name": "令和7年度寒川町一般会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第35号",
+      "name": "寒川町町税条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第33号",
+      "name": "財産の取得について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第32号",
+      "name": "寒川町非常勤消防団員に係る退職報償金の支給に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第31号",
+      "name": "寒川町消防団員等公務災害補償条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第30号",
+      "name": "寒川町国民健康保険条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第29号",
+      "name": "寒川町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第28号",
+      "name": "寒川町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第27号",
+      "name": "寒川町青少年問題協議会条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第26号",
+      "name": "寒川町奨学金基金条例及び寒川町奨学金貸与条例の廃止について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第25号",
+      "name": "寒川町特別職の職員の給与に関する条例及び寒川町職員の旅費に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第24号",
+      "name": "寒川町一般職の職員の給与に関する条例及び寒川町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第23号",
+      "name": "寒川町非常勤特別職等の職員の報酬及び費用弁償に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第22号",
+      "name": "寒川町職員の育児休業等に関する条例及び寒川町職員の勤務時間、休暇等に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第21号",
+      "name": "寒川町職員定数条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第20号",
+      "name": "寒川町認可地縁団体印鑑条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第17号",
+      "name": "令和7年度寒川町下水道事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第16号",
+      "name": "令和7年度寒川町介護保険事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第15号",
+      "name": "令和7年度寒川町後期高齢者医療特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第14号",
+      "name": "令和7年度寒川町国民健康保険事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第13号",
+      "name": "令和7年度寒川町一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第12号",
+      "name": "令和6年度寒川町下水道事業特別会計補正予算(第5号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第11号",
+      "name": "令和6年度寒川町介護保険事業特別会計補正予算(第4号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第10号",
+      "name": "令和6年度寒川町国民健康保険事業特別会計補正予算(第5号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第9号",
+      "name": "令和6年度寒川町一般会計補正予算(第8号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第8号",
+      "name": "寒川町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第7号",
+      "name": "寒川町議会議員の議員報酬、費用弁償及び期末手当に関する条例及び寒川町特別職の職員の給与に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第6号",
+      "name": "寒川町一般職の職員の給与に関する条例及び寒川町一般職の任期付職員の採用等に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第5号",
+      "name": "令和6年度寒川町下水道事業特別会計補正予算(第4号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第4号",
+      "name": "令和6年度寒川町介護保険事業特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第3号",
+      "name": "令和6年度寒川町後期高齢者医療事業特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第2号",
+      "name": "令和6年度寒川町国民健康保険事業特別会計補正予算(第4号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第2号",
+      "name": "寒川町議会委員会条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第1号",
+      "name": "令和6年度寒川町一般会計補正予算(第7号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果/寒川町ホームページ",
+      "number": "第1号",
+      "name": "寒川町議会の個人情報の保護に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18723.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第76号",
+      "name": "寒川町健康管理センター代替施設事業請負契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第75号",
+      "name": "総合計画の基本構想の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第74号",
+      "name": "町道路線の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第73号",
+      "name": "寒川町健康管理センターの指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第72号",
+      "name": "寒川町下水道事業の設置等に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第71号",
+      "name": "寒川町水路に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第70号",
+      "name": "寒川町道路占用料条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第69号",
+      "name": "寒川町教育に関する事務の職務権限の特例に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第68号",
+      "name": "寒川町町税条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第67号",
+      "name": "寒川町部設置条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第66号",
+      "name": "令和6年度寒川町下水道事業特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第65号",
+      "name": "令和6年度寒川町介護保険事業特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第64号",
+      "name": "令和6年度寒川町後期高齢者医療事業特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第63号",
+      "name": "令和6年度寒川町国民健康保険事業特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第62号",
+      "name": "令和6年度寒川町一般会計補正予算(第6号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第61号",
+      "name": "令和6年度寒川町一般会計補正予算(第5号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第60号",
+      "name": "令和6年度寒川町一般会計補正予算(第4号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第59号",
+      "name": "財産の取得について(追認)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第58号",
+      "name": "財産の取得について(追認)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第57号",
+      "name": "財産の取得について(追認)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第56号",
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第50号",
+      "name": "寒川町都市公園条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第49号",
+      "name": "寒川町国民健康保険条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第48号",
+      "name": "寒川町行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用等に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第45号",
+      "name": "令和6年度寒川町下水道事業特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第44号",
+      "name": "令和6年度寒川町介護保険事業特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第43号",
+      "name": "令和6年度寒川町後期高齢者医療事業特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第42号",
+      "name": "令和6年度寒川町国民健康保険事業特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第41号",
+      "name": "令和6年度寒川町一般会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第40号",
+      "name": "財産の取得について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第39号",
+      "name": "藤沢市と寒川町とのし尿等処理に関する事務の委託に関する協議について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第38号",
+      "name": "寒川町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第36号",
+      "name": "令和6年度寒川町下水道事業特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第35号",
+      "name": "令和6年度寒川町国民健康保険事業特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第34号",
+      "name": "令和6年度寒川町一般会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第33号",
+      "name": "茅ヶ崎市消防署宮山出張所整備事業請負契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第31号",
+      "name": "令和6年度寒川町一般会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第30号",
+      "name": "寒川町町税条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第29号",
+      "name": "寒川町行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用等に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第27号",
+      "name": "寒川町消防団員等公務災害補償条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第26号",
+      "name": "寒川町消防団員の定員、任免、給与、服務等に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第25号",
+      "name": "寒川町下水道事業の設置等に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第24号",
+      "name": "寒川町空家等対策協議会条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第23号",
+      "name": "茅ヶ崎都市計画事業寒川駅北口地区土地区画整理事業施行条例の廃止について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第22号",
+      "name": "寒川町指定居宅介護支援等の事業の人員及び運営に関する基準等を定める条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第21号",
+      "name": "寒川町指定介護予防支援事業者の指定に関し必要な事項並びに指定介護予防支援等の事業の人員及び運営等の基準等を定める条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第20号",
+      "name": "寒川町指定地域密着型介護予防サービスに係る基準を定める条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第19号",
+      "name": "寒川町指定地域密着型サービスに係る基準を定める条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第18号",
+      "name": "寒川町介護保険条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第17号",
+      "name": "寒川町国民健康保険条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第16号",
+      "name": "寒川町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第15号",
+      "name": "寒川学校給食センター条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第14号",
+      "name": "寒川町手数料条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第13号",
+      "name": "寒川町会計年度任用職員の給与及び費用弁償に関する条例及び寒川町職員の育児休業等に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第12号",
+      "name": "令和6年度寒川町下水道事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第11号",
+      "name": "令和6年度寒川町介護保険事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第10号",
+      "name": "令和6年度寒川町後期高齢者医療事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第9号",
+      "name": "令和6年度寒川町国民健康保険事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第8号",
+      "name": "令和6年度寒川町一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第7号",
+      "name": "令和5年度寒川町下水道事業特別会計補正予算(第4号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第6号",
+      "name": "令和5年度寒川町介護保険事業特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第5号",
+      "name": "令和5年度寒川町国民健康保険事業特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第4号",
+      "name": "令和5年度寒川町一般会計補正予算(第8号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第3号",
+      "name": "武道場及びサブアリーナ空調機設置工事(建築)請負契約に係る変更契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第3号",
+      "name": "寒川町議会基本条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第2号",
+      "name": "武道場及びサブアリーナ空調機設置工事(機械設備工事)請負契約に係る変更契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第2号",
+      "name": "寒川町議会議員の請負の状況の公表に関する条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第1号",
+      "name": "令和5年度一般会計補正予算(第7号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第1号",
+      "name": "寒川町議会政務活動費の交付に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果/寒川町ホームページ",
+      "number": "第1号",
+      "name": "寒川町議会の個人情報の保護に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/18067.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第76号",
+      "name": "寒川町福祉活動センターの指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第75号",
+      "name": "令和5年度寒川町一般会計補正予算(第6号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第74号",
+      "name": "町道路線の廃止について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第73号",
+      "name": "町道路線の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第72号",
+      "name": "寒川町健康管理センターの指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第71号",
+      "name": "寒川町都市公園条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第70号",
+      "name": "寒川町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第69号",
+      "name": "寒川町一般職の職員の給与に関する条例及び寒川町一般職の任期付職員の採用等に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第68号",
+      "name": "寒川町印鑑条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第67号",
+      "name": "令和5年度寒川町下水道事業特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第66号",
+      "name": "令和5年度寒川町介護保険事業特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第65号",
+      "name": "令和5年度後期高齢者医療事業特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第64号",
+      "name": "令和5年度寒川町国民健康保険事業特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第63号",
+      "name": "令和5年度寒川町一般会計補正予算(第5号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第57号",
+      "name": "寒川町公共下水道使用料条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第56号",
+      "name": "寒川町国民健康保険条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第55号",
+      "name": "寒川町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第54号",
+      "name": "寒川町土地開発基金条例等の廃止について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第53号",
+      "name": "寒川町森林環境整備基金条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第52号",
+      "name": "寒川町公共施設再編整備基金条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第51号",
+      "name": "寒川町PFI等選定委員会条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第46号",
+      "name": "令和5年度寒川町下水道事業特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第45号",
+      "name": "令和5年度寒川町介護保険事業特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第44号",
+      "name": "令和5年度寒川町後期高齢者医療事業特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第43号",
+      "name": "令和5年度寒川町国民健康保険事業特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第42号",
+      "name": "令和5年度寒川町一般会計補正予算(第4号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第41号",
+      "name": "令和5年度寒川町一般会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第40号",
+      "name": "財産の取得について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第39号",
+      "name": "武道場及びサブアリーナ空調機設置工事(機械設備工事)請負契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第38号",
+      "name": "武道場及びサブアリーナ空調機設置工事(電気設備工事)請負契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第36号",
+      "name": "寒川学校給食センター条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第35号",
+      "name": "寒川町小児の医療費の助成に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第34号",
+      "name": "寒川町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第33号",
+      "name": "寒川町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第32号",
+      "name": "寒川町町税条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第21号",
+      "name": "令和5年度寒川町下水道事業特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第20号",
+      "name": "令和5年度寒川町一般会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第19号",
+      "name": "令和5年度寒川町一般会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第18号",
+      "name": "財産の取得について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第16号",
+      "name": "寒川町国民健康保険条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第15号",
+      "name": "寒川町子ども・子育て会議条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第14号",
+      "name": "寒川町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第13号",
+      "name": "寒川町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第12号",
+      "name": "寒川町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第11号",
+      "name": "寒川町手数料条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第10号",
+      "name": "寒川町会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第9号",
+      "name": "令和5年度寒川町下水道事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第8号",
+      "name": "令和5年度寒川町介護保険事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第7号",
+      "name": "令和5年度寒川町後期高齢者医療事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第6号",
+      "name": "令和5年度寒川町国民健康保険事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第5号",
+      "name": "令和5年度寒川町一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第4号",
+      "name": "令和4年度寒川町後期高齢者医療事業特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第3号",
+      "name": "令和4年度寒川町国民健康保険事業特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第2号",
+      "name": "令和4年度寒川町一般会計補正予算(第11号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第1号",
+      "name": "令和4年度寒川町一般会計補正予算(第10号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第1号",
+      "name": "寒川町議会委員会条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果/寒川町ホームページ",
+      "number": "第1号",
+      "name": "電気・ガス価格激変緩和対策事業の継続に関する意見書の提出について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/17245.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第75号",
+      "name": "寒川町営さむかわテニスコートの指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第74号",
+      "name": "寒川町個人情報保護審査会条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第73号",
+      "name": "寒川町個人情報保護法施行条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第72号",
+      "name": "令和4年度寒川町一般会計補正予算(第9号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第70号",
+      "name": "町道路線の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第69号",
+      "name": "寒川町健康管理センターの指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第68号",
+      "name": "寒川町消防団員の定員、任免、給与、服務等に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第67号",
+      "name": "地方税法第314条の7第1項第4号に掲げる寄附金を受け入れる特定非営利活動法人等を定める条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第66号",
+      "name": "地方公務員法の一部改正に伴う関係条例の整備について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第65号",
+      "name": "寒川町一般職の職員の給与に関する条例及び寒川町一般職の任期付職員の採用等に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第64号",
+      "name": "寒川町情報公開条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第63号",
+      "name": "寒川町部設置条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第62号",
+      "name": "寒川町自治基本条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第61号",
+      "name": "令和4年度寒川町下水道事業特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第60号",
+      "name": "令和4年度寒川町介護保険事業特別会議補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第59号",
+      "name": "令和4年度寒川町後期高齢者医療事業特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第58号",
+      "name": "令和4年度寒川町国民健康保険事業特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第57号",
+      "name": "令和4年度寒川町一般会計補正予算(第8号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第56号",
+      "name": "財産の取得について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第55号",
+      "name": "寒川町営さむかわテニスコート条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第53号",
+      "name": "令和4年度寒川町一般会計補正予算(第7号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第52号",
+      "name": "財産の取得について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第51号",
+      "name": "財産の取得について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第50号",
+      "name": "令和4年度寒川町一般会計補正予算(第6号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第49号",
+      "name": "令和4年度寒川町一般会計補正予算(第5号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第48号",
+      "name": "令和3年度寒川町下水道事業特別会計決算の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第47号",
+      "name": "令和3年度寒川町介護保険事業特別会計歳入歳出決算の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第46号",
+      "name": "令和3年度寒川町後期高齢者医療事業特別会計歳入歳出決算の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第45号",
+      "name": "令和3年度寒川町国民健康保険事業特別会計歳入歳出決算の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第44号",
+      "name": "令和3年度寒川町一般会計歳入歳出決算の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第43号",
+      "name": "寒川町町税条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第42号",
+      "name": "寒川町職員の育児休業等に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第39号",
+      "name": "令和4年度寒川町下水道事業特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第38号",
+      "name": "令和4年度寒川町介護保険事業特別会議補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第37号",
+      "name": "令和4年度寒川町後期高齢者医療事業特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第36号",
+      "name": "令和4年度寒川町国民健康保険事業特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第35号",
+      "name": "令和4年度寒川町一般会計補正予算(第4号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第34号",
+      "name": "令和4年度寒川町一般会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第33号",
+      "name": "財産の取得について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第32号",
+      "name": "寒川町介護保険条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第31号",
+      "name": "寒川町議会議員及び寒川町長の選挙における選挙運動の公費負担に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第29号",
+      "name": "令和4年度寒川町一般会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第28号",
+      "name": "令和4年度寒川町一般会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第27号",
+      "name": "令和3年度寒川町一般会計補正予算(第10号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第26号",
+      "name": "寒川町国民健康保険条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第25号",
+      "name": "デジタル移動通信システム更新工事請負契約に係る変更契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第24号",
+      "name": "寒川町消防団員等公務災害補償条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第23号",
+      "name": "寒川町消防賞慰金条例の一部改正等について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第22号",
+      "name": "寒川町地域公共交通会議設置条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第21号",
+      "name": "寒川町地区計画の区域内における建築物の制限に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第20号",
+      "name": "寒川町工場立地法第4条の2第1項の規定に基づく準則を定める条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第19号",
+      "name": "寒川町国民健康保険条例の一部を改正する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第18号",
+      "name": "寒川町立学校施設使用条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第17号",
+      "name": "寒川町職員の特殊勤務手当に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第16号",
+      "name": "寒川町職員の育児休業等に関する条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第15号",
+      "name": "寒川町防災会議条例及び寒川町地震災害警戒本部条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第14号",
+      "name": "茅ヶ崎市と寒川町との消防業務に関する事務の委託に関する規約の施行に伴う関係条例の整備について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第13号",
+      "name": "寒川町情報公開条例及び寒川町個人情報保護条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第10号",
+      "name": "令和4年度寒川町下水道事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第9号",
+      "name": "令和4年度寒川町介護保険事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第8号",
+      "name": "令和4年度寒川町後期高齢者医療事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第7号",
+      "name": "令和4年度寒川町国民健康保険事業特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第6号",
+      "name": "令和4年度寒川町一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第5号",
+      "name": "令和3年度寒川町介護保険事業特別会計補正予算(第5号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第4号",
+      "name": "令和3年度寒川町後期高齢者医療事業特別会計補正予算(第4号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第3号",
+      "name": "令和3年度寒川町国民健康保険事業特別会計補正予算(第5号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第2号",
+      "name": "令和3年度寒川町一般会計補正予算(第9号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第2号",
+      "name": "寒川町議会の個人情報の保護に関する条例の制定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第1号",
+      "name": "令和3年度寒川町一般会計補正予算(第8号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第1号",
+      "name": "寒川町議会委員会条例の一部改正について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果/寒川町ホームページ",
+      "number": "第1号",
+      "name": "ロシアによるウクライナへの侵略に対し断固抗議し即時解決を求める決議",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.samukawa.kanagawa.jp/soshiki/gikai/gikaijimu/somu/info/singigian/14474.html",
+      "tags": []
+    }
+  ],
+  "checked": "2026-12-26"
+}
