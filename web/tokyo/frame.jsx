@@ -23,7 +23,7 @@ export default function Frame({ ward, children }) {
             {ward ? (
               <a href={ward.url}>{ward.name}議会 公式サイト ↗</a>
             ) : (
-              <p>お住まいの区を選んで、議会の情報を確認できます。</p>
+              <p>2022〜2026年の議案と議決資料を区ごとに調べられます。</p>
             )}
           </div>
           <svg viewBox="0 0 400 180" aria-hidden="true">

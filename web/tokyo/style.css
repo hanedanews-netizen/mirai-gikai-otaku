@@ -193,3 +193,56 @@ summary {
     font-size: 14px;
   }
 }
+.grid a {
+  gap: 7px;
+  padding: 17px 13px;
+  font-size: 17px;
+}
+.grid em {
+  font: normal 11px system-ui;
+  color: #486191;
+}
+.record {
+  display: grid;
+  gap: 5px;
+  background: white;
+  border-radius: 12px;
+  margin: 12px 0;
+  padding: 18px;
+  text-decoration: none;
+  border: 1px solid #dce3ef;
+}
+.record span,
+.notice {
+  font-size: 14px;
+  color: #485d7b;
+}
+.record:hover {
+  border-color: #245ea8;
+}
+.more {
+  display: block;
+  margin: 18px auto;
+}
+summary {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 760px) {
+  .grid em {
+    grid-row: 3;
+    grid-column: 1/-1;
+  }
+  .grid a {
+    gap: 3px;
+  }
+  .years {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .bar {
+    margin-top: 18px;
+  }
+  .hero p {
+    font-size: 14px;
+  }
+}

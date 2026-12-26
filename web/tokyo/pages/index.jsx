@@ -3,7 +3,15 @@ import Link from "next/link";
 import Frame from "../frame";
 import { wards } from "../data";
 export function getStaticProps() {
-  return { props: { list: wards().map(({ name, code }) => ({ name, code })) } };
+  return {
+    props: {
+      list: wards().map(({ name, code, bills }) => ({
+        name,
+        code,
+        searchable: bills.length > 0,
+      })),
+    },
+  };
 }
 export default function Home({ list }) {
   const [q, set] = useState("");
@@ -29,6 +37,7 @@ export default function Home({ list }) {
           <Link key={w.code} href={"/" + w.code + "/"} prefetch={false}>
             <small>{w.code}</small>
             {w.name}
+            <em>{w.searchable ? "議案検索" : "議決資料"}</em>
             <span>→</span>
           </Link>
         ))}

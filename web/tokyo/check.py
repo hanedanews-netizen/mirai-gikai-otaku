@@ -20,6 +20,7 @@ with sync_playwright() as automation:
     page.fill("input", "１３１１１")
     page.locator(".grid a").click()
     page.wait_for_url(base + "13111/")
+    page.wait_for_selector(".years")
     page.fill("input", "補正予算")
     page.locator("summary").first.click()
     assert "令和8年" in page.locator("details[open]").inner_text()
@@ -30,7 +31,19 @@ with sync_playwright() as automation:
         ward = json.loads((Path(__file__).parent / str(code) / "ward.json").read_text())
         assert page.goto(f"{base}{code}/").status == 200
         assert page.locator("h1").inner_text() == "みらい議会＠" + ward["name"]
-        assert page.locator("details").count() == len(ward["bills"])
+        page.wait_for_function("window.next?.router?.isReady")
+        if ward["bills"]:
+            page.get_by_role("button", name="議決資料").click()
+        for y in range(2026,2021,-1):
+            page.locator(".years button").filter(has_text=str(y)).click()
+            expected = [s["url"] for s in ward["sources"] if s["year"] == y]
+            assert expected and page.locator(".record").evaluate_all("els=>els.map(el=>el.getAttribute('href'))") == expected, (code,y)
+        if ward["bills"]:
+            page.get_by_role("button", name="議案一覧").click()
+            page.get_by_role("button", name="5年分").click()
+            assert page.locator("details").count() == 20
+            page.get_by_role("button",name="さらに表示").click()
+            assert page.locator("details").count() == 40
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
     page.get_by_text("← 23区一覧").click()
     page.wait_for_url(base)
