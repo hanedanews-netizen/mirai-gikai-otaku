@@ -5,14 +5,27 @@ export default function Directory({ list, pref }) {
   const [q, set] = useState("");
   const [area, select] = useState(0);
   const areas = pref === "13" ? ["すべて","23区","多摩の市","多摩の町村","島しょ"] : ["すべて","市","町","村"];
-  const filtered = list.filter((w) =>
+  const assembly = list.find(w => w.region === 0);
+  const municipalities = list.filter(w => w.region !== 0);
+  const filtered = municipalities.filter((w) =>
     (!area || area === w.region) && [w.name, w.code, ...w.aliases.flat()].some(value => value.normalize("NFKC").includes(q.normalize("NFKC").replace(/\s/g, ""))),
   );
   return (
     <Frame pref={pref}>
+      {(!q.trim() || [assembly.name+"議会", assembly.code].some(s => s.includes(q.normalize("NFKC").trim()))) && <section>
+        <h2>都道府県議会</h2>
+        <div className="assembly">
+          <Link href={"/" + assembly.code + "/"} prefetch={false}>
+            <small>{assembly.code}</small>
+            {assembly.name}議会
+            <em>{assembly.label}</em>
+            <span>→</span>
+          </Link>
+        </div>
+      </section>}
       <div className="bar">
         <h2>
-          自治体を選ぶ <small>{filtered.length} / {list.length}</small>
+          市区町村を選ぶ <small>{filtered.length} / {municipalities.length}</small>
         </h2>
         <input
           type="search"
@@ -42,7 +55,7 @@ export default function Directory({ list, pref }) {
       </div>
       </section> : null;
       })}
-      {!filtered.length && <p>該当する自治体がありません。</p>}
+      {!filtered.length && <p>該当する市区町村がありません。</p>}
     </Frame>
   );
 }

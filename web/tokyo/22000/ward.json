@@ -1,0 +1,2122 @@
+{
+  "code": "22000",
+  "name": "静岡県",
+  "url": "https://www.pref.shizuoka.jp/kensei/kengikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "県議会令和8年12月定例会における審議結果|静岡県公式ホームページ",
+      "url": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "県議会令和8年9月定例会における審議結果|静岡県公式ホームページ",
+      "url": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086146.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "県議会令和8年6月定例会における審議結果|静岡県公式ホームページ",
+      "url": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1083206.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "県議会令和8年5月臨時会における審議結果|静岡県公式ホームページ",
+      "url": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1082498.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 50
+    },
+    {
+      "year": 2026,
+      "title": "県議会令和8年2月定例会における審議結果|静岡県公式ホームページ",
+      "url": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2025,
+      "title": "県議会令和7年12月定例会における審議結果|静岡県公式ホームページ",
+      "url": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "県議会令和7年9月定例会における審議結果|静岡県公式ホームページ",
+      "url": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1077764.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "県議会令和7年6月定例会における審議結果|静岡県公式ホームページ",
+      "url": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "県議会令和7年5月臨時会における審議結果|静岡県公式ホームページ",
+      "url": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1072446.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 50
+    },
+    {
+      "year": 2025,
+      "title": "県議会令和7年2月定例会における審議結果|静岡県公式ホームページ",
+      "url": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2024,
+      "title": "県議会令和6年12月定例会における審議結果|静岡県公式ホームページ",
+      "url": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "県議会令和5年12月定例会における審議結果|静岡県公式ホームページ",
+      "url": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "県議会令和5年9月定例会における審議結果|静岡県公式ホームページ",
+      "url": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057290.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "県議会令和5年6月定例会における審議結果|静岡県公式ホームページ",
+      "url": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1055138.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "県議会令和5年5月臨時会における審議結果|静岡県公式ホームページ",
+      "url": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1054202.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 50
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8年度静岡県一般会計補正予算",
+      "number": "第175号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "静岡県収用委員会委員の任命について",
+      "number": "第174号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "当せん金付証票の発売について",
+      "number": "第173号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "県営住宅家賃の支払に関する和解について",
+      "number": "第172号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "民事訴訟事件の附帯控訴について",
+      "number": "第171号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "公立大学法人静岡社会健康医学大学院大学に係る中期目標の制定について",
+      "number": "第167号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "静岡地方税滞納整理機構規約の変更について",
+      "number": "第166号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "県営土地改良事業に対する市町の負担額の変更について",
+      "number": "第152号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "建設事業等に対する市町の負担額の変更について",
+      "number": "第151号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "静岡県迷惑行為等防止条例の一部を改正する条例",
+      "number": "第150号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "下水道法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例",
+      "number": "第149号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "静岡県環境影響評価条例の一部を改正する条例",
+      "number": "第148号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "静岡県道路占用料等徴収条例の一部を改正する条例",
+      "number": "第147号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "静岡県手数料徴収条例の一部を改正する条例",
+      "number": "第146号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "静岡県地方警察職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "number": "第145号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "静岡県教職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "number": "第144号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "静岡県職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "number": "第143号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "静岡県地方警察職員の給与に関する条例の一部を改正する条例",
+      "number": "第142号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "静岡県教職員の給与に関する条例の一部を改正する条例",
+      "number": "第141号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "職員の給与に関する条例等の一部を改正する条例",
+      "number": "第140号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "静岡県教科用図書選定審議会委員定数条例の一部を改正する条例",
+      "number": "第139号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "令和8年度静岡県流域下水道事業会計補正予算",
+      "number": "第138号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "令和8年度静岡県立静岡がんセンター事業会計補正予算",
+      "number": "第137号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "令和8年度静岡県地域振興整備事業会計補正予算",
+      "number": "第136号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "令和8年度静岡県水道事業会計補正予算",
+      "number": "第135号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "令和8年度静岡県工業用水道事業会計補正予算",
+      "number": "第134号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "令和8年度静岡県清水港等港湾整備事業特別会計補正予算",
+      "number": "第133号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "令和8年度静岡県県営住宅事業特別会計補正予算",
+      "number": "第132号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "令和8年度静岡県一般会計補正予算",
+      "number": "第131号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "静岡県議会の保有する個人情報の保護に関する条例の一部を改正する条例",
+      "number": "第4号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "特別職の職員等の給与等に関する条例の一部を改正する条例",
+      "number": "第3号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086817.html"
+    },
+    {
+      "name": "静岡県教育委員会委員の任命について",
+      "number": "第130号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086146.html"
+    },
+    {
+      "name": "県営住宅家賃の支払に関する和解について",
+      "number": "第129号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086146.html"
+    },
+    {
+      "name": "県営住宅明渡し等請求事件の提訴について",
+      "number": "第128号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086146.html"
+    },
+    {
+      "name": "建物収去土地明渡し等請求事件の提訴について",
+      "number": "第127号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086146.html"
+    },
+    {
+      "name": "流域下水道の維持管理に要する費用の市町の負担額の変更について",
+      "number": "第120号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086146.html"
+    },
+    {
+      "name": "県営土地改良事業に対する市町の負担額について",
+      "number": "第119号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086146.html"
+    },
+    {
+      "name": "津波対策施設等整備事業(河川)に対する市の負担額について",
+      "number": "第118号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086146.html"
+    },
+    {
+      "name": "建設事業等に対する市町の負担額について",
+      "number": "第117号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086146.html"
+    },
+    {
+      "name": "経済社会情勢の変化を踏まえた企業の事業活動の持続的な発展を図るための産業競争力強化法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例",
+      "number": "第116号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086146.html"
+    },
+    {
+      "name": "静岡県自転車の安全で適正な利用の促進に関する条例の一部を改正する条例",
+      "number": "第115号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086146.html"
+    },
+    {
+      "name": "令和8年度静岡県清水港等港湾整備事業特別会計補正予算",
+      "number": "第114号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086146.html"
+    },
+    {
+      "name": "令和8年度静岡県県営住宅事業特別会計補正予算",
+      "number": "第113号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086146.html"
+    },
+    {
+      "name": "令和8年度静岡県一般会計補正予算",
+      "number": "第112号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086146.html"
+    },
+    {
+      "name": "静岡県議会議員の定数並びに選挙区及び各選挙区において選挙すべき議員の数に関する条例の一部を改正する条例",
+      "number": "第2号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1086146.html"
+    },
+    {
+      "name": "静岡県公安委員会委員の任命について",
+      "number": "第111号議案",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1083206.html"
+    },
+    {
+      "name": "静岡県人事委員会委員の選任について",
+      "number": "第110号議案",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1083206.html"
+    },
+    {
+      "name": "県営住宅家賃の支払に関する和解について",
+      "number": "第109号議案",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1083206.html"
+    },
+    {
+      "name": "県営住宅明渡し等請求事件の提訴について",
+      "number": "第108号議案",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1083206.html"
+    },
+    {
+      "name": "幼保連携型認定こども園の設備及び運営の基準に関する条例の一部を改正する条例",
+      "number": "第101号議案",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1083206.html"
+    },
+    {
+      "name": "地方自治法の一部を改正する法律等の施行に伴う関係条例の整理に関する条例",
+      "number": "第100号議案",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1083206.html"
+    },
+    {
+      "name": "静岡県家畜共同育成場の設置及び管理に関する条例の一部を改正する条例",
+      "number": "第99号議案",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1083206.html"
+    },
+    {
+      "name": "静岡県立森林公園森の家施設等の設置及び管理に関する条例の一部を改正する条例",
+      "number": "第98号議案",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1083206.html"
+    },
+    {
+      "name": "静岡県地方活力向上地域における県税の特例に関する条例の一部を改正する条例",
+      "number": "第97号議案",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1083206.html"
+    },
+    {
+      "name": "令和8年度静岡県一般会計補正予算",
+      "number": "第96号議案",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1083206.html"
+    },
+    {
+      "name": "静岡県監査委員の選任について",
+      "number": "第94号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1082496/1082498.html"
+    },
+    {
+      "name": "静岡県教育長の任命について",
+      "number": "第93号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "県営住宅家賃の支払に関する和解について",
+      "number": "第92号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "権利の放棄について",
+      "number": "第90号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "食肉センター再編整備事業に対する市町の負担額について",
+      "number": "第79号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "県営土地改良事業に対する市町の負担額の変更について",
+      "number": "第78号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "建設事業等に対する市町の負担額の変更について",
+      "number": "第77号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県公立高等学校教育改革促進基金条例",
+      "number": "第76号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "ふじのくにグローバル人材育成基金条例の一部を改正する条例",
+      "number": "第75号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県中小企業緊急金融支援基金条例の一部を改正する条例",
+      "number": "第74号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和7年度静岡県流域下水道事業会計補正予算",
+      "number": "第73号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和7年度静岡県流域下水道事業会計補正予算",
+      "number": "第72号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和7年度静岡県立静岡がんセンター事業会計補正予算",
+      "number": "第71号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和7年度静岡県立静岡がんセンター事業会計補正予算",
+      "number": "第70号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和7年度静岡県地域振興整備事業会計補正予算",
+      "number": "第69号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和7年度静岡県水道事業会計補正予算",
+      "number": "第68号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和7年度静岡県水道事業会計補正予算",
+      "number": "第67号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和7年度静岡県工業用水道事業会計補正予算",
+      "number": "第66号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和7年度静岡県工業用水道事業会計補正予算",
+      "number": "第65号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和7年度静岡県物品調達事務等特別会計補正予算",
+      "number": "第64号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和7年度静岡県清水港等港湾整備事業特別会計補正予算",
+      "number": "第63号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和7年度静岡県清水港等港湾整備事業特別会計補正予算",
+      "number": "第62号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和7年度静岡県林業改善資金特別会計補正予算",
+      "number": "第61号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和7年度静岡県中小企業高度化資金貸付事業等特別会計補正予算",
+      "number": "第60号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和7年度静岡県国民健康保険事業特別会計補正予算",
+      "number": "第59号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和7年度静岡県心身障害者扶養共済事業特別会計補正予算",
+      "number": "第58号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和7年度静岡県母子父子寡婦福祉資金特別会計補正予算",
+      "number": "第57号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和7年度静岡県県営住宅事業特別会計補正予算",
+      "number": "第56号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和7年度静岡県自動車税等証紙徴収事務特別会計補正予算",
+      "number": "第55号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和7年度静岡県公債管理特別会計補正予算",
+      "number": "第54号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和7年度静岡県一般会計補正予算",
+      "number": "第53号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和7年度静岡県一般会計補正予算",
+      "number": "第52号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "包括外部監査契約について",
+      "number": "第51号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "公立大学法人静岡社会健康医学大学院大学が徴収する料金の上限の一部変更について",
+      "number": "第50号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県公立大学法人が徴収する料金の上限の一部変更について",
+      "number": "第49号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "流域下水道の維持管理に要する費用の市町の負担額について",
+      "number": "第48号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "独立行政法人水資源機構の行うかんがい排水事業に対する市の負担額について",
+      "number": "第47号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県暴力団排除条例の一部を改正する条例",
+      "number": "第46号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県金属くず営業条例の一部を改正する条例",
+      "number": "第45号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県国民健康保険事業費納付金条例の一部を改正する条例",
+      "number": "第44号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県環境影響評価条例の一部を改正する条例",
+      "number": "第43号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県事務処理の特例に関する条例の一部を改正する条例",
+      "number": "第42号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県行政手続条例の一部を改正する条例",
+      "number": "第41号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県公益認定等審議会条例の一部を改正する条例",
+      "number": "第40号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県行政手続等における情報通信の技術の利用に関する条例の一部を改正する条例",
+      "number": "第39号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県港湾管理条例の一部を改正する条例",
+      "number": "第38号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県工業技術研究所使用料及び手数料条例の一部を改正する条例",
+      "number": "第37号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "日本平山頂シンボル施設の設置及び管理に関する条例の一部を改正する条例",
+      "number": "第36号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県手数料徴収条例の一部を改正する条例",
+      "number": "第35号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県食肉センター管理基金条例",
+      "number": "第34号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県地域未来基金条例",
+      "number": "第33号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県後期高齢者医療財政安定化基金条例の一部を改正する条例",
+      "number": "第32号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県食肉センター運営事業特別会計設置条例",
+      "number": "第31号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県教職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "number": "第30号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県職員の旅費に関する条例",
+      "number": "第29号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県立静岡がんセンター事業職員の給与の種類及び基準に関する条例の一部を改正する条例",
+      "number": "第28号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県企業職員の給与の種類及び基準に関する条例の一部を改正する条例",
+      "number": "第27号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県地方警察職員の給与に関する条例の一部を改正する条例",
+      "number": "第26号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県教職員の給与に関する条例の一部を改正する条例",
+      "number": "第25号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "地方公務員法の一部を改正する法律の施行に伴う関係条例の整備に関する条例の一部を改正する条例",
+      "number": "第24号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "職員の給与に関する条例及び会計年度任用職員の給与等に関する条例の一部を改正する条例",
+      "number": "第23号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県地方警察職員定数条例の一部を改正する条例",
+      "number": "第22号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県教育委員会職員等定数条例の一部を改正する条例",
+      "number": "第21号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県立学校設置条例の一部を改正する条例",
+      "number": "第20号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県部設置条例の一部を改正する条例",
+      "number": "第19号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和8年度静岡県流域下水道事業会計予算",
+      "number": "第18号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和8年度静岡県立静岡がんセンター事業会計予算",
+      "number": "第17号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和8年度静岡県地域振興整備事業会計予算",
+      "number": "第16号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和8年度静岡県水道事業会計予算",
+      "number": "第15号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和8年度静岡県工業用水道事業会計予算",
+      "number": "第14号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和8年度静岡県物品調達事務等特別会計予算",
+      "number": "第13号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和8年度静岡県清水港等港湾整備事業特別会計予算",
+      "number": "第12号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和8年度静岡県沿岸漁業改善資金特別会計予算",
+      "number": "第11号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和8年度静岡県林業改善資金特別会計予算",
+      "number": "第10号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和8年度静岡県食肉センター運営事業特別会計予算",
+      "number": "第9号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和8年度静岡県中小企業高度化資金貸付事業等特別会計予算",
+      "number": "第8号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和8年度静岡県国民健康保険事業特別会計予算",
+      "number": "第7号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和8年度静岡県心身障害者扶養共済事業特別会計予算",
+      "number": "第6号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和8年度静岡県母子父子寡婦福祉資金特別会計予算",
+      "number": "第5号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和8年度静岡県県営住宅事業特別会計予算",
+      "number": "第4号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和8年度静岡県自動車税等証紙徴収事務特別会計予算",
+      "number": "第3号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和8年度静岡県公債管理特別会計予算",
+      "number": "第2号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和8年度静岡県一般会計予算",
+      "number": "第1号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "特別職の職員等の給与等に関する条例の一部を改正する条例",
+      "number": "第1号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "静岡県議会会議規則の一部を改正する規則",
+      "number": "第1号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1079434.html"
+    },
+    {
+      "name": "令和7年度静岡県一般会計補正予算",
+      "number": "第206号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "令和7年度静岡県一般会計補正予算",
+      "number": "第205号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "静岡県土地利用審査会委員の任命について",
+      "number": "第204号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "静岡県収用委員会委員及び予備委員の任命について",
+      "number": "第203号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "静岡県教育委員会委員の任命について",
+      "number": "第202号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "当せん金付証票の発売について",
+      "number": "第201号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "県営住宅家賃の支払に関する和解について",
+      "number": "第200号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "県営住宅明渡し等請求事件の提訴について",
+      "number": "第199号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "県営土地改良事業に対する市町の負担額の変更について",
+      "number": "第184号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "建設事業等に対する市町の負担額の変更について",
+      "number": "第183号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "食品衛生法施行条例の一部を改正する条例",
+      "number": "第182号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "静岡県文化センター使用料条例の一部を改正する条例",
+      "number": "第181号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "静岡県総合教育センターの設置及び使用料に関する条例の一部を改正する条例",
+      "number": "第180号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "静岡県港湾管理条例の一部を改正する条例",
+      "number": "第179号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "静岡県漁港管理条例の一部を改正する条例",
+      "number": "第178号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "静岡県河川管理条例の一部を改正する条例",
+      "number": "第177号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "静岡県海岸占用料等徴収条例の一部を改正する条例",
+      "number": "第176号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "静岡県国土交通大臣所管公共用財産使用料等徴収条例の一部を改正する条例",
+      "number": "第175号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "ふじのくに茶の都ミュージアムの設置、管理及び使用料に関する条例の一部を改正する条例",
+      "number": "第174号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "静岡県農林技術研究所茶業研究センター研究開発等施設の設置、管理及び使用料に関する条例の一部を改正する条例",
+      "number": "第173号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "静岡県浜松内陸コンテナ基地の設置及び管理に関する条例の一部を改正する条例",
+      "number": "第172号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "静岡県創業者育成施設の設置、管理及び使用料に関する条例の一部を改正する条例",
+      "number": "第171号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "静岡県立看護専門学校の設置、管理及び授業料等に関する条例の一部を改正する条例",
+      "number": "第170号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "静岡県立吉原林間学園診療所の設置、管理並びに使用料及び手数料に関する条例の一部を改正する条例",
+      "number": "第169号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "静岡県衛生関係使用料手数料条例の一部を改正する条例",
+      "number": "第168号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "静岡県富士山世界遺産センターの設置、管理及び使用料に関する条例の一部を改正する条例",
+      "number": "第167号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "ふじのくに地球環境史ミュージアムの設置、管理及び使用料に関する条例の一部を改正する条例",
+      "number": "第166号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "静岡県コンベンションアーツセンターの設置及び管理に関する条例の一部を改正する条例",
+      "number": "第165号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "静岡県立美術館の設置、管理及び使用料に関する条例の一部を改正する条例",
+      "number": "第164号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "静岡県手数料徴収条例の一部を改正する条例",
+      "number": "第163号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "静岡県もりづくり県民税条例の一部を改正する条例",
+      "number": "第162号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "静岡県地方警察職員の給与に関する条例の一部を改正する条例",
+      "number": "第161号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "静岡県教職員の給与に関する条例等の一部を改正する条例",
+      "number": "第160号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "職員の給与に関する条例等の一部を改正する条例",
+      "number": "第159号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "特別職の職員の給与の特例に関する条例",
+      "number": "第158号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "令和7年度静岡県流域下水道事業会計補正予算",
+      "number": "第157号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "令和7年度静岡県立静岡がんセンター事業会計補正予算",
+      "number": "第156号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "令和7年度静岡県地域振興整備事業会計補正予算",
+      "number": "第155号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "令和7年度静岡県水道事業会計補正予算",
+      "number": "第154号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "令和7年度静岡県工業用水道事業会計補正予算",
+      "number": "第153号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "令和7年度静岡県物品調達事務等特別会計補正予算",
+      "number": "第152号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "令和7年度静岡県清水港等港湾整備事業特別会計補正予算",
+      "number": "第151号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "令和7年度静岡県県営住宅事業特別会計補正予算",
+      "number": "第150号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "令和7年度静岡県一般会計補正予算",
+      "number": "第149号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "議会の議員の期末手当の特例に関する条例",
+      "number": "第3号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1078383.html"
+    },
+    {
+      "name": "令和7年度静岡県県営住宅事業特別会計補正予算",
+      "number": "第148号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1077764.html"
+    },
+    {
+      "name": "令和7年度静岡県一般会計補正予算",
+      "number": "第147号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1077764.html"
+    },
+    {
+      "name": "県営住宅家賃の支払に関する和解について",
+      "number": "第146号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1077764.html"
+    },
+    {
+      "name": "流域下水道の維持管理に要する費用の市町の負担額の変更について",
+      "number": "第136号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1077764.html"
+    },
+    {
+      "name": "県営土地改良事業に対する市町の負担額について",
+      "number": "第135号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1077764.html"
+    },
+    {
+      "name": "津波対策施設等整備事業(河川)に対する市の負担額について",
+      "number": "第134号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1077764.html"
+    },
+    {
+      "name": "建設事業等に対する市町の負担額について",
+      "number": "第133号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1077764.html"
+    },
+    {
+      "name": "静岡県カスタマーハラスメント防止条例",
+      "number": "第132号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1077764.html"
+    },
+    {
+      "name": "静岡県新文化施設の公共施設等運営権に係る実施方針に関する条例",
+      "number": "第131号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1077764.html"
+    },
+    {
+      "name": "静岡県事務処理の特例に関する条例の一部を改正する条例",
+      "number": "第130号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1077764.html"
+    },
+    {
+      "name": "行政手続における特定の個人を識別するための番号の利用等に関する法律第9条第2項に基づく個人番号の利用等に関する条例及び静岡県本人確認情報等の利用及び提供に関する条例の一部を改正する条例",
+      "number": "第129号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1077764.html"
+    },
+    {
+      "name": "いじめ防止対策推進法に基づき教育委員会に設置する附属機関設置条例の一部を改正する条例",
+      "number": "第128号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1077764.html"
+    },
+    {
+      "name": "令和7年度静岡県県営住宅事業特別会計補正予算",
+      "number": "第127号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1077764.html"
+    },
+    {
+      "name": "令和7年度静岡県一般会計補正予算",
+      "number": "第126号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1077764.html"
+    },
+    {
+      "name": "静岡県民の歯や口の健康づくり条例の一部を改正する条例",
+      "number": "第2号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1077764.html"
+    },
+    {
+      "name": "静岡県公安委員会委員の任命について",
+      "number": "第124号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html"
+    },
+    {
+      "name": "静岡県人事委員会委員の選任について",
+      "number": "第123号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html"
+    },
+    {
+      "name": "県営住宅家賃の支払に関する和解について",
+      "number": "第122号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html"
+    },
+    {
+      "name": "県営住宅明渡し等請求事件の提訴について",
+      "number": "第121号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html"
+    },
+    {
+      "name": "補助金返還請求事件の提訴について",
+      "number": "第120号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html"
+    },
+    {
+      "name": "公立大学法人静岡文化芸術大学の定款の一部変更について",
+      "number": "第118号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html"
+    },
+    {
+      "name": "静岡県公立大学法人の定款の一部変更について",
+      "number": "第117号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html"
+    },
+    {
+      "name": "静岡県金属くず営業条例の一部を改正する条例",
+      "number": "第107号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html"
+    },
+    {
+      "name": "静岡県事務処理の特例に関する条例の一部を改正する条例",
+      "number": "第106号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html"
+    },
+    {
+      "name": "静岡県議会議員及び静岡県知事の選挙における選挙運動用自動車の使用等の公費負担に関する条例の一部を改正する条例",
+      "number": "第105号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html"
+    },
+    {
+      "name": "静岡県立学校の授業料等の徴収に関する条例の一部を改正する条例",
+      "number": "第104号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html"
+    },
+    {
+      "name": "静岡県都市公園条例の一部を改正する条例",
+      "number": "第103号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html"
+    },
+    {
+      "name": "静岡県清水港湾交流センターの設置及び管理に関する条例の一部を改正する条例",
+      "number": "第102号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html"
+    },
+    {
+      "name": "静岡県港湾管理条例の一部を改正する条例",
+      "number": "第101号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html"
+    },
+    {
+      "name": "静岡県水産・海洋技術研究所浜名湖分場体験学習施設の設置及び管理に関する条例の一部を改正する条例",
+      "number": "第100号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html"
+    },
+    {
+      "name": "静岡県医療健康産業研究開発センターの設置、管理及び使用料に関する条例の一部を改正する条例",
+      "number": "第99号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html"
+    },
+    {
+      "name": "静岡県健康福祉交流プラザの設置及び管理に関する条例の一部を改正する条例",
+      "number": "第98号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html"
+    },
+    {
+      "name": "静岡県半島振興対策実施地域における県税の特例に関する条例の一部を改正する条例",
+      "number": "第97号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html"
+    },
+    {
+      "name": "静岡県警察の警察官及び交通巡視員の被服支給等に関する条例の一部を改正する条例",
+      "number": "第96号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html"
+    },
+    {
+      "name": "静岡県職員の育児休業等に関する条例の一部を改正する条例",
+      "number": "第95号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html"
+    },
+    {
+      "name": "職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "number": "第94号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html"
+    },
+    {
+      "name": "静岡県職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "number": "第93号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html"
+    },
+    {
+      "name": "令和7年度静岡県一般会計補正予算",
+      "number": "第92号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1074944.html"
+    },
+    {
+      "name": "静岡県監査委員の選任について",
+      "number": "第91号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1072331/1072446.html"
+    },
+    {
+      "name": "静岡県収用委員会委員及び予備委員の任命について",
+      "number": "第90号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "損害賠償請求事件の和解について",
+      "number": "第89号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "県営住宅家賃の支払に関する和解について",
+      "number": "第88号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "権利の放棄について",
+      "number": "第87号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "権利の放棄について",
+      "number": "第86号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "権利の放棄について",
+      "number": "第85号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "権利の放棄について",
+      "number": "第84号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "食肉センター再編整備事業に対する市町の負担額について",
+      "number": "第70号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "県営土地改良事業に対する市町の負担額の変更について",
+      "number": "第69号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "建設事業等に対する市町の負担額の変更について",
+      "number": "第68号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県工業用水道及び水道の使用料等に関する条例の一部を改正する条例",
+      "number": "第67号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和6年度静岡県流域下水道事業会計補正予算",
+      "number": "第66号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和6年度静岡県流域下水道事業会計補正予算",
+      "number": "第65号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和6年度静岡県立静岡がんセンター事業会計補正予算",
+      "number": "第64号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和6年度静岡県地域振興整備事業会計補正予算",
+      "number": "第63号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和6年度静岡県水道事業会計補正予算",
+      "number": "第62号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和6年度静岡県工業用水道事業会計補正予算",
+      "number": "第61号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和6年度静岡県物品調達事務等特別会計補正予算",
+      "number": "第60号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和6年度静岡県清水港等港湾整備事業特別会計補正予算",
+      "number": "第59号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和6年度静岡県清水港等港湾整備事業特別会計補正予算",
+      "number": "第58号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和6年度静岡県林業改善資金特別会計補正予算",
+      "number": "第57号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和6年度静岡県中小企業高度化資金貸付事業等特別会計補正予算",
+      "number": "第56号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和6年度静岡県国民健康保険事業特別会計補正予算",
+      "number": "第55号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和6年度静岡県母子父子寡婦福祉資金特別会計補正予算",
+      "number": "第54号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和6年度静岡県県営住宅事業特別会計補正予算",
+      "number": "第53号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和6年度静岡県自動車税等証紙徴収事務特別会計補正予算",
+      "number": "第52号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和6年度静岡県公債管理特別会計補正予算",
+      "number": "第51号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和6年度静岡県一般会計補正予算",
+      "number": "第50号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和6年度静岡県一般会計補正予算",
+      "number": "第49号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県副知事の選任について",
+      "number": "第48号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡海区漁業調整委員会委員の任命について",
+      "number": "第47号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県人事委員会委員の選任について",
+      "number": "第46号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "包括外部監査契約について",
+      "number": "第45号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "流域下水道の維持管理に要する費用の市町の負担額について",
+      "number": "第44号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "独立行政法人水資源機構の行うかんがい排水事業に対する市の負担額について",
+      "number": "第43号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県青少年のための良好な環境整備に関する条例の一部を改正する条例",
+      "number": "第42号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県土採取等規制条例を廃止する条例",
+      "number": "第41号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県富士登山条例",
+      "number": "第40号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県盛土等の規制に関する条例の一部を改正する条例",
+      "number": "第39号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県事務処理の特例に関する条例の一部を改正する条例",
+      "number": "第38号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県港湾管理条例の一部を改正する条例",
+      "number": "第37号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県農林技術研究所茶業研究センター新商品開発研究施設の設置、管理及び使用料に関する条例の一部を改正する条例",
+      "number": "第36号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県立美術館の設置、管理及び使用料に関する条例等の一部を改正する条例",
+      "number": "第35号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県手数料徴収条例の一部を改正する条例",
+      "number": "第34号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県税賦課徴収条例の一部を改正する条例",
+      "number": "第33号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "新型コロナウイルスに打ち勝つ静岡県民支え合い基金条例を廃止する条例",
+      "number": "第32号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "number": "第31号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "number": "第30号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県立静岡がんセンター事業職員の給与の種類及び基準に関する条例の一部を改正する条例",
+      "number": "第29号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県企業職員の給与の種類及び基準に関する条例の一部を改正する条例",
+      "number": "第28号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県地方警察職員の給与に関する条例の一部を改正する条例",
+      "number": "第27号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県教職員の給与に関する条例の一部を改正する条例",
+      "number": "第26号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "職員の給与に関する条例等の一部を改正する条例",
+      "number": "第25号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県一般職の任期付職員の採用等に関する条例及び静岡県職員の育児休業等に関する条例の一部を改正する条例",
+      "number": "第24号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県地方警察職員定数条例の一部を改正する条例",
+      "number": "第23号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県教育委員会職員等定数条例の一部を改正する条例",
+      "number": "第22号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県青少年問題協議会設置条例を廃止する条例",
+      "number": "第21号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県立学校設置条例の一部を改正する条例",
+      "number": "第20号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県食肉センターの設置及び管理に関する条例",
+      "number": "第19号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県部設置条例の一部を改正する条例",
+      "number": "第18号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和7年度静岡県流域下水道事業会計予算",
+      "number": "第17号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和7年度静岡県立静岡がんセンター事業会計予算",
+      "number": "第16号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和7年度静岡県地域振興整備事業会計予算",
+      "number": "第15号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和7年度静岡県水道事業会計予算",
+      "number": "第14号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和7年度静岡県工業用水道事業会計予算",
+      "number": "第13号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和7年度静岡県物品調達事務等特別会計予算",
+      "number": "第12号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和7年度静岡県清水港等港湾整備事業特別会計予算",
+      "number": "第11号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和7年度静岡県沿岸漁業改善資金特別会計予算",
+      "number": "第10号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和7年度静岡県林業改善資金特別会計予算",
+      "number": "第9号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和7年度静岡県中小企業高度化資金貸付事業等特別会計予算",
+      "number": "第8号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和7年度静岡県国民健康保険事業特別会計予算",
+      "number": "第7号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和7年度静岡県心身障害者扶養共済事業特別会計予算",
+      "number": "第6号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和7年度静岡県母子父子寡婦福祉資金特別会計予算",
+      "number": "第5号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和7年度静岡県県営住宅事業特別会計予算",
+      "number": "第4号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和7年度静岡県自動車税等証紙徴収事務特別会計予算",
+      "number": "第3号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和7年度静岡県公債管理特別会計予算",
+      "number": "第2号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県議会委員会条例の一部を改正する条例",
+      "number": "第2号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "令和7年度静岡県一般会計予算",
+      "number": "第1号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "消防団の活動に協力する事業所等を応援する県税の特例に関する条例の一部を改正する条例",
+      "number": "第1号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "静岡県議会会議規則の一部を改正する規則",
+      "number": "第1号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1071154.html"
+    },
+    {
+      "name": "インド共和国グジャラート州との友好協定の締結について",
+      "number": "第176号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "当せん金付証票の発売について",
+      "number": "第175号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "損害賠償請求事件の和解について",
+      "number": "第174号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "県営住宅家賃の支払に関する和解について",
+      "number": "第173号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "補助金返還請求事件の提訴について",
+      "number": "第172号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "静岡県公立大学法人に係る中期目標の制定について",
+      "number": "第166号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "静岡地方税滞納整理機構規約の変更について",
+      "number": "第165号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "県営土地改良事業に対する市町の負担額の変更について",
+      "number": "第158号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "建設事業等に対する市町の負担額の変更について",
+      "number": "第157号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "特定都市河川浸水被害対策法施行条例",
+      "number": "第156号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "一時保護施設の設備及び運営の基準に関する条例",
+      "number": "第155号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "宅地造成及び特定盛土等規制法施行条例",
+      "number": "第154号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "水道の布設工事監督者及び水道技術管理者の資格等を定める条例の一部を改正する条例",
+      "number": "第153号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "水質汚濁防止法第3条第3項に基づく排水基準に関する条例の一部を改正する条例",
+      "number": "第152号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "静岡県手数料徴収条例の一部を改正する条例",
+      "number": "第151号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "静岡県核燃料税条例",
+      "number": "第150号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "静岡県地方警察職員の給与に関する条例の一部を改正する条例",
+      "number": "第149号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "静岡県教職員の給与に関する条例の一部を改正する条例",
+      "number": "第148号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "職員の給与に関する条例等の一部を改正する条例",
+      "number": "第147号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "特別職の職員等の給与等に関する条例の一部を改正する条例",
+      "number": "第146号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "静岡県国民健康保険運営協議会の委員の定数等を定める条例の一部を改正する条例",
+      "number": "第145号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "静岡県動物愛護センターの設置及び管理に関する条例",
+      "number": "第144号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "静岡空港の設置、管理及び使用料に関する条例の一部を改正する条例",
+      "number": "第143号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "令和6年度静岡県流域下水道事業会計補正予算",
+      "number": "第142号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "令和6年度静岡県立静岡がんセンター事業会計補正予算",
+      "number": "第141号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "令和6年度静岡県地域振興整備事業会計補正予算",
+      "number": "第140号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "令和6年度静岡県水道事業会計補正予算",
+      "number": "第139号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "令和6年度静岡県工業用水道事業会計補正予算",
+      "number": "第138号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "令和6年度静岡県清水港等港湾整備事業特別会計補正予算",
+      "number": "第137号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "令和6年度静岡県県営住宅事業特別会計補正予算",
+      "number": "第136号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "令和6年度静岡県一般会計補正予算",
+      "number": "第135号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1063479/1068206.html"
+    },
+    {
+      "name": "令和5年度静岡県流域下水道事業会計補正予算",
+      "number": "第177号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "令和5年度静岡県一般会計補正予算",
+      "number": "第176号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "静岡県土地利用審査会委員の任命について",
+      "number": "第175号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "静岡県公害審査会委員の任命について",
+      "number": "第174号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "静岡県収用委員会委員及び予備委員の任命について",
+      "number": "第173号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "当せん金付証票の発売について",
+      "number": "第172号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "公平委員会の事務の受託について",
+      "number": "第171号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "県営住宅家賃の支払に関する和解について",
+      "number": "第170号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "地方独立行政法人静岡県立病院機構に係る中期目標の制定について",
+      "number": "第166号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "県営土地改良事業に対する市町の負担額の変更について",
+      "number": "第155号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "建設事業等に対する市町の負担額の変更について",
+      "number": "第154号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "静岡県迷惑行為等防止条例の一部を改正する条例",
+      "number": "第153号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例",
+      "number": "第152号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "静岡県砂防指定地管理条例の一部を改正する条例",
+      "number": "第151号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "静岡県事務処理の特例に関する条例の一部を改正する条例",
+      "number": "第150号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "浜松市の区の再編に伴う関係条例の整理に関する条例",
+      "number": "第149号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "静岡県県営住宅条例の一部を改正する条例",
+      "number": "第148号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "静岡県港湾管理条例の一部を改正する条例",
+      "number": "第147号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "静岡県税賦課徴収条例の一部を改正する条例",
+      "number": "第146号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "静岡県地方警察職員の給与に関する条例の一部を改正する条例",
+      "number": "第145号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "静岡県教職員の給与に関する条例の一部を改正する条例",
+      "number": "第144号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "職員の給与に関する条例等の一部を改正する条例",
+      "number": "第143号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "静岡県警察の組織に関する条例の一部を改正する条例",
+      "number": "第142号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "令和5年度静岡県流域下水道事業会計補正予算",
+      "number": "第141号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "令和5年度静岡県立静岡がんセンター事業会計補正予算",
+      "number": "第140号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "令和5年度静岡県地域振興整備事業会計補正予算",
+      "number": "第139号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "令和5年度静岡県水道事業会計補正予算",
+      "number": "第138号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "令和5年度静岡県工業用水道事業会計補正予算",
+      "number": "第137号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "令和5年度静岡県清水港等港湾整備事業特別会計補正予算",
+      "number": "第136号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "令和5年度静岡県県営住宅事業特別会計補正予算",
+      "number": "第135号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "令和5年度静岡県一般会計補正予算",
+      "number": "第134号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057947.html"
+    },
+    {
+      "name": "静岡県教育委員会委員の任命について",
+      "number": "第132号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057290.html"
+    },
+    {
+      "name": "県営住宅家賃支払に関する和解について",
+      "number": "第131号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057290.html"
+    },
+    {
+      "name": "県営住宅明渡し等請求事件の提訴について",
+      "number": "第130号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057290.html"
+    },
+    {
+      "name": "流域下水道の維持管理に要する費用の市町の負担額の変更について",
+      "number": "第116号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057290.html"
+    },
+    {
+      "name": "県営土地改良事業に対する市町の負担額について",
+      "number": "第115号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057290.html"
+    },
+    {
+      "name": "津波対策施設等整備事業(河川)に対する市町の負担額について",
+      "number": "第114号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057290.html"
+    },
+    {
+      "name": "建設事業等に対する市町の負担額について",
+      "number": "第113号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057290.html"
+    },
+    {
+      "name": "静岡県証紙条例の一部を改正する条例",
+      "number": "第112号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057290.html"
+    },
+    {
+      "name": "旅館業法施行条例の一部を改正する条例",
+      "number": "第111号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057290.html"
+    },
+    {
+      "name": "静岡県畜産関係使用料及び手数料条例の一部を改正する条例",
+      "number": "第110号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057290.html"
+    },
+    {
+      "name": "静岡県手数料徴収条例の一部を改正する条例",
+      "number": "第109号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057290.html"
+    },
+    {
+      "name": "新型インフルエンザ等対策特別措置法及び内閣法の一部を改正する法律の施行に伴う関係条例の整備に関する条例",
+      "number": "第108号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057290.html"
+    },
+    {
+      "name": "知事の給与の特例に関する条例",
+      "number": "第107号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057290.html"
+    },
+    {
+      "name": "令和5年度静岡県清水港等港湾整備事業特別会計補正予算",
+      "number": "第106号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057290.html"
+    },
+    {
+      "name": "令和5年度静岡県県営住宅事業特別会計補正予算",
+      "number": "第105号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057290.html"
+    },
+    {
+      "name": "令和5年度静岡県一般会計補正予算",
+      "number": "第104号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1057290.html"
+    },
+    {
+      "name": "静岡県公安委員会委員の任命について",
+      "number": "第103号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1055138.html"
+    },
+    {
+      "name": "静岡県人事委員会委員の選任について",
+      "number": "第102号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1055138.html"
+    },
+    {
+      "name": "損害賠償の額の決定及び和解について",
+      "number": "第101号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1055138.html"
+    },
+    {
+      "name": "県営住宅家賃の支払に関する和解について",
+      "number": "第100号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1055138.html"
+    },
+    {
+      "name": "静岡県道路公社の道路の整備に関する基本計画の変更について",
+      "number": "第96号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1055138.html"
+    },
+    {
+      "name": "静岡県道路公社の行う有料道路の建設について",
+      "number": "第95号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1055138.html"
+    },
+    {
+      "name": "静岡県高齢者、障害者等の移動等の円滑化のために必要な信号機等の基準を定める条例の一部を改正する条例",
+      "number": "第84号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1055138.html"
+    },
+    {
+      "name": "静岡県事務処理の特例に関する条例及び静岡県手数料徴収条例の一部を改正する条例",
+      "number": "第83号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1055138.html"
+    },
+    {
+      "name": "静岡県手数料徴収条例の一部を改正する条例",
+      "number": "第82号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1055138.html"
+    },
+    {
+      "name": "静岡県税賦課徴収条例の一部を改正する条例",
+      "number": "第81号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1055138.html"
+    },
+    {
+      "name": "静岡県地方警察職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "number": "第80号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1055138.html"
+    },
+    {
+      "name": "静岡県職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "number": "第79号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1055138.html"
+    },
+    {
+      "name": "静岡県食肉衛生検査所設置条例の一部を改正する条例",
+      "number": "第78号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1055138.html"
+    },
+    {
+      "name": "令和5年度静岡県中小企業高度化資金貸付事業等特別会計補正予算",
+      "number": "第77号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1055138.html"
+    },
+    {
+      "name": "令和5年度静岡県一般会計補正予算",
+      "number": "第76号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1055138.html"
+    },
+    {
+      "name": "静岡県監査委員の選任について",
+      "number": "第75号",
+      "source": "https://www.pref.shizuoka.jp/kensei/kengikai/gikaiugoki/1003742/1054197/1054202.html"
+    }
+  ]
+}

@@ -47,10 +47,11 @@ class DailyTests(unittest.TestCase):
 
     def test_archive_is_stable(self):
         files = list(ROOT.glob("[0-9][0-9][0-9][0-9][0-9]/ward.json"))
-        self.assertEqual(len(files),1467)
+        self.assertEqual(len(files),1788)
         seeds = json.loads((ROOT/"councils.json").read_text())
         self.assertEqual({p.parent.name for p in files}, set(seeds))
-        self.assertEqual([sum(c.startswith(p) for c in seeds) for p in sorted(json.loads((ROOT/"regions.json").read_text()))], [179,40,33,35,25,35,59,44,25,35,63,54,62,33,30,15,19,17,27,77,42,35,54,29,19,26,43,41,39,30,19,19,27,23,19,24,17,20,34])
+        self.assertEqual([sum(c.startswith(p) and not c.endswith("000") for c in seeds) for p in sorted(json.loads((ROOT/"regions.json").read_text()))], [179,40,33,35,25,35,59,44,25,35,63,54,62,33,30,15,19,17,27,77,42,35,54,29,19,26,43,41,39,30,19,19,27,23,19,24,17,20,34,60,20,21,45,18,26,43,41])
+        self.assertEqual(sum(c.endswith("000") for c in seeds),47)
         for path in files:
             w = json.loads(path.read_text())
             self.assertEqual(w["code"],path.parent.name)

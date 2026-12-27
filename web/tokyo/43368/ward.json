@@ -1,0 +1,648 @@
+{
+  "code": "43368",
+  "name": "長洲町",
+  "url": "https://www.town.nagasu.lg.jp/gyosei/gikai/",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年第4回長洲町議会定例会の議決結果及び審議結果について|議会の日程・結果|議会事務局|担当課から探す|長洲町",
+      "url": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17968063571579910/",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第3回長洲町議会定例会の議決結果及び審議結果について|議会の日程・結果|議会事務局|担当課から探す|長洲町",
+      "url": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/178876972325446/",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第2回長洲町議会臨時会の議決結果及び審議結果について|議会の日程・結果|議会事務局|担当課から探す|長洲町",
+      "url": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17687999252169/",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第2回長洲町議会定例会の議決結果及び審議結果について|議会の日程・結果|議会事務局|担当課から探す|長洲町",
+      "url": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/177310699616459/",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第4回長洲町議会定例会の議決結果及び審議結果について|議会の日程・結果|議会事務局|担当課から探す|長洲町",
+      "url": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17654347824016/",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回長洲町議会臨時会の議決結果及び審議結果について|議会の日程・結果|議会事務局|担当課から探す|長洲町",
+      "url": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038749/",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回長洲町議会定例会の議決結果及び審議結果について|議会の日程・結果|議会事務局|担当課から探す|長洲町",
+      "url": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第4回長洲町議会定例会の議決結果及び審議結果について|議会の日程・結果|議会事務局|担当課から探す|長洲町",
+      "url": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038733/",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回長洲町議会臨時会の議決結果及び審議結果について|議会の日程・結果|議会事務局|担当課から探す|長洲町",
+      "url": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038686/",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第4回長洲町議会定例会の議決結果及び審議結果について|議会の日程・結果|議会事務局|担当課から探す|長洲町",
+      "url": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038227/",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回長洲町議会臨時会の議決結果及び審議結果について|議会の日程・結果|議会事務局|担当課から探す|長洲町",
+      "url": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0037951/",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回長洲町議会臨時会の議決結果及び審議結果について|議会の日程・結果|議会事務局|担当課から探す|長洲町",
+      "url": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0037763/",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回長洲町議会定例会の議決結果及び審議結果について|議会の日程・結果|議会事務局|担当課から探す|長洲町",
+      "url": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0037788/",
+      "checked": "2026-12-27",
+      "topics": ""
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8年度長洲町後期高齢者医療特別会計補正予算(第1号)について",
+      "number": "議案第58号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17968063571579910/"
+    },
+    {
+      "name": "令和8年度長洲町介護保険特別会計補正予算(第2号)について",
+      "number": "議案第57号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17968063571579910/"
+    },
+    {
+      "name": "令和8年度長洲町国民健康保険特別会計補正予算(第1号)について",
+      "number": "議案第56号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17968063571579910/"
+    },
+    {
+      "name": "令和8年度長洲町一般会計補正予算(第3号)について",
+      "number": "議案第55号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17968063571579910/"
+    },
+    {
+      "name": "公有水面埋立てに係る意見について",
+      "number": "議案第54号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17968063571579910/"
+    },
+    {
+      "name": "定住自立圏形成協定の締結について",
+      "number": "議案第53号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17968063571579910/"
+    },
+    {
+      "name": "長洲町一般職の職員の給与に関する条例の一部改正について",
+      "number": "議案第52号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17968063571579910/"
+    },
+    {
+      "name": "長洲町公共下水道の構造の技術上の基準等に関する条例の一部改正について",
+      "number": "議案第51号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17968063571579910/"
+    },
+    {
+      "name": "長洲町下水道企業職員の給与の種類及び基準に関する条例の制定について",
+      "number": "議案第50号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17968063571579910/"
+    },
+    {
+      "name": "長洲町下水道事業の設置等に関する条例の一部改正について",
+      "number": "議案第49号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17968063571579910/"
+    },
+    {
+      "name": "長洲町水道給水条例等の一部を改正する条例の制定について",
+      "number": "議案第48号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17968063571579910/"
+    },
+    {
+      "name": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律施行規則の施行に伴う関係条例の整理に関する条例の制定について",
+      "number": "議案第47号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17968063571579910/"
+    },
+    {
+      "name": "熊本県市町村総合事務組合の共同処理する事務の変更及び規約の一部変更について",
+      "number": "議案第46号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17968063571579910/"
+    },
+    {
+      "name": "令和8年度長洲町介護保険特別会計補正予算(第1号)について",
+      "number": "議案第45号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/178876972325446/"
+    },
+    {
+      "name": "令和8年度長洲町一般会計補正予算(第2号)について",
+      "number": "議案第44号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/178876972325446/"
+    },
+    {
+      "name": "訴えの提起について",
+      "number": "議案第43号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/178876972325446/"
+    },
+    {
+      "name": "長洲町の特定の事務を取り扱う郵便局の指定について",
+      "number": "議案第42号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/178876972325446/"
+    },
+    {
+      "name": "長洲町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "number": "議案第41号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/178876972325446/"
+    },
+    {
+      "name": "長洲町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例の制定について",
+      "number": "議案第40号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/178876972325446/"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "議案第31号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17687999252169/"
+    },
+    {
+      "name": "令和8年度長洲町一般会計補正予算(第1号)について",
+      "number": "議案第39号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/177310699616459/"
+    },
+    {
+      "name": "権利の放棄について",
+      "number": "議案第38号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/177310699616459/"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "議案第36号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/177310699616459/"
+    },
+    {
+      "name": "町営土地改良事業(土地改良施設等保全高度化事業)の実施に伴う経費の賦課基準並びに徴収の時期及び方法について",
+      "number": "議案第35号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/177310699616459/"
+    },
+    {
+      "name": "長洲町地域生活支援事業利用料条例の一部改正について",
+      "number": "議案第34号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/177310699616459/"
+    },
+    {
+      "name": "長洲町介護保険条例の一部改正について",
+      "number": "議案第33号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/177310699616459/"
+    },
+    {
+      "name": "長洲町印鑑の登録及び証明に関する条例の一部改正について",
+      "number": "議案第32号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/177310699616459/"
+    },
+    {
+      "name": "令和7年度長洲町下水道事業会計補正予算(第2号)について",
+      "number": "議案第61号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17654347824016/"
+    },
+    {
+      "name": "令和7年度長洲町後期高齢者医療特別会計補正予算(第2号)について",
+      "number": "議案第60号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17654347824016/"
+    },
+    {
+      "name": "令和7年度長洲町国民健康保険特別会計補正予算(第2号)について",
+      "number": "議案第59号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17654347824016/"
+    },
+    {
+      "name": "令和7年度長洲町一般会計補正予算(第5号)について",
+      "number": "議案第58号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17654347824016/"
+    },
+    {
+      "name": "長洲町総合スポーツセンターの指定管理者の指定について",
+      "number": "議案第57号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17654347824016/"
+    },
+    {
+      "name": "児童福祉法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について",
+      "number": "議案第56号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17654347824016/"
+    },
+    {
+      "name": "熊本県市町村総合事務組合の共同処理する事務の変更及び規約の一部変更について",
+      "number": "議案第55号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/17654347824016/"
+    },
+    {
+      "name": "令和6年度長洲町後期高齢者医療特別会計補正予算(第2号)について",
+      "number": "議案第7号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038749/"
+    },
+    {
+      "name": "令和6年度長洲町介護保険特別会計補正予算(第3号)について",
+      "number": "議案第6号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038749/"
+    },
+    {
+      "name": "令和6年度長洲町国民健康保険特別会計補正予算(第3号)について",
+      "number": "議案第5号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038749/"
+    },
+    {
+      "name": "令和6年度長洲町一般会計補正予算(第7号)について",
+      "number": "議案第4号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038749/"
+    },
+    {
+      "name": "長洲町長等の給与及び旅費に関する条例の一部改正について",
+      "number": "議案第3号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038749/"
+    },
+    {
+      "name": "長洲町議会議員の議員報酬、費用弁償等に関する条例の一部改正について",
+      "number": "議案第2号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038749/"
+    },
+    {
+      "name": "長洲町一般職の職員の給与に関する条例等の一部を改正する条例の制定について",
+      "number": "議案第1号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038749/"
+    },
+    {
+      "name": "令和6年度長洲町一般会計補正予算(第9号)について",
+      "number": "議案第31号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "令和7年度長洲町下水道事業会計予算について",
+      "number": "議案第30号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "令和7年度長洲町水道事業会計予算について",
+      "number": "議案第29号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "令和7年度長洲町後期高齢者医療特別会計予算について",
+      "number": "議案第28号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "令和7年度長洲町介護保険特別会計予算について",
+      "number": "議案第27号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "令和7年度長洲町国民健康保険特別会計予算について",
+      "number": "議案第26号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "令和7年度長洲町一般会計予算について",
+      "number": "議案第25号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "令和6年度長洲町後期高齢者医療特別会計補正予算(第3号)について",
+      "number": "議案第24号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "令和6年度長洲町国民健康保険特別会計補正予算(第4号)について",
+      "number": "議案第23号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "令和6年度長洲町一般会計補正予算(第8号)について",
+      "number": "議案第22号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "議案第21号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "土地改良施設突発事故復旧事業(町営土地改良事業)の実施に伴う経費の賦課基準並びに徴収の時期及び方法について",
+      "number": "議案第20号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "農業水路等長寿命化・防災減災事業(町営土地改良事業)の実施に伴う経費の賦課の変更について",
+      "number": "議案第19号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "長洲町行政不服審査に関する条例の一部改正について",
+      "number": "議案第18号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "長洲町職員の育児休業等に関する条例の一部改正について",
+      "number": "議案第17号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "職員の勤務時間、休暇等に関する条例の一部改正について",
+      "number": "議案第16号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "長洲町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "number": "議案第15号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "長洲町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+      "number": "議案第14号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "長洲町嘱託医設置条例を廃止する条例の制定について",
+      "number": "議案第13号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "長洲町子育て世代総合支援センター条例の全部改正について",
+      "number": "議案第12号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "長洲町附属機関設置条例及び長洲町報酬及び費用弁償条例の一部を改正する条例の制定について",
+      "number": "議案第11号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "熊本広域行政不服審査会の共同設置について",
+      "number": "議案第10号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "熊本市との公の施設の利用に関する協定の締結について",
+      "number": "議案第9号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "熊本市との連携中枢都市圏の形成に係る連携協約の締結について",
+      "number": "議案第8号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/174185121030874/"
+    },
+    {
+      "name": "令和6年度長洲町下水道事業会計補正予算(第2号)について",
+      "number": "議案第44号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038733/"
+    },
+    {
+      "name": "令和6年度長洲町後期高齢者医療特別会計補正予算(第1号)について",
+      "number": "議案第43号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038733/"
+    },
+    {
+      "name": "令和6年度長洲町介護保険特別会計補正予算(第2号)について",
+      "number": "議案第42号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038733/"
+    },
+    {
+      "name": "令和6年度長洲町国民健康保険特別会計補正予算(第2号)について",
+      "number": "議案第41号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038733/"
+    },
+    {
+      "name": "令和6年度長洲町一般会計補正予算(第6号)について",
+      "number": "議案第40号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038733/"
+    },
+    {
+      "name": "長洲駅南口駐車場の指定管理者の指定について",
+      "number": "議案第39号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038733/"
+    },
+    {
+      "name": "長洲町地域包括支援センターの運営及び職員の基準を定める条例の一部改正について",
+      "number": "議案第38号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038733/"
+    },
+    {
+      "name": "長洲町長等の給与及び旅費に関する条例の一部改正について",
+      "number": "議案第37号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038733/"
+    },
+    {
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について",
+      "number": "議案第35号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038733/"
+    },
+    {
+      "name": "熊本県市町村総合事務組合の共同処理する事務の変更及び規約の一部変更について",
+      "number": "議案第34号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038733/"
+    },
+    {
+      "name": "令和6年度長洲町一般会計補正予算(第5号)について",
+      "number": "議案第33号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038686/"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "議案第32号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038686/"
+    },
+    {
+      "name": "令和5年度長洲町下水道事業会計補正予算(第1号)について",
+      "number": "議案第53号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038227/"
+    },
+    {
+      "name": "令和5年度長洲町後期高齢者医療特別会計補正予算(第1号)について",
+      "number": "議案第52号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038227/"
+    },
+    {
+      "name": "令和5年度長洲町介護保険特別会計補正予算(第2号)について",
+      "number": "議案第51号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038227/"
+    },
+    {
+      "name": "令和5年度長洲町国民健康保険特別会計補正予算(第2号)について",
+      "number": "議案第50号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038227/"
+    },
+    {
+      "name": "令和5年度長洲町一般会計補正予算(第6号)について",
+      "number": "議案第49号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038227/"
+    },
+    {
+      "name": "ながす未来館の指定管理者の指定について",
+      "number": "議案第48号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038227/"
+    },
+    {
+      "name": "財産の処分について",
+      "number": "議案第47号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038227/"
+    },
+    {
+      "name": "長洲町道路線の認定について",
+      "number": "議案第46号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038227/"
+    },
+    {
+      "name": "長洲町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "number": "議案第45号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038227/"
+    },
+    {
+      "name": "長洲町国民健康保険税条例の一部改正について",
+      "number": "議案第44号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038227/"
+    },
+    {
+      "name": "長洲町一般職の職員の給与に関する条例の一部改正について",
+      "number": "議案第43号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038227/"
+    },
+    {
+      "name": "長洲町議会議員の議員報酬、費用弁償等に関する条例の一部改正について",
+      "number": "議案第42号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038227/"
+    },
+    {
+      "name": "長洲町長等の給与及び旅費に関する条例の一部改正について",
+      "number": "議案第41号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038227/"
+    },
+    {
+      "name": "長洲町民体育館設置条例の制定について",
+      "number": "議案第40号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0038227/"
+    },
+    {
+      "name": "令和5年度長洲町一般会計補正予算(第2号)について",
+      "number": "議案第27号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0037951/"
+    },
+    {
+      "name": "令和4年度長洲町一般会計補正予算(第6号)について",
+      "number": "議案第37号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0037763/"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "議案第36号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0037763/"
+    },
+    {
+      "name": "令和4年度長洲町下水道事業会計補正予算(第1号)について",
+      "number": "議案第52号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0037788/"
+    },
+    {
+      "name": "令和4年度長洲町水道事業会計補正予算(第1号)について",
+      "number": "議案第51号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0037788/"
+    },
+    {
+      "name": "令和4年度長洲町後期高齢者医療特別会計補正予算(第1号)について",
+      "number": "議案第50号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0037788/"
+    },
+    {
+      "name": "令和4年度長洲町介護保険特別会計補正予算(第2号)について",
+      "number": "議案第49号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0037788/"
+    },
+    {
+      "name": "令和4年度長洲町国民健康保険特別会計補正予算(第1号)について",
+      "number": "議案第48号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0037788/"
+    },
+    {
+      "name": "令和4年度長洲町一般会計補正予算(第7号)について",
+      "number": "議案第47号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0037788/"
+    },
+    {
+      "name": "長洲駅南口駐車場の指定管理者の指定について",
+      "number": "議案第46号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0037788/"
+    },
+    {
+      "name": "財産の無償貸付けについて",
+      "number": "議案第45号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0037788/"
+    },
+    {
+      "name": "長洲町一般職の職員の給与に関する条例の一部改正について",
+      "number": "議案第44号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0037788/"
+    },
+    {
+      "name": "長洲町長等の給与及び旅費に関する条例の一部改正について",
+      "number": "議案第43号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0037788/"
+    },
+    {
+      "name": "長洲町職員の降給に関する条例の制定について",
+      "number": "議案第42号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0037788/"
+    },
+    {
+      "name": "長洲町職員の高齢者部分休業に関する条例の制定について",
+      "number": "議案第41号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0037788/"
+    },
+    {
+      "name": "地方公務員法等の一部改正に伴う関係条例の整備に関する条例の制定について",
+      "number": "議案第40号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0037788/"
+    },
+    {
+      "name": "長洲町立学校条例及び長洲町立小中学校屋内運動場の設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "議案第39号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0037788/"
+    },
+    {
+      "name": "熊本県市町村総合事務組合を組織する地方公共団体の数の減少及び規約の一部変更について",
+      "number": "議案第38号",
+      "source": "https://www.town.nagasu.lg.jp/soshiki/gikai/gikai_nittei/kiji0037788/"
+    }
+  ]
+}

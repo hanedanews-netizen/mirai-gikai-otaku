@@ -18,7 +18,7 @@ footer {
 header,
 .bar,
 header a,
-.grid a,
+:is(.grid, .assembly) a,
 nav {
   display: flex;
   align-items: center;
@@ -38,7 +38,7 @@ a {
   text-underline-offset: 4px;
 }
 header a,
-.grid a {
+:is(.grid, .assembly) a {
   text-decoration: none;
   color: inherit;
 }
@@ -93,7 +93,7 @@ small {
 }
 input,
 button,
-.grid a,
+:is(.grid, .assembly) a,
 details,
 .empty {
   border: 1px solid #dce3ef;
@@ -109,21 +109,21 @@ button {
 input {
   width: min(100%, 320px);
 }
-.grid {
+:is(.grid, .assembly) {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
   gap: 12px;
 }
-.grid a {
+:is(.grid, .assembly) a {
   padding: 20px;
   font-size: 19px;
   font-weight: 700;
 }
-.grid span {
+:is(.grid, .assembly) span {
   margin-left: auto;
   color: #315ebb;
 }
-.grid a:hover,
+:is(.grid, .assembly) a:hover,
 button:hover {
   background: #edf4ff;
   border-color: #6088ce;
@@ -165,18 +165,18 @@ summary {
   .hero svg {
     width: 180px;
   }
-  .grid {
+  :is(.grid, .assembly) {
     grid-template-columns: 1fr 1fr;
     gap: 8px;
   }
-  .grid a {
+  :is(.grid, .assembly) a {
     display: grid;
     grid-template-columns: 1fr auto;
     padding: 12px;
     gap: 2px;
     font-size: 17px;
   }
-  .grid small {
+  :is(.grid, .assembly) small {
     grid-column: 1/-1;
   }
   header {
@@ -193,12 +193,12 @@ summary {
     font-size: 14px;
   }
 }
-.grid a {
+:is(.grid, .assembly) a {
   gap: 7px;
   padding: 17px 13px;
   font-size: 17px;
 }
-.grid em {
+:is(.grid, .assembly) em {
   font: normal 11px system-ui;
   color: #486191;
 }
@@ -228,11 +228,11 @@ summary {
   overflow-wrap: anywhere;
 }
 @media (max-width: 760px) {
-  .grid em {
+  :is(.grid, .assembly) em {
     grid-row: 3;
     grid-column: 1/-1;
   }
-  .grid a {
+  :is(.grid, .assembly) a {
     gap: 3px;
   }
   .years {
@@ -310,3 +310,10 @@ summary {
 @media (max-width: 440px) {
   .years button { padding: 10px 2px; font-size: 13px; }
 }
+
+.assembly a {
+  background: #f2f7ff;
+  border-color: #afc6ed;
+}
+
+.assembly { grid-template-columns: minmax(0, 1fr); }

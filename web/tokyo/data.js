@@ -10,7 +10,7 @@ export function codes() {
 export function loadWard(code) {
   if (!/^\d{5}$/.test(code) || !regions[code.slice(0,2)]) throw Error(code);
   const w = JSON.parse(fs.readFileSync(path.join(process.cwd(),code,"ward.json"), "utf8"));
-  if (w.code !== code || !/[区市町村]$/.test(w.name) || !w.url.startsWith("https://")) throw Error(code);
+  if (w.code !== code || !(code.endsWith("000") ? w.name === regions[code.slice(0,2)] : /[区市町村]$/.test(w.name)) || !w.url.startsWith("https://")) throw Error(code);
   return w;
 }
 
@@ -20,7 +20,7 @@ export function directory(pref) {
     const aliases = Object.entries(districts).filter(([id,n]) =>
       id.startsWith(pref) && name.endsWith("市") && n.startsWith(name)
     );
-    const region = pref === "13" ? (code < "13200" ? 1 : code < "13300" ? 2 : code < "13361" ? 3 : 4)
+    const region = code.endsWith("000") ? 0 : pref === "13" ? (code < "13200" ? 1 : code < "13300" ? 2 : code < "13361" ? 3 : 4)
       : name.endsWith("市") ? 1 : name.endsWith("町") ? 2 : 3;
     const label = pdfFocus ? "PDF中心" : bills.length ? "議案検索" : titleIndex?.length ? "議案名検索" : "外部検索";
     return { name, code, aliases, region, label };
