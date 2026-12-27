@@ -198,6 +198,20 @@
       "url": "https://www.city.gotsu.lg.jp/site/gikai/list208-536.html",
       "checked": "2026-12-27",
       "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "市議会だより第155号(令和5年5月1日発行)[PDFファイル:3.75MB]",
+      "url": "https://www.city.gotsu.lg.jp/uploaded/attachment/14691.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "市議会だより第151号(令和4年5月1日発行)[PDFファイル:3.96MB]",
+      "url": "https://www.city.gotsu.lg.jp/uploaded/attachment/13055.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -508,6 +522,21 @@
       "name": "江津市手数料条例の一部を改正する条例制定について",
       "number": "議案第58号",
       "source": "https://www.city.gotsu.lg.jp/uploaded/attachment/17886.pdf"
+    },
+    {
+      "name": "令和5年度下水道事業会計予算",
+      "number": "議案第19号",
+      "source": "https://www.city.gotsu.lg.jp/uploaded/attachment/14691.pdf"
+    },
+    {
+      "name": "令和5年度一般会計予算",
+      "number": "議案第14号",
+      "source": "https://www.city.gotsu.lg.jp/uploaded/attachment/14691.pdf"
+    },
+    {
+      "name": "江津市議会委員会条例の一部を改正する条例制定について",
+      "number": "議案第27号",
+      "source": "https://www.city.gotsu.lg.jp/uploaded/attachment/13055.pdf"
     }
   ]
 }

@@ -138,6 +138,13 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 20
+    },
+    {
+      "year": 2025,
+      "title": "令和7年6月第2回松川町議会定例会会議録(PDFファイル:1.5MB)",
+      "url": "https://www.town.matsukawa.lg.jp/material/files/group/11/R706_gikai_kaigiroku.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -148,6 +155,36 @@
       "name": "令和8年度松川町一般会計補正予算(第2回)",
       "number": "議案第4号",
       "source": "https://www.town.matsukawa.lg.jp/material/files/group/11/0806_teireikai.pdf"
+    },
+    {
+      "name": "令和7年度松川町下水道事業会計補正予算(第1回)",
+      "number": "議案第6号",
+      "source": "https://www.town.matsukawa.lg.jp/material/files/group/11/R706_gikai_kaigiroku.pdf"
+    },
+    {
+      "name": "令和7年度松川町国民健康保険事業特別会計補正予算(第1回)",
+      "number": "議案第5号",
+      "source": "https://www.town.matsukawa.lg.jp/material/files/group/11/R706_gikai_kaigiroku.pdf"
+    },
+    {
+      "name": "令和7年度松川町一般会計補正予算(第1回)",
+      "number": "議案第4号",
+      "source": "https://www.town.matsukawa.lg.jp/material/files/group/11/R706_gikai_kaigiroku.pdf"
+    },
+    {
+      "name": "松川町国民健康保険税条例の一部を改正する条例の制定について",
+      "number": "議案第3号",
+      "source": "https://www.town.matsukawa.lg.jp/material/files/group/11/R706_gikai_kaigiroku.pdf"
+    },
+    {
+      "name": "松川町税条例の一部を改正する条例の制定について",
+      "number": "議案第2号",
+      "source": "https://www.town.matsukawa.lg.jp/material/files/group/11/R706_gikai_kaigiroku.pdf"
+    },
+    {
+      "name": "松川町犯罪被害者等支援条例の制定について",
+      "number": "議案第1号",
+      "source": "https://www.town.matsukawa.lg.jp/material/files/group/11/R706_gikai_kaigiroku.pdf"
     }
   ]
 }

@@ -74,6 +74,13 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "2022年5月(1~18ページ)(9359KB)",
+      "url": "https://www.city.otsuki.yamanashi.jp/shigikai/files/gikai_202205.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -389,6 +396,11 @@
       "name": "令和5年度大月市一般会計補正予算(第4号)",
       "number": "議案第43号",
       "source": "https://www.city.otsuki.yamanashi.jp/shigikai/images/giketuR5.09.pdf"
+    },
+    {
+      "name": "令和4年度大月市一般会計予算",
+      "number": "第8号",
+      "source": "https://www.city.otsuki.yamanashi.jp/shigikai/files/gikai_202205.pdf"
     }
   ]
 }

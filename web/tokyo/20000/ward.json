@@ -100,6 +100,20 @@
       "sequence": 90
     },
     {
+      "year": 2025,
+      "title": "知事提出議案(令和7年11月定例会)/長野県議会",
+      "url": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0711/tijiteisyutugian0711.html",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "知事提出議案(令和7年9月定例会)/長野県議会",
+      "url": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0709/tijiteisyutugian0709.html",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
       "year": 2024,
       "title": "令和6年11月定例会/長野県議会",
       "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r611/index.html",
@@ -116,6 +130,13 @@
       "sequence": 90
     },
     {
+      "year": 2024,
+      "title": "知事提出議案(令和6年11月定例会)/長野県議会",
+      "url": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0611/tijiteisyutugian0611.html",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
       "year": 2023,
       "title": "令和5年11月定例会/長野県議会",
       "url": "https://www.pref.nagano.lg.jp/gikai/chosa/teireikai/houkoku/r511/index.html",
@@ -130,6 +151,13 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "知事提出議案(令和5年9月定例会)/長野県議会",
+      "url": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0509/tijiteisyutugian.html",
+      "checked": "2026-12-28",
+      "topics": ""
     },
     {
       "year": 2022,
@@ -396,6 +424,136 @@
       "name": "令和8年度長野県一般会計補正予算(第2号)案",
       "number": "第1号",
       "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0809/tijiteisyutugian0809.html"
+    },
+    {
+      "name": "令和7年度長野県一般会計補正予算(第5号)案",
+      "number": "第46号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0711/tijiteisyutugian0711.html"
+    },
+    {
+      "name": "長野県学校職員の給与に関する条例及び義務教育諸学校等の教育職員の給与等の特例に関する条例の一部を改正する条例案",
+      "number": "第13号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0711/tijiteisyutugian0711.html"
+    },
+    {
+      "name": "長野県都市公園条例の一部を改正する条例案",
+      "number": "第12号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0711/tijiteisyutugian0711.html"
+    },
+    {
+      "name": "長野県警察職員の給与に関する条例の一部を改正する条例案",
+      "number": "第10号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0711/tijiteisyutugian0711.html"
+    },
+    {
+      "name": "長野県手数料徴収条例の一部を改正する条例案",
+      "number": "第7号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0711/tijiteisyutugian0711.html"
+    },
+    {
+      "name": "長野県公営企業の設置及びその経営の基本並びに財務等の特例に関する条例の一部を改正する条例案",
+      "number": "第7号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0709/tijiteisyutugian0709.html"
+    },
+    {
+      "name": "令和7年度長野県水道事業会計補正予算(第1号)案",
+      "number": "第6号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0711/tijiteisyutugian0711.html"
+    },
+    {
+      "name": "長野県宿泊税条例の一部を改正する条例案",
+      "number": "第6号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0709/tijiteisyutugian0709.html"
+    },
+    {
+      "name": "令和7年度長野県電気事業会計補正予算(第1号)案",
+      "number": "第5号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0711/tijiteisyutugian0711.html"
+    },
+    {
+      "name": "長野県県税条例の一部を改正する等の条例案",
+      "number": "第5号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0709/tijiteisyutugian0709.html"
+    },
+    {
+      "name": "令和7年度長野県流域下水道事業会計補正予算(第2号)案",
+      "number": "第4号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0711/tijiteisyutugian0711.html"
+    },
+    {
+      "name": "令和7年度長野県総合リハビリテーション事業会計補正予算(第1号)案",
+      "number": "第3号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0711/tijiteisyutugian0711.html"
+    },
+    {
+      "name": "令和7年度長野県流域下水道事業会計補正予算(第1号)案",
+      "number": "第3号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0709/tijiteisyutugian0709.html"
+    },
+    {
+      "name": "令和7年度長野県県営林経営費特別会計補正予算(第1号)案",
+      "number": "第2号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0711/tijiteisyutugian0711.html"
+    },
+    {
+      "name": "令和7年度長野県林業改善資金特別会計補正予算(第1号)案",
+      "number": "第2号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0709/tijiteisyutugian0709.html"
+    },
+    {
+      "name": "令和7年度長野県一般会計補正予算(第4号)案",
+      "number": "第1号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0711/tijiteisyutugian0711.html"
+    },
+    {
+      "name": "令和7年度長野県一般会計補正予算(第3号)案",
+      "number": "第1号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0709/tijiteisyutugian0709.html"
+    },
+    {
+      "name": "長野県公営企業の設置及びその経営の基本並びに財務等の特例に関する条例の一部を改正する条例案",
+      "number": "第9号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0611/tijiteisyutugian0611.html"
+    },
+    {
+      "name": "長野県消費生活条例の一部を改正する条例案",
+      "number": "第7号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0611/tijiteisyutugian0611.html"
+    },
+    {
+      "name": "長野県警察関係許可等手数料徴収条例の一部を改正する条例案",
+      "number": "第6号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0611/tijiteisyutugian0611.html"
+    },
+    {
+      "name": "長野県手数料徴収条例の一部を改正する条例案",
+      "number": "第4号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0611/tijiteisyutugian0611.html"
+    },
+    {
+      "name": "令和6年度長野県総合リハビリテーション事業会計補正予算(第1号)案",
+      "number": "第2号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0611/tijiteisyutugian0611.html"
+    },
+    {
+      "name": "令和6年度長野県一般会計補正予算(第4号)案",
+      "number": "第1号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0611/tijiteisyutugian0611.html"
+    },
+    {
+      "name": "長野県地域と調和した太陽光発電事業の推進に関する条例案",
+      "number": "第4号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0509/tijiteisyutugian.html"
+    },
+    {
+      "name": "長野県子どもを性被害から守るための条例の一部を改正する条例案",
+      "number": "第2号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0509/tijiteisyutugian.html"
+    },
+    {
+      "name": "令和5年度長野県一般会計補正予算(第3号)案",
+      "number": "第1号",
+      "source": "https://www.pref.nagano.lg.jp/gikai/giji/teireikai/houkoku/r0509/tijiteisyutugian.html"
     }
   ]
 }

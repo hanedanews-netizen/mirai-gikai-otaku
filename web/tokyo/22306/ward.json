@@ -101,6 +101,13 @@
     },
     {
       "year": 2025,
+      "title": "令和7年第5回臨時会会議録",
+      "url": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2025/nishigi20251222_05ringi.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2025,
       "title": "令和7年第4回臨時会|議会事務局|西伊豆町役場",
       "url": "https://www.town.nishiizu.shizuoka.jp/kakuka/gikai/gijiroku/78_124.html",
       "checked": "2026-12-27",
@@ -157,6 +164,11 @@
       "name": "西伊豆町手数料徴収条例の一部を改正する条例案について",
       "number": "議案第3号",
       "source": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2026/nishigi20260120_01ringi.pdf"
+    },
+    {
+      "name": "令和7年度西伊豆町一般会計補正予算(第6号)",
+      "number": "議案第63号",
+      "source": "https://www.town.nishiizu.shizuoka.jp/pdf/gikai/2025/nishigi20251222_05ringi.pdf"
     }
   ]
 }

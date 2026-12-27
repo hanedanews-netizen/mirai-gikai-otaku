@@ -2,9 +2,34 @@
   "code": "28210",
   "name": "加古川市",
   "url": "https://www.city.kakogawa.lg.jp/",
-  "sources": [],
+  "sources": [
+    {
+      "year": 2026,
+      "title": "No.243令和8年第4回定例会報(令和8年11月発行)(PDFファイル:5.0MB)",
+      "url": "https://www.city.kakogawa.lg.jp/material/files/group/90/Gikaidayori243.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    }
+  ],
   "bills": [],
   "guides": [],
   "municipal": true,
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8年度加古川市介護保険事業特別会計補正予算(第1回)",
+      "number": "議案84号",
+      "source": "https://www.city.kakogawa.lg.jp/material/files/group/90/Gikaidayori243.pdf"
+    },
+    {
+      "name": "令和8年度加古川市国民健康保険事業特別会計補正予算(第1回)",
+      "number": "議案82号",
+      "source": "https://www.city.kakogawa.lg.jp/material/files/group/90/Gikaidayori243.pdf"
+    },
+    {
+      "name": "令和8年度加古川市一般会計補正予算(第1回)",
+      "number": "議案81号",
+      "source": "https://www.city.kakogawa.lg.jp/material/files/group/90/Gikaidayori243.pdf"
+    }
+  ]
 }

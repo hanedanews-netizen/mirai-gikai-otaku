@@ -84,6 +84,20 @@
       "sequence": 20
     },
     {
+      "year": 2025,
+      "title": "令和7年12月定例市議会提出議案説明(PDFファイル:66.0KB)",
+      "url": "https://www.city.saga.lg.jp/material/files/group/2/p1jb4ibcm517igok2rpj1ska16o84.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年6月定例市議会提出議案説明(PDFファイル:72.4KB)",
+      "url": "https://www.city.saga.lg.jp/material/files/group/2/p1isqccmk11fu317ne6fa1qh7sg44.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
       "year": 2024,
       "title": "令和6年11月定例会議会提出議案説明/佐賀市公式ホームページ",
       "url": "https://www.city.saga.lg.jp/shisei/shigikai/1/1/4603.html",
@@ -130,9 +144,48 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年8月定例市議会提出議案説明(PDFファイル:115.6KB)",
+      "url": "https://www.city.saga.lg.jp/material/files/group/2/p1i5nl55q6dpp1uf91cdp11em137g4.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
     }
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "佐賀市子どもの医療費の助成に関する条例の一部を改正する条例",
+      "number": "第30号議案",
+      "source": "https://www.city.saga.lg.jp/material/files/group/2/p1il0t5i001e2sei571t16gctqj4.pdf"
+    },
+    {
+      "name": "佐賀市火入れに関する条例の一部を改正する条例",
+      "number": "第98号議案",
+      "source": "https://www.city.saga.lg.jp/material/files/group/2/p1jb4ibcm517igok2rpj1ska16o84.pdf"
+    },
+    {
+      "name": "佐賀市市税条例の一部を改正する条例",
+      "number": "第51号議案",
+      "source": "https://www.city.saga.lg.jp/material/files/group/2/p1isqccmk11fu317ne6fa1qh7sg44.pdf"
+    },
+    {
+      "name": "佐賀市産業支援プラザ条例の一部を改正する条例",
+      "number": "第68号議案",
+      "source": "https://www.city.saga.lg.jp/material/files/group/2/p1hvo9su1u1ts5mb1opponpe34.pdf"
+    },
+    {
+      "name": "佐賀市手数料条例及び佐賀市印鑑の登録及び証明に関する条例の一部を改正する条例",
+      "number": "第98号議案",
+      "source": "https://www.city.saga.lg.jp/material/files/group/2/p1i5nl55q6dpp1uf91cdp11em137g4.pdf"
+    },
+    {
+      "name": "佐賀市農村環境改善センター条例の一部を改正する条例",
+      "number": "第96号議案",
+      "source": "https://www.city.saga.lg.jp/material/files/group/2/p1i5nl55q6dpp1uf91cdp11em137g4.pdf"
+    }
+  ]
 }

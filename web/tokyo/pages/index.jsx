@@ -1,3 +1,4 @@
+import OtherSites from "../OtherSites";
 import { useState } from "react";
 import { useRouter } from "next/router";
 import Link from "next/link";
@@ -83,6 +84,7 @@ export default function Home({ areas, total, end }) {
         </a>
       ))}
       {hits.length>limit && <button className="more" onClick={()=>expand(limit+20)}>さらに表示</button>}
+      <OtherSites areas={areas} />
     </Frame>
   );
 }

@@ -42,6 +42,76 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第3回臨時会議事録",
+      "url": "https://www.town.shimane-kawamoto.lg.jp/files/original/20251117171241398a88c17e8.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回臨時会議事録",
+      "url": "https://www.town.shimane-kawamoto.lg.jp/files/original/2024070214475859151e4f2aa.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第4回臨時会議事録",
+      "url": "https://www.town.shimane-kawamoto.lg.jp/files/original/2023121408485067531e4d651.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第3回臨時会議事録",
+      "url": "https://www.town.shimane-kawamoto.lg.jp/files/original/20230626160333075124d267f.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第2回臨時会議事録",
+      "url": "https://www.town.shimane-kawamoto.lg.jp/files/original/202304240921361292cf897ec.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回臨時会議事録",
+      "url": "https://www.town.shimane-kawamoto.lg.jp/files/original/20230424092058224617e59ae.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回臨時会議事録",
+      "url": "https://www.town.shimane-kawamoto.lg.jp/files/original/20230213104004615f19cf830.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第3回臨時会議事録",
+      "url": "https://www.town.shimane-kawamoto.lg.jp/files/original/2022062309300847585f78f55.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回臨時会議事録",
+      "url": "https://www.town.shimane-kawamoto.lg.jp/files/original/202202141130365072160ea30.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年12月9日:初日",
+      "url": "https://www.town.shimane-kawamoto.lg.jp/files/original/202304240858566128ae3db1b.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -112,6 +182,101 @@
       "name": "令和7年度川本町一般会計補正予算(第7号)",
       "number": "議案第95号",
       "source": "https://www.town.shimane-kawamoto.lg.jp/files/original/2026121811233516464edddcd.pdf"
+    },
+    {
+      "name": "川本町消防賞じゅつ金及び殉職者特別賞じゅつ金条例の一部を改正する条例の制定について",
+      "number": "議案第68号",
+      "source": "https://www.town.shimane-kawamoto.lg.jp/files/original/20251117171241398a88c17e8.pdf"
+    },
+    {
+      "name": "令和5年度川本町一般会計補正予算(第8号)",
+      "number": "議案第7号",
+      "source": "https://www.town.shimane-kawamoto.lg.jp/files/original/2024070214475859151e4f2aa.pdf"
+    },
+    {
+      "name": "川本町簡易水道事業及び農業集落排水処理事業に地方公営企業法の財務規定等を適用することに伴う関係条例の整備に関する条例の制定について",
+      "number": "議案第6号",
+      "source": "https://www.town.shimane-kawamoto.lg.jp/files/original/2024070214475859151e4f2aa.pdf"
+    },
+    {
+      "name": "川本町農業集落排水処理事業の剰余金の処分等に関する条例の制定について",
+      "number": "議案第5号",
+      "source": "https://www.town.shimane-kawamoto.lg.jp/files/original/2024070214475859151e4f2aa.pdf"
+    },
+    {
+      "name": "川本町農業集落排水処理事業の設置等に関する条例の制定について",
+      "number": "議案第4号",
+      "source": "https://www.town.shimane-kawamoto.lg.jp/files/original/2024070214475859151e4f2aa.pdf"
+    },
+    {
+      "name": "川本町簡易水道事業の剰余金の処分等に関する条例の制定について",
+      "number": "議案第3号",
+      "source": "https://www.town.shimane-kawamoto.lg.jp/files/original/2024070214475859151e4f2aa.pdf"
+    },
+    {
+      "name": "川本町簡易水道事業の設置等に関する条例の制定について",
+      "number": "議案第2号",
+      "source": "https://www.town.shimane-kawamoto.lg.jp/files/original/2024070214475859151e4f2aa.pdf"
+    },
+    {
+      "name": "川本町手数料徴収条例の一部を改正する条例の制定について",
+      "number": "議案第1号",
+      "source": "https://www.town.shimane-kawamoto.lg.jp/files/original/2024070214475859151e4f2aa.pdf"
+    },
+    {
+      "name": "令和5年度川本町一般会計補正予算(第5号)",
+      "number": "議案第50号",
+      "source": "https://www.town.shimane-kawamoto.lg.jp/files/original/2023121408485067531e4d651.pdf"
+    },
+    {
+      "name": "令和5年度川本町一般会計補正予算(第1号)",
+      "number": "議案第21号",
+      "source": "https://www.town.shimane-kawamoto.lg.jp/files/original/20230626160333075124d267f.pdf"
+    },
+    {
+      "name": "令和4年度川本町一般会計補正予算(第7号)",
+      "number": "議案第20号",
+      "source": "https://www.town.shimane-kawamoto.lg.jp/files/original/202304240921361292cf897ec.pdf"
+    },
+    {
+      "name": "令和4年度川本町一般会計補正予算(第1号)",
+      "number": "議案第1号",
+      "source": "https://www.town.shimane-kawamoto.lg.jp/files/original/20230424092058224617e59ae.pdf"
+    },
+    {
+      "name": "令和4年度川本町一般会計補正予算(第3号)",
+      "number": "議案第60号",
+      "source": "https://www.town.shimane-kawamoto.lg.jp/files/original/20230213104004615f19cf830.pdf"
+    },
+    {
+      "name": "川本町保健センターの設置及び管理に関する条例を廃止する条例の制定について",
+      "number": "議案第33号",
+      "source": "https://www.town.shimane-kawamoto.lg.jp/files/original/2022062309300847585f78f55.pdf"
+    },
+    {
+      "name": "川本町地域福祉センターの設置及び管理に関する条例を廃止する条例の制定について",
+      "number": "議案第32号",
+      "source": "https://www.town.shimane-kawamoto.lg.jp/files/original/2022062309300847585f78f55.pdf"
+    },
+    {
+      "name": "令和3年度川本町一般会計補正予算(第9号)",
+      "number": "議案第1号",
+      "source": "https://www.town.shimane-kawamoto.lg.jp/files/original/202202141130365072160ea30.pdf"
+    },
+    {
+      "name": "令和4年度川本町国民健康保険事業特別会計補正予算(第3号)",
+      "number": "議案第67号",
+      "source": "https://www.town.shimane-kawamoto.lg.jp/files/original/202304240858566128ae3db1b.pdf"
+    },
+    {
+      "name": "令和4年度川本町一般会計補正予算(第4号)",
+      "number": "議案第66号",
+      "source": "https://www.town.shimane-kawamoto.lg.jp/files/original/202304240858566128ae3db1b.pdf"
+    },
+    {
+      "name": "川本町都市計画審議会条例の一部を改正する条例の制定について",
+      "number": "議案第65号",
+      "source": "https://www.town.shimane-kawamoto.lg.jp/files/original/202304240858566128ae3db1b.pdf"
     }
   ]
 }

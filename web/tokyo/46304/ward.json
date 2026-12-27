@@ -4,6 +4,27 @@
   "url": "https://www.tokara.jp/",
   "sources": [
     {
+      "year": 2024,
+      "title": "議会だよりNo.106(2024年(令和6年)9月発行)(3MB)",
+      "url": "https://www.tokara.jp/wp/wp-content/uploads/2024/09/4511df24ac33169324677db29fac9103.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "議会だよりNo.107(2024年(令和6年)12月発行)(5MB)",
+      "url": "https://www.tokara.jp/wp/wp-content/uploads/2024/12/organized.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "議会だよりNo.103(2023年(令和5年)12月発行)(3MB)",
+      "url": "https://www.tokara.jp/wp/wp-content/uploads/2024/07/926edd94884a9ea7263293dfc113dc4b.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "議会定例会会議録2022年(令和4年)第4回定例会会議録(1MB)",
       "url": "https://www.tokara.jp/wp/wp-content/uploads/2026/02/3d85911611e93042db957ee97330de37.pdf",
@@ -23,6 +44,46 @@
   "municipal": true,
   "checked": "2026-12-27",
   "titleIndex": [
+    {
+      "name": "令和6年度十島村一般会計補正予算(第3号)",
+      "number": "議案第66号",
+      "source": "https://www.tokara.jp/wp/wp-content/uploads/2024/12/organized.pdf"
+    },
+    {
+      "name": "令和6年度十島村介護保険特別会計補正予算(第1号)",
+      "number": "議案第60号",
+      "source": "https://www.tokara.jp/wp/wp-content/uploads/2024/12/organized.pdf"
+    },
+    {
+      "name": "令和6年度十島村国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第58号",
+      "source": "https://www.tokara.jp/wp/wp-content/uploads/2024/12/organized.pdf"
+    },
+    {
+      "name": "令和6年度十島村一般会計補正予算(第1号)",
+      "number": "議案第47号",
+      "source": "https://www.tokara.jp/wp/wp-content/uploads/2024/09/4511df24ac33169324677db29fac9103.pdf"
+    },
+    {
+      "name": "令和5年度十島村後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第47号",
+      "source": "https://www.tokara.jp/wp/wp-content/uploads/2024/07/926edd94884a9ea7263293dfc113dc4b.pdf"
+    },
+    {
+      "name": "令和5年度十島村介護保険特別会計補正予算(第1号)",
+      "number": "議案第46号",
+      "source": "https://www.tokara.jp/wp/wp-content/uploads/2024/07/926edd94884a9ea7263293dfc113dc4b.pdf"
+    },
+    {
+      "name": "令和5年度十島村国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第44号",
+      "source": "https://www.tokara.jp/wp/wp-content/uploads/2024/07/926edd94884a9ea7263293dfc113dc4b.pdf"
+    },
+    {
+      "name": "令和5年度十島村一般会計補正予算(第3号)",
+      "number": "議案第43号",
+      "source": "https://www.tokara.jp/wp/wp-content/uploads/2024/07/926edd94884a9ea7263293dfc113dc4b.pdf"
+    },
     {
       "name": "令和4年度十島村後期高齢者医療特別会計補正予算(第1号)",
       "number": "議案第105号",

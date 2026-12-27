@@ -2,8 +2,23 @@
   "code": "45429",
   "name": "諸塚村",
   "url": "https://www.vill.morotsuka.miyazaki.jp/sonsei/gikai/index.html",
-  "sources": [],
+  "sources": [
+    {
+      "year": 2025,
+      "title": "2025諸塚村議会だより(11月号)No.187号(PDFファイル:4.4MB)",
+      "url": "https://www.vill.morotsuka.miyazaki.jp/material/files/group/9/gikaidayori202511.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    }
+  ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和7年度諸塚村一般会計補正予算(第4号)",
+      "number": "議案第62号",
+      "source": "https://www.vill.morotsuka.miyazaki.jp/material/files/group/9/gikaidayori202511.pdf"
+    }
+  ]
 }

@@ -4,6 +4,13 @@
   "url": "https://www.city.toba.mie.jp/gyosei_joho/shigikai/index.html",
   "sources": [
     {
+      "year": 2026,
+      "title": "令和8年6月3日鳥羽市議会会議提出議案一覧/鳥羽市ホームページ",
+      "url": "https://www.city.toba.mie.jp/soshiki/gyosei/gyomu/gian/kaigi_r8/8778.html",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "令和7年5月15日鳥羽市議会会議提出議案一覧/鳥羽市ホームページ",
       "url": "https://www.city.toba.mie.jp/soshiki/gyosei/gyomu/gian/kaigi_r7/8131.html",
@@ -40,6 +47,36 @@
   "guides": [],
   "checked": "2026-12-27",
   "titleIndex": [
+    {
+      "name": "鳥羽市消防団員等公務災害補償条例の一部改正について",
+      "number": "議案第6号",
+      "source": "https://www.city.toba.mie.jp/soshiki/gyosei/gyomu/gian/kaigi_r8/8778.html"
+    },
+    {
+      "name": "鳥羽市印鑑条例の一部改正について",
+      "number": "議案第5号",
+      "source": "https://www.city.toba.mie.jp/soshiki/gyosei/gyomu/gian/kaigi_r8/8778.html"
+    },
+    {
+      "name": "令和8年度鳥羽市水道事業会計補正予算(第1号)",
+      "number": "議案第4号",
+      "source": "https://www.city.toba.mie.jp/soshiki/gyosei/gyomu/gian/kaigi_r8/8778.html"
+    },
+    {
+      "name": "令和8年度鳥羽市定期航路事業特別会計補正予算(第1号)",
+      "number": "議案第3号",
+      "source": "https://www.city.toba.mie.jp/soshiki/gyosei/gyomu/gian/kaigi_r8/8778.html"
+    },
+    {
+      "name": "令和8年度鳥羽市一般会計補正予算(第3号)",
+      "number": "議案第2号",
+      "source": "https://www.city.toba.mie.jp/soshiki/gyosei/gyomu/gian/kaigi_r8/8778.html"
+    },
+    {
+      "name": "令和8年度鳥羽市一般会計補正予算(第2号)",
+      "number": "議案第1号",
+      "source": "https://www.city.toba.mie.jp/soshiki/gyosei/gyomu/gian/kaigi_r8/8778.html"
+    },
     {
       "name": "監査委員の選任について",
       "number": "議案第1号",

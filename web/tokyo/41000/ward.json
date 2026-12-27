@@ -12,6 +12,27 @@
       "sequence": 110
     },
     {
+      "year": 2026,
+      "title": "令和8年4月臨時県議会提出議案/佐賀県",
+      "url": "https://www.pref.saga.lg.jp/kiji003119155/index.html",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年11月佐賀県定例県議会議案等の概要",
+      "url": "https://www.pref.saga.lg.jp/kiji003121666/3_121666_up_5oiwcywd.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年11月定例県議会提出議案/佐賀県 (12月15日追加提出分)議案等一覧、補正予算(案)",
+      "url": "https://www.pref.saga.lg.jp/kiji003116977/3_116977_up_wgd21tli.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
       "year": 2024,
       "title": "令和6年11月定例県議会提出議案/佐賀県",
       "url": "https://www.pref.saga.lg.jp/kiji003110656/index.html",
@@ -112,6 +133,21 @@
   "guides": [],
   "checked": "2026-12-27",
   "titleIndex": [
+    {
+      "name": "令和8年度佐賀県一般会計補正予算(第5号)",
+      "number": "甲第46号議案",
+      "source": "https://www.pref.saga.lg.jp/kiji003121666/3_121666_up_5oiwcywd.pdf"
+    },
+    {
+      "name": "監査委員の選任について",
+      "number": "乙第39号議案",
+      "source": "https://www.pref.saga.lg.jp/kiji003119155/index.html"
+    },
+    {
+      "name": "令和7年度佐賀県一般会計補正予算(第6号)",
+      "number": "甲第50号議案",
+      "source": "https://www.pref.saga.lg.jp/kiji003116977/3_116977_up_wgd21tli.pdf"
+    },
     {
       "name": "監査委員の選任について",
       "number": "乙第35号議案",

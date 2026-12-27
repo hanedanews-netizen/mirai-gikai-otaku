@@ -2,8 +2,38 @@
   "code": "32505",
   "name": "吉賀町",
   "url": "https://www.town.yoshika.lg.jp/about/gikaisenkyo/gikai/",
-  "sources": [],
+  "sources": [
+    {
+      "year": 2026,
+      "title": "議会だより第79号(PDFファイル:5030KB)",
+      "url": "https://www.town.yoshika.lg.jp/about/gikaisenkyo/gikai/gikaidayori.data/gikaidayoiri2679.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    }
+  ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8年度吉賀町一般会計補正予算(第3号)",
+      "number": "議案第68号",
+      "source": "https://www.town.yoshika.lg.jp/about/gikaisenkyo/gikai/gikaidayori.data/gikaidayoiri2679.pdf"
+    },
+    {
+      "name": "令和8年度吉賀町介護保険事業特別会計補正予算(第2号)",
+      "number": "議案第66号",
+      "source": "https://www.town.yoshika.lg.jp/about/gikaisenkyo/gikai/gikaidayori.data/gikaidayoiri2679.pdf"
+    },
+    {
+      "name": "吉賀町職員定数条例の一部改正",
+      "number": "議案第59号",
+      "source": "https://www.town.yoshika.lg.jp/about/gikaisenkyo/gikai/gikaidayori.data/gikaidayoiri2679.pdf"
+    },
+    {
+      "name": "令和8年度吉賀町一般会計補正予算(第2号)",
+      "number": "議案第53号",
+      "source": "https://www.town.yoshika.lg.jp/about/gikaisenkyo/gikai/gikaidayori.data/gikaidayoiri2679.pdf"
+    }
+  ]
 }

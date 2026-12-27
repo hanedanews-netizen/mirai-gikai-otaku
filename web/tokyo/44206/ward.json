@@ -90,6 +90,13 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "議会だより令和4年11月臨時会[PDF:1.11MB]",
+      "url": "https://www.city.usuki.oita.jp/docs/2025070200011/file_contents/R0411gikaidayori.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -900,6 +907,11 @@
       "name": "令和5年度臼杵市水道事業会計補正予算(第1号)",
       "number": "",
       "source": "https://www.city.usuki.oita.jp/docs/2014020300673/file_contents/0509sanpi.pdf"
+    },
+    {
+      "name": "令和4年度臼杵市一般会計補正予算(第6号)",
+      "number": "",
+      "source": "https://www.city.usuki.oita.jp/docs/2025070200011/file_contents/R0411gikaidayori.pdf"
     }
   ]
 }

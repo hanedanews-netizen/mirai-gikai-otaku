@@ -2,8 +2,23 @@
   "code": "20407",
   "name": "阿智村",
   "url": "https://www.vill.achi.lg.jp/soshiki/24/",
-  "sources": [],
+  "sources": [
+    {
+      "year": 2026,
+      "title": "議会だより第128号(2026年10月20日)[PDFファイル/2.56MB]",
+      "url": "https://www.vill.achi.lg.jp/uploaded/life/20430_63292_misc.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    }
+  ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8年度阿智村水道事業会計補正予算(第1号)について",
+      "number": "",
+      "source": "https://www.vill.achi.lg.jp/uploaded/life/20430_63292_misc.pdf"
+    }
+  ]
 }

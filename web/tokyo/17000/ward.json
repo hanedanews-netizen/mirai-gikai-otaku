@@ -76,6 +76,13 @@
       "sequence": 20
     },
     {
+      "year": 2025,
+      "title": "令和7年第1回石川県議会定例会議案(その1)(PDF:565KB)",
+      "url": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r7tousho_gian01.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
       "year": 2024,
       "title": "令和6年12月定例会 議案議決結果(PDF:86KB)",
       "url": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202412/documents/kekka202412_2.pdf",
@@ -108,6 +115,13 @@
       "sequence": 20
     },
     {
+      "year": 2024,
+      "title": "令和6年第1回石川県議会定例会議案(その2)(PDF:161KB)",
+      "url": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r6tousho_gian02.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
       "year": 2023,
       "title": "令和5年5月臨時会 議案議決結果(PDF:29KB)",
       "url": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/documents/kekka.pdf",
@@ -130,6 +144,13 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 20
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回石川県議会定例会議案(その2)(PDF:1,921KB)",
+      "url": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r5tousho_gian_sono2.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
     },
     {
       "year": 2022,
@@ -165,6 +186,26 @@
       "name": "令和7年度石川県一般会計補正予算(第8号)",
       "number": "議案第2号",
       "source": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r8gian2.pdf"
+    },
+    {
+      "name": "令和6年度石川県一般会計補正予算(第7号)",
+      "number": "議案第1号",
+      "source": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r7tousho_gian01.pdf"
+    },
+    {
+      "name": "令和5年度石川県一般会計補正予算(第5号)",
+      "number": "議案第2号",
+      "source": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r6tousho_gian02.pdf"
+    },
+    {
+      "name": "令和5年度石川県国民健康保険特別会計予算",
+      "number": "議案第5号",
+      "source": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r5tousho_gian_sono2.pdf"
+    },
+    {
+      "name": "令和5年度石川県一般会計予算",
+      "number": "議案第2号",
+      "source": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r5tousho_gian_sono2.pdf"
     },
     {
       "name": "令和4年度石川県一般会計補正予算(第2号)",

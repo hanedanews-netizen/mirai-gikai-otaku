@@ -23,6 +23,27 @@
       "url": "https://www.town.kanda.lg.jp/uploaded/attachment/9736.pdf",
       "checked": "2026-12-27",
       "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年議会報-苅田町議会-苅田町(議会事務局) No.160号3月定例会[PDFファイル/4.47MB]",
+      "url": "https://www.town.kanda.lg.jp/uploaded/attachment/5845.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年議会報-苅田町議会-苅田町(議会事務局) No.163号12月定例会[PDFファイル/6.15MB]",
+      "url": "https://www.town.kanda.lg.jp/uploaded/attachment/7576.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年議会報-苅田町議会-苅田町(議会事務局) No.152号3月定例会[PDFファイル/8.79MB]",
+      "url": "https://www.town.kanda.lg.jp/uploaded/attachment/2695.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -218,6 +239,116 @@
       "name": "令和7年度苅田町一般会計補正予算(第3号)",
       "number": "議案第84号",
       "source": "https://www.town.kanda.lg.jp/uploaded/attachment/9736.pdf"
+    },
+    {
+      "name": "令和6年度苅田町水道事業会計補正予算(第2号)",
+      "number": "議案第107号",
+      "source": "https://www.town.kanda.lg.jp/uploaded/attachment/7576.pdf"
+    },
+    {
+      "name": "令和6年度苅田町下水道事業会計補正予算(第3号)",
+      "number": "議案第106号",
+      "source": "https://www.town.kanda.lg.jp/uploaded/attachment/7576.pdf"
+    },
+    {
+      "name": "令和6年度苅田町介護保険特別会計補正予算(第3号)",
+      "number": "議案第104号",
+      "source": "https://www.town.kanda.lg.jp/uploaded/attachment/7576.pdf"
+    },
+    {
+      "name": "令和6年度苅田町後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第103号",
+      "source": "https://www.town.kanda.lg.jp/uploaded/attachment/7576.pdf"
+    },
+    {
+      "name": "令和6年度苅田町国民健康保険特別会計補正予算(第4号)",
+      "number": "議案第102号",
+      "source": "https://www.town.kanda.lg.jp/uploaded/attachment/7576.pdf"
+    },
+    {
+      "name": "令和6年度苅田町一般会計補正予算(第6号)",
+      "number": "議案第101号",
+      "source": "https://www.town.kanda.lg.jp/uploaded/attachment/7576.pdf"
+    },
+    {
+      "name": "令和6年度苅田町下水道事業会計補正予算(第2号)",
+      "number": "議案第87号",
+      "source": "https://www.town.kanda.lg.jp/uploaded/attachment/7576.pdf"
+    },
+    {
+      "name": "令和6年度苅田町介護保険特別会計補正予算(第2号)",
+      "number": "議案第85号",
+      "source": "https://www.town.kanda.lg.jp/uploaded/attachment/7576.pdf"
+    },
+    {
+      "name": "令和6年度苅田町国民健康保険特別会計補正予算(第3号)",
+      "number": "議案第84号",
+      "source": "https://www.town.kanda.lg.jp/uploaded/attachment/7576.pdf"
+    },
+    {
+      "name": "令和6年度苅田町水道事業会計予算",
+      "number": "議案第12号",
+      "source": "https://www.town.kanda.lg.jp/uploaded/attachment/5845.pdf"
+    },
+    {
+      "name": "令和6年度苅田町下水道事業会計予算",
+      "number": "議案第11号",
+      "source": "https://www.town.kanda.lg.jp/uploaded/attachment/5845.pdf"
+    },
+    {
+      "name": "令和6年度苅田町介護保険特別会計予算",
+      "number": "議案第6号",
+      "source": "https://www.town.kanda.lg.jp/uploaded/attachment/5845.pdf"
+    },
+    {
+      "name": "令和6年度苅田町後期高齢者医療特別会計予算",
+      "number": "議案第5号",
+      "source": "https://www.town.kanda.lg.jp/uploaded/attachment/5845.pdf"
+    },
+    {
+      "name": "令和6年度苅田町国民健康保険特別会計予算",
+      "number": "議案第4号",
+      "source": "https://www.town.kanda.lg.jp/uploaded/attachment/5845.pdf"
+    },
+    {
+      "name": "令和6年度苅田町一般会計予算",
+      "number": "議案第3号",
+      "source": "https://www.town.kanda.lg.jp/uploaded/attachment/5845.pdf"
+    },
+    {
+      "name": "令和4年度苅田町一般会計補正予算(第1号)",
+      "number": "議案第36号",
+      "source": "https://www.town.kanda.lg.jp/uploaded/attachment/2695.pdf"
+    },
+    {
+      "name": "令和4年度苅田町水道事業会計予算",
+      "number": "議案第11号",
+      "source": "https://www.town.kanda.lg.jp/uploaded/attachment/2695.pdf"
+    },
+    {
+      "name": "令和4年度苅田町下水道事業会計予算",
+      "number": "議案第10号",
+      "source": "https://www.town.kanda.lg.jp/uploaded/attachment/2695.pdf"
+    },
+    {
+      "name": "令和4年度苅田町介護保険特別会計予算",
+      "number": "議案第5号",
+      "source": "https://www.town.kanda.lg.jp/uploaded/attachment/2695.pdf"
+    },
+    {
+      "name": "令和4年度苅田町後期高齢者医療特別会計予算",
+      "number": "議案第4号",
+      "source": "https://www.town.kanda.lg.jp/uploaded/attachment/2695.pdf"
+    },
+    {
+      "name": "令和4年度苅田町国民健康保険特別会計予算",
+      "number": "議案第3号",
+      "source": "https://www.town.kanda.lg.jp/uploaded/attachment/2695.pdf"
+    },
+    {
+      "name": "令和4年度苅田町一般会計予算",
+      "number": "議案第2号",
+      "source": "https://www.town.kanda.lg.jp/uploaded/attachment/2695.pdf"
     }
   ]
 }

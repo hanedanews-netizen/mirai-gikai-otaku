@@ -101,6 +101,34 @@
       "url": "https://www.city.susono.shizuoka.jp/material/files/group/23/r7singikekka3.pdf",
       "checked": "2026-12-27",
       "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "裾野市議会だより令和6年5月号155号(PDFファイル:1.7MB)",
+      "url": "https://www.city.susono.shizuoka.jp/material/files/group/23/gikaidayori_R6_5.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "裾野市議会だより令和6年12月号157号(PDFファイル:1.6MB)",
+      "url": "https://www.city.susono.shizuoka.jp/material/files/group/23/gikaidayori_157.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "裾野市議会だより令和5年8月号152号(PDFファイル:2.8MB)",
+      "url": "https://www.city.susono.shizuoka.jp/material/files/group/23/susonosigikaidayori152hpyou.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "裾野市議会だより令和4年9月号148号(PDFファイル:3.4MB)",
+      "url": "https://www.city.susono.shizuoka.jp/material/files/group/23/gikaidayori-No148.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -1126,6 +1154,26 @@
       "name": "令和6年度裾野市一般会計補正予算(第10回)",
       "number": "",
       "source": "https://www.city.susono.shizuoka.jp/material/files/group/23/r7singikekka3.pdf"
+    },
+    {
+      "name": "令和6年度一般会計補正予算(第4回)",
+      "number": "第54号議案",
+      "source": "https://www.city.susono.shizuoka.jp/material/files/group/23/gikaidayori_157.pdf"
+    },
+    {
+      "name": "令和6年度一般会計予算",
+      "number": "第2号議案",
+      "source": "https://www.city.susono.shizuoka.jp/material/files/group/23/gikaidayori_R6_5.pdf"
+    },
+    {
+      "name": "固定資産評価審査委員会委員の選任",
+      "number": "第43号議案",
+      "source": "https://www.city.susono.shizuoka.jp/material/files/group/23/susonosigikaidayori152hpyou.pdf"
+    },
+    {
+      "name": "令和4年度裾野市一般会計補正予算(第5回)",
+      "number": "",
+      "source": "https://www.city.susono.shizuoka.jp/material/files/group/23/gikaidayori-No148.pdf"
     }
   ]
 }

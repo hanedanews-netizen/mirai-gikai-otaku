@@ -4,6 +4,13 @@
   "url": "https://www.city.fukui-sakai.lg.jp/gikai/index.html",
   "sources": [
     {
+      "year": 2026,
+      "title": "福井県坂井市/令和8年12月第6回坂井市議会定例会審議結果",
+      "url": "https://www.city.fukui-sakai.lg.jp/gikai/gikai/teirei/gian-kekka/r8/r8-12kekka.html",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "福井県坂井市/令和7年12月第6回坂井市議会定例会審議結果 定例会の審議結果(PDF:165KB)",
       "url": "https://www.city.fukui-sakai.lg.jp/gikai/gikai/teirei/gian-kekka/r7/documents/r7-12teireishingikekka.pdf",
@@ -64,6 +71,81 @@
   "guides": [],
   "checked": "2026-12-27",
   "titleIndex": [
+    {
+      "name": "令和8年度坂井市一般会計補正予算(第10号)",
+      "number": "議案第64号",
+      "source": "https://www.city.fukui-sakai.lg.jp/gikai/gikai/teirei/gian-kekka/r8/r8-12kekka.html"
+    },
+    {
+      "name": "坂井市立三国病院使用料及び手数料徴収条例の一部を改正する条例について",
+      "number": "議案第63号",
+      "source": "https://www.city.fukui-sakai.lg.jp/gikai/gikai/teirei/gian-kekka/r8/r8-12kekka.html"
+    },
+    {
+      "name": "坂井市下水道条例の一部を改正する条例について",
+      "number": "議案第62号",
+      "source": "https://www.city.fukui-sakai.lg.jp/gikai/gikai/teirei/gian-kekka/r8/r8-12kekka.html"
+    },
+    {
+      "name": "坂井市職員の特殊勤務手当に関する条例の一部を改正する条例について",
+      "number": "議案第61号",
+      "source": "https://www.city.fukui-sakai.lg.jp/gikai/gikai/teirei/gian-kekka/r8/r8-12kekka.html"
+    },
+    {
+      "name": "坂井市教育委員会教育長の給与及び勤務時間等に関する条例の一部を改正する条例について",
+      "number": "議案第60号",
+      "source": "https://www.city.fukui-sakai.lg.jp/gikai/gikai/teirei/gian-kekka/r8/r8-12kekka.html"
+    },
+    {
+      "name": "坂井市特別職の職員の給与及び旅費等に関する条例の一部を改正する条例について",
+      "number": "議案第59号",
+      "source": "https://www.city.fukui-sakai.lg.jp/gikai/gikai/teirei/gian-kekka/r8/r8-12kekka.html"
+    },
+    {
+      "name": "坂井市一般職の職員の給与に関する条例及び坂井市一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
+      "number": "議案第58号",
+      "source": "https://www.city.fukui-sakai.lg.jp/gikai/gikai/teirei/gian-kekka/r8/r8-12kekka.html"
+    },
+    {
+      "name": "坂井市家庭的保育事業等及び乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について",
+      "number": "議案第57号",
+      "source": "https://www.city.fukui-sakai.lg.jp/gikai/gikai/teirei/gian-kekka/r8/r8-12kekka.html"
+    },
+    {
+      "name": "令和8年度坂井市病院事業会計補正予算(第1号)",
+      "number": "議案第54号",
+      "source": "https://www.city.fukui-sakai.lg.jp/gikai/gikai/teirei/gian-kekka/r8/r8-12kekka.html"
+    },
+    {
+      "name": "令和8年度坂井市農業集落排水事業会計補正予算(第1号)",
+      "number": "議案第53号",
+      "source": "https://www.city.fukui-sakai.lg.jp/gikai/gikai/teirei/gian-kekka/r8/r8-12kekka.html"
+    },
+    {
+      "name": "令和8年度坂井市公共下水道事業会計補正予算(第1号)",
+      "number": "議案第52号",
+      "source": "https://www.city.fukui-sakai.lg.jp/gikai/gikai/teirei/gian-kekka/r8/r8-12kekka.html"
+    },
+    {
+      "name": "令和8年度坂井市水道事業会計補正予算(第4号)",
+      "number": "議案第51号",
+      "source": "https://www.city.fukui-sakai.lg.jp/gikai/gikai/teirei/gian-kekka/r8/r8-12kekka.html"
+    },
+    {
+      "name": "令和8年度坂井市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第50号",
+      "source": "https://www.city.fukui-sakai.lg.jp/gikai/gikai/teirei/gian-kekka/r8/r8-12kekka.html"
+    },
+    {
+      "name": "令和8年度坂井市国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第49号",
+      "source": "https://www.city.fukui-sakai.lg.jp/gikai/gikai/teirei/gian-kekka/r8/r8-12kekka.html"
+    },
+    {
+      "name": "令和8年度坂井市一般会計補正予算(第9号)",
+      "number": "議案第48号",
+      "source": "https://www.city.fukui-sakai.lg.jp/gikai/gikai/teirei/gian-kekka/r8/r8-12kekka.html"
+    },
     {
       "name": "坂井市教育委員会教育長の給与及び勤務時間等に関する条例の一部を改正する条例について",
       "number": "議案第69号",

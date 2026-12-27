@@ -4,18 +4,157 @@
   "url": "https://www.city.komatsu.lg.jp/citycouncil/index.html",
   "sources": [
     {
+      "year": 2026,
+      "title": "9月定例会(令和8年9月1日~10月2日)(PDFファイル:269.5KB)",
+      "url": "https://www.city.komatsu.lg.jp/material/files/group/46/2609giketukekka2.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "6月定例会(令和8年6月8日~6月29日)(PDFファイル:164.4KB)",
+      "url": "https://www.city.komatsu.lg.jp/material/files/group/46/2606giketukekka.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "3月定例会(令和8年2月24日~3月24日)(PDFファイル:304KB)",
+      "url": "https://www.city.komatsu.lg.jp/material/files/group/46/2603giketukeka.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "1月臨時会(令和8年1月19日)(PDFファイル:93.8KB)",
+      "url": "https://www.city.komatsu.lg.jp/material/files/group/46/2601giketukeka.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "3月定例会(令和7年2月21日~3月13日)(PDFファイル:213.1KB)",
+      "url": "https://www.city.komatsu.lg.jp/material/files/group/46/2503giketukekka.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
       "year": 2024,
       "title": "3月定例会(令和6年2月26日~3月22日)(PDFファイル:229.3KB)",
       "url": "https://www.city.komatsu.lg.jp/material/files/group/46/0603giketu2.pdf",
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "3月定例会(令和5年2月20日〜3月17日)(PDFファイル:225KB)",
+      "url": "https://www.city.komatsu.lg.jp/material/files/group/46/0503giketukekka.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "1月臨時会(令和4年1月28日)(PDFファイル:41.9KB)",
+      "url": "https://www.city.komatsu.lg.jp/material/files/group/46/r0401rinji.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
     }
   ],
   "bills": [],
   "guides": [],
   "checked": "2026-12-27",
   "titleIndex": [
+    {
+      "name": "令和8年度小松市一般会計補正予算(第5号)",
+      "number": "議案第72号",
+      "source": "https://www.city.komatsu.lg.jp/material/files/group/46/2609giketukekka2.pdf"
+    },
+    {
+      "name": "小松市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について",
+      "number": "議案第62号",
+      "source": "https://www.city.komatsu.lg.jp/material/files/group/46/2609giketukekka2.pdf"
+    },
+    {
+      "name": "小松市火災予防条例の一部を改正する条例について",
+      "number": "議案第61号",
+      "source": "https://www.city.komatsu.lg.jp/material/files/group/46/2609giketukekka2.pdf"
+    },
+    {
+      "name": "小松市病院事業の設置並びに管理条例の一部を改正する条例について",
+      "number": "議案第59号",
+      "source": "https://www.city.komatsu.lg.jp/material/files/group/46/2609giketukekka2.pdf"
+    },
+    {
+      "name": "小松市道路消雪施設新設工事負担金徴収条例について",
+      "number": "議案第58号",
+      "source": "https://www.city.komatsu.lg.jp/material/files/group/46/2609giketukekka2.pdf"
+    },
+    {
+      "name": "小松市観光交流センター条例等の一部を改正する条例について",
+      "number": "議案第57号",
+      "source": "https://www.city.komatsu.lg.jp/material/files/group/46/2609giketukekka2.pdf"
+    },
+    {
+      "name": "令和8年度小松市介護保険事業特別会計補正予算(第1号)",
+      "number": "議案第56号",
+      "source": "https://www.city.komatsu.lg.jp/material/files/group/46/2609giketukekka2.pdf"
+    },
+    {
+      "name": "令和8年度小松市一般会計補正予算(第3号)",
+      "number": "議案第55号",
+      "source": "https://www.city.komatsu.lg.jp/material/files/group/46/2609giketukekka2.pdf"
+    },
+    {
+      "name": "令和8年度小松市一般会計補正予算(第2号)",
+      "number": "議案第54号",
+      "source": "https://www.city.komatsu.lg.jp/material/files/group/46/2609giketukekka2.pdf"
+    },
+    {
+      "name": "小松市本社機能立地促進のための市税の課税の特例に関する条例の一部を改正する条例について",
+      "number": "議案第38号",
+      "source": "https://www.city.komatsu.lg.jp/material/files/group/46/2606giketukekka.pdf"
+    },
+    {
+      "name": "小松市税条例の一部を改正する条例について",
+      "number": "議案第37号",
+      "source": "https://www.city.komatsu.lg.jp/material/files/group/46/2606giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度小松市一般会計補正予算(第1号)",
+      "number": "議案第36号",
+      "source": "https://www.city.komatsu.lg.jp/material/files/group/46/2606giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度小松市後期高齢者医療特別会計予算",
+      "number": "議案第7号",
+      "source": "https://www.city.komatsu.lg.jp/material/files/group/46/2603giketukeka.pdf"
+    },
+    {
+      "name": "令和8年度小松市介護保険事業特別会計予算",
+      "number": "議案第4号",
+      "source": "https://www.city.komatsu.lg.jp/material/files/group/46/2603giketukeka.pdf"
+    },
+    {
+      "name": "令和8年度小松市一般会計予算",
+      "number": "議案第2号",
+      "source": "https://www.city.komatsu.lg.jp/material/files/group/46/2603giketukeka.pdf"
+    },
+    {
+      "name": "令和7年度小松市一般会計補正予算(第5号)",
+      "number": "議案第1号",
+      "source": "https://www.city.komatsu.lg.jp/material/files/group/46/2601giketukeka.pdf"
+    },
+    {
+      "name": "令和7年度小松市介護保険事業特別会計予算",
+      "number": "議案第3号",
+      "source": "https://www.city.komatsu.lg.jp/material/files/group/46/2503giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度小松市一般会計予算",
+      "number": "議案第1号",
+      "source": "https://www.city.komatsu.lg.jp/material/files/group/46/2503giketukekka.pdf"
+    },
     {
       "name": "固定資産評価審査委員会委員の選任について",
       "number": "議案第42号",
@@ -240,6 +379,16 @@
       "name": "小松市議会委員会条例の一部を改正する条例について",
       "number": "第1号",
       "source": "https://www.city.komatsu.lg.jp/material/files/group/46/0603giketu2.pdf"
+    },
+    {
+      "name": "令和5年度小松市国民健康保険事業特別会計予算",
+      "number": "議案第2号",
+      "source": "https://www.city.komatsu.lg.jp/material/files/group/46/0503giketukekka.pdf"
+    },
+    {
+      "name": "令和3年度小松市一般会計補正予算(第6号)",
+      "number": "議案第1号",
+      "source": "https://www.city.komatsu.lg.jp/material/files/group/46/r0401rinji.pdf"
     }
   ]
 }

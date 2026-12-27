@@ -34,6 +34,20 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年9月定例会[PDF:1.1MB]",
+      "url": "https://www.town.motobu.okinawa.jp/doc/2023103100031/file_contents/132v2.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年12月定例会",
+      "url": "https://www.town.motobu.okinawa.jp/doc/2023103100031/file_contents/133.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -344,6 +358,16 @@
       "name": "専決処分の承認を求めることについて",
       "number": "議案第1号",
       "source": "https://www.town.motobu.okinawa.jp/doc/2023103100031/file_contents/134.pdf"
+    },
+    {
+      "name": "動産の買入れ契約の締結について(本部町基盤ネットワーク整備事業)",
+      "number": "議案第43号",
+      "source": "https://www.town.motobu.okinawa.jp/doc/2023103100031/file_contents/133.pdf"
+    },
+    {
+      "name": "動産の買入れ契約の締結について(塵芥車購入)",
+      "number": "議案第28号",
+      "source": "https://www.town.motobu.okinawa.jp/doc/2023103100031/file_contents/132v2.pdf"
     }
   ]
 }

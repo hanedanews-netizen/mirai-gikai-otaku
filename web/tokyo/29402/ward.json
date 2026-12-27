@@ -73,6 +73,41 @@
       "url": "https://www.asukamura.jp/gyosei_gikai_nittei_r7_rinji_1.html",
       "checked": "2026-12-27",
       "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回明日香村議会臨時会|明日香村公式ホームページ",
+      "url": "https://www.asukamura.jp/gyosei_gikai_nittei_r6_rinji_1.html",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "インターネット版議会だより第7号",
+      "url": "https://www.asukamura.jp/files/gikai/gikaidayori_07.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回明日香村議会定例会|明日香村公式ホームページ",
+      "url": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "インターネット版議会だより第3号",
+      "url": "https://www.asukamura.jp/files/gikai/gikaidayori_03.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回明日香村議会定例会|明日香村公式ホームページ",
+      "url": "https://www.asukamura.jp/gyosei_gikai_nittei_r4_1.html",
+      "checked": "2026-12-28",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -608,6 +643,261 @@
       "name": "令和7年度明日香村一般会計補正予算(第2号)について",
       "number": "議案第37号",
       "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r7_rinji_1.html"
+    },
+    {
+      "name": "令和5年度明日香村一般会計補正予算(第6号)について",
+      "number": "議案第2号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r6_rinji_1.html"
+    },
+    {
+      "name": "明日香村手数料徴収条例の一部を改正する条例案について",
+      "number": "議案第1号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r6_rinji_1.html"
+    },
+    {
+      "name": "令和6年度明日香村介護保険特別会計補正予算(第1号)について",
+      "number": "議案第40号",
+      "source": "https://www.asukamura.jp/files/gikai/gikaidayori_07.pdf"
+    },
+    {
+      "name": "令和6年度明日香村一般会計補正予算(第2号)について",
+      "number": "議案第39号",
+      "source": "https://www.asukamura.jp/files/gikai/gikaidayori_07.pdf"
+    },
+    {
+      "name": "明日香村国民健康保険条例の一部を改正する条例案について",
+      "number": "議案第38号",
+      "source": "https://www.asukamura.jp/files/gikai/gikaidayori_07.pdf"
+    },
+    {
+      "name": "明日香村税条例の一部を改正する条例案について",
+      "number": "議案第37号",
+      "source": "https://www.asukamura.jp/files/gikai/gikaidayori_07.pdf"
+    },
+    {
+      "name": "令和4年度明日香村一般会計補正予算(第8号)について",
+      "number": "議案第29号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "令和5年度明日香村下水道事業会計予算について",
+      "number": "議案第25号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "令和5年度明日香村水道事業会計予算について",
+      "number": "議案第24号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "令和5年度明日香村公有地等住宅開発事業特別会計予算について",
+      "number": "議案第23号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "令和5年度明日香村飲料水供給施設事業特別会計予算について",
+      "number": "議案第22号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "令和5年度明日香村介護保険特別会計予算について",
+      "number": "議案第21号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "令和5年度明日香村後期高齢者医療特別会計予算について",
+      "number": "議案第20号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "令和5年度明日香村国民健康保険特別会計予算について",
+      "number": "議案第19号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "令和5年度高松塚壁画館受託事業特別会計予算について",
+      "number": "議案第18号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "令和5年度明日香村整備基金特別会計予算について",
+      "number": "議案第17号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "令和5年度明日香村一般会計予算について",
+      "number": "議案第16号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "令和4年度明日香村水道事業会計補正予算(第2号)について",
+      "number": "議案第15号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "令和4年度明日香村国民健康保険特別会計補正予算(第2号)について",
+      "number": "議案第14号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "令和4年度明日香村一般会計補正予算(第7号)について",
+      "number": "議案第13号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "明日香村国民健康保険条例の一部を改正する条例案について",
+      "number": "議案第12号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "明日香村子ども医療費助成条例の一部を改正する条例案について",
+      "number": "議案第11号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "明日香村特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例案について",
+      "number": "議案第10号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "明日香村放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例案について",
+      "number": "議案第9号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "明日香村家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例案について",
+      "number": "議案第8号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "明日香村分収造林に関する基本財産条例の一部を改正する条例案について",
+      "number": "議案第7号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "明日香村企業版ふるさと納税基金条例の制定について",
+      "number": "議案第6号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "明日香村個人情報保護法施行条例の制定について",
+      "number": "議案第3号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "明日香村行政組織条例等の一部を改正する条例案について",
+      "number": "議案第2号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "明日香村役場の位置に関する条例の一部を改正する条例案について",
+      "number": "議案第1号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r5_1.html"
+    },
+    {
+      "name": "令和5年度明日香村下水道事業会計補正予算(第1号)について",
+      "number": "議案第40号",
+      "source": "https://www.asukamura.jp/files/gikai/gikaidayori_03.pdf"
+    },
+    {
+      "name": "令和5年度明日香村介護保険特別会計補正予算(第1号)について",
+      "number": "議案第39号",
+      "source": "https://www.asukamura.jp/files/gikai/gikaidayori_03.pdf"
+    },
+    {
+      "name": "令和5年度明日香村国民健康保険特別会計補正予算(第1号)について",
+      "number": "議案第38号",
+      "source": "https://www.asukamura.jp/files/gikai/gikaidayori_03.pdf"
+    },
+    {
+      "name": "令和5年度明日香村一般会計補正予算(第4号)について",
+      "number": "議案第37号",
+      "source": "https://www.asukamura.jp/files/gikai/gikaidayori_03.pdf"
+    },
+    {
+      "name": "令和4年度明日香村下水道事業会計予算について",
+      "number": "議案第18号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r4_1.html"
+    },
+    {
+      "name": "令和4年度明日香村水道事業会計予算について",
+      "number": "議案第17号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r4_1.html"
+    },
+    {
+      "name": "令和4年度明日香村公有地等住宅開発事業特別会計予算について",
+      "number": "議案第16号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r4_1.html"
+    },
+    {
+      "name": "令和4年度明日香村飲料水供給施設事業特別会計予算について",
+      "number": "議案第15号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r4_1.html"
+    },
+    {
+      "name": "令和4年度明日香村介護保険特別会計予算について",
+      "number": "議案第14号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r4_1.html"
+    },
+    {
+      "name": "令和4年度明日香村後期高齢者医療特別会計予算について",
+      "number": "議案第13号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r4_1.html"
+    },
+    {
+      "name": "令和4年度明日香村国民健康保険特別会計予算について",
+      "number": "議案第12号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r4_1.html"
+    },
+    {
+      "name": "令和4年度高松塚壁画館受託事業特別会計予算について",
+      "number": "議案第11号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r4_1.html"
+    },
+    {
+      "name": "令和4年度明日香村整備基金特別会計予算について",
+      "number": "議案第10号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r4_1.html"
+    },
+    {
+      "name": "令和4年度明日香村一般会計予算について",
+      "number": "議案第9号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r4_1.html"
+    },
+    {
+      "name": "令和3年度明日香村後期高齢者医療特別会計補正予算(第1号)について",
+      "number": "議案第8号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r4_1.html"
+    },
+    {
+      "name": "令和3年度明日香村国民健康保険特別会計補正予算(第4号)について",
+      "number": "議案第7号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r4_1.html"
+    },
+    {
+      "name": "令和3年度明日香村一般会計補正予算(第7号)について",
+      "number": "議案第6号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r4_1.html"
+    },
+    {
+      "name": "明日香村消防団員等公務災害補償条例の一部を改正する条例案について",
+      "number": "議案第5号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r4_1.html"
+    },
+    {
+      "name": "明日香村急傾斜地崩壊対策事業分担金徴収条例の一部を改正する条例案について",
+      "number": "議案第4号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r4_1.html"
+    },
+    {
+      "name": "明日香村の一般職の職員の給与に関する条例等の一部を改正する条例案について",
+      "number": "議案第3号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r4_1.html"
+    },
+    {
+      "name": "明日香村個人情報保護条例の一部を改正する条例案について",
+      "number": "議案第1号",
+      "source": "https://www.asukamura.jp/gyosei_gikai_nittei_r4_1.html"
     }
   ]
 }

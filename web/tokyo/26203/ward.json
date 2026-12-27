@@ -44,6 +44,13 @@
       "sequence": 30
     },
     {
+      "year": 2026,
+      "title": "あやべ市議会だより第154号(PDF形式、7.80MB)",
+      "url": "https://www.city.ayabe.lg.jp/cmsfiles/contents/0000006/6361/gikaidayori154.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "令和7年12月綾部市議会定例会会期日程予定|綾部市",
       "url": "https://www.city.ayabe.lg.jp/0000006035.html",
@@ -84,6 +91,13 @@
       "sequence": 30
     },
     {
+      "year": 2025,
+      "title": "あやべ市議会だより第149号(令和7年5月発行)(PDF形式、10.26MB)",
+      "url": "https://www.city.ayabe.lg.jp/cmsfiles/contents/0000005/5414/gikaidayori149.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
       "year": 2024,
       "title": "令和6年12月綾部市議会定例会会期日程予定|綾部市",
       "url": "https://www.city.ayabe.lg.jp/0000004988.html",
@@ -122,6 +136,13 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "あやべ市議会だより第147号(令和6年11月発行)(PDF形式、11.78MB)",
+      "url": "https://www.city.ayabe.lg.jp/cmsfiles/contents/0000004/4588/sigikaidayori147.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
     },
     {
       "year": 2023,
@@ -172,6 +193,13 @@
       "sequence": 10
     },
     {
+      "year": 2023,
+      "title": "あやべ市議会だより第142号(令和5年8月発行)(PDF形式、8.85MB)",
+      "url": "https://www.city.ayabe.lg.jp/cmsfiles/contents/0000003/3289/sigikaidayori.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "令和4年12月綾部市議会定例会会期日程予定|綾部市",
       "url": "https://www.city.ayabe.lg.jp/0000002690.html",
@@ -214,5 +242,47 @@
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8年度一般会計補正予算(第1号)",
+      "number": "議第42号",
+      "source": "https://www.city.ayabe.lg.jp/cmsfiles/contents/0000006/6361/gikaidayori154.pdf"
+    },
+    {
+      "name": "綾部市長等の給与及び旅費に関する条例の一部改正について",
+      "number": "議第7号",
+      "source": "https://www.city.ayabe.lg.jp/cmsfiles/contents/0000005/5414/gikaidayori149.pdf"
+    },
+    {
+      "name": "令和6年度後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議第70号",
+      "source": "https://www.city.ayabe.lg.jp/cmsfiles/contents/0000004/4588/sigikaidayori147.pdf"
+    },
+    {
+      "name": "令和6年度介護保険特別会計補正予算(第1号)",
+      "number": "議第69号",
+      "source": "https://www.city.ayabe.lg.jp/cmsfiles/contents/0000004/4588/sigikaidayori147.pdf"
+    },
+    {
+      "name": "令和6年度国民健康保険特別会計補正予算(第1号)",
+      "number": "議第68号",
+      "source": "https://www.city.ayabe.lg.jp/cmsfiles/contents/0000004/4588/sigikaidayori147.pdf"
+    },
+    {
+      "name": "令和6年度一般会計補正予算(第2号)",
+      "number": "議第66号",
+      "source": "https://www.city.ayabe.lg.jp/cmsfiles/contents/0000004/4588/sigikaidayori147.pdf"
+    },
+    {
+      "name": "令和5年度一般会計補正予算(第4号)",
+      "number": "議第52号",
+      "source": "https://www.city.ayabe.lg.jp/cmsfiles/contents/0000003/3289/sigikaidayori.pdf"
+    },
+    {
+      "name": "令和5年度一般会計補正予算(第3号)",
+      "number": "議第47号",
+      "source": "https://www.city.ayabe.lg.jp/cmsfiles/contents/0000003/3289/sigikaidayori.pdf"
+    }
+  ]
 }

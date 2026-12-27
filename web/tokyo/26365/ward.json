@@ -71,6 +71,27 @@
       "url": "https://www.town.wazuka.lg.jp/material/files/group/15/teireikai_gijiroku202635.pdf",
       "checked": "2026-12-27",
       "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "議会だよりNo.204(令和7年5月15日発行)(PDFファイル:4.6MB)",
+      "url": "https://www.town.wazuka.lg.jp/material/files/group/15/wadukatyougikaidayori204.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "議会だよりNo.201(令和6年8月15日発行)(PDFファイル:4.1MB)",
+      "url": "https://www.town.wazuka.lg.jp/material/files/group/15/No201.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "議会だよりNo.200(令和6年5月15日発行)(PDFファイル:3.6MB)",
+      "url": "https://www.town.wazuka.lg.jp/material/files/group/15/No200.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -141,6 +162,46 @@
       "name": "令和8年度和束町一般会計予算",
       "number": "議案第1号",
       "source": "https://www.town.wazuka.lg.jp/material/files/group/15/gijiroku_teireikai2026317.pdf"
+    },
+    {
+      "name": "令和7年度和束町一般会計予算",
+      "number": "",
+      "source": "https://www.town.wazuka.lg.jp/material/files/group/15/wadukatyougikaidayori204.pdf"
+    },
+    {
+      "name": "令和7年度和束町国民健康保険特別会計予算",
+      "number": "",
+      "source": "https://www.town.wazuka.lg.jp/material/files/group/15/wadukatyougikaidayori204.pdf"
+    },
+    {
+      "name": "令和7年度和束町介護保険特別会計予算",
+      "number": "",
+      "source": "https://www.town.wazuka.lg.jp/material/files/group/15/wadukatyougikaidayori204.pdf"
+    },
+    {
+      "name": "令和7年度和束町後期高齢者医療特別会計予算",
+      "number": "",
+      "source": "https://www.town.wazuka.lg.jp/material/files/group/15/wadukatyougikaidayori204.pdf"
+    },
+    {
+      "name": "令和6年度和束町一般会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.town.wazuka.lg.jp/material/files/group/15/No201.pdf"
+    },
+    {
+      "name": "令和6年度和束町一般会計予算",
+      "number": "",
+      "source": "https://www.town.wazuka.lg.jp/material/files/group/15/No200.pdf"
+    },
+    {
+      "name": "令和6年度和束町国民健康保険特別会計予算",
+      "number": "",
+      "source": "https://www.town.wazuka.lg.jp/material/files/group/15/No200.pdf"
+    },
+    {
+      "name": "令和6年度和束町後期高齢者医療特別会計予算",
+      "number": "",
+      "source": "https://www.town.wazuka.lg.jp/material/files/group/15/No200.pdf"
     }
   ]
 }

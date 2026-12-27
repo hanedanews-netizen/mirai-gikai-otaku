@@ -196,12 +196,33 @@
       "sequence": 120
     },
     {
+      "year": 2023,
+      "title": "議案その1(PDFファイル)(580KB)",
+      "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/557562.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "議案その1(PDFファイル)(332KB)",
+      "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/547741.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "令和4年12月定例会提出議案等|広島県議会",
       "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0412tei.html",
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "議案その1(PDFファイル)(121KB)",
+      "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/501223.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -402,6 +423,21 @@
       "name": "令和6年度広島県一般会計補正予算(第1号)",
       "number": "",
       "source": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/584115.pdf"
+    },
+    {
+      "name": "令和5年度広島県一般会計補正予算(第3号)",
+      "number": "第89号議案",
+      "source": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/557562.pdf"
+    },
+    {
+      "name": "令和5年度広島県一般会計補正予算(第2号)",
+      "number": "第77号議案",
+      "source": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/547741.pdf"
+    },
+    {
+      "name": "令和4年度広島県一般会計補正予算(第2号)",
+      "number": "第66号議案",
+      "source": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/501223.pdf"
     }
   ]
 }

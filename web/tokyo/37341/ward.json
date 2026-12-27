@@ -2,8 +2,408 @@
   "code": "37341",
   "name": "三木町",
   "url": "https://www.town.miki.lg.jp/gikai/",
-  "sources": [],
+  "sources": [
+    {
+      "year": 2026,
+      "title": "議会だより2026年4月(PDF:4.67MB)",
+      "url": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=55089",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "議会だより2025年10月(PDF:4MB)",
+      "url": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=52589",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "議会だより2025年7月(PDF:6.21MB)",
+      "url": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=51579",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "議会だより2025年4月(PDF:3.43MB)",
+      "url": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=50676",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "議会だより2024年7月(PDF:3.87MB)",
+      "url": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=47679",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "議会だより2024年4月(PDF:4.23MB)",
+      "url": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=46789",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "議会だより2024年10月(PDF:3.96MB)",
+      "url": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=48506",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "議会だより2023年4月(PDF:4.68MB)",
+      "url": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=43466",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "議会だより2023年7月(PDF:6.19MB)",
+      "url": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=44307",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "議会だより2022年4月(PDF:9.5MB)",
+      "url": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=39752",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "議会だより2022年7月(PDF:5.27MB)",
+      "url": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=40619",
+      "checked": "2026-12-28",
+      "topics": ""
+    }
+  ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8年度三木町下水道事業会計予算",
+      "number": "議案第21号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=55089"
+    },
+    {
+      "name": "令和8年度三木町介護保険事業特別会計予算",
+      "number": "議案第18号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=55089"
+    },
+    {
+      "name": "令和8年度三木町国民健康保険事業特別会計予算",
+      "number": "議案第17号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=55089"
+    },
+    {
+      "name": "令和8年度三木町一般会計予算",
+      "number": "議案第16号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=55089"
+    },
+    {
+      "name": "三木町子育て支援券交付条例を廃止する条例の制定",
+      "number": "議案第9号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=55089"
+    },
+    {
+      "name": "三木町インターネット上の誹謗中傷等の防止に関する条例の制定",
+      "number": "議案第8号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=55089"
+    },
+    {
+      "name": "三木町印鑑条例の一部を改正する条例の制定",
+      "number": "議案第7号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=55089"
+    },
+    {
+      "name": "三木町火入れに関する条例の一部を改正する条例の制定",
+      "number": "議案第6号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=55089"
+    },
+    {
+      "name": "三木町税条例等の一部を改正する条例の制定",
+      "number": "議案第4号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=55089"
+    },
+    {
+      "name": "令和7年度三木町下水道事業会計予算",
+      "number": "議案第23号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=50676"
+    },
+    {
+      "name": "令和7年度三木町介護保険事業特別会計予算",
+      "number": "議案第20号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=50676"
+    },
+    {
+      "name": "令和7年度三木町国民健康保険事業特別会計予算",
+      "number": "議案第19号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=50676"
+    },
+    {
+      "name": "令和7年度三木町一般会計予算",
+      "number": "議案第18号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=50676"
+    },
+    {
+      "name": "三木町犯罪被害者等支援条例の制定",
+      "number": "議案第10号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=50676"
+    },
+    {
+      "name": "三木町営住宅設置及び管理条例の一部を改正する条例の制定",
+      "number": "議案第8号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=50676"
+    },
+    {
+      "name": "三木町消防団条例の一部を改正する条例の制定",
+      "number": "議案第6号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=50676"
+    },
+    {
+      "name": "令和7年度三木町一般会計補正予算(第4号)",
+      "number": "議案第5号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=52589"
+    },
+    {
+      "name": "三木町児童館設置条例の廃止",
+      "number": "議案第4号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=52589"
+    },
+    {
+      "name": "令和7年度三木町一般会計補正予算(第1号)",
+      "number": "議案第4号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=51579"
+    },
+    {
+      "name": "令和7年度三木町一般会計補正予算(第3号)",
+      "number": "議案第3号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=51579"
+    },
+    {
+      "name": "令和7年度三木町一般会計補正予算(第2号)",
+      "number": "議案第1号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=51579"
+    },
+    {
+      "name": "三木町公告式条例の一部を改正する条例の制定",
+      "number": "議案第1号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=50676"
+    },
+    {
+      "name": "三木町議会の個人情報の保護に関する条例の一部改正",
+      "number": "発議案第1号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=50676"
+    },
+    {
+      "name": "令和6年度三木町下水道事業会計予算",
+      "number": "議案第24号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=46789"
+    },
+    {
+      "name": "令和6年度三木町介護保険事業特別会計予算",
+      "number": "議案第21号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=46789"
+    },
+    {
+      "name": "令和6年度三木町国民健康保険事業特別会計予算",
+      "number": "議案第20号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=46789"
+    },
+    {
+      "name": "令和6年度三木町一般会計予算",
+      "number": "議案第19号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=46789"
+    },
+    {
+      "name": "令和6年度三木町下水道事業会計補正予算(第1号)",
+      "number": "議案第11号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=48506"
+    },
+    {
+      "name": "三木町介護保険条例の一部を改正する条例の制定",
+      "number": "議案第10号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=46789"
+    },
+    {
+      "name": "令和6年度三木町介護保険事業特別会計補正予算(第1号)",
+      "number": "議案第10号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=48506"
+    },
+    {
+      "name": "三木町老人福祉会館設置及び管理に関する条例の一部を改正する条例の制定",
+      "number": "議案第9号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=46789"
+    },
+    {
+      "name": "三木町敬老祝金支給条例の一部を改正する条例の制定",
+      "number": "議案第8号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=46789"
+    },
+    {
+      "name": "令和6年度三木町一般会計補正予算(第4号)",
+      "number": "議案第8号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=48506"
+    },
+    {
+      "name": "三木町放課後児童クラブ条例の一部を改正する条例の制定",
+      "number": "議案第7号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=46789"
+    },
+    {
+      "name": "令和6年度三木町一般会計補正予算(第2号)",
+      "number": "議案第5号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=47679"
+    },
+    {
+      "name": "三木町廃棄物の処理及び清掃に関する条例の一部を改正する条例の制定",
+      "number": "議案第5号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=46789"
+    },
+    {
+      "name": "令和6年度三木町一般会計補正予算(第1号)",
+      "number": "議案第4号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=47679"
+    },
+    {
+      "name": "三木町空家等対策協議会条例の一部を改正する条例の制定",
+      "number": "議案第4号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=46789"
+    },
+    {
+      "name": "三木町国民健康保険条例の一部を改正する条例の制定",
+      "number": "議案第4号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=48506"
+    },
+    {
+      "name": "三木町立学校給食センター設置条例の制定",
+      "number": "議案第3号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=47679"
+    },
+    {
+      "name": "三木町営住宅設置及び管理条例の一部を改正する条例の制定",
+      "number": "議案第3号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=46789"
+    },
+    {
+      "name": "三木町下水道条例の一部を改正する条例の制定",
+      "number": "議案第1号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=47679"
+    },
+    {
+      "name": "三木町議会議員の請負の状況の公表に関する条例の制定",
+      "number": "発議案第1号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=46789"
+    },
+    {
+      "name": "令和5年度三木町介護保険事業特別会計予算",
+      "number": "議案第23号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=43466"
+    },
+    {
+      "name": "令和5年度三木町国民健康保険事業特別会計予算",
+      "number": "議案第21号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=43466"
+    },
+    {
+      "name": "令和5年度三木町一般会計予算",
+      "number": "議案第20号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=43466"
+    },
+    {
+      "name": "三木町子育て支援券交付条例の一部を改正する条例の制定",
+      "number": "議案第12号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=43466"
+    },
+    {
+      "name": "三木町医療費助成条例の一部を改正する条例の制定",
+      "number": "議案第11号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=43466"
+    },
+    {
+      "name": "三木町国民健康保険条例の一部を改正する条例の制定",
+      "number": "議案第10号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=43466"
+    },
+    {
+      "name": "令和5年度三木町一般会計補正予算(第2号)",
+      "number": "議案第8号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=44307"
+    },
+    {
+      "name": "三木町個人情報保護法施行条例の制定",
+      "number": "議案第5号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=43466"
+    },
+    {
+      "name": "令和5年度三木町一般会計補正予算(第1号)",
+      "number": "議案第3号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=44307"
+    },
+    {
+      "name": "三木町議会の個人情報の保護に関する条例の制定",
+      "number": "発議案第1号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=43466"
+    },
+    {
+      "name": "令和4年度三木町介護保険事業特別会計予算",
+      "number": "議案第22号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=39752"
+    },
+    {
+      "name": "令和4年度三木町国民健康保険事業特別会計予算",
+      "number": "議案第20号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=39752"
+    },
+    {
+      "name": "令和4年度三木町一般会計予算",
+      "number": "議案第19号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=39752"
+    },
+    {
+      "name": "三木町学校教育施設整備基金条例の制定",
+      "number": "議案第11号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=39752"
+    },
+    {
+      "name": "三木町後期高齢者医療に関する条例の一部を改正する条例の制定",
+      "number": "議案第10号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=39752"
+    },
+    {
+      "name": "三木町鳥獣被害対策実施隊設置条例の一部を改正する条例の制定",
+      "number": "議案第9号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=39752"
+    },
+    {
+      "name": "三木町営住宅設置及び管理条例の一部を改正する条例の制定",
+      "number": "議案第8号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=39752"
+    },
+    {
+      "name": "三木町中小企業振興基本条例の制定",
+      "number": "議案第7号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=39752"
+    },
+    {
+      "name": "三木町公益的法人等への職員の派遣等に関する条例の制定",
+      "number": "議案第6号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=39752"
+    },
+    {
+      "name": "令和4年度三木町一般会計補正予算(第1号)",
+      "number": "議案第6号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=40619"
+    },
+    {
+      "name": "三木町個人情報保護条例の一部を改正する条例の制定",
+      "number": "議案第4号",
+      "source": "https://www.town.miki.lg.jp/download/?t=LD&id=1055&fid=39752"
+    }
+  ]
 }

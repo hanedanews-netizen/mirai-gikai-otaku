@@ -91,9 +91,37 @@
     },
     {
       "year": 2023,
+      "title": "議決結果 こちら(令和5年12月22日版)",
+      "url": "https://pref.akita.gsl-service.net/_files/00082877/051222hyouketsu.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "議決結果 こちら(令和5年10月5日版)",
+      "url": "https://pref.akita.gsl-service.net/_files/00081283/051005hyoketsu.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2023,
       "title": "定例会・臨時会の概要【令和5年】|秋田県議会",
       "url": "https://pref.akita.gsl-service.net/doc/2023020800021/",
       "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "議決結果 こちら(令和4年12月22日版)",
+      "url": "https://pref.akita.gsl-service.net/_files/00073639/041222hyoketsu.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "議決結果 こちら(令和4年10月6日版)",
+      "url": "https://pref.akita.gsl-service.net/_files/00072793/R41006hyoketsu.pdf",
+      "checked": "2026-12-28",
       "topics": ""
     },
     {
@@ -587,6 +615,76 @@
       "name": "令和6年度秋田県一般会計補正予算(第4号)",
       "number": "議案第187号",
       "source": "https://pref.akita.gsl-service.net/_files/00089340/PDFR61220.pdf"
+    },
+    {
+      "name": "令和5年度秋田県一般会計補正予算(第7号)",
+      "number": "議案第194号",
+      "source": "https://pref.akita.gsl-service.net/_files/00082877/051222hyouketsu.pdf"
+    },
+    {
+      "name": "秋田県港湾施設管理条例の一部を改正する条例案",
+      "number": "議案第176号",
+      "source": "https://pref.akita.gsl-service.net/_files/00082877/051222hyouketsu.pdf"
+    },
+    {
+      "name": "秋田県標準事務関係手数料徴収条例の一部を改正する条例案",
+      "number": "議案第174号",
+      "source": "https://pref.akita.gsl-service.net/_files/00082877/051222hyouketsu.pdf"
+    },
+    {
+      "name": "令和5年度秋田県下水道事業会計補正予算(第2号)",
+      "number": "議案第167号",
+      "source": "https://pref.akita.gsl-service.net/_files/00082877/051222hyouketsu.pdf"
+    },
+    {
+      "name": "令和5年度秋田県国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第164号",
+      "source": "https://pref.akita.gsl-service.net/_files/00082877/051222hyouketsu.pdf"
+    },
+    {
+      "name": "令和5年度秋田県下水道事業会計補正予算(第1号)",
+      "number": "議案第147号",
+      "source": "https://pref.akita.gsl-service.net/_files/00081283/051005hyoketsu.pdf"
+    },
+    {
+      "name": "令和5年度秋田県一般会計補正予算(第5号)",
+      "number": "議案第144号",
+      "source": "https://pref.akita.gsl-service.net/_files/00081283/051005hyoketsu.pdf"
+    },
+    {
+      "name": "令和4年度秋田県一般会計補正予算(第7号)",
+      "number": "議案第221号",
+      "source": "https://pref.akita.gsl-service.net/_files/00073639/041222hyoketsu.pdf"
+    },
+    {
+      "name": "秋田県情報公開条例の一部を改正する条例案",
+      "number": "議案第178号",
+      "source": "https://pref.akita.gsl-service.net/_files/00073639/041222hyoketsu.pdf"
+    },
+    {
+      "name": "令和4年度秋田県下水道事業会計補正予算(第1号)",
+      "number": "議案第171号",
+      "source": "https://pref.akita.gsl-service.net/_files/00073639/041222hyoketsu.pdf"
+    },
+    {
+      "name": "令和4年度秋田県一般会計補正予算(第6号)",
+      "number": "議案第166号",
+      "source": "https://pref.akita.gsl-service.net/_files/00073639/041222hyoketsu.pdf"
+    },
+    {
+      "name": "秋田県建築基準条例及び秋田県建築基準法関係手数料徴収条例の一部を改正する条例案",
+      "number": "議案第147号",
+      "source": "https://pref.akita.gsl-service.net/_files/00072793/R41006hyoketsu.pdf"
+    },
+    {
+      "name": "秋田県立衛生看護学院条例の一部を改正する条例案",
+      "number": "議案第145号",
+      "source": "https://pref.akita.gsl-service.net/_files/00072793/R41006hyoketsu.pdf"
+    },
+    {
+      "name": "令和4年度秋田県一般会計補正予算(第5号)",
+      "number": "議案第131号",
+      "source": "https://pref.akita.gsl-service.net/_files/00072793/R41006hyoketsu.pdf"
     }
   ]
 }

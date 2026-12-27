@@ -2,8 +2,191 @@
   "code": "16343",
   "name": "朝日町",
   "url": "https://www.town.asahi.toyama.jp/chosei/gyosei/gikai/index.html",
-  "sources": [],
+  "sources": [
+    {
+      "year": 2026,
+      "title": "2026年5月(129号)(PDFファイル:3.7MB)",
+      "url": "https://www.town.asahi.toyama.jp/material/files/group/14/gikaidayori129gou.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年8月(130号)(PDFファイル:1.9MB)",
+      "url": "https://www.town.asahi.toyama.jp/material/files/group/14/gikaidayori130gou.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年11月号議会だより(PDFファイル:1.5MB)",
+      "url": "https://www.town.asahi.toyama.jp/material/files/group/14/gikaidayori131gou.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "2025年8月(126号)(PDFファイル:2.2MB)",
+      "url": "https://www.town.asahi.toyama.jp/material/files/group/14/R7_8gikaidayori.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "2025年11月(127号)(PDFファイル:2.3MB)",
+      "url": "https://www.town.asahi.toyama.jp/material/files/group/14/R7_11gikaidayori.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "2024年8月(第122号)(PDFファイル:2.2MB)",
+      "url": "https://www.town.asahi.toyama.jp/material/files/group/14/gikai122gou.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "2024年11月(第123号)(PDFファイル:3.1MB)",
+      "url": "https://www.town.asahi.toyama.jp/material/files/group/14/gikai123.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "2023年8月(第118号)(PDFファイル:3.2MB)",
+      "url": "https://www.town.asahi.toyama.jp/material/files/group/14/gikai118gou.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "2023年11月(第119号)(PDFファイル:1.9MB)",
+      "url": "https://www.town.asahi.toyama.jp/material/files/group/14/gikai119.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "2022年5月(第113号)(PDF:3.2MB)(PDFファイル:3.3MB)",
+      "url": "https://www.town.asahi.toyama.jp/material/files/group/2/gikaidayori113gou.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    }
+  ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8年度朝日町一般会計補正予算(第3号)",
+      "number": "議案第26号",
+      "source": "https://www.town.asahi.toyama.jp/material/files/group/14/gikaidayori130gou.pdf"
+    },
+    {
+      "name": "令和8年度朝日町一般会計補正予算(第1号)",
+      "number": "議案第24号",
+      "source": "https://www.town.asahi.toyama.jp/material/files/group/14/gikaidayori130gou.pdf"
+    },
+    {
+      "name": "令和8年度朝日町下水道事業会計予算",
+      "number": "議案第8号",
+      "source": "https://www.town.asahi.toyama.jp/material/files/group/14/gikaidayori129gou.pdf"
+    },
+    {
+      "name": "令和8年度朝日町国民健康保険特別会計予算",
+      "number": "議案第2号",
+      "source": "https://www.town.asahi.toyama.jp/material/files/group/14/gikaidayori129gou.pdf"
+    },
+    {
+      "name": "令和8年度朝日町一般会計予算",
+      "number": "議案第1号",
+      "source": "https://www.town.asahi.toyama.jp/material/files/group/14/gikaidayori129gou.pdf"
+    },
+    {
+      "name": "令和8年度朝日町一般会計補正予算(第6号)",
+      "number": "議案第58号",
+      "source": "https://www.town.asahi.toyama.jp/material/files/group/14/gikaidayori131gou.pdf"
+    },
+    {
+      "name": "令和8年度朝日町一般会計補正予算(第5号)",
+      "number": "議案第54号",
+      "source": "https://www.town.asahi.toyama.jp/material/files/group/14/gikaidayori131gou.pdf"
+    },
+    {
+      "name": "令和7年度朝日町一般会計補正予算(第5号)",
+      "number": "議案第49号",
+      "source": "https://www.town.asahi.toyama.jp/material/files/group/14/R7_11gikaidayori.pdf"
+    },
+    {
+      "name": "令和7年度朝日町一般会計補正予算(第4号)",
+      "number": "議案第48号",
+      "source": "https://www.town.asahi.toyama.jp/material/files/group/14/R7_11gikaidayori.pdf"
+    },
+    {
+      "name": "令和7年度朝日町一般会計補正予算(第3号)",
+      "number": "議案第45号",
+      "source": "https://www.town.asahi.toyama.jp/material/files/group/14/R7_8gikaidayori.pdf"
+    },
+    {
+      "name": "令和7年度朝日町一般会計補正予算(第2号)",
+      "number": "議案第31号",
+      "source": "https://www.town.asahi.toyama.jp/material/files/group/14/R7_8gikaidayori.pdf"
+    },
+    {
+      "name": "令和6年度朝日町一般会計補正予算(第6号)",
+      "number": "議案第53号",
+      "source": "https://www.town.asahi.toyama.jp/material/files/group/14/gikai123.pdf"
+    },
+    {
+      "name": "令和6年度朝日町一般会計補正予算(第5号)",
+      "number": "議案第51号",
+      "source": "https://www.town.asahi.toyama.jp/material/files/group/14/gikai123.pdf"
+    },
+    {
+      "name": "令和6年度朝日町一般会計補正予算(第4号)",
+      "number": "議案第49号",
+      "source": "https://www.town.asahi.toyama.jp/material/files/group/14/gikai122gou.pdf"
+    },
+    {
+      "name": "令和6年度朝日町一般会計補正予算(第3号)",
+      "number": "議案第34号",
+      "source": "https://www.town.asahi.toyama.jp/material/files/group/14/gikai122gou.pdf"
+    },
+    {
+      "name": "令和6年度朝日町一般会計補正予算(第1号)",
+      "number": "議案第32号",
+      "source": "https://www.town.asahi.toyama.jp/material/files/group/14/gikai122gou.pdf"
+    },
+    {
+      "name": "令和5年度朝日町一般会計補正予算(第9号)",
+      "number": "議案第78号",
+      "source": "https://www.town.asahi.toyama.jp/material/files/group/14/gikai119.pdf"
+    },
+    {
+      "name": "令和5年度朝日町一般会計補正予算(第8号)",
+      "number": "議案第67号",
+      "source": "https://www.town.asahi.toyama.jp/material/files/group/14/gikai119.pdf"
+    },
+    {
+      "name": "令和5年度朝日町一般会計補正予算(第4号)",
+      "number": "議案第36号",
+      "source": "https://www.town.asahi.toyama.jp/material/files/group/14/gikai118gou.pdf"
+    },
+    {
+      "name": "令和5年度朝日町一般会計補正予算(第1号)",
+      "number": "議案第35号",
+      "source": "https://www.town.asahi.toyama.jp/material/files/group/14/gikai118gou.pdf"
+    },
+    {
+      "name": "令和4年度朝日町国民健康保険特別会計予算",
+      "number": "議案第2号",
+      "source": "https://www.town.asahi.toyama.jp/material/files/group/2/gikaidayori113gou.pdf"
+    },
+    {
+      "name": "令和4年度朝日町一般会計予算",
+      "number": "議案第1号",
+      "source": "https://www.town.asahi.toyama.jp/material/files/group/2/gikaidayori113gou.pdf"
+    }
+  ]
 }

@@ -19,6 +19,13 @@
       "topics": ""
     },
     {
+      "year": 2025,
+      "title": "いずもざき議会だより127号[PDF:5MB]",
+      "url": "https://www.town.izumozaki.niigata.jp/_files/00080323/gikaidayori127.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
       "year": 2024,
       "title": "令和6年議会会議録|出雲崎町ホームページ",
       "url": "https://www.town.izumozaki.niigata.jp/gikai/kaigiroku/r06.html",
@@ -42,5 +49,17 @@
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "出雲崎町空家等対策の推進に関する条例の一部改正",
+      "number": "議案第27号",
+      "source": "https://www.town.izumozaki.niigata.jp/_files/00080323/gikaidayori127.pdf"
+    },
+    {
+      "name": "出雲崎町子育て支援に関する条例の一部改正",
+      "number": "議案第20号",
+      "source": "https://www.town.izumozaki.niigata.jp/_files/00080323/gikaidayori127.pdf"
+    }
+  ]
 }

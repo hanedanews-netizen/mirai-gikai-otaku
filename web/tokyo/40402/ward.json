@@ -34,6 +34,55 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "9月10日本会議(議案質疑)(PDF:610KB)",
+      "url": "https://www.town.kurate.lg.jp/gikai/minutes/documents/giansitugi05-2025.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "6月11日本会議(議案質疑)(PDF:456KB)",
+      "url": "https://www.town.kurate.lg.jp/gikai/minutes/documents/giansitugi03-r7.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "3月10日本会議(議案質疑)(PDF:826KB)",
+      "url": "https://www.town.kurate.lg.jp/gikai/minutes/documents/giansitugi02-r7.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年鞍手町議会第7回定例会 12月14日本会議(議案質疑)(PDF:583KB)",
+      "url": "https://www.town.kurate.lg.jp/gikai/minutes/documents/r4_7_gianshitsugi.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年鞍手町議会第5回定例会 9月28日本会議(議案質疑)(PDF:468KB)",
+      "url": "https://www.town.kurate.lg.jp/gikai/minutes/documents/r4_5_giansitsugi.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年鞍手町議会第1回定例会 3月10日本会議(議案質疑)(PDF:739KB)",
+      "url": "https://www.town.kurate.lg.jp/gikai/minutes/documents/r403_gianshitsugi.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "6月15日本会議(議案質疑)(PDF:440KB)",
+      "url": "https://www.town.kurate.lg.jp/gikai/minutes/documents/5_sitsugi.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -174,6 +223,171 @@
       "name": "鞍手町一般職の任期付職員の採用等に関する条例",
       "number": "議案第4号",
       "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/giansitugi2-2026.pdf"
+    },
+    {
+      "name": "令和7年度鞍手町後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第52号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/giansitugi05-2025.pdf"
+    },
+    {
+      "name": "令和7年度鞍手町国民健康保険事業特別会計補正予算(第2号)",
+      "number": "議案第51号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/giansitugi05-2025.pdf"
+    },
+    {
+      "name": "令和7年度鞍手町一般会計補正予算(第3号)",
+      "number": "議案第50号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/giansitugi05-2025.pdf"
+    },
+    {
+      "name": "令和7年度鞍手町後期高齢者医療特別会計補正予算第1号",
+      "number": "議案第42号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/giansitugi03-r7.pdf"
+    },
+    {
+      "name": "令和7年度鞍手町国民健康保険事業特別会計補正予算第1号",
+      "number": "議案第41号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/giansitugi03-r7.pdf"
+    },
+    {
+      "name": "令和7年度鞍手町一般会計補正予算第1号",
+      "number": "議案第40号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/giansitugi03-r7.pdf"
+    },
+    {
+      "name": "鞍手町水道事業布設工事監督者の配置基準及び資格基準並びに水道技術管理者の資格基準に関する条例の一部を改正する条例",
+      "number": "議案第39号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/giansitugi03-r7.pdf"
+    },
+    {
+      "name": "鞍手町立学校設置条例の一部を改正する条例",
+      "number": "議案第38号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/giansitugi03-r7.pdf"
+    },
+    {
+      "name": "鞍手町国民健康保険条例の一部を改正する条例",
+      "number": "議案第37号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/giansitugi03-r7.pdf"
+    },
+    {
+      "name": "令和7年度鞍手町一般会計予算",
+      "number": "議案第18号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/giansitugi02-r7.pdf"
+    },
+    {
+      "name": "令和4年度鞍手町水道事業会計補正予算(第2号)",
+      "number": "議案第68号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/r4_7_gianshitsugi.pdf"
+    },
+    {
+      "name": "令和4年度鞍手町後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第67号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/r4_7_gianshitsugi.pdf"
+    },
+    {
+      "name": "令和4年度鞍手町国民健康保険事業特別会計補正予算(第3号)",
+      "number": "議案第66号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/r4_7_gianshitsugi.pdf"
+    },
+    {
+      "name": "令和4年度鞍手町一般会計補正予算(第6号)",
+      "number": "議案第65号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/r4_7_gianshitsugi.pdf"
+    },
+    {
+      "name": "鞍手町督促手数料及び延滞金徴収条例等の一部を改正する条例",
+      "number": "議案第64号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/r4_7_gianshitsugi.pdf"
+    },
+    {
+      "name": "鞍手町一般職の職員の給与等に関する条例の一部を改正する条例",
+      "number": "議案第63号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/r4_7_gianshitsugi.pdf"
+    },
+    {
+      "name": "鞍手町職員定数条例の一部を改正する条例",
+      "number": "議案第62号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/r4_7_gianshitsugi.pdf"
+    },
+    {
+      "name": "鞍手町課室設置条例の全部を改正する条例",
+      "number": "議案第61号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/r4_7_gianshitsugi.pdf"
+    },
+    {
+      "name": "鞍手町手話言語条例",
+      "number": "議案第60号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/r4_7_gianshitsugi.pdf"
+    },
+    {
+      "name": "令和4年度鞍手町下水道事業会計補正予算(第1号)",
+      "number": "議案第45号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/r4_5_giansitsugi.pdf"
+    },
+    {
+      "name": "令和4年度鞍手町後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第44号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/r4_5_giansitsugi.pdf"
+    },
+    {
+      "name": "令和4年度鞍手町国民健康保険事業特別会計補正予算(第2号)",
+      "number": "議案第43号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/r4_5_giansitsugi.pdf"
+    },
+    {
+      "name": "令和4年度鞍手町一般会計補正予算(第3号)",
+      "number": "議案第42号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/r4_5_giansitsugi.pdf"
+    },
+    {
+      "name": "令和4年度鞍手町下水道事業会計予算",
+      "number": "議案第23号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/r403_gianshitsugi.pdf"
+    },
+    {
+      "name": "令和4年度鞍手町水道事業会計予算",
+      "number": "議案第22号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/r403_gianshitsugi.pdf"
+    },
+    {
+      "name": "令和4年度鞍手町後期高齢者医療特別会計予算",
+      "number": "議案第17号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/r403_gianshitsugi.pdf"
+    },
+    {
+      "name": "令和4年度鞍手町国民健康保険事業特別会計予算",
+      "number": "議案第16号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/r403_gianshitsugi.pdf"
+    },
+    {
+      "name": "令和4年度鞍手町一般会計予算",
+      "number": "議案第15号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/r403_gianshitsugi.pdf"
+    },
+    {
+      "name": "令和3年度鞍手町後期高齢者医療特別会計補正予算(第3号)",
+      "number": "議案第11号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/r403_gianshitsugi.pdf"
+    },
+    {
+      "name": "令和3年度鞍手町国民健康保険事業特別会計補正予算(第4号)",
+      "number": "議案第10号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/r403_gianshitsugi.pdf"
+    },
+    {
+      "name": "令和4年度鞍手町水道事業会計補正予算(第1号)",
+      "number": "議案第34号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/5_sitsugi.pdf"
+    },
+    {
+      "name": "令和4年度鞍手町国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議案第33号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/5_sitsugi.pdf"
+    },
+    {
+      "name": "令和4年度鞍手町一般会計補正予算(第2号)",
+      "number": "議案第32号",
+      "source": "https://www.town.kurate.lg.jp/gikai/minutes/documents/5_sitsugi.pdf"
     }
   ]
 }
