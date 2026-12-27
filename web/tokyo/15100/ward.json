@@ -109,6 +109,22 @@
     },
     {
       "year": 2022,
+      "title": "令和4年12月定例会議案(PDF:2,149KB)",
+      "url": "https://www.city.niigata.lg.jp/shisei/zaimu/shigikai/r4gian.files/r4-12gian.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "2022年 令和4年2月議会定例会 令和4年2月定例会議案(新年度分追加)(PDF:940KB)",
+      "url": "https://www.city.niigata.lg.jp/shisei/zaimu/shigikai/r4gian.files/r4-2shinnentsuika_gian.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2022,
       "title": "令和4年議案付託表新潟市議会",
       "url": "https://www.city.niigata.lg.jp/shigikai/index_honkaigi/honkaigi_gian_futaku/r4gian/index.html",
       "checked": "2026-12-27",
@@ -393,6 +409,16 @@
       "name": "新潟市議会委員会条例の一部改正について",
       "number": "議員提案第1号",
       "source": "https://www.city.niigata.lg.jp/shigikai/index_honkaigi/gian/R0505_giinnteian.html#:~:text=%E4%BB%A4%E5%92%8C5%E5%B9%B45%E6%9C%8822%E6%97%A5"
+    },
+    {
+      "name": "令和4年度新潟市一般会計補正予算(第8号)",
+      "number": "議案第80号",
+      "source": "https://www.city.niigata.lg.jp/shisei/zaimu/shigikai/r4gian.files/r4-12gian.pdf"
+    },
+    {
+      "name": "令和4年度新潟市一般会計補正予算(第1号)",
+      "number": "議案第36号",
+      "source": "https://www.city.niigata.lg.jp/shisei/zaimu/shigikai/r4gian.files/r4-2shinnentsuika_gian.pdf"
     }
   ]
 }

@@ -89,6 +89,261 @@
   "checked": "2026-12-27",
   "titleIndex": [
     {
+      "name": "令和8年度高知県病院事業会計補正予算",
+      "number": "第11号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026122300024/"
+    },
+    {
+      "name": "令和8年度高知県工業用水道事業会計補正予算",
+      "number": "第10号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026122300024/"
+    },
+    {
+      "name": "令和8年度高知県電気事業会計補正予算",
+      "number": "第9号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026122300024/"
+    },
+    {
+      "name": "令和8年度高知県高等学校等奨学金特別会計補正予算",
+      "number": "第8号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026122300024/"
+    },
+    {
+      "name": "令和8年度高知県港湾整備事業特別会計補正予算",
+      "number": "第7号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026122300024/"
+    },
+    {
+      "name": "令和8年度高知県県営林事業特別会計補正予算",
+      "number": "第6号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026122300024/"
+    },
+    {
+      "name": "令和8年度高知県農業改良資金助成事業特別会計補正予算",
+      "number": "第5号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026122300024/"
+    },
+    {
+      "name": "令和8年度高知県国民健康保険事業特別会計補正予算",
+      "number": "第4号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026122300024/"
+    },
+    {
+      "name": "令和8年度高知県会計事務集中管理特別会計補正予算",
+      "number": "第3号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026122300024/"
+    },
+    {
+      "name": "令和8年度高知県給与等集中管理特別会計補正予算",
+      "number": "第2号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026122300024/"
+    },
+    {
+      "name": "令和8年度高知県一般会計補正予算",
+      "number": "第1号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026122300024/"
+    },
+    {
+      "name": "令和7年度高知県病院事業会計補正予算",
+      "number": "第41号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和7年度高知県工業用水道事業会計補正予算",
+      "number": "第40号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和7年度高知県流域下水道事業会計補正予算",
+      "number": "第39号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和7年度高知県高等学校等奨学金特別会計補正予算",
+      "number": "第38号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和7年度高知県港湾整備事業特別会計補正予算",
+      "number": "第37号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和7年度高知県沿岸漁業改善資金助成事業特別会計補正予算",
+      "number": "第36号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和7年度高知県県営林事業特別会計補正予算",
+      "number": "第35号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和7年度高知県流通団地及び工業団地造成事業特別会計補正予算",
+      "number": "第34号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和7年度高知県中小企業近代化資金助成事業特別会計補正予算",
+      "number": "第33号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和7年度高知県災害救助基金特別会計補正予算",
+      "number": "第32号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和7年度高知県国民健康保険事業特別会計補正予算",
+      "number": "第31号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和7年度高知県土地取得事業特別会計補正予算",
+      "number": "第30号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和7年度高知県県債管理特別会計補正予算",
+      "number": "第29号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和7年度高知県会計事務集中管理特別会計補正予算",
+      "number": "第28号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和7年度高知県用品等調達特別会計補正予算",
+      "number": "第27号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和7年度高知県旅費集中管理特別会計補正予算",
+      "number": "第26号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和7年度高知県収入証紙等管理特別会計補正予算",
+      "number": "第25号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和7年度高知県一般会計補正予算",
+      "number": "第24号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和8年度高知県病院事業会計予算",
+      "number": "第23号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和8年度高知県工業用水道事業会計予算",
+      "number": "第22号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和8年度高知県電気事業会計予算",
+      "number": "第21号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和8年度高知県流域下水道事業会計予算",
+      "number": "第20号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和8年度高知県港湾整備事業特別会計予算",
+      "number": "第18号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和8年度高知県沿岸漁業改善資金助成事業特別会計予算",
+      "number": "第17号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和8年度高知県林業・木材産業改善資金助成事業特別会計予算",
+      "number": "第16号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和8年度高知県県営林事業特別会計予算",
+      "number": "第15号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和8年度高知県農業改良資金助成事業特別会計予算",
+      "number": "第14号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和8年度高知県流通団地及び工業団地造成事業特別会計予算",
+      "number": "第13号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和8年度高知県中小企業近代化資金助成事業特別会計予算",
+      "number": "第12号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和8年度高知県母子父子寡婦福祉資金特別会計予算",
+      "number": "第11号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和8年度高知県災害救助基金特別会計予算",
+      "number": "第10号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和8年度高知県国民健康保険事業特別会計予算",
+      "number": "第9号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和8年度高知県土地取得事業特別会計予算",
+      "number": "第8号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和8年度高知県県債管理特別会計予算",
+      "number": "第7号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和8年度高知県会計事務集中管理特別会計予算",
+      "number": "第6号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和8年度高知県用品等調達特別会計予算",
+      "number": "第5号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和8年度高知県旅費集中管理特別会計予算",
+      "number": "第4号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和8年度高知県給与等集中管理特別会計予算",
+      "number": "第3号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和8年度高知県収入証紙等管理特別会計予算",
+      "number": "第2号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
+      "name": "令和8年度高知県一般会計予算",
+      "number": "第1号",
+      "source": "https://gikai.pref.kochi.lg.jp/docs/2026031900018/"
+    },
+    {
       "name": "令和7年度高知県高等学校等奨学金の勤務条件の特別措置に関する条例",
       "number": "第8号",
       "source": "https://gikai.pref.kochi.lg.jp/_files/00149518/0712teireikaihonbun.pdf"

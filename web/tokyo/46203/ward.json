@@ -13,11 +13,26 @@
     },
     {
       "year": 2026,
+      "title": "令和8年5月臨時会会議結果一覧(PDF:107KB)",
+      "url": "https://www.city.kanoya.lg.jp/documents/194/080520kaigikekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 50
+    },
+    {
+      "year": 2026,
       "title": "令和8年3月定例会会議結果一覧(PDF:269KB)",
       "url": "https://www.city.kanoya.lg.jp/documents/194/kaigikekka0803_sanpi.pdf",
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "令和8年/鹿屋市",
+      "url": "https://www.city.kanoya.lg.jp/housei/gian.html",
+      "checked": "2026-12-27",
+      "topics": ""
     },
     {
       "year": 2025,
@@ -64,6 +79,331 @@
   "guides": [],
   "checked": "2026-12-27",
   "titleIndex": [
+    {
+      "name": "令和7年度鹿屋市一般会計補正予算(第10号)",
+      "number": "議案第36号",
+      "source": "https://www.city.kanoya.lg.jp/documents/194/080520kaigikekka.pdf"
+    },
+    {
+      "name": "教育委員会委員の任命について",
+      "number": "第112号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "固定資産評価審査委員会委員の選任について",
+      "number": "第111号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "固定資産評価審査委員会委員の選任について",
+      "number": "第110号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "固定資産評価審査委員会委員の選任について",
+      "number": "第109号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿児島県市町村総合事務組合の共同処理する事務の変更及び同組合規約の変更について",
+      "number": "第108号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋海浜公園及び鹿屋市浜田運動広場の指定管理者の指定について",
+      "number": "第106号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "小動物園(鹿屋中央公園内)の指定管理者の指定について",
+      "number": "第105号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市高隈グリーンカントリーの指定管理者の指定について",
+      "number": "第104号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市下名地区生活改善センターの指定管理者の指定について",
+      "number": "第103号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市大姶良食品加工実習センターの指定管理者の指定について",
+      "number": "第102号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "大隅広域夜間急病センターの指定管理者の指定について",
+      "number": "第101号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市市民交流センター福祉プラザの指定管理者の指定について",
+      "number": "第100号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "字の区域変更について",
+      "number": "第99号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "南部学校給食センター空調設備更新工事(R8空調)請負契約の締結について",
+      "number": "第98号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "令和8年度鹿屋市介護保険事業特別会計補正予算(第1号)",
+      "number": "第97号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "令和8年度鹿屋市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "第96号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "令和8年度鹿屋市国民健康保険事業特別会計補正予算(第1号)",
+      "number": "第95号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "令和8年度鹿屋市一般会計補正予算(第4号)",
+      "number": "第94号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市高隈グリーンカントリー条例の廃止について",
+      "number": "第93号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市コミュニティセンター吾平振興会館条例の一部改正について",
+      "number": "第92号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市輝北コミュニティセンター条例の一部改正について",
+      "number": "第91号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市高隈地区交流促進センター条例の一部改正について",
+      "number": "第90号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市学習等供用施設条例の一部改正について",
+      "number": "第89号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市公民館条例の一部改正について",
+      "number": "第88号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市吾平ふれあいセンター条例の一部改正について",
+      "number": "第86号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市串良ふれあいセンター条例の一部改正について",
+      "number": "第85号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市輝北農村婦人の家条例の一部改正について",
+      "number": "第84号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市輝北地区公民館条例の一部改正について",
+      "number": "第83号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市輝北ふれあいセンター条例の一部改正について",
+      "number": "第82号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市立公園条例の一部改正について",
+      "number": "第81号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "かのやグラウンド・ゴルフ場条例の一部改正について",
+      "number": "第80号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市運動場条例の一部改正について",
+      "number": "第79号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市武道館条例の一部改正について",
+      "number": "第78号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "かのやばら園の管理に関する条例の一部改正について",
+      "number": "第77号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市都市公園条例の一部改正について",
+      "number": "第76号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市勤労者交流センター条例の一部改正について",
+      "number": "第75号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市市民交流センター条例の一部改正について",
+      "number": "第74号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市特用林産物出荷加工センター条例の一部改正について",
+      "number": "第73号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市仮屋ふれあいセンター条例の一部改正について",
+      "number": "第72号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市吾平生活改善センター条例の一部改正について",
+      "number": "第71号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市串良農村環境改善センター条例の一部改正について",
+      "number": "第70号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市はらいがわふれあいセンター条例の一部改正について",
+      "number": "第69号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市食品加工実習センター条例の一部改正について",
+      "number": "第68号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市農業研修センター条例の一部改正について",
+      "number": "第67号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市串良温泉センター条例の一部改正について",
+      "number": "第66号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "number": "第65号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例等の一部改正について",
+      "number": "第64号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市子ども医療費助成に関する条例及び鹿屋市ひとり親家庭医療費助成に関する条例の一部改正について",
+      "number": "第63号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市重度心身障がい者医療費助成に関する条例の一部改正について",
+      "number": "第62号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市職員の給与に関する条例及び鹿屋市一般職の任期付職員の採用等に関する条例の一部改正について",
+      "number": "第61号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市特別職の給与に関する条例の一部改正について",
+      "number": "第60号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市議会議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "number": "第59号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "令和8年度鹿屋市一般会計補正予算(第3号)",
+      "number": "第52号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市水道事業及び下水道事業の設置等に関する条例の一部改正について",
+      "number": "第51号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市監査委員条例の一部改正について",
+      "number": "第50号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市一般住宅条例の一部改正について",
+      "number": "第49号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市子ども医療費助成に関する条例の一部改正について",
+      "number": "第48号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
+      "number": "第47号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "令和8年度鹿屋市一般会計補正予算(第2号)",
+      "number": "第46号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "令和8年度鹿屋市一般会計補正予算(第1号)",
+      "number": "第45号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "笠野原地区水利施設管理強化事業の事務の受託について",
+      "number": "第44号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市消防団員等公務災害補償条例の一部を改正する条例について",
+      "number": "第41号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市印鑑条例の一部を改正する条例について",
+      "number": "第40号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
+    {
+      "name": "鹿屋市行政組織の変更に伴う関係条例の整備に関する条例について",
+      "number": "第39号",
+      "source": "https://www.city.kanoya.lg.jp/housei/gian.html"
+    },
     {
       "name": "訴訟上の和解及び損害賠償の額を定めることについて",
       "number": "議案第41号",

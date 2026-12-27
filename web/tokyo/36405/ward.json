@@ -70,6 +70,55 @@
       "url": "https://www.townkamiita.jp/gikai/docs/2025101000023/",
       "checked": "2026-12-27",
       "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第4回定例会議決結果|上板町",
+      "url": "https://www.townkamiita.jp/gikai/docs/2024112600055/",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第3回定例会議決結果|上板町",
+      "url": "https://www.townkamiita.jp/gikai/docs/2024082200033/",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第2回定例会議決結果|上板町",
+      "url": "https://www.townkamiita.jp/gikai/docs/2024061200016/",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第4回定例会議決結果|上板町",
+      "url": "https://www.townkamiita.jp/gikai/docs/2023112800014/",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第3回臨時会議決結果|上板町",
+      "url": "https://www.townkamiita.jp/gikai/docs/2023092800011/",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第3回定例会議決結果|上板町",
+      "url": "https://www.townkamiita.jp/gikai/docs/2023080200021/",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会議決結果|上板町",
+      "url": "https://www.townkamiita.jp/gikai/docs/2022112800031/",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [
@@ -183,5 +232,67 @@
     }
   ],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "議員派遣の件について",
+      "number": "議員提案第4号",
+      "source": "https://www.townkamiita.jp/gikai/docs/2024112600055/"
+    },
+    {
+      "name": "議員派遣の件について",
+      "number": "議員提案第3号",
+      "source": "https://www.townkamiita.jp/gikai/docs/2024082200033/"
+    },
+    {
+      "name": "議員派遣の件について",
+      "number": "議員提案第2号",
+      "source": "https://www.townkamiita.jp/gikai/docs/2024061200016/"
+    },
+    {
+      "name": "議員派遣の件について",
+      "number": "議員提案第12号",
+      "source": "https://www.townkamiita.jp/gikai/docs/2023112800014/"
+    },
+    {
+      "name": "議員派遣の件について",
+      "number": "議員提案第11号",
+      "source": "https://www.townkamiita.jp/gikai/docs/2023092800011/"
+    },
+    {
+      "name": "広報編集特別委員会の設置について",
+      "number": "議員提案第10号",
+      "source": "https://www.townkamiita.jp/gikai/docs/2023092800011/"
+    },
+    {
+      "name": "人権対策特別委員会の設置について",
+      "number": "議員提案第9号",
+      "source": "https://www.townkamiita.jp/gikai/docs/2023092800011/"
+    },
+    {
+      "name": "防災対策特別委員会設置について",
+      "number": "議員提案第8号",
+      "source": "https://www.townkamiita.jp/gikai/docs/2023092800011/"
+    },
+    {
+      "name": "議会改革特別委員会設置について",
+      "number": "議員提案第7号",
+      "source": "https://www.townkamiita.jp/gikai/docs/2023092800011/"
+    },
+    {
+      "name": "議員派遣の件について",
+      "number": "議員提案第6号",
+      "source": "https://www.townkamiita.jp/gikai/docs/2023080200021/"
+    },
+    {
+      "name": "不登校児童生徒に対して多様な学習機会の確保のための経済的支援制度の確立を求める意見書",
+      "number": "議員提案第10号",
+      "source": "https://www.townkamiita.jp/gikai/docs/2022112800031/"
+    },
+    {
+      "name": "議員派遣の件について",
+      "number": "議員提案第9号",
+      "source": "https://www.townkamiita.jp/gikai/docs/2022112800031/"
+    }
+  ]
 }

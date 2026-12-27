@@ -58,6 +58,14 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 70
+    },
+    {
+      "year": 2025,
+      "title": "令和7年6月定例会提出議案(PDF4.6MB)",
+      "url": "https://www.city.konan.lg.jp/_res/projects/default_project/_page_/001/004/518/r7_6teireikai_gian1.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
     }
   ],
   "bills": [
@@ -762,6 +770,26 @@
       "name": "人権擁護委員の推薦について",
       "number": "議案第53号",
       "source": "https://www.city.konan.lg.jp/gikai/katsudou/1001135/1019822.html"
+    },
+    {
+      "name": "令和7年度江南市一般会計補正予算(第6号)",
+      "number": "議案第114号",
+      "source": "https://www.city.konan.lg.jp/_res/projects/default_project/_page_/001/004/518/r7_12teireikai_gian.pdf"
+    },
+    {
+      "name": "令和7年度江南市一般会計補正予算(第5号)",
+      "number": "議案第86号",
+      "source": "https://www.city.konan.lg.jp/_res/projects/default_project/_page_/001/004/518/r7_9teireikai_gian.pdf"
+    },
+    {
+      "name": "令和7年度江南市一般会計補正予算(第4号)",
+      "number": "議案第77号",
+      "source": "https://www.city.konan.lg.jp/_res/projects/default_project/_page_/001/004/518/r7_7rinjikai_gian.pdf"
+    },
+    {
+      "name": "令和7年度江南市一般会計補正予算(第3号)",
+      "number": "議案第65号",
+      "source": "https://www.city.konan.lg.jp/_res/projects/default_project/_page_/001/004/518/r7_6teireikai_gian1.pdf"
     }
   ]
 }

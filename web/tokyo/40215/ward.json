@@ -106,6 +106,22 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第2回(3月)定例会議案・議決結果-中間市公式ホームページ",
+      "url": "https://www.city.nakama.lg.jp/soshiki/33/1130.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回(1月)臨時会議案・議決結果-中間市公式ホームページ",
+      "url": "https://www.city.nakama.lg.jp/soshiki/33/1131.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 10
     }
   ],
   "bills": [
@@ -2595,5 +2611,117 @@
     }
   ],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和4年度中間市水道事業会計予算",
+      "number": "第22号議案",
+      "source": "https://www.city.nakama.lg.jp/soshiki/33/1130.html"
+    },
+    {
+      "name": "令和4年度中間市公共下水道事業会計予算",
+      "number": "第21号議案",
+      "source": "https://www.city.nakama.lg.jp/soshiki/33/1130.html"
+    },
+    {
+      "name": "令和4年度中間市後期高齢者医療特別会計予算",
+      "number": "第20号議案",
+      "source": "https://www.city.nakama.lg.jp/soshiki/33/1130.html"
+    },
+    {
+      "name": "令和4年度中間市介護保険事業特別会計予算",
+      "number": "第19号議案",
+      "source": "https://www.city.nakama.lg.jp/soshiki/33/1130.html"
+    },
+    {
+      "name": "令和4年度中間市公共用地先行取得特別会計予算",
+      "number": "第18号議案",
+      "source": "https://www.city.nakama.lg.jp/soshiki/33/1130.html"
+    },
+    {
+      "name": "令和4年度中間市地域下水道事業特別会計予算",
+      "number": "第17号議案",
+      "source": "https://www.city.nakama.lg.jp/soshiki/33/1130.html"
+    },
+    {
+      "name": "令和4年度中間市住宅新築資金等特別会計予算",
+      "number": "第16号議案",
+      "source": "https://www.city.nakama.lg.jp/soshiki/33/1130.html"
+    },
+    {
+      "name": "令和4年度中間市特別会計国民健康保険事業予算",
+      "number": "第15号議案",
+      "source": "https://www.city.nakama.lg.jp/soshiki/33/1130.html"
+    },
+    {
+      "name": "北九州都市圏広域行政推進協議会の廃止に関する協議について",
+      "number": "第13号議案",
+      "source": "https://www.city.nakama.lg.jp/soshiki/33/1130.html"
+    },
+    {
+      "name": "中間市道路線の変更について",
+      "number": "第12号議案",
+      "source": "https://www.city.nakama.lg.jp/soshiki/33/1130.html"
+    },
+    {
+      "name": "中間市消防団条例の一部を改正する条例",
+      "number": "第11号議案",
+      "source": "https://www.city.nakama.lg.jp/soshiki/33/1130.html"
+    },
+    {
+      "name": "中間市国民健康保険税条例の一部を改正する条例",
+      "number": "第10号議案",
+      "source": "https://www.city.nakama.lg.jp/soshiki/33/1130.html"
+    },
+    {
+      "name": "中間市国民健康保険条例の一部を改正する条例",
+      "number": "第9号議案",
+      "source": "https://www.city.nakama.lg.jp/soshiki/33/1130.html"
+    },
+    {
+      "name": "中間市一般職職員の給与に関する条例の一部を改正する条例",
+      "number": "第8号議案",
+      "source": "https://www.city.nakama.lg.jp/soshiki/33/1130.html"
+    },
+    {
+      "name": "中間市特別職職員の給与等に関する条例の一部を改正する条例",
+      "number": "第7号議案",
+      "source": "https://www.city.nakama.lg.jp/soshiki/33/1130.html"
+    },
+    {
+      "name": "中間市職員の育児休業等に関する条例の一部を改正する条例",
+      "number": "第6号議案",
+      "source": "https://www.city.nakama.lg.jp/soshiki/33/1130.html"
+    },
+    {
+      "name": "令和3年度中間市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "第5号議案",
+      "source": "https://www.city.nakama.lg.jp/soshiki/33/1130.html"
+    },
+    {
+      "name": "令和3年度中間市介護保険事業特別会計補正予算(第3号)",
+      "number": "第4号議案",
+      "source": "https://www.city.nakama.lg.jp/soshiki/33/1130.html"
+    },
+    {
+      "name": "令和3年度中間市特別会計国民健康保険事業補正予算(第3号)",
+      "number": "第3号議案",
+      "source": "https://www.city.nakama.lg.jp/soshiki/33/1130.html"
+    },
+    {
+      "name": "令和3年度中間市一般会計補正予算(第13号)",
+      "number": "第2号議案",
+      "source": "https://www.city.nakama.lg.jp/soshiki/33/1130.html"
+    },
+    {
+      "name": "中間市総合会館条例の一部を改正する条例",
+      "number": "議員提出議案第1号",
+      "source": "https://www.city.nakama.lg.jp/soshiki/33/1130.html"
+    },
+    {
+      "name": "令和3年度中間市一般会計補正予算(第11号)",
+      "number": "第1号議案",
+      "source": "https://www.city.nakama.lg.jp/soshiki/33/1131.html"
+    }
+  ]
 }

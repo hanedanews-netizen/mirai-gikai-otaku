@@ -69,6 +69,14 @@
     },
     {
       "year": 2026,
+      "title": "令和8年3月定例会 議決結果・議員提出議案・陳情結果[PDFファイル/197KB]",
+      "url": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
       "title": "議決結果(令和8年2月臨時会)/塩尻市公式ホームページ",
       "url": "https://www.city.shiojiri.lg.jp/soshiki/47/60684.html",
       "checked": "2026-12-27",
@@ -113,6 +121,14 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "議決結果(令和7年5月臨時会)/塩尻市公式ホームページ",
+      "url": "https://www.city.shiojiri.lg.jp/soshiki/47/53380.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 50
     },
     {
       "year": 2024,
@@ -196,6 +212,431 @@
   "guides": [],
   "checked": "2026-12-27",
   "titleIndex": [
+    {
+      "name": "塩尻市文化会館改修工事(舞台機構設備)請負契約の変更契約の締結について",
+      "number": "第21号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/44585.pdf"
+    },
+    {
+      "name": "塩尻市文化会館改修工事(設計・監理・建築一式)請負契約の変更契約の締結について",
+      "number": "第20号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/44585.pdf"
+    },
+    {
+      "name": "教育委員会委員の任命について",
+      "number": "第19号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/44585.pdf"
+    },
+    {
+      "name": "塩尻市公害防止条例の一部を改正する条例",
+      "number": "第18号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/44585.pdf"
+    },
+    {
+      "name": "塩尻市公共下水道条例の一部を改正する条例",
+      "number": "第17号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/44585.pdf"
+    },
+    {
+      "name": "令和8年度塩尻市介護保険事業特別会計補正予算(第3号)",
+      "number": "第14号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/44585.pdf"
+    },
+    {
+      "name": "令和8年度塩尻市一般会計補正予算(第7号)",
+      "number": "第12号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/44585.pdf"
+    },
+    {
+      "name": "市道路線の廃止及び認定について",
+      "number": "第11号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/44585.pdf"
+    },
+    {
+      "name": "塩尻市塩嶺体験学習の家の指定管理者の指定について",
+      "number": "第10号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/44585.pdf"
+    },
+    {
+      "name": "塩尻市総合計画長期戦略の変更について",
+      "number": "第9号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/44585.pdf"
+    },
+    {
+      "name": "副市長の選任について",
+      "number": "第8号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/44585.pdf"
+    },
+    {
+      "name": "地方税法第314条の7第1項第4号に掲げる寄附金を受け入れる特定非営利活動法人等を定める条例の一部を改正する条例",
+      "number": "第7号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/44585.pdf"
+    },
+    {
+      "name": "塩尻市消費生活センター条例の一部を改正する条例",
+      "number": "第6号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/44585.pdf"
+    },
+    {
+      "name": "塩尻市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例",
+      "number": "第5号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/44585.pdf"
+    },
+    {
+      "name": "塩尻市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "number": "第4号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/44585.pdf"
+    },
+    {
+      "name": "塩尻市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例",
+      "number": "第3号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/44585.pdf"
+    },
+    {
+      "name": "塩尻市組織条例の一部を改正する条例",
+      "number": "第2号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/44585.pdf"
+    },
+    {
+      "name": "塩尻市一般職の職員の給与に関する条例等の一部を改正する条例",
+      "number": "議案第1号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/44585.pdf"
+    },
+    {
+      "name": "令和8年度塩尻市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/44585.pdf"
+    },
+    {
+      "name": "令和8年度塩尻市水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/44585.pdf"
+    },
+    {
+      "name": "令和8年度塩尻市下水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/44585.pdf"
+    },
+    {
+      "name": "令和8年度塩尻市一般会計補正予算(第8号)",
+      "number": "",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/44585.pdf"
+    },
+    {
+      "name": "塩尻情報プラザの指定管理者の指定について",
+      "number": "第15号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/42390.pdf"
+    },
+    {
+      "name": "損害賠償の額の決定について",
+      "number": "第13号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/42390.pdf"
+    },
+    {
+      "name": "財産の無償譲渡について",
+      "number": "第12号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/42390.pdf"
+    },
+    {
+      "name": "塩尻市消防団員等公務災害補償条例の一部を改正する条例",
+      "number": "第11号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/42390.pdf"
+    },
+    {
+      "name": "令和8年度塩尻市介護保険事業特別会計補正予算(第1号)",
+      "number": "第10号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/42390.pdf"
+    },
+    {
+      "name": "令和8年度塩尻市一般会計補正予算(第1号)",
+      "number": "第9号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/42390.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "第8号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/42390.pdf"
+    },
+    {
+      "name": "固定資産評価審査委員会委員の選任について",
+      "number": "第7号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/42390.pdf"
+    },
+    {
+      "name": "公平委員会委員の選任について",
+      "number": "第6号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/42390.pdf"
+    },
+    {
+      "name": "塩尻市子ども・子育て会議条例の一部を改正する条例",
+      "number": "第5号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/42390.pdf"
+    },
+    {
+      "name": "塩尻市福祉医療費給付金条例の一部を改正する条例",
+      "number": "第4号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/42390.pdf"
+    },
+    {
+      "name": "塩尻市国民健康保険税条例の一部を改正する条例",
+      "number": "第3号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/42390.pdf"
+    },
+    {
+      "name": "塩尻市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例",
+      "number": "第2号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/42390.pdf"
+    },
+    {
+      "name": "塩尻市監査委員条例の一部を改正する条例",
+      "number": "議案第1号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/42390.pdf"
+    },
+    {
+      "name": "令和8年度塩尻市一般会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/42390.pdf"
+    },
+    {
+      "name": "損害賠償の額の決定について",
+      "number": "第43号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "財産の無償貸付の変更について",
+      "number": "第42号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "塩尻市消防団員等公務災害補償条例の一部を改正する条例",
+      "number": "第41号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "令和7年度塩尻市後期高齢者医療事業特別会計補正予算(第3号)",
+      "number": "第38号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "令和7年度塩尻市国民健康保険楢川診療所事業特別会計補正予算(第1号)",
+      "number": "第37号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "令和7年度塩尻市介護保険事業特別会計補正予算(第3号)",
+      "number": "第36号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "令和8年度塩尻市後期高齢者医療事業特別会計予算",
+      "number": "第30号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "令和8年度塩尻市国民健康保険楢川診療所事業特別会計予算",
+      "number": "第29号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "令和8年度塩尻市介護保険事業特別会計予算",
+      "number": "第28号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "令和8年度塩尻市一般会計予算",
+      "number": "第26号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "第25号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "権利の放棄について",
+      "number": "第24号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "財産の無償譲渡について",
+      "number": "第23号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "財産の無償譲渡について",
+      "number": "第22号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "財産の無償譲渡について",
+      "number": "第21号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "松塩筑木曽老人福祉施設組合規約の変更について",
+      "number": "第20号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "塩尻市過疎地域持続的発展計画の変更について",
+      "number": "第19号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "人権擁護委員の候補者の推薦について",
+      "number": "第18号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "農業委員会委員の任命について",
+      "number": "第17号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "塩尻市特定乳児等通園支援事業の運営に関する基準を定める条例",
+      "number": "第16号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "塩尻市立学校適正規模等審議会条例",
+      "number": "第15号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "塩尻市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "第14号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "塩尻市総合体育館条例の一部を改正する条例",
+      "number": "第13号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "塩尻市子ども・子育て会議条例及び塩尻市保育の必要性の認定に関する基準を定める条例の一部を改正する条例",
+      "number": "第12号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "塩尻市介護予防交流施設条例を廃止する条例",
+      "number": "第11号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "塩尻市奈良井駐車場条例の一部を改正する条例",
+      "number": "第10号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "塩尻市体育施設条例の一部を改正する条例",
+      "number": "第9号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "塩尻市国民健康保険税条例の一部を改正する条例",
+      "number": "第8号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "塩尻市職員の自己啓発等休業に関する条例",
+      "number": "第7号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "塩尻市公共下水道条例の一部を改正する条例",
+      "number": "第6号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "塩尻市一般職の職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "number": "第5号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "塩尻市職員の旅費等に関する条例の一部を改正する条例",
+      "number": "第4号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "塩尻市行政手続条例の一部を改正する条例",
+      "number": "第3号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "塩尻市基金条例の一部を改正する条例",
+      "number": "第2号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "塩尻市一般職の職員の給与に関する条例の一部を改正する条例",
+      "number": "議案第1号",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "令和8年度塩尻市国民健康保険事業特別会計予算",
+      "number": "",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "令和8年度塩尻市水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "令和8年度塩尻市下水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "令和7年度塩尻市一般会計補正予算(第9号)",
+      "number": "",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "令和7年度塩尻市一般会計補正予算(第10号)",
+      "number": "",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "令和7年度塩尻市国民健康保険事業特別会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "令和7年度塩尻市水道事業会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "令和7年度塩尻市下水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "令和7年度塩尻市一般会計補正予算(第11号)",
+      "number": "",
+      "source": "https://www.city.shiojiri.lg.jp/uploaded/attachment/40685.pdf"
+    },
+    {
+      "name": "財産の無償譲渡について",
+      "number": "第5号",
+      "source": "https://www.city.shiojiri.lg.jp/soshiki/47/53380.html"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "第3号",
+      "source": "https://www.city.shiojiri.lg.jp/soshiki/47/53380.html"
+    },
+    {
+      "name": "教育長の任命について",
+      "number": "第2号",
+      "source": "https://www.city.shiojiri.lg.jp/soshiki/47/53380.html"
+    },
+    {
+      "name": "塩尻市消防団員等公務災害補償条例の一部を改正する条例",
+      "number": "議案第1号",
+      "source": "https://www.city.shiojiri.lg.jp/soshiki/47/53380.html"
+    },
     {
       "name": "令和5年度塩尻市一般会計歳入歳出決算認定について",
       "number": "議案第1号",

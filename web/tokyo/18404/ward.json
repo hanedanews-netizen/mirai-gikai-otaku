@@ -60,6 +60,14 @@
       "sequence": 10
     },
     {
+      "year": 2026,
+      "title": "令和8年1月臨時会会議録",
+      "url": "https://www.town.minamiechizen.lg.jp/tyougikai/kaigiroku/r7/p011315_d/fil/gikai1.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 10
+    },
+    {
       "year": 2025,
       "title": "令和7年12月定例会会議録|南越前町ホームページ",
       "url": "https://www.town.minamiechizen.lg.jp/tyougikai/kaigiroku/r7/p011390.html",
@@ -110,5 +118,17 @@
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "町道路線の変更について",
+      "number": "議案第2号",
+      "source": "https://www.town.minamiechizen.lg.jp/tyougikai/kaigiroku/r7/p011315_d/fil/gikai1.pdf"
+    },
+    {
+      "name": "令和7年度南越前町一般会計補正予算(第9号)",
+      "number": "議案第1号",
+      "source": "https://www.town.minamiechizen.lg.jp/tyougikai/kaigiroku/r7/p011315_d/fil/gikai1.pdf"
+    }
+  ]
 }

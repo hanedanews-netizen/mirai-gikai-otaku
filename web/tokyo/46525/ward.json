@@ -67,6 +67,13 @@
       "sequence": 30
     },
     {
+      "year": 2024,
+      "title": "令和6年第2回臨時会・第3回定例会(PDF:3,803KB)",
+      "url": "https://www.town.setouchi.lg.jp/gikai/documents/r6-2rinjikai_3teireikai.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2023,
       "title": "令和5年第3回臨時会・第4回定例会(PDF:2,972KB)",
       "url": "https://www.town.setouchi.lg.jp/gikai/documents/r5gikaikaigiroku_3rdrinjikai_4thteireikai.pdf",
@@ -146,6 +153,11 @@
       "name": "令和6年度瀬戸内町一般会計補正予算(第6号)",
       "number": "議案第1号",
       "source": "https://www.town.setouchi.lg.jp/gikai/documents/r7gikaikaigiroku_1strinjikai_1stteireikai.pdf"
+    },
+    {
+      "name": "令和6年度瀬戸内町一般会計補正予算(第2号)",
+      "number": "議案第62号",
+      "source": "https://www.town.setouchi.lg.jp/gikai/documents/r6-2rinjikai_3teireikai.pdf"
     },
     {
       "name": "令和4年度瀬戸内町一般会計補正予算(第5号)",

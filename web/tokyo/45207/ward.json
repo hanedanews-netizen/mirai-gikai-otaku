@@ -66,6 +66,30 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "2023年 議決結果一覧R5.12月定例会.pdf",
+      "url": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "2023年 議決結果一覧R5.9月定例会.pdf",
+      "url": "https://www.city.kushima.lg.jp/main/council/upload/4e80f70855e801584c279acd327edf378442c4f2.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第8回串間市議会（12月臨時会）議決結果",
+      "url": "https://www.city.kushima.lg.jp/main/council/upload/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C%EF%BC%8812%E6%9C%88%E8%87%A8%E6%99%82%E4%BC%9A%EF%BC%89.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
     }
   ],
   "bills": [],
@@ -1091,6 +1115,176 @@
       "name": "串間市議会委員会条例の一部を改正する条例",
       "number": "議員提出議案第3号",
       "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%203.pdf"
+    },
+    {
+      "name": "串間市上下水道事業運営審議会条例",
+      "number": "議案第104号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf"
+    },
+    {
+      "name": "下水道事業に地方公営企業法の規定の全部を適用することに伴う関係条例の整備に関する条例",
+      "number": "議案第103号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf"
+    },
+    {
+      "name": "串間市火災予防条例の一部を改正する条例",
+      "number": "議案第102号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf"
+    },
+    {
+      "name": "令和5年度串間市市木診療所特別会計補正予算(第2号)",
+      "number": "議案第101号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf"
+    },
+    {
+      "name": "令和5年度串間市介護保険特別会計(事業勘定)補正予算(第4号)",
+      "number": "議案第100号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf"
+    },
+    {
+      "name": "令和5年度串間市漁業集落排水事業特別会計補正予算(第1号)",
+      "number": "議案第99号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf"
+    },
+    {
+      "name": "令和5年度串間市公共下水道事業特別会計補正予算(第3号)",
+      "number": "議案第98号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf"
+    },
+    {
+      "name": "令和5年度串間市農業集落排水事業特別会計補正予算(第3号)",
+      "number": "議案第97号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf"
+    },
+    {
+      "name": "令和5年度串間市水道事業会計補正予算(第3号)",
+      "number": "議案第96号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf"
+    },
+    {
+      "name": "令和5年度串間市病院事業会計補正予算(第1号)",
+      "number": "議案第95号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf"
+    },
+    {
+      "name": "令和5年度串間市後期高齢者医療特別会計補正予算(第3号)",
+      "number": "議案第94号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf"
+    },
+    {
+      "name": "令和5年度串間市国民健康保険特別会計(事業勘定)補正予算(第4号)",
+      "number": "議案第93号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf"
+    },
+    {
+      "name": "令和5年度串間市一般会計補正予算(第7号)",
+      "number": "議案第92号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf"
+    },
+    {
+      "name": "串間市市長等の給与に関する条例等の一部を改正する条例",
+      "number": "議案第91号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf"
+    },
+    {
+      "name": "串間市職員の給与に関する条例の一部を改正する条例",
+      "number": "議案第90号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf"
+    },
+    {
+      "name": "令和5年度串間市市木診療所特別会計補正予算(第1号)",
+      "number": "議案第89号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf"
+    },
+    {
+      "name": "令和5年度串間市介護保険特別会計(事業勘定)補正予算(第3号)",
+      "number": "議案第88号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf"
+    },
+    {
+      "name": "令和5年度串間市公共下水道事業特別会計補正予算(第2号)",
+      "number": "議案第87号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf"
+    },
+    {
+      "name": "令和5年度串間市農業集落排水事業特別会計補正予算(第2号)",
+      "number": "議案第86号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf"
+    },
+    {
+      "name": "令和5年度串間市水道事業会計補正予算(第2号)",
+      "number": "議案第85号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf"
+    },
+    {
+      "name": "令和5年度串間市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第84号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf"
+    },
+    {
+      "name": "令和5年度串間市国民健康保険特別会計(事業勘定)補正予算(第3号)",
+      "number": "議案第83号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf"
+    },
+    {
+      "name": "令和5年度串間市一般会計補正予算(第6号)",
+      "number": "議案第82号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/07_%E4%BB%98%E8%AD%B0%E4%BA%8B%E4%BB%B6%E4%B8%A6%E3%81%B3%E3%81%AB%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C%201.pdf"
+    },
+    {
+      "name": "令和5年度串間市一般会計補正予算(第5号)",
+      "number": "議案第81号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/4e80f70855e801584c279acd327edf378442c4f2.pdf"
+    },
+    {
+      "name": "教育委員会委員の任命につき議会の同意を求めることについて",
+      "number": "議案第80号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/4e80f70855e801584c279acd327edf378442c4f2.pdf"
+    },
+    {
+      "name": "令和4年度串間市水道事業会計の剰余金の処分について",
+      "number": "議案第79号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/4e80f70855e801584c279acd327edf378442c4f2.pdf"
+    },
+    {
+      "name": "串間市自転車の放置防止に関する条例",
+      "number": "議案第78号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/4e80f70855e801584c279acd327edf378442c4f2.pdf"
+    },
+    {
+      "name": "串間市印鑑条例の一部を改正する条例",
+      "number": "議案第77号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/4e80f70855e801584c279acd327edf378442c4f2.pdf"
+    },
+    {
+      "name": "令和5年度串間市介護保険特別会計(事業勘定)補正予算(第2号)",
+      "number": "議案第75号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/4e80f70855e801584c279acd327edf378442c4f2.pdf"
+    },
+    {
+      "name": "令和5年度串間市国民健康保険特別会計(事業勘定)補正予算(第2号)",
+      "number": "議案第74号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/4e80f70855e801584c279acd327edf378442c4f2.pdf"
+    },
+    {
+      "name": "令和5年度串間市一般会計補正予算(第4号)",
+      "number": "議案第73号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/4e80f70855e801584c279acd327edf378442c4f2.pdf"
+    },
+    {
+      "name": "令和4年度串間市一般会計補正予算(第10号)",
+      "number": "議案第88号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C%EF%BC%8812%E6%9C%88%E8%87%A8%E6%99%82%E4%BC%9A%EF%BC%89.pdf"
+    },
+    {
+      "name": "串間市民病院経営健全化計画について",
+      "number": "議案第87号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C%EF%BC%8812%E6%9C%88%E8%87%A8%E6%99%82%E4%BC%9A%EF%BC%89.pdf"
+    },
+    {
+      "name": "串間市病院事業管理者の給与に関する条例の一部を改正する条例",
+      "number": "議案第80号",
+      "source": "https://www.city.kushima.lg.jp/main/council/upload/%E8%AD%B0%E6%B1%BA%E7%B5%90%E6%9E%9C%EF%BC%8812%E6%9C%88%E8%87%A8%E6%99%82%E4%BC%9A%EF%BC%89.pdf"
     }
   ]
 }

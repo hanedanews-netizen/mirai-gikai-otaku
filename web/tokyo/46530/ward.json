@@ -10,6 +10,20 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第4回定例会(PDF:3,197KB)",
+      "url": "https://www.tokunoshima-town.org/gikaijimukyoku/chose/gikai/kaigiroku/documents/r7d4teireikaigiroku.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第3回定例会(PDF:2,608KB)",
+      "url": "https://www.tokunoshima-town.org/gikaijimukyoku/chose/gikai/kaigiroku/documents/r4d3.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -75,6 +89,51 @@
       "name": "徳之島町税条例の一部を改正する条例について",
       "number": "議案第66号",
       "source": "https://www.tokunoshima-town.org/gikaijimukyoku/chose/gikai/documents/teisyutugiann.pdf"
+    },
+    {
+      "name": "令和7年度下水道事業会計補正予算(第3号)",
+      "number": "議案第65号",
+      "source": "https://www.tokunoshima-town.org/gikaijimukyoku/chose/gikai/kaigiroku/documents/r7d4teireikaigiroku.pdf"
+    },
+    {
+      "name": "令和7年度水道事業会計補正予算(第3号)",
+      "number": "議案第64号",
+      "source": "https://www.tokunoshima-town.org/gikaijimukyoku/chose/gikai/kaigiroku/documents/r7d4teireikaigiroku.pdf"
+    },
+    {
+      "name": "令和7年度後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第63号",
+      "source": "https://www.tokunoshima-town.org/gikaijimukyoku/chose/gikai/kaigiroku/documents/r7d4teireikaigiroku.pdf"
+    },
+    {
+      "name": "令和7年度国民健康保険事業特別会計補正予算(第3号)",
+      "number": "議案第61号",
+      "source": "https://www.tokunoshima-town.org/gikaijimukyoku/chose/gikai/kaigiroku/documents/r7d4teireikaigiroku.pdf"
+    },
+    {
+      "name": "令和7年度一般会計補正予算(第3号)",
+      "number": "議案第60号",
+      "source": "https://www.tokunoshima-town.org/gikaijimukyoku/chose/gikai/kaigiroku/documents/r7d4teireikaigiroku.pdf"
+    },
+    {
+      "name": "令和4年度水道事業会計補正予算(第2号)",
+      "number": "議案第64号",
+      "source": "https://www.tokunoshima-town.org/gikaijimukyoku/chose/gikai/kaigiroku/documents/r4d3.pdf"
+    },
+    {
+      "name": "令和4年度後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第63号",
+      "source": "https://www.tokunoshima-town.org/gikaijimukyoku/chose/gikai/kaigiroku/documents/r4d3.pdf"
+    },
+    {
+      "name": "令和4年度国民健康保険事業特別会計補正予算(第2号)",
+      "number": "議案第59号",
+      "source": "https://www.tokunoshima-town.org/gikaijimukyoku/chose/gikai/kaigiroku/documents/r4d3.pdf"
+    },
+    {
+      "name": "令和4年度一般会計補正予算(第5号)",
+      "number": "議案第58号",
+      "source": "https://www.tokunoshima-town.org/gikaijimukyoku/chose/gikai/kaigiroku/documents/r4d3.pdf"
     }
   ]
 }

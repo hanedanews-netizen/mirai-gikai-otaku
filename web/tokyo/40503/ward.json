@@ -65,6 +65,22 @@
       "url": "https://www.town.tachiarai.fukuoka.jp/kiji0031568/index.html",
       "checked": "2026-12-27",
       "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第24回大刀洗町議会定例会3月3日~3月16日PDF:1590KB",
+      "url": "https://www.town.tachiarai.fukuoka.jp/kiji003836/3_836_2_R5tachiaraimachi24teirei.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第16回大刀洗町議会定例会3月2日PDF:821KB",
+      "url": "https://www.town.tachiarai.fukuoka.jp/kiji003826/3_826_2_R4tachiaraimachi16teirei0302.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
     }
   ],
   "bills": [],
@@ -440,6 +456,126 @@
       "name": "大刀洗町ふれあいセンター大規模改修工事の請負契約の締結について",
       "number": "議案第25号",
       "source": "https://www.town.tachiarai.fukuoka.jp/kiji0031568/index.html"
+    },
+    {
+      "name": "令和5年度大刀洗町下水道事業会計予算",
+      "number": "議案第21号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003836/3_836_2_R5tachiaraimachi24teirei.pdf"
+    },
+    {
+      "name": "令和5年度大刀洗町土地取得特別会計予算について",
+      "number": "議案第20号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003836/3_836_2_R5tachiaraimachi24teirei.pdf"
+    },
+    {
+      "name": "令和5年度大刀洗町後期高齢者医療保険特別会計予算について",
+      "number": "議案第19号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003836/3_836_2_R5tachiaraimachi24teirei.pdf"
+    },
+    {
+      "name": "令和5年度大刀洗町国民健康保険特別会計予算",
+      "number": "議案第18号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003836/3_836_2_R5tachiaraimachi24teirei.pdf"
+    },
+    {
+      "name": "令和5年度大刀洗町一般会計予算",
+      "number": "議案第17号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003836/3_836_2_R5tachiaraimachi24teirei.pdf"
+    },
+    {
+      "name": "令和4年度大刀洗町下水道事業特別会計補正予算(第4号)について",
+      "number": "議案第16号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003836/3_836_2_R5tachiaraimachi24teirei.pdf"
+    },
+    {
+      "name": "令和4年度大刀洗町後期高齢者医療保険特別会計補正予算(第3号)",
+      "number": "議案第15号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003836/3_836_2_R5tachiaraimachi24teirei.pdf"
+    },
+    {
+      "name": "令和4年度大刀洗町国民健康保険特別会計補正予算(第4号)",
+      "number": "議案第14号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003836/3_836_2_R5tachiaraimachi24teirei.pdf"
+    },
+    {
+      "name": "令和4年度大刀洗町一般会計補正予算(第10号)",
+      "number": "議案第13号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003836/3_836_2_R5tachiaraimachi24teirei.pdf"
+    },
+    {
+      "name": "大刀洗町家庭的保育事業等の設備及び運営に関する基準を定める条例",
+      "number": "議案第10号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003836/3_836_2_R5tachiaraimachi24teirei.pdf"
+    },
+    {
+      "name": "大刀洗町国民健康保険条例の一部を改正する条例の制定について",
+      "number": "議案第6号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003836/3_836_2_R5tachiaraimachi24teirei.pdf"
+    },
+    {
+      "name": "大刀洗町手数料条例の一部を改正する条例の制定について",
+      "number": "議案第5号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003836/3_836_2_R5tachiaraimachi24teirei.pdf"
+    },
+    {
+      "name": "大刀洗町個人情報の保護に関する法律施行条例の制定について",
+      "number": "議案第1号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003836/3_836_2_R5tachiaraimachi24teirei.pdf"
+    },
+    {
+      "name": "令和4年度大刀洗町下水道事業特別会計予算について",
+      "number": "議案第13号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003826/3_826_2_R4tachiaraimachi16teirei0302.pdf"
+    },
+    {
+      "name": "令和4年度大刀洗町土地取得特別会計予算について",
+      "number": "議案第12号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003826/3_826_2_R4tachiaraimachi16teirei0302.pdf"
+    },
+    {
+      "name": "令和4年度大刀洗町後期高齢者医療保険特別会計予算について",
+      "number": "議案第11号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003826/3_826_2_R4tachiaraimachi16teirei0302.pdf"
+    },
+    {
+      "name": "令和4年度大刀洗町国民健康保険特別会計予算",
+      "number": "議案第10号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003826/3_826_2_R4tachiaraimachi16teirei0302.pdf"
+    },
+    {
+      "name": "令和4年度大刀洗町一般会計予算",
+      "number": "議案第9号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003826/3_826_2_R4tachiaraimachi16teirei0302.pdf"
+    },
+    {
+      "name": "令和3年度大刀洗町下水道事業特別会計補正予算(第8号)について",
+      "number": "議案第8号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003826/3_826_2_R4tachiaraimachi16teirei0302.pdf"
+    },
+    {
+      "name": "令和3年度大刀洗町後期高齢者医療保険特別会計補正予算(第3号)",
+      "number": "議案第7号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003826/3_826_2_R4tachiaraimachi16teirei0302.pdf"
+    },
+    {
+      "name": "令和3年度大刀洗町国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第6号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003826/3_826_2_R4tachiaraimachi16teirei0302.pdf"
+    },
+    {
+      "name": "令和3年度大刀洗町一般会計補正予算(第11号)",
+      "number": "議案第5号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003826/3_826_2_R4tachiaraimachi16teirei0302.pdf"
+    },
+    {
+      "name": "大刀洗町国民健康保険条例の一部を改正する条例の制定について",
+      "number": "議案第4号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003826/3_826_2_R4tachiaraimachi16teirei0302.pdf"
+    },
+    {
+      "name": "大刀洗町職員の育児休業等に関する条例の一部を改正する条例の制定",
+      "number": "議案第3号",
+      "source": "https://www.town.tachiarai.fukuoka.jp/kiji003826/3_826_2_R4tachiaraimachi16teirei0302.pdf"
     }
   ]
 }

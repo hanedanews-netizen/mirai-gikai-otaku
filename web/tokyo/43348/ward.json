@@ -4,6 +4,68 @@
   "url": "https://www.town.kumamoto-misato.lg.jp/gyosei/gikai/index.html",
   "sources": [
     {
+      "year": 2026,
+      "title": "令和8年第2回(2月4日)臨時会議決事項(PDFファイル:50.0KB)",
+      "url": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R8_2_rinnjigikatsu.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回(1月9日)臨時会議決事項(PDFファイル:56.1KB)",
+      "url": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R8_1_giketshu.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 10
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回美里町議会定例会議決事項(PDFファイル:98.0KB)",
+      "url": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7_2_teireigiketsu.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回美里町議会定例会議決事項(PDFファイル:112.4KB)",
+      "url": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第2回(5月13日)臨時会議決事項(PDFファイル:54.3KB)",
+      "url": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R6_2rinjigiketsu.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 50
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回(1月18日)臨時会議決事項(PDFファイル:46.0KB)",
+      "url": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R6_1_rinjigiketsu.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 10
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第3回(9月)定例会議決事項(PDFファイル:86.9KB)",
+      "url": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第2回(6月)定例会議決事項(PDFファイル:103.3KB)",
+      "url": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/585_01.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
       "year": 2022,
       "title": "令和4年第4回(12月)美里町議会定例会議決事項/熊本県美里町公式ウェブサイト",
       "url": "https://www.town.kumamoto-misato.lg.jp/gyosei/gikai/4/10/1694.html",
@@ -48,6 +110,441 @@
   "guides": [],
   "checked": "2026-12-27",
   "titleIndex": [
+    {
+      "name": "町道目磨永富線(吉崎橋)橋梁補修工事請負契約の締結について",
+      "number": "議案第11号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R8_2_rinnjigikatsu.pdf"
+    },
+    {
+      "name": "令和7年度美里町一般会計補正予算(第13号)",
+      "number": "議案第10号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R8_2_rinnjigikatsu.pdf"
+    },
+    {
+      "name": "専決処分事項(令和7年度美里町一般会計補正予算(第12号))の報告及び承認を求めることについて",
+      "number": "議案第9号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R8_2_rinnjigikatsu.pdf"
+    },
+    {
+      "name": "令和7年度美里町簡易水道事業会計補正予算(第4号)",
+      "number": "議案第8号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R8_1_giketshu.pdf"
+    },
+    {
+      "name": "令和7年度美里町生活排水事業会計補正予算(第4号)",
+      "number": "議案第7号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R8_1_giketshu.pdf"
+    },
+    {
+      "name": "令和7年度美里町一般会計補正予算(第11号)",
+      "number": "議案第6号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R8_1_giketshu.pdf"
+    },
+    {
+      "name": "美里町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
+      "number": "議案第5号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R8_1_giketshu.pdf"
+    },
+    {
+      "name": "美里町一般職の任期付職員の採用等に関する条例の一部を改正する条例の制定について",
+      "number": "議案第4号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R8_1_giketshu.pdf"
+    },
+    {
+      "name": "美里町長等の給料、諸手当及び旅費に関する条例の一部を改正する条例の制定について",
+      "number": "議案第3号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R8_1_giketshu.pdf"
+    },
+    {
+      "name": "美里町議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "number": "議案第2号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R8_1_giketshu.pdf"
+    },
+    {
+      "name": "美里町一般職の職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "議案第1号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R8_1_giketshu.pdf"
+    },
+    {
+      "name": "美里町立小学校ICT機器(学習者・教職員用端末)購入契約の締結について",
+      "number": "議案第52号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7_2_teireigiketsu.pdf"
+    },
+    {
+      "name": "避難所用パーティション購入契約の締結について",
+      "number": "議案第51号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7_2_teireigiketsu.pdf"
+    },
+    {
+      "name": "町道船津金木線改良工事請負契約の締結について",
+      "number": "議案第50号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7_2_teireigiketsu.pdf"
+    },
+    {
+      "name": "美里町東部地区活性化施設の指定管理者の指定について",
+      "number": "議案第49号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7_2_teireigiketsu.pdf"
+    },
+    {
+      "name": "令和7年度美里町後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第48号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7_2_teireigiketsu.pdf"
+    },
+    {
+      "name": "令和7年度美里町介護保険特別会計補正予算(第1号)",
+      "number": "議案第47号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7_2_teireigiketsu.pdf"
+    },
+    {
+      "name": "令和7年度美里町国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第46号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7_2_teireigiketsu.pdf"
+    },
+    {
+      "name": "令和7年度美里町一般会計補正予算(第3号)",
+      "number": "議案第45号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7_2_teireigiketsu.pdf"
+    },
+    {
+      "name": "美里町砥用B&G海洋センター条例の一部を改正する条例の制定について",
+      "number": "議案第44号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7_2_teireigiketsu.pdf"
+    },
+    {
+      "name": "美里町総合運動公園グラウンド施設条例の一部を改正する条例の制定について",
+      "number": "議案第43号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7_2_teireigiketsu.pdf"
+    },
+    {
+      "name": "美里町防災行政無線機器更新工事請負契約の一部変更について",
+      "number": "議案第35号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "熊本広域行政不服審査会を共同設置する地方公共団体の数の増加及び熊本広域行政不服審査会共同設置規約の変更について",
+      "number": "議案第34号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "令和7年度美里町簡易水道事業会計予算",
+      "number": "議案第33号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "令和7年度美里町生活排水事業会計予算",
+      "number": "議案第32号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "令和7年度美里町後期高齢者医療特別会計予算",
+      "number": "議案第31号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "令和7年度美里町介護保険特別会計予算",
+      "number": "議案第30号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "令和7年度美里町土地取得特別会計予算",
+      "number": "議案第29号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "令和7年度美里町国民健康保険特別会計予算",
+      "number": "議案第28号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "令和7年度美里町一般会計予算",
+      "number": "議案第27号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "令和6年度美里町簡易水道事業会計補正予算(第4号)",
+      "number": "議案第26号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "令和6年度美里町生活排水事業会計補正予算(第4号)",
+      "number": "議案第25号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "令和6年度美里町後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第24号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "令和6年度美里町介護保険特別会計補正予算(第3号)",
+      "number": "議案第23号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "令和6年度美里町土地取得特別会計補正予算(第2号)",
+      "number": "議案第22号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "令和6年度美里町国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第21号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "令和6年度美里町一般会計補正予算(第11号)",
+      "number": "議案第20号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "美里町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議案第19号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "美里町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議案第18号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "美里町布設工事監督者の配置基準及び資格基準並びに水道技術管理者の資格基準に関する条例の一部を改正する条例の制定について",
+      "number": "議案第17号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "美里町指定地域密着型サービスの事業の人員、設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議案第16号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "美里町立社会教育センター条例の一部を改正する条例の制定について",
+      "number": "議案第15号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "美里町道路占用料徴収条例の一部を改正する条例の制定について",
+      "number": "議案第14号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "美里町職員の勤務時間、休暇等に関する条例の一部を改正する条例の制定について",
+      "number": "議案第13号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "美里町職員の分限の手続及び効果に関する条例の一部を改正する条例の制定について",
+      "number": "議案第12号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について",
+      "number": "議案第11号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について",
+      "number": "議案第10号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "美里町子ども・子育て会議条例の制定について",
+      "number": "議案第9号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R7-1-giketsu2.pdf"
+    },
+    {
+      "name": "令和6年度美里町一般会計補正予算(第2号)",
+      "number": "議案第39号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R6_2rinjigiketsu.pdf"
+    },
+    {
+      "name": "専決処分事項(令和6年度美里町一般会計補正予算(第1号))の報告及び承認を求めることについて",
+      "number": "議案第38号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R6_2rinjigiketsu.pdf"
+    },
+    {
+      "name": "専決処分事項(美里町国民健康保険税条例の一部を改正する条例)の報告及び承認を求めることについて",
+      "number": "議案第37号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R6_2rinjigiketsu.pdf"
+    },
+    {
+      "name": "専決処分事項(美里町税条例の一部を改正する条例)の報告及び承認を求めることについて",
+      "number": "議案第36号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R6_2rinjigiketsu.pdf"
+    },
+    {
+      "name": "専決処分事項(令和5年度美里町一般会計補正予算(第10号))の報告及び承認を求めることについて",
+      "number": "議案第35号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R6_2rinjigiketsu.pdf"
+    },
+    {
+      "name": "令和5年度美里町一般会計補正予算(第8号)",
+      "number": "議案第2号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R6_1_rinjigiketsu.pdf"
+    },
+    {
+      "name": "専決処分事項(美里町国民健康保険税条例の一部を改正する条例)の報告及び承認を求めることについて",
+      "number": "議案第1号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/R6_1_rinjigiketsu.pdf"
+    },
+    {
+      "name": "町道路線(内園花定野線)の認定について",
+      "number": "議案第78号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf"
+    },
+    {
+      "name": "町道路線(内園花定野線)の廃止について",
+      "number": "議案第77号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf"
+    },
+    {
+      "name": "公の施設の他の団体の利用に関する協定について",
+      "number": "議案第76号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf"
+    },
+    {
+      "name": "令和5年度美里町簡易水道事業特別会計補正予算(第3号)",
+      "number": "議案第75号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf"
+    },
+    {
+      "name": "令和5年度美里町後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第74号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf"
+    },
+    {
+      "name": "令和5年度美里町生活排水特別会計補正予算(第2号)",
+      "number": "議案第73号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf"
+    },
+    {
+      "name": "令和5年度美里町介護保険特別会計補正予算(第1号)",
+      "number": "議案第72号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf"
+    },
+    {
+      "name": "令和5年度美里町土地取得特別会計補正予算(第1号)",
+      "number": "議案第71号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf"
+    },
+    {
+      "name": "令和5年度美里町国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第70号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf"
+    },
+    {
+      "name": "令和5年度美里町一般会計補正予算(第6号)",
+      "number": "議案第69号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf"
+    },
+    {
+      "name": "令和4年度美里町簡易水道事業特別会計歳入歳出決算の認定について",
+      "number": "議案第68号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf"
+    },
+    {
+      "name": "令和4年度美里町後期高齢者医療特別会計歳入歳出決算の認定について",
+      "number": "議案第67号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf"
+    },
+    {
+      "name": "令和4年度美里町生活排水特別会計歳入歳出決算の認定について",
+      "number": "議案第66号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf"
+    },
+    {
+      "name": "令和4年度美里町介護保険特別会計歳入歳出決算の認定について",
+      "number": "議案第65号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf"
+    },
+    {
+      "name": "令和4年度美里町土地取得特別会計歳入歳出決算の認定について",
+      "number": "議案第64号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf"
+    },
+    {
+      "name": "令和4年度美里町国民健康保険特別会計歳入歳出決算の認定について",
+      "number": "議案第63号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf"
+    },
+    {
+      "name": "令和4年度美里町一般会計歳入歳出決算の認定について",
+      "number": "議案第62号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf"
+    },
+    {
+      "name": "美里町手数料条例の一部を改正する条例の制定について",
+      "number": "議案第61号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf"
+    },
+    {
+      "name": "災害による被害者等に対する国民健康保険税の減免に関する条例の一部を改正する条例の制定について",
+      "number": "議案第60号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf"
+    },
+    {
+      "name": "美里町印鑑の登録及び証明に関する条例の一部を改正する条例の制定について",
+      "number": "議案第59号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf"
+    },
+    {
+      "name": "美里町行政手続等における情報通信の技術の利用に関する条例の一部を改正する条例の制定について",
+      "number": "議案第58号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf"
+    },
+    {
+      "name": "押印の見直しに伴う関係条例の整理に関する条例の制定について",
+      "number": "議案第57号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf"
+    },
+    {
+      "name": "美里町議会基本条例の制定について",
+      "number": "発議第3号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/583-1.pdf"
+    },
+    {
+      "name": "下福良・山出辺地に係る総合整備計画の策定について",
+      "number": "議案第50号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/585_01.pdf"
+    },
+    {
+      "name": "令和5年度美里町簡易水道事業特別会計補正予算(第1号)",
+      "number": "議案第49号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/585_01.pdf"
+    },
+    {
+      "name": "令和5年度美里町生活排水特別会計補正予算(第1号)",
+      "number": "議案第48号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/585_01.pdf"
+    },
+    {
+      "name": "令和5年度美里町一般会計補正予算(第3号)",
+      "number": "議案第47号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/585_01.pdf"
+    },
+    {
+      "name": "美里町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議案第46号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/585_01.pdf"
+    },
+    {
+      "name": "美里町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議案第45号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/585_01.pdf"
+    },
+    {
+      "name": "美里町重度心身障がい者医療費助成に関する条例の一部を改正する条例の制定について",
+      "number": "議案第44号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/585_01.pdf"
+    },
+    {
+      "name": "美里町介護保険条例の一部を改正する条例の制定について",
+      "number": "議案第43号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/585_01.pdf"
+    },
+    {
+      "name": "美里町手数料条例の一部を改正する条例の制定について",
+      "number": "議案第42号",
+      "source": "https://www.town.kumamoto-misato.lg.jp/material/files/group/9/585_01.pdf"
+    },
     {
       "name": "熊本県市町村総合事務組合の共同処理する事務の変更及び規約の一部変更について",
       "number": "議案第29号",

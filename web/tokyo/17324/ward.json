@@ -2,8 +2,65 @@
   "code": "17324",
   "name": "川北町",
   "url": "https://www.town.kawakita.ishikawa.jp/gyosei1/gikai/",
-  "sources": [],
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年6月5日(表紙・議事日程・一覧)",
+      "url": "https://www.town.kawakita.ishikawa.jp/archives/001/202607/令和8年6月5日（表紙・日程・事件）.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年12月2日(表紙・議事日程・一覧)",
+      "url": "https://www.town.kawakita.ishikawa.jp/archives/001/202602/令和7年12月2日（表紙・日程・事件）.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年9月11日(表紙・議事日程・一覧)",
+      "url": "https://www.town.kawakita.ishikawa.jp/archives/001/202511/令和7年9月11日（表紙・日程・事件）.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    }
+  ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "川北町農業委員会委員任命につき同意を求めることについて",
+      "number": "議案第30号",
+      "source": "https://www.town.kawakita.ishikawa.jp/archives/001/202607/令和8年6月5日（表紙・日程・事件）.pdf"
+    },
+    {
+      "name": "財産の購入契約について",
+      "number": "議案第29号",
+      "source": "https://www.town.kawakita.ishikawa.jp/archives/001/202607/令和8年6月5日（表紙・日程・事件）.pdf"
+    },
+    {
+      "name": "川北町空家等の適正管理に関する条例について",
+      "number": "議案第28号",
+      "source": "https://www.town.kawakita.ishikawa.jp/archives/001/202607/令和8年6月5日（表紙・日程・事件）.pdf"
+    },
+    {
+      "name": "川北町固定資産評価審査委員会委員選任につき同意を求めることについて",
+      "number": "議案第55号",
+      "source": "https://www.town.kawakita.ishikawa.jp/archives/001/202602/令和7年12月2日（表紙・日程・事件）.pdf"
+    },
+    {
+      "name": "川北町議会議員選挙及び川北町長選挙における選挙運動の公費負担に関する条例",
+      "number": "議案第49号",
+      "source": "https://www.town.kawakita.ishikawa.jp/archives/001/202602/令和7年12月2日（表紙・日程・事件）.pdf"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "議案第44号",
+      "source": "https://www.town.kawakita.ishikawa.jp/archives/001/202511/令和7年9月11日（表紙・日程・事件）.pdf"
+    }
+  ]
 }

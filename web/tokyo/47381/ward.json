@@ -51,6 +51,13 @@
       "topics": ""
     },
     {
+      "year": 2026,
+      "title": "2026年 議事日程第1号",
+      "url": "https://www.town.taketomi.lg.jp/userfiles/files/03-1-1giji1_1.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "令和7年第4回竹富町議会(12月定例会)|竹富町ホームページ",
       "url": "https://www.town.taketomi.lg.jp/soshiki/gikaijimu/1531964963/1756705995/1763537253/",
@@ -83,6 +90,13 @@
       "sequence": 30
     },
     {
+      "year": 2025,
+      "title": "2025年 議事日程第2号",
+      "url": "https://www.town.taketomi.lg.jp/userfiles/files/03-3giji2.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2024,
       "title": "令和6年第8回竹富町議会(12月定例会)|竹富町ホームページ",
       "url": "https://www.town.taketomi.lg.jp/soshiki/gikaijimu/1531964963/1756704763/1733710130/",
@@ -99,9 +113,32 @@
       "sequence": 60
     },
     {
+      "year": 2024,
+      "title": "2024年 議事日程第2号",
+      "url": "https://www.town.taketomi.lg.jp/userfiles/files/giji2.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2023,
       "title": "令和5年第7回竹富町議会(12月定例会)|竹富町ホームページ",
       "url": "https://www.town.taketomi.lg.jp/soshiki/gikaijimu/1531964963/1756700701/1701906630/",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第7回竹富町議会(12月定例会)議事日程第2号",
+      "url": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/r5_12/r5_12_giji2.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第7回竹富町議会(12月定例会)議事日程第1号",
+      "url": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/r5_12/r5_12_giji1.pdf",
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
@@ -124,6 +161,22 @@
     },
     {
       "year": 2022,
+      "title": "令和4年第7回竹富町議会(12月定例会)議事日程第2号",
+      "url": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/R4_12/r4_12_giji_2.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第7回竹富町議会(12月定例会)議事日程第1号",
+      "url": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/R4_12/r4_12_giji_1.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
       "title": "令和4年第2回竹富町議会(3月定例会)|竹富町ホームページ",
       "url": "https://www.town.taketomi.lg.jp/soshiki/gikaijimu/1531964963/1756699415/1644823432/",
       "checked": "2026-12-27",
@@ -133,5 +186,297 @@
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "竹富町子ども・子育て会議条例の一部を改正する条例",
+      "number": "議案第81号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/03-1-1giji1_1.pdf"
+    },
+    {
+      "name": "竹富町職員の給与に関する条例の一部を改正する条例",
+      "number": "議案第80号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/03-1-1giji1_1.pdf"
+    },
+    {
+      "name": "西表島世界遺産センターの指定管理者の指定について",
+      "number": "議案第79号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/03-1-1giji1_1.pdf"
+    },
+    {
+      "name": "石垣市・竹富町における介護認定審査会に関する事務の委託について",
+      "number": "議案第78号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/03-1-1giji1_1.pdf"
+    },
+    {
+      "name": "鳩間辺地総合整備計画の一部変更について",
+      "number": "議案第77号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/03-1-1giji1_1.pdf"
+    },
+    {
+      "name": "西表辺地総合整備計画の一部変更について",
+      "number": "議案第76号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/03-1-1giji1_1.pdf"
+    },
+    {
+      "name": "小浜辺地総合整備計画の一部変更について",
+      "number": "議案第75号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/03-1-1giji1_1.pdf"
+    },
+    {
+      "name": "竹富町過疎地域持続的発展計画の一部変更について",
+      "number": "議案第74号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/03-1-1giji1_1.pdf"
+    },
+    {
+      "name": "令和8年度竹富町簡易水道事業特別会計補正予算(第3号)",
+      "number": "議案第73号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/03-1-1giji1_1.pdf"
+    },
+    {
+      "name": "令和8年度竹富町介護保険事業特別会計補正予算(第3号)",
+      "number": "議案第72号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/03-1-1giji1_1.pdf"
+    },
+    {
+      "name": "令和8年度竹富町国民健康保険税特別会計補正予算(第2号)",
+      "number": "議案第71号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/03-1-1giji1_1.pdf"
+    },
+    {
+      "name": "令和8年度竹富町一般会計補正予算(第7号)",
+      "number": "議案第70号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/03-1-1giji1_1.pdf"
+    },
+    {
+      "name": "会期の決定について",
+      "number": "第2",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/03-1-1giji1_1.pdf"
+    },
+    {
+      "name": "会議録署名人の指名について",
+      "number": "第1",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/03-1-1giji1_1.pdf"
+    },
+    {
+      "name": "令和7年度竹富町一般会計補正予算(第1号)",
+      "number": "議案第42号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/03-3giji2.pdf"
+    },
+    {
+      "name": "令和6年度竹富町一般会計補正予算(第6号)",
+      "number": "議案第58号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/giji2.pdf"
+    },
+    {
+      "name": "西表辺地総合計画の一部変更について",
+      "number": "議案第85号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/r5_12/r5_12_giji2.pdf"
+    },
+    {
+      "name": "竹富町青少年問題協議会条例等を廃止する条例",
+      "number": "議案第84号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/r5_12/r5_12_giji2.pdf"
+    },
+    {
+      "name": "竹富町準景観地区条例の一部を改正する条例",
+      "number": "議案第83号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/r5_12/r5_12_giji2.pdf"
+    },
+    {
+      "name": "竹富町学校設置条例の一部を改正する条例",
+      "number": "議案第82号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/r5_12/r5_12_giji2.pdf"
+    },
+    {
+      "name": "竹富町立学校設置条例の一部を改正する条例",
+      "number": "議案第82号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/r5_12/r5_12_giji1.pdf"
+    },
+    {
+      "name": "竹富町職員定数条例の一部を改正する条例",
+      "number": "議案第81号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/r5_12/r5_12_giji2.pdf"
+    },
+    {
+      "name": "竹富町職員の給与に関する条例の一部を改正する条例",
+      "number": "議案第80号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/r5_12/r5_12_giji2.pdf"
+    },
+    {
+      "name": "竹富町国民健康保険条例の一部を改正する条例",
+      "number": "議案第78号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/r5_12/r5_12_giji2.pdf"
+    },
+    {
+      "name": "竹富町簡易水道事業の設置等に関する条例及び竹富町下水道事業の設置等に関する条例の施行に伴う関係条例の整備に関する条例",
+      "number": "議案第77号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/r5_12/r5_12_giji2.pdf"
+    },
+    {
+      "name": "竹富町下水道事業の剰余金の処分等に関する条例",
+      "number": "議案第76号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/r5_12/r5_12_giji2.pdf"
+    },
+    {
+      "name": "竹富町簡易水道事業の剰余金の処分等に関する条例",
+      "number": "議案第75号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/r5_12/r5_12_giji2.pdf"
+    },
+    {
+      "name": "竹富町下水道事業の設置等に関する条例",
+      "number": "議案第74号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/r5_12/r5_12_giji2.pdf"
+    },
+    {
+      "name": "竹富町簡易水道事業の設置等に関する条例",
+      "number": "議案第73号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/r5_12/r5_12_giji2.pdf"
+    },
+    {
+      "name": "令和5年度竹富町農業集落排水事業特別会計補正予算(第3号)",
+      "number": "議案第72号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/r5_12/r5_12_giji2.pdf"
+    },
+    {
+      "name": "令和5年度竹富町下水道事業特別会計補正予算(第3号)",
+      "number": "議案第71号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/r5_12/r5_12_giji2.pdf"
+    },
+    {
+      "name": "令和5年度竹富町水道事業特別会計補正予算(第3号)",
+      "number": "議案第70号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/r5_12/r5_12_giji2.pdf"
+    },
+    {
+      "name": "令和5年度竹富町介護保険事業特別会計補正予算(第2号)",
+      "number": "議案第69号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/r5_12/r5_12_giji2.pdf"
+    },
+    {
+      "name": "令和5年度竹富町国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議案第68号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/r5_12/r5_12_giji2.pdf"
+    },
+    {
+      "name": "令和5年度竹富町一般会計補正予算(第4号)",
+      "number": "議案第67号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/r5_12/r5_12_giji2.pdf"
+    },
+    {
+      "name": "会期の決定について",
+      "number": "第2",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/r5_12/r5_12_giji1.pdf"
+    },
+    {
+      "name": "会議録署名議員の指名について",
+      "number": "第1",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/r5_12/r5_12_giji1.pdf"
+    },
+    {
+      "name": "新たに生じた土地の確認及び字の区域の変更について",
+      "number": "議案第99号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/R4_12/r4_12_giji_2.pdf"
+    },
+    {
+      "name": "竹富町過疎地域持続的発展計画の一部変更について",
+      "number": "議案第98号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/R4_12/r4_12_giji_2.pdf"
+    },
+    {
+      "name": "波照間辺地総合整備計画の一部変更について",
+      "number": "議案第97号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/R4_12/r4_12_giji_2.pdf"
+    },
+    {
+      "name": "西表辺地総合整備計画の一部変更について",
+      "number": "議案第96号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/R4_12/r4_12_giji_2.pdf"
+    },
+    {
+      "name": "小浜辺地総合整備計画の一部変更について",
+      "number": "議案第95号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/R4_12/r4_12_giji_2.pdf"
+    },
+    {
+      "name": "竹富町介護給付費等準備基金条例の一部を改正する条例",
+      "number": "議案第94号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/R4_12/r4_12_giji_2.pdf"
+    },
+    {
+      "name": "竹富町職員の高齢者部分休業に関する条例",
+      "number": "議案第93号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/R4_12/r4_12_giji_2.pdf"
+    },
+    {
+      "name": "地方公務員法の一部を改正する法律の施行に伴う関係条例の整備に関する条例",
+      "number": "議案第92号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/R4_12/r4_12_giji_2.pdf"
+    },
+    {
+      "name": "竹富町職員の定年等に関する条例の一部を改正する条例",
+      "number": "議案第91号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/R4_12/r4_12_giji_2.pdf"
+    },
+    {
+      "name": "竹富町職員特殊勤務手当支給条例の一部を改正する条例",
+      "number": "議案第90号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/R4_12/r4_12_giji_2.pdf"
+    },
+    {
+      "name": "竹富町職員の給与に関する条例等の一部を改正する条例",
+      "number": "議案第89号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/R4_12/r4_12_giji_2.pdf"
+    },
+    {
+      "name": "令和4年度竹富町農業集落排水事業特別会計補正予算(第3号)",
+      "number": "議案第88号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/R4_12/r4_12_giji_2.pdf"
+    },
+    {
+      "name": "令和4年度竹富町下水道事業特別会計補正予算(第3号)",
+      "number": "議案第87号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/R4_12/r4_12_giji_2.pdf"
+    },
+    {
+      "name": "令和4年度竹富町水道事業特別会計補正予算(第4号)",
+      "number": "議案第86号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/R4_12/r4_12_giji_2.pdf"
+    },
+    {
+      "name": "令和4年度竹富町介護保険事業特別会計補正予算(第2号)",
+      "number": "議案第85号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/R4_12/r4_12_giji_2.pdf"
+    },
+    {
+      "name": "令和4年度竹富町後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第84号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/R4_12/r4_12_giji_2.pdf"
+    },
+    {
+      "name": "令和4年度竹富町国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議案第83号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/R4_12/r4_12_giji_2.pdf"
+    },
+    {
+      "name": "令和4年度竹富町一般会計補正予算(第10号)",
+      "number": "議案第82号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/R4_12/r4_12_giji_2.pdf"
+    },
+    {
+      "name": "会期の決定について",
+      "number": "第2",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/R4_12/r4_12_giji_1.pdf"
+    },
+    {
+      "name": "会議録署名議員の指名について",
+      "number": "第1",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/R4_12/r4_12_giji_1.pdf"
+    },
+    {
+      "name": "竹富町議会会議規則の一部を改正する規則",
+      "number": "発議第1号",
+      "source": "https://www.town.taketomi.lg.jp/userfiles/files/page/gikai/R4_12/r4_12_giji_1.pdf"
+    }
+  ]
 }

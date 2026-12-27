@@ -90,12 +90,33 @@
       "sequence": 30
     },
     {
+      "year": 2023,
+      "title": "令和5年第4回定例会(PDF:98KB)",
+      "url": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r5-12kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第3回定例会(PDF:106KB)",
+      "url": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r5-9kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "豊前市公式ホームページ/令和4年第4回定例会",
       "url": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/gijiroku_r4_4.html",
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第7回定例会(PDF:116KB)",
+      "url": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r4-7kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -331,6 +352,96 @@
       "name": "令和6年度豊前市一般会計補正予算(第3号)",
       "number": "",
       "source": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r6-6kekka.pdf"
+    },
+    {
+      "name": "令和5年度豊前市一般会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r5-12kekka.pdf"
+    },
+    {
+      "name": "令和5年度豊前市一般会計補正予算(第5号)",
+      "number": "",
+      "source": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r5-12kekka.pdf"
+    },
+    {
+      "name": "令和5年度豊前市一般会計補正予算(第6号)",
+      "number": "",
+      "source": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r5-12kekka.pdf"
+    },
+    {
+      "name": "令和5年度豊前市一般会計補正予算(第7号)",
+      "number": "",
+      "source": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r5-12kekka.pdf"
+    },
+    {
+      "name": "令和4年度豊前市東部地区工業用水道事業会計決算の認定について",
+      "number": "議案第48号",
+      "source": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r5-9kekka.pdf"
+    },
+    {
+      "name": "令和4年度豊前市公共下水道事業会計決算の認定について",
+      "number": "議案第47号",
+      "source": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r5-9kekka.pdf"
+    },
+    {
+      "name": "令和4年度豊前市水道事業会計決算の認定について",
+      "number": "議案第46号",
+      "source": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r5-9kekka.pdf"
+    },
+    {
+      "name": "令和4年度豊前市バス事業特別会計歳入歳出決算の認定について",
+      "number": "議案第45号",
+      "source": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r5-9kekka.pdf"
+    },
+    {
+      "name": "令和4年度豊前市営駐車場事業特別会計歳入歳出決算の認定について",
+      "number": "議案第44号",
+      "source": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r5-9kekka.pdf"
+    },
+    {
+      "name": "令和4年度豊前市住宅新築資金等貸付事業特別会計歳入歳出決算の認定について",
+      "number": "議案第43号",
+      "source": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r5-9kekka.pdf"
+    },
+    {
+      "name": "令和4年度豊前市後期高齢者医療事業特別会計歳入歳出決算の認定について",
+      "number": "議案第42号",
+      "source": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r5-9kekka.pdf"
+    },
+    {
+      "name": "令和4年度豊前市国民健康保険事業特別会計歳入歳出決算の認定について",
+      "number": "議案第41号",
+      "source": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r5-9kekka.pdf"
+    },
+    {
+      "name": "令和4年度豊前市一般会計歳入歳出決算の認定について",
+      "number": "議案第40号",
+      "source": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r5-9kekka.pdf"
+    },
+    {
+      "name": "令和5年度豊前市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "議案第39号",
+      "source": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r5-9kekka.pdf"
+    },
+    {
+      "name": "令和5年度豊前市一般会計補正予算(第3号)",
+      "number": "議第38号",
+      "source": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r5-9kekka.pdf"
+    },
+    {
+      "name": "豊前市印鑑条例の一部改正について",
+      "number": "議案第37号",
+      "source": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r5-9kekka.pdf"
+    },
+    {
+      "name": "令和4年度豊前市一般会計補正予算(第8号)",
+      "number": "",
+      "source": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r4-7kekka.pdf"
+    },
+    {
+      "name": "令和4年度豊前市一般会計補正予算(第9号)",
+      "number": "",
+      "source": "https://www.city.buzen.lg.jp/senkyo-gikai/gikai/documents/r4-7kekka.pdf"
     }
   ]
 }

@@ -4,9 +4,30 @@
   "url": "https://www.city.nonoichi.lg.jp/life/4/40/",
   "sources": [
     {
+      "year": 2026,
+      "title": "2026年 議案[PDFファイル/206KB]",
+      "url": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 議案[PDFファイル/179KB]",
+      "url": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45109.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "令和7年議決結果-野々市市ホームページ",
       "url": "https://www.city.nonoichi.lg.jp/site/sub-gikai/65391.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年議決結果-野々市市ホームページ 議案[PDFファイル/179KB]",
+      "url": "https://www.city.nonoichi.lg.jp/uploaded/attachment/42429.pdf",
       "checked": "2026-12-27",
       "topics": ""
     },
@@ -18,9 +39,23 @@
       "topics": ""
     },
     {
+      "year": 2024,
+      "title": "令和6年議決結果-野々市市ホームページ 議案[PDFファイル/190KB]",
+      "url": "https://www.city.nonoichi.lg.jp/uploaded/attachment/38582.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2023,
       "title": "令和5年議決結果-野々市市ホームページ",
       "url": "https://www.city.nonoichi.lg.jp/site/sub-gikai/57146.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年議決結果-野々市市ホームページ 議案[PDFファイル/180KB]",
+      "url": "https://www.city.nonoichi.lg.jp/uploaded/attachment/37796.pdf",
       "checked": "2026-12-27",
       "topics": ""
     },
@@ -30,9 +65,573 @@
       "url": "https://www.city.nonoichi.lg.jp/site/sub-gikai/57144.html",
       "checked": "2026-12-27",
       "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "2022年 議案[PDFファイル/155KB]",
+      "url": "https://www.city.nonoichi.lg.jp/uploaded/attachment/30577.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8年度野々市市一般会計補正予算(第4号)について",
+      "number": "議案第86号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "公の施設に係る指定管理者の指定について",
+      "number": "議案第85号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "フレイル予防センター条例について",
+      "number": "議案第84号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "つばきの杜ののいち条例について",
+      "number": "議案第83号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "野々市市椿のまち条例について",
+      "number": "議案第82号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "野々市市都市公園条例の一部を改正する条例について",
+      "number": "議案第81号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "野々市市道路占用料条例の一部を改正する条例について",
+      "number": "議案第80号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "野々市市地域経済牽引事業の促進による地域の成長発展の基盤強化に関する法律第9条第1項の規定に基づく準則を定める条例の一部を改正する条例について",
+      "number": "議案第79号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "野々市市心身障害者医療費の助成に関する条例等の一部を改正する条例について",
+      "number": "議案第78号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "野々市市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第77号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "野々市市児童館条例の一部を改正する条例について",
+      "number": "議案第76号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "野々市市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第75号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "野々市市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第74号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "野々市市保育所設置条例の一部を改正する条例について",
+      "number": "議案第73号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "野々市市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
+      "number": "議案第72号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "一般職の職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案第71号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "野々市市長及び副市長の給与に関する条例及び野々市市教育委員会教育長の給与、勤務時間その他の勤務条件及び職務専念義務の特例に関する条例の一部を改正する条例について",
+      "number": "議案第70号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "野々市市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について",
+      "number": "議案第69号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
+      "number": "議案第68号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "令和8年度野々市市水道事業会計補正予算(第1号)について",
+      "number": "議案第67号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "令和8年度野々市市介護保険特別会計補正予算(第1号)について",
+      "number": "議案第66号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "令和8年度野々市市後期高齢者医療特別会計補正予算(第1号)について",
+      "number": "議案第65号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "令和8年度野々市市国民健康保険特別会計補正予算(第1号)について",
+      "number": "議案第64号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "令和8年度野々市市一般会計補正予算(第3号)について",
+      "number": "議案第63号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45916.pdf"
+    },
+    {
+      "name": "野々市市教育委員会委員の任命につき同意を求めることについて",
+      "number": "議案第62号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45109.pdf"
+    },
+    {
+      "name": "野々市市教育委員会委員の任命につき同意を求めることについて",
+      "number": "議案第61号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45109.pdf"
+    },
+    {
+      "name": "野々市市公平委員会委員の選任につき同意を求めることについて",
+      "number": "議案第60号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45109.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議案第59号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45109.pdf"
+    },
+    {
+      "name": "市道路線の廃止について",
+      "number": "議案第58号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45109.pdf"
+    },
+    {
+      "name": "地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例について",
+      "number": "議案第57号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45109.pdf"
+    },
+    {
+      "name": "野々市市指定地域密着型サービスの事業の人員、設備及び運営に関する基準を定める条例等の一部を改正する条例について",
+      "number": "議案第56号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45109.pdf"
+    },
+    {
+      "name": "非常勤の特別職の職員の報酬及び費用弁償に関する条例の一部を改正する条例について",
+      "number": "議案第55号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45109.pdf"
+    },
+    {
+      "name": "野々市市防災会議条例の一部を改正する条例について",
+      "number": "議案第54号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45109.pdf"
+    },
+    {
+      "name": "野々市市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について",
+      "number": "議案第53号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45109.pdf"
+    },
+    {
+      "name": "令和7年度野々市市公共下水道事業会計決算認定について",
+      "number": "議案第52号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45109.pdf"
+    },
+    {
+      "name": "令和7年度野々市市水道事業会計決算認定について",
+      "number": "議案第51号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45109.pdf"
+    },
+    {
+      "name": "令和7年度野々市市水道事業会計未処分利益剰余金の処分について",
+      "number": "議案第50号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45109.pdf"
+    },
+    {
+      "name": "令和7年度野々市市介護保険特別会計歳入歳出決算認定について",
+      "number": "議案第49号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45109.pdf"
+    },
+    {
+      "name": "令和7年度野々市市後期高齢者医療特別会計歳入歳出決算認定について",
+      "number": "議案第48号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45109.pdf"
+    },
+    {
+      "name": "令和7年度野々市市国民健康保険特別会計歳入歳出決算認定について",
+      "number": "議案第47号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45109.pdf"
+    },
+    {
+      "name": "令和7年度野々市市一般会計歳入歳出決算認定について",
+      "number": "議案第46号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45109.pdf"
+    },
+    {
+      "name": "令和8年度野々市市一般会計補正予算(第2号)について",
+      "number": "議案第45号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/45109.pdf"
+    },
+    {
+      "name": "野々市市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
+      "number": "議案第76号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/42429.pdf"
+    },
+    {
+      "name": "一般職の職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案第75号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/42429.pdf"
+    },
+    {
+      "name": "野々市市議会議員の議員報酬及び費用弁償等に関する条例等の一部を改正する条例について",
+      "number": "議案第74号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/42429.pdf"
+    },
+    {
+      "name": "一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
+      "number": "議案第73号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/42429.pdf"
+    },
+    {
+      "name": "令和7年度野々市市一般会計補正予算(第4号)について",
+      "number": "議案第72号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/42429.pdf"
+    },
+    {
+      "name": "野々市市いじめ防止条例について",
+      "number": "議案第71号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/42429.pdf"
+    },
+    {
+      "name": "野々市市建築関係手数料条例の一部を改正する条例について",
+      "number": "議案第70号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/42429.pdf"
+    },
+    {
+      "name": "野々市市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第69号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/42429.pdf"
+    },
+    {
+      "name": "野々市市児童館条例の一部を改正する条例について",
+      "number": "議案第68号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/42429.pdf"
+    },
+    {
+      "name": "野々市市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第67号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/42429.pdf"
+    },
+    {
+      "name": "野々市市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第66号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/42429.pdf"
+    },
+    {
+      "name": "野々市市国民健康保険税条例及び野々市市後期高齢者医療に関する条例の一部を改正する条例について",
+      "number": "議案第65号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/42429.pdf"
+    },
+    {
+      "name": "職員の特殊勤務手当条例の一部を改正する条例について",
+      "number": "議案第64号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/42429.pdf"
+    },
+    {
+      "name": "令和7年度野々市市公共下水道事業会計補正予算(第1号)について",
+      "number": "議案第62号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/42429.pdf"
+    },
+    {
+      "name": "令和7年度野々市市介護保険特別会計補正予算(第1号)について",
+      "number": "議案第61号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/42429.pdf"
+    },
+    {
+      "name": "令和7年度野々市市後期高齢者医療特別会計補正予算(第1号)について",
+      "number": "議案第60号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/42429.pdf"
+    },
+    {
+      "name": "令和7年度野々市市国民健康保険特別会計補正予算(第1号)について",
+      "number": "議案第59号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/42429.pdf"
+    },
+    {
+      "name": "令和7年度野々市市一般会計補正予算(第3号)について",
+      "number": "議案第58号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/42429.pdf"
+    },
+    {
+      "name": "野々市市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
+      "number": "議案第82号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/38582.pdf"
+    },
+    {
+      "name": "一般職の職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案第81号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/38582.pdf"
+    },
+    {
+      "name": "野々市市議会議員の議員報酬及び費用弁償等に関する条例等の一部を改正する条例について",
+      "number": "議案第80号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/38582.pdf"
+    },
+    {
+      "name": "一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
+      "number": "議案第79号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/38582.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議案第78号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/38582.pdf"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "議案第77号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/38582.pdf"
+    },
+    {
+      "name": "野々市市ひとり親家庭等医療費助成に関する条例の一部を改正する条例について",
+      "number": "議案第74号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/38582.pdf"
+    },
+    {
+      "name": "野々市市手数料条例の一部を改正する条例について",
+      "number": "議案第73号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/38582.pdf"
+    },
+    {
+      "name": "一般職の職員の給与に関する条例及び野々市市企業職員の給与の種類及び基準に関する条例の一部を改正する条例について",
+      "number": "議案第72号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/38582.pdf"
+    },
+    {
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例について",
+      "number": "議案第70号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/38582.pdf"
+    },
+    {
+      "name": "野々市市公告式条例の一部を改正する条例について",
+      "number": "議案第69号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/38582.pdf"
+    },
+    {
+      "name": "令和6年度野々市市水道事業会計補正予算(第1号)について",
+      "number": "議案第68号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/38582.pdf"
+    },
+    {
+      "name": "令和6年度野々市市介護保険特別会計補正予算(第1号)について",
+      "number": "議案第67号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/38582.pdf"
+    },
+    {
+      "name": "令和6年度野々市市後期高齢者医療特別会計補正予算(第1号)について",
+      "number": "議案第66号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/38582.pdf"
+    },
+    {
+      "name": "令和6年度野々市市国民健康保険特別会計補正予算(第1号)について",
+      "number": "議案第65号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/38582.pdf"
+    },
+    {
+      "name": "令和6年度野々市市一般会計補正予算(第5号)について",
+      "number": "議案第64号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/38582.pdf"
+    },
+    {
+      "name": "専決処分(令和6年度野々市市一般会計補正予算第4号)の承認について",
+      "number": "議案第63号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/38582.pdf"
+    },
+    {
+      "name": "野々市市手数料条例の一部を改正する条例について",
+      "number": "議案第83号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/37796.pdf"
+    },
+    {
+      "name": "野々市市の区域内で白山市長が市道を認定することの承諾について",
+      "number": "議案第82号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/37796.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議案第81号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/37796.pdf"
+    },
+    {
+      "name": "市道路線の廃止について",
+      "number": "議案第80号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/37796.pdf"
+    },
+    {
+      "name": "公の施設に係る指定管理者の指定について",
+      "number": "議案第79号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/37796.pdf"
+    },
+    {
+      "name": "野々市市都市公園条例の一部を改正する条例について",
+      "number": "議案第78号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/37796.pdf"
+    },
+    {
+      "name": "野々市市道路占用料条例の一部を改正する条例について",
+      "number": "議案第77号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/37796.pdf"
+    },
+    {
+      "name": "野々市市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第76号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/37796.pdf"
+    },
+    {
+      "name": "野々市市国民健康保険税条例の一部を改正する条例について",
+      "number": "議案第75号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/37796.pdf"
+    },
+    {
+      "name": "野々市市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
+      "number": "議案第74号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/37796.pdf"
+    },
+    {
+      "name": "一般職の職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案第73号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/37796.pdf"
+    },
+    {
+      "name": "野々市市議会議員の議員報酬及び費用弁償等に関する条例等の一部を改正する条例について",
+      "number": "議案第72号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/37796.pdf"
+    },
+    {
+      "name": "一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
+      "number": "議案第71号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/37796.pdf"
+    },
+    {
+      "name": "令和5年度野々市市墓地特別会計補正予算(第1号)について",
+      "number": "議案第70号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/37796.pdf"
+    },
+    {
+      "name": "令和5年度野々市市介護保険特別会計補正予算(第2号)について",
+      "number": "議案第69号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/37796.pdf"
+    },
+    {
+      "name": "令和5年度野々市市後期高齢者医療特別会計補正予算(第1号)について",
+      "number": "議案第68号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/37796.pdf"
+    },
+    {
+      "name": "令和5年度野々市市国民健康保険特別会計補正予算(第1号)について",
+      "number": "議案第67号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/37796.pdf"
+    },
+    {
+      "name": "令和5年度野々市市一般会計補正予算(第6号)について",
+      "number": "議案第66号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/37796.pdf"
+    },
+    {
+      "name": "令和5年度野々市市一般会計補正予算(第5号)について",
+      "number": "議案第65号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/37796.pdf"
+    },
+    {
+      "name": "令和4年度野々市市一般会計補正予算(第7号)について",
+      "number": "議案第75号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/30577.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議案第74号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/30577.pdf"
+    },
+    {
+      "name": "財産の無償貸付について",
+      "number": "議案第73号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/30577.pdf"
+    },
+    {
+      "name": "職員の降給に関する条例について",
+      "number": "議案第72号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/30577.pdf"
+    },
+    {
+      "name": "地方公務員法の一部を改正する法律の施行に伴う関係条例の整備に関する条例について",
+      "number": "議案第71号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/30577.pdf"
+    },
+    {
+      "name": "野々市市消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例について",
+      "number": "議案第70号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/30577.pdf"
+    },
+    {
+      "name": "野々市市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
+      "number": "議案第69号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/30577.pdf"
+    },
+    {
+      "name": "一般職の職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案第68号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/30577.pdf"
+    },
+    {
+      "name": "野々市市議会議員の議員報酬及び費用弁償等に関する条例等の一部を改正する条例について",
+      "number": "議案第67号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/30577.pdf"
+    },
+    {
+      "name": "一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
+      "number": "議案第66号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/30577.pdf"
+    },
+    {
+      "name": "令和4年度野々市市墓地特別会計補正予算(第1号)について",
+      "number": "議案第65号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/30577.pdf"
+    },
+    {
+      "name": "令和4年度野々市市介護保険特別会計補正予算(第2号)について",
+      "number": "議案第64号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/30577.pdf"
+    },
+    {
+      "name": "令和4年度野々市市後期高齢者医療特別会計補正予算(第1号)について",
+      "number": "議案第63号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/30577.pdf"
+    },
+    {
+      "name": "令和4年度野々市市国民健康保険特別会計補正予算(第1号)について",
+      "number": "議案第62号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/30577.pdf"
+    },
+    {
+      "name": "令和4年度野々市市一般会計補正予算(第6号)について",
+      "number": "議案第61号",
+      "source": "https://www.city.nonoichi.lg.jp/uploaded/attachment/30577.pdf"
+    }
+  ]
 }

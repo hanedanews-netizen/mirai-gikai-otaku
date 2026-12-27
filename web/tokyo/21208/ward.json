@@ -50,6 +50,14 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "みずなみ議会ちゃんねる。No.72令和7年8月1日号(令和7年6月定例会)(PDF10.3MB)",
+      "url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/411/no72.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 80
     }
   ],
   "bills": [],
@@ -185,6 +193,21 @@
       "name": "瑞浪市職員の旅費に関する条例の制定について",
       "number": "議第5号",
       "source": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/004/735/kekka.pdf"
+    },
+    {
+      "name": "令和7年度瑞浪市一般会計補正予算(第2号)",
+      "number": "議第46号",
+      "source": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/411/no72.pdf"
+    },
+    {
+      "name": "瑞浪市国民健康保険条例の一部を改正する条例の制定について",
+      "number": "議第42号",
+      "source": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/411/no72.pdf"
+    },
+    {
+      "name": "瑞浪市税条例の一部を改正する条例の制定について",
+      "number": "議第41号",
+      "source": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/411/no72.pdf"
     }
   ]
 }

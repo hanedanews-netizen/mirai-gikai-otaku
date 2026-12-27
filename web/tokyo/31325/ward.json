@@ -114,6 +114,22 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年12月定例会 議会議決一覧表(PDFファイル:56.2KB)",
+      "url": "https://www.town.wakasa.tottori.jp/material/files/group/2/83737655.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年11月臨時会 議会議決一覧表(PDFファイル:64.0KB)",
+      "url": "https://www.town.wakasa.tottori.jp/material/files/group/2/18186086.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
     }
   ],
   "bills": [],
@@ -249,6 +265,36 @@
       "name": "令和5年度若桜町一般会計補正予算(第4号)",
       "number": "議案第106号",
       "source": "https://www.town.wakasa.tottori.jp/material/files/group/2/2310031.pdf"
+    },
+    {
+      "name": "工事請負契約の変更契約の締結について",
+      "number": "議案第87号",
+      "source": "https://www.town.wakasa.tottori.jp/material/files/group/2/83737655.pdf"
+    },
+    {
+      "name": "若桜町表彰条例の一部改正について",
+      "number": "議案第83号",
+      "source": "https://www.town.wakasa.tottori.jp/material/files/group/2/83737655.pdf"
+    },
+    {
+      "name": "令和4年度若桜町一般会計補正予算(第6号)",
+      "number": "議案第81号",
+      "source": "https://www.town.wakasa.tottori.jp/material/files/group/2/83737655.pdf"
+    },
+    {
+      "name": "若桜町使用料徴収条例の一部改正について",
+      "number": "議案第77号",
+      "source": "https://www.town.wakasa.tottori.jp/material/files/group/2/18186086.pdf"
+    },
+    {
+      "name": "若桜町職員の給与に関する条例の一部改正について",
+      "number": "議案第76号",
+      "source": "https://www.town.wakasa.tottori.jp/material/files/group/2/18186086.pdf"
+    },
+    {
+      "name": "令和4年度若桜町一般会計補正予算(第5号)",
+      "number": "議案第72号",
+      "source": "https://www.town.wakasa.tottori.jp/material/files/group/2/18186086.pdf"
     }
   ]
 }

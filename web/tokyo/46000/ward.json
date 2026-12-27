@@ -108,9 +108,24 @@
       "sequence": 20
     },
     {
+      "year": 2023,
+      "title": "鹿児島県議会/令和5年第4回定例会議案",
+      "url": "https://www.pref.kagoshima.jp/ha01/gikai/teireikai/tyokkinn/r5_4kai/gian.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "鹿児島県議会/令和4年第4回定例会(令和4年11月29日~12月20日)",
       "url": "https://www.pref.kagoshima.jp/aa02/gikai/koremade/r0404/index.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2022,
+      "title": "鹿児島県議会/令和4年11月臨時会議案",
+      "url": "https://www.pref.kagoshima.jp/aa02/gikai/koremade/r0411rinji/gian.html",
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 110
@@ -272,6 +287,61 @@
       "name": "令和6年度鹿児島県一般会計補正予算(第4号)",
       "number": "議案第96号",
       "source": "https://www.pref.kagoshima.jp/aa02/gikai/koremade/r0604/documents/118294_20250307150728-1.pdf"
+    },
+    {
+      "name": "令和5年度鹿児島県一般会計補正予算(第6号)",
+      "number": "議案第132号",
+      "source": "https://www.pref.kagoshima.jp/ha01/gikai/teireikai/tyokkinn/r5_4kai/gian.html"
+    },
+    {
+      "name": "令和5年度鹿児島県工業用水道事業特別会計補正予算(第1号)",
+      "number": "議案第110号",
+      "source": "https://www.pref.kagoshima.jp/ha01/gikai/teireikai/tyokkinn/r5_4kai/gian.html"
+    },
+    {
+      "name": "令和5年度鹿児島県病院事業特別会計補正予算(第2号)",
+      "number": "議案第109号",
+      "source": "https://www.pref.kagoshima.jp/ha01/gikai/teireikai/tyokkinn/r5_4kai/gian.html"
+    },
+    {
+      "name": "令和5年度鹿児島県国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議案第108号",
+      "source": "https://www.pref.kagoshima.jp/ha01/gikai/teireikai/tyokkinn/r5_4kai/gian.html"
+    },
+    {
+      "name": "令和5年度鹿児島県就農支援資金貸付事業特別会計補正予算(第1号)",
+      "number": "議案第107号",
+      "source": "https://www.pref.kagoshima.jp/ha01/gikai/teireikai/tyokkinn/r5_4kai/gian.html"
+    },
+    {
+      "name": "令和5年度鹿児島県沿岸漁業改善資金貸付事業特別会計補正予算(第1号)",
+      "number": "議案第106号",
+      "source": "https://www.pref.kagoshima.jp/ha01/gikai/teireikai/tyokkinn/r5_4kai/gian.html"
+    },
+    {
+      "name": "令和5年度鹿児島県中小企業支援資金貸付事業特別会計補正予算(第1号)",
+      "number": "議案第105号",
+      "source": "https://www.pref.kagoshima.jp/ha01/gikai/teireikai/tyokkinn/r5_4kai/gian.html"
+    },
+    {
+      "name": "令和5年度鹿児島県母子父子寡婦福祉資金貸付事業特別会計補正予算(第1号)",
+      "number": "議案第104号",
+      "source": "https://www.pref.kagoshima.jp/ha01/gikai/teireikai/tyokkinn/r5_4kai/gian.html"
+    },
+    {
+      "name": "令和5年度鹿児島県港湾整備事業特別会計補正予算(第1号)",
+      "number": "議案第103号",
+      "source": "https://www.pref.kagoshima.jp/ha01/gikai/teireikai/tyokkinn/r5_4kai/gian.html"
+    },
+    {
+      "name": "令和5年度鹿児島県一般会計補正予算(第5号)",
+      "number": "議案第102号",
+      "source": "https://www.pref.kagoshima.jp/ha01/gikai/teireikai/tyokkinn/r5_4kai/gian.html"
+    },
+    {
+      "name": "令和4年度鹿児島県一般会計補正予算(第5号)",
+      "number": "議案第80号",
+      "source": "https://www.pref.kagoshima.jp/aa02/gikai/koremade/r0411rinji/gian.html"
     }
   ]
 }

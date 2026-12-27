@@ -2,8 +2,641 @@
   "code": "23207",
   "name": "豊川市",
   "url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/index.html",
-  "sources": [],
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年第4回定例会/豊川市",
+      "url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第4回定例会/豊川市",
+      "url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第4回定例会/豊川市",
+      "url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/6/19147.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第4回定例会/豊川市",
+      "url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/5/16022.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会/豊川市",
+      "url": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/4/16016.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    }
+  ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "豊川市役所ネットワークシステム機器等の取得の変更について",
+      "number": "102",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "一宮地域交流会館(仮称)整備工事(複合施設)のうち建築工事請負契約の変更について",
+      "number": "101",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "豊川市消防署本署庁舎整備工事のうち建築工事請負契約の変更について",
+      "number": "100",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "豊川市保健センター解体工事請負契約の締結について",
+      "number": "99",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "小学校教育用コンピュータ機器等の処分について",
+      "number": "98",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "水槽付消防ポンプ自動車の取得について",
+      "number": "97",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "蒸気式天吊りコンテナ消毒装置の取得について",
+      "number": "96",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "95",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "市民部が所管する公の施設に係る指定管理者の指定について",
+      "number": "94",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "福祉部が所管する公の施設に係る指定管理者の指定について",
+      "number": "93",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "豊川市公共下水道区域外流入受益者分担金に関する条例の制定について",
+      "number": "92",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "豊川市火災予防条例の一部改正について",
+      "number": "91",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "豊川市農業集落排水施設条例の一部改正について",
+      "number": "90",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "東三河都市計画事業豊川西部土地区画整理事業施行規程及び東三河都市計画事業豊川駅東土地区画整理事業施行規程の一部改正について",
+      "number": "89",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "豊川市廃棄物の減量及び適正処理に関する条例の一部改正について",
+      "number": "88",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "豊川市家庭的保育事業等の設備及び運営に関する基準を定める条例及び豊川市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "number": "87",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "豊川市家庭的保育事業等の設備及び運営に関する基準を定める条例及び豊川市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "number": "86",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "豊川市少年愛護センター条例の廃止について",
+      "number": "85",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "豊川市青少年問題協議会条例の廃止について",
+      "number": "84",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "豊川市職員給与条例及び豊川市一般職の任期付職員の採用等に関する条例の一部改正について",
+      "number": "83",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "豊川市議会議員の議員報酬、費用弁償及び期末手当の額並びにその支給に関する条例及び豊川市長等の給与に関する条例の一部改正について",
+      "number": "82",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "豊川市ボランティア・市民活動センター条例の一部改正について",
+      "number": "81",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "令和8年度豊川市病院事業会計補正予算(第1号)",
+      "number": "80",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "令和8年度豊川市下水道事業会計補正予算(第2号)",
+      "number": "79",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "令和8年度豊川市水道事業会計補正予算(第2号)",
+      "number": "78",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "令和8年度豊川市後期高齢者医療特別会計補正予算(第3号)",
+      "number": "77",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "令和8年度豊川市国民健康保険特別会計補正予算(第1号)",
+      "number": "76",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "令和8年度豊川市一般会計補正予算(第5号)",
+      "number": "75",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r8/31832.html"
+    },
+    {
+      "name": "令和7年度豊川市一般会計補正予算(第6号)",
+      "number": "125",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "一宮地域交流会館(仮称)整備工事(複合施設)のうち電気設備工事請負契約の締結について",
+      "number": "124",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "一宮地域交流会館(仮称)整備工事(複合施設)のうち機械設備工事請負契約の締結について",
+      "number": "123",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "一宮地域交流会館(仮称)整備工事(複合施設)のうち建築工事請負契約の締結について",
+      "number": "122",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "土地の処分の追認について",
+      "number": "121",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "第7次豊川市総合計画基本構想の策定について",
+      "number": "120",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "119",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "市道路線の廃止について",
+      "number": "118",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "教育委員会が所管する公の施設に係る指定管理者の指定について",
+      "number": "117",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "都市整備部が所管する公の施設に係る指定管理者の指定について",
+      "number": "116",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "産業環境部が所管する公の施設に係る指定管理者の指定について",
+      "number": "115",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "市民部が所管する公の施設に係る指定管理者の指定について",
+      "number": "114",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "子ども健康部が所管する公の施設に係る指定管理者の指定について",
+      "number": "113",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "福祉部が所管する公の施設に係る指定管理者の指定について",
+      "number": "112",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "豊川市火災予防条例の一部改正について",
+      "number": "111",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "豊川市保健センター条例及び豊川市休日夜間急病診療所条例の一部改正について",
+      "number": "110",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "豊川市子ども医療費支給条例等の一部改正について",
+      "number": "109",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "豊川市障害者入浴施設条例の一部改正について",
+      "number": "108",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "豊川市児童発達相談センター条例の一部改正について",
+      "number": "107",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "豊川市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+      "number": "106",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "豊川市手数料条例の一部改正について",
+      "number": "105",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "豊川市職員旅費条例等の一部改正について",
+      "number": "104",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "豊川市職員給与条例及び豊川市一般職の任期付職員の採用等に関する条例の一部改正について",
+      "number": "103",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "豊川市議会議員の議員報酬、費用弁償及び期末手当の額並びにその支給に関する条例及び豊川市長等の給与に関する条例の一部改正について",
+      "number": "102",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "令和7年度豊川市病院事業会計補正予算(第1号)",
+      "number": "100",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "令和7年度豊川市下水道事業会計補正予算(第2号)",
+      "number": "99",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "令和7年度豊川市水道事業会計補正予算(第2号)",
+      "number": "98",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "令和7年度豊川市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "97",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "令和7年度豊川市国民健康保険特別会計補正予算(第1号)",
+      "number": "96",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "令和7年度豊川市東三河都市計画事業豊川駅東土地区画整理事業特別会計補正予算(第1号)",
+      "number": "95",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "令和7年度豊川市一般会計補正予算(第5号)",
+      "number": "94",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/r7/26784.html"
+    },
+    {
+      "name": "豊川市職員給与条例等の一部改正について",
+      "number": "115",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/6/19147.html"
+    },
+    {
+      "name": "豊川市議会議員の議員報酬、費用弁償及び期末手当の額並びにその支給に関する条例及び豊川市長等の給与に関する条例の一部改正について",
+      "number": "114",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/6/19147.html"
+    },
+    {
+      "name": "豊川市総合保健センター(仮称)新築工事のうち機械設備工事請負契約の変更について",
+      "number": "113",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/6/19147.html"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "112",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/6/19147.html"
+    },
+    {
+      "name": "教育委員会が所管する公の施設に係る指定管理者の指定について",
+      "number": "111",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/6/19147.html"
+    },
+    {
+      "name": "都市整備部が所管する公の施設に係る指定管理者の指定について",
+      "number": "110",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/6/19147.html"
+    },
+    {
+      "name": "市民部が所管する公の施設に係る指定管理者の指定について",
+      "number": "109",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/6/19147.html"
+    },
+    {
+      "name": "会館施設等の使用料及び手数料の見直しに伴う教育委員会関係条例の整備に関する条例の制定について",
+      "number": "108",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/6/19147.html"
+    },
+    {
+      "name": "会館施設等の使用料及び手数料の見直しに伴う産業環境部関係条例の整備に関する条例の制定について",
+      "number": "107",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/6/19147.html"
+    },
+    {
+      "name": "会館施設等の使用料及び手数料の見直しに伴う福祉部関係条例の整備に関する条例の制定について",
+      "number": "105",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/6/19147.html"
+    },
+    {
+      "name": "豊川市下水道条例の一部改正について",
+      "number": "104",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/6/19147.html"
+    },
+    {
+      "name": "豊川市水道事業の布設工事監督者の配置及び資格並びに水道技術管理者の資格に関する条例の一部改正について",
+      "number": "103",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/6/19147.html"
+    },
+    {
+      "name": "豊川市史跡公園条例の一部改正について",
+      "number": "102",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/6/19147.html"
+    },
+    {
+      "name": "豊川市地区市民館条例の一部改正について",
+      "number": "101",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/6/19147.html"
+    },
+    {
+      "name": "令和6年度豊川市病院事業会計補正予算(第2号)",
+      "number": "99",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/6/19147.html"
+    },
+    {
+      "name": "令和6年度豊川市下水道事業会計補正予算(第1号)",
+      "number": "98",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/6/19147.html"
+    },
+    {
+      "name": "令和6年度豊川市水道事業会計補正予算(第1号)",
+      "number": "97",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/6/19147.html"
+    },
+    {
+      "name": "令和6年度豊川市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "96",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/6/19147.html"
+    },
+    {
+      "name": "令和6年度豊川市国民健康保険特別会計補正予算(第2号)",
+      "number": "95",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/6/19147.html"
+    },
+    {
+      "name": "令和6年度豊川市一般会計補正予算(第7号)",
+      "number": "94",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/6/19147.html"
+    },
+    {
+      "name": "令和5年度豊川市一般会計補正予算(第7号)",
+      "number": "92",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/5/16022.html"
+    },
+    {
+      "name": "豊川市手数料条例の一部改正について",
+      "number": "91",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/5/16022.html"
+    },
+    {
+      "name": "豊川市国民健康保険条例の一部改正について",
+      "number": "90",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/5/16022.html"
+    },
+    {
+      "name": "東三河広域連合規約の変更について",
+      "number": "87",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/5/16022.html"
+    },
+    {
+      "name": "土地の取得について",
+      "number": "86",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/5/16022.html"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "85",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/5/16022.html"
+    },
+    {
+      "name": "市民部が所管する公の施設に係る指定管理者の指定について",
+      "number": "84",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/5/16022.html"
+    },
+    {
+      "name": "豊川市御油合葬式墓園条例の制定について",
+      "number": "83",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/5/16022.html"
+    },
+    {
+      "name": "豊川市子ども医療費支給条例の一部改正について",
+      "number": "82",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/5/16022.html"
+    },
+    {
+      "name": "豊川市児童館条例の一部改正について",
+      "number": "81",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/5/16022.html"
+    },
+    {
+      "name": "豊川市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "number": "80",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/5/16022.html"
+    },
+    {
+      "name": "豊川市職員給与条例及び豊川市一般職の任期付職員の採用等に関する条例の一部改正について",
+      "number": "79",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/5/16022.html"
+    },
+    {
+      "name": "豊川市議会議員の議員報酬、費用弁償及び期末手当の額並びにその支給に関する条例及び豊川市長等の給与に関する条例の一部改正について",
+      "number": "78",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/5/16022.html"
+    },
+    {
+      "name": "令和5年度豊川市病院事業会計補正予算(第2号)",
+      "number": "77",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/5/16022.html"
+    },
+    {
+      "name": "令和5年度豊川市下水道事業会計補正予算(第3号)",
+      "number": "76",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/5/16022.html"
+    },
+    {
+      "name": "令和5年度豊川市水道事業会計補正予算(第3号)",
+      "number": "75",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/5/16022.html"
+    },
+    {
+      "name": "令和5年度豊川市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "74",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/5/16022.html"
+    },
+    {
+      "name": "令和5年度豊川市国民健康保険特別会計補正予算(第2号)",
+      "number": "73",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/5/16022.html"
+    },
+    {
+      "name": "令和5年度豊川市一般会計補正予算(第6号)",
+      "number": "72",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/5/16022.html"
+    },
+    {
+      "name": "令和4年度豊川市一般会計補正予算(第7号)",
+      "number": "101",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/4/16016.html"
+    },
+    {
+      "name": "豊川市御津体育施設条例の一部改正について",
+      "number": "100",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/4/16016.html"
+    },
+    {
+      "name": "豊川市体育施設条例の一部改正について",
+      "number": "99",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/4/16016.html"
+    },
+    {
+      "name": "東三河広域連合規約の変更について",
+      "number": "98",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/4/16016.html"
+    },
+    {
+      "name": "町及び字の区域の変更について",
+      "number": "97",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/4/16016.html"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "96",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/4/16016.html"
+    },
+    {
+      "name": "都市整備部が所管する公の施設に係る指定管理者の指定について",
+      "number": "95",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/4/16016.html"
+    },
+    {
+      "name": "産業環境部が所管する公の施設に係る指定管理者の指定について",
+      "number": "94",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/4/16016.html"
+    },
+    {
+      "name": "子ども健康部が所管する公の施設に係る指定管理者の指定について",
+      "number": "93",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/4/16016.html"
+    },
+    {
+      "name": "福祉部が所管する公の施設に係る指定管理者の指定について",
+      "number": "92",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/4/16016.html"
+    },
+    {
+      "name": "豊川市個人情報の保護に関する法律施行条例の制定について",
+      "number": "91",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/4/16016.html"
+    },
+    {
+      "name": "豊川市特別用途地区内における建築物の制限に関する条例の一部改正について",
+      "number": "90",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/4/16016.html"
+    },
+    {
+      "name": "豊川市職員給与条例及び豊川市一般職の任期付職員の採用等に関する条例の一部改正について",
+      "number": "87",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/4/16016.html"
+    },
+    {
+      "name": "豊川市議会議員の議員報酬、費用弁償及び期末手当の額並びにその支給に関する条例及び豊川市長等の給与に関する条例の一部改正について",
+      "number": "86",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/4/16016.html"
+    },
+    {
+      "name": "豊川市職員の定年等に関する条例等の一部改正等について",
+      "number": "85",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/4/16016.html"
+    },
+    {
+      "name": "豊川市部等設置条例の一部改正について",
+      "number": "83",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/4/16016.html"
+    },
+    {
+      "name": "令和4年度豊川市病院事業会計補正予算(第1号)",
+      "number": "82",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/4/16016.html"
+    },
+    {
+      "name": "令和4年度豊川市下水道事業会計補正予算(第2号)",
+      "number": "81",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/4/16016.html"
+    },
+    {
+      "name": "令和4年度豊川市水道事業会計補正予算(第1号)",
+      "number": "80",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/4/16016.html"
+    },
+    {
+      "name": "令和4年度豊川市国民健康保険特別会計補正予算(第1号)",
+      "number": "79",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/4/16016.html"
+    },
+    {
+      "name": "令和4年度豊川市一般会計補正予算(第6号)",
+      "number": "78",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/1_2/1/4/16016.html"
+    }
+  ]
 }

@@ -90,6 +90,30 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 10
+    },
+    {
+      "year": 2024,
+      "title": "2024年 第4回(12月)",
+      "url": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_4.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "2024年 第3回(9月)",
+      "url": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_3.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "2024年 第2回(5月)",
+      "url": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_2.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 50
     }
   ],
   "bills": [],
@@ -1135,6 +1159,196 @@
       "name": "令和6年度竜王町一般会計補正予算(第9号)",
       "number": "議第1号",
       "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r07rinji_1.pdf"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "議第85号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_4.pdf"
+    },
+    {
+      "name": "令和6年度竜王町下水道事業会計補正予算(第3号)",
+      "number": "議第84号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_4.pdf"
+    },
+    {
+      "name": "令和6年度竜王町水道事業会計補正予算(第3号)",
+      "number": "議第83号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_4.pdf"
+    },
+    {
+      "name": "令和6年度竜王町介護保険特別会計補正予算(第3号)",
+      "number": "議第82号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_4.pdf"
+    },
+    {
+      "name": "令和6年度竜王町国民健康保険事業特別会計(施設勘定)補正予算(第3号)",
+      "number": "議第81号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_4.pdf"
+    },
+    {
+      "name": "令和6年度竜王町国民健康保険事業特別会計(事業勘定)補正予算(第4号)",
+      "number": "議第80号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_4.pdf"
+    },
+    {
+      "name": "令和6年度竜王町一般会計補正予算(第8号)",
+      "number": "議第79号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_4.pdf"
+    },
+    {
+      "name": "竜王町特別職の職員で常勤のものの給与および旅費に関する条例の一部を改正する条例",
+      "number": "議第78号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_4.pdf"
+    },
+    {
+      "name": "竜王町職員の給与に関する条例の一部を改正する条例",
+      "number": "議第77号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_4.pdf"
+    },
+    {
+      "name": "令和6年度竜王町下水道事業会計補正予算(第2号)",
+      "number": "議第76号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_4.pdf"
+    },
+    {
+      "name": "令和6年度竜王町水道事業会計補正予算(第2号)",
+      "number": "議第75号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_4.pdf"
+    },
+    {
+      "name": "令和6年度竜王町介護保険特別会計補正予算(第2号)",
+      "number": "議第74号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_4.pdf"
+    },
+    {
+      "name": "令和6年度竜王町学校給食事業特別会計補正予算(第1号)",
+      "number": "議第73号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_4.pdf"
+    },
+    {
+      "name": "令和6年度竜王町国民健康保険事業特別会計(施設勘定)補正予算(第2号)",
+      "number": "議第72号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_4.pdf"
+    },
+    {
+      "name": "令和6年度竜王町国民健康保険事業特別会計(事業勘定)補正予算(第3号)",
+      "number": "議第71号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_4.pdf"
+    },
+    {
+      "name": "令和6年度竜王町一般会計補正予算(第7号)",
+      "number": "議第70号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_4.pdf"
+    },
+    {
+      "name": "竜王町税条例の一部を改正する条例",
+      "number": "議第69号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_4.pdf"
+    },
+    {
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例",
+      "number": "議第68号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_4.pdf"
+    },
+    {
+      "name": "令和5年度竜王町下水道事業会計決算認定について",
+      "number": "議第56号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_3.pdf"
+    },
+    {
+      "name": "令和5年度竜王町水道事業会計決算認定について",
+      "number": "議第55号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_3.pdf"
+    },
+    {
+      "name": "令和5年度竜王町後期高齢者医療特別会計歳入歳出決算認定について",
+      "number": "議第54号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_3.pdf"
+    },
+    {
+      "name": "令和5年度竜王町介護保険特別会計歳入歳出決算認定について",
+      "number": "議第53号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_3.pdf"
+    },
+    {
+      "name": "令和5年度竜王町学校給食事業特別会計歳入歳出決算認定について",
+      "number": "議第52号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_3.pdf"
+    },
+    {
+      "name": "令和5年度竜王町国民健康保険事業特別会計(施設勘定)歳入歳出決算認定について",
+      "number": "議第51号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_3.pdf"
+    },
+    {
+      "name": "令和5年度竜王町国民健康保険事業特別会計(事業勘定)歳入歳出決算認定について",
+      "number": "議第50号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_3.pdf"
+    },
+    {
+      "name": "令和5年度竜王町一般会計歳入歳出決算認定について",
+      "number": "議第49号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_3.pdf"
+    },
+    {
+      "name": "令和6年度竜王町下水道事業会計補正予算(第1号)",
+      "number": "議第48号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_3.pdf"
+    },
+    {
+      "name": "令和6年度竜王町水道事業会計補正予算(第1号)",
+      "number": "議第47号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_3.pdf"
+    },
+    {
+      "name": "令和6年度竜王町介護保険特別会計補正予算(第1号)",
+      "number": "議第46号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_3.pdf"
+    },
+    {
+      "name": "令和6年度竜王町国民健康保険事業特別会計(事業勘定)補正予算(第2号)",
+      "number": "議第45号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_3.pdf"
+    },
+    {
+      "name": "令和6年度竜王町一般会計補正予算(第4号)",
+      "number": "議第44号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_3.pdf"
+    },
+    {
+      "name": "竜王町国民健康保険条例の一部を改正する条例",
+      "number": "議第43号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_3.pdf"
+    },
+    {
+      "name": "竜王町手数料徴収条例の一部を改正する条例",
+      "number": "議第41号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_3.pdf"
+    },
+    {
+      "name": "竜王町固定資産評価員の選任について",
+      "number": "議第36号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_2.pdf"
+    },
+    {
+      "name": "令和6年度竜王町国民健康保険事業特別会計(施設勘定)補正予算(第1号)",
+      "number": "議第35号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_2.pdf"
+    },
+    {
+      "name": "令和6年度竜王町国民健康保険事業特別会計(事業勘定)補正予算(第1号)",
+      "number": "議第34号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_2.pdf"
+    },
+    {
+      "name": "令和6年度竜王町一般会計補正予算(第1号)",
+      "number": "議第33号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_2.pdf"
+    },
+    {
+      "name": "竜王町非常勤消防団員に係る退職報償金の支給に関する条例の一部を改正する条例",
+      "number": "議第32号",
+      "source": "https://www.town.ryuoh.shiga.jp/parliament/giketsu_kekka/pdf/r06teirei_2.pdf"
     }
   ]
 }

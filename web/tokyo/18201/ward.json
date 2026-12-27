@@ -86,5 +86,947 @@
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8年度福井市一般会計補正予算",
+      "number": "第133号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "令和8年度福井市一般会計補正予算",
+      "number": "第132号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "福井市常勤の特別職職員の給与に関する条例の一部改正について",
+      "number": "第131号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "福井市職員の給与に関する条例及び福井市一般職の任期付職員の採用等に関する条例の一部改正について",
+      "number": "第130号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "令和8年度福井市集落排水事業会計補正予算",
+      "number": "第129号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "令和8年度福井市下水道事業会計補正予算",
+      "number": "第128号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "令和8年度福井市簡易水道事業会計補正予算",
+      "number": "第127号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "令和8年度福井市水道事業会計補正予算",
+      "number": "第126号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "令和8年度福井市中央卸売市場特別会計補正予算",
+      "number": "第125号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "令和8年度福井市宅地造成特別会計補正予算",
+      "number": "第124号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "令和8年度福井市競輪特別会計補正予算",
+      "number": "第123号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "令和8年度福井市介護保険特別会計補正予算",
+      "number": "第122号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "令和8年度福井市後期高齢者医療特別会計補正予算",
+      "number": "第121号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "令和8年度福井市国民健康保険特別会計補正予算",
+      "number": "第120号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "令和8年度福井市一般会計補正予算",
+      "number": "第119号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "福井市ガラガラ山越前水仙の里キャンプ場の指定管理者の指定について",
+      "number": "第118号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "福井市聖苑の指定管理者の指定について",
+      "number": "第117号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "福井市立幼稚園設置条例の一部改正について",
+      "number": "第116号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "福井市学校設置条例の一部改正について",
+      "number": "第115号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "福井市公共下水道条例の一部改正について",
+      "number": "第114号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "福井市火災予防条例の一部改正について",
+      "number": "第113号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "福井市競輪事業基金条例の一部改正について",
+      "number": "第112号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "福井市廃棄物の処理及び清掃に関する条例の一部改正について",
+      "number": "第111号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "福井市競輪施設等整備基金条例の制定について",
+      "number": "第110号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "令和8年度福井市母子父子寡婦福祉資金貸付特別会計補正予算",
+      "number": "第109号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "令和8年度福井市介護保険特別会計補正予算",
+      "number": "第108号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "令和8年度福井市国民健康保険特別会計補正予算",
+      "number": "第107号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "令和8年度福井市一般会計補正予算",
+      "number": "第106号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "令和7年度福井市集落排水事業会計剰余金の処分及び決算の認定について",
+      "number": "第103号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "令和7年度福井市下水道事業会計剰余金の処分及び決算の認定について",
+      "number": "第102号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "令和7年度福井市簡易水道事業会計決算の認定について",
+      "number": "第101号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "令和7年度福井市水道事業会計剰余金の処分及び決算の認定について",
+      "number": "第100号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "令和7年度福井市各会計歳入歳出決算の認定について",
+      "number": "第99号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0812t.pdf"
+    },
+    {
+      "name": "公平委員会委員の選任について",
+      "number": "第105号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0809t.pdf"
+    },
+    {
+      "name": "教育委員会委員の任命について",
+      "number": "第104号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0809t.pdf"
+    },
+    {
+      "name": "令和8年度福井市一般会計補正予算",
+      "number": "第98号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0809t.pdf"
+    },
+    {
+      "name": "市道の路線の認定について",
+      "number": "第96号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0809t.pdf"
+    },
+    {
+      "name": "福井市交通安全対策会議設置条例の一部改正について",
+      "number": "第86号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0809t.pdf"
+    },
+    {
+      "name": "福井市体育施設条例及び福井市都市公園条例の一部改正について",
+      "number": "第85号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0809t.pdf"
+    },
+    {
+      "name": "福井市幼保連携型認定こども園の設備及び運営に関する基準等を定める条例等の一部改正について",
+      "number": "第84号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0809t.pdf"
+    },
+    {
+      "name": "福井市子ども医療費の助成に関する条例等の一部改正について",
+      "number": "第83号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0809t.pdf"
+    },
+    {
+      "name": "令和8年度福井市競輪特別会計補正予算",
+      "number": "第82号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0809t.pdf"
+    },
+    {
+      "name": "令和8年度福井市一般会計補正予算",
+      "number": "第81号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0809t.pdf"
+    },
+    {
+      "name": "固定資産評価員の選任について",
+      "number": "第33号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0805r.pdf"
+    },
+    {
+      "name": "監査委員の選任について",
+      "number": "第32号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0805r.pdf"
+    },
+    {
+      "name": "監査委員の選任について",
+      "number": "第31号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0805r.pdf"
+    },
+    {
+      "name": "令和7年度福井市一般会計補正予算",
+      "number": "第130号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "市道の路線の認定について",
+      "number": "第128号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "市道の路線の廃止について",
+      "number": "第127号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "福井市公営企業の設置等に関する条例の一部改正について",
+      "number": "第123号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "福井市火災予防条例の一部改正について",
+      "number": "第122号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "福井市幼保連携型認定こども園の設備及び運営に関する基準等を定める条例の一部改正について",
+      "number": "第121号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "福井市児童福祉施設の設備及び運営に関する基準を定める条例の一部改正について",
+      "number": "第120号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "市長等の損害賠償責任の一部免責に関する条例及び福井市監査委員に関する条例の一部改正について",
+      "number": "第119号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "令和7年度福井市下水道事業会計補正予算",
+      "number": "第118号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "令和7年度福井市水道事業会計補正予算",
+      "number": "第117号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "令和7年度福井市中央卸売市場特別会計補正予算",
+      "number": "第116号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "令和7年度福井市後期高齢者医療特別会計補正予算",
+      "number": "第115号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "令和7年度福井市国民健康保険特別会計補正予算",
+      "number": "第114号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "令和7年度福井市一般会計補正予算",
+      "number": "第113号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "福井市介護保険条例の一部改正について",
+      "number": "第30号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "包括外部監査契約の締結について",
+      "number": "第28号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "福井市立幼稚園設置条例の一部改正について",
+      "number": "第27号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "福井市立学校施設使用料条例の一部改正について",
+      "number": "第26号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "福井市水道給水条例及び福井市公共下水道条例の一部改正について",
+      "number": "第25号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "福井市駐車場条例の一部改正について",
+      "number": "第24号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "福井市中央卸売市場業務条例の一部改正について",
+      "number": "第23号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "福井市愛宕坂茶道美術館の設置及び管理に関する条例の一部改正について",
+      "number": "第22号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "福井市グリフィス記念館の設置及び管理に関する条例の一部改正について",
+      "number": "第21号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "福井市越前水仙の里公園の設置及び管理に関する条例の一部改正について",
+      "number": "第20号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "福井市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "number": "第19号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "福井市社会福祉施設設置条例の一部改正について",
+      "number": "第18号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "福井市市税賦課徴収条例の一部改正について",
+      "number": "第17号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "福井市保健所事務手数料条例の一部改正について",
+      "number": "第16号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "福井市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "number": "第15号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "令和8年度福井市集落排水事業会計予算",
+      "number": "第14号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "令和8年度福井市簡易水道事業会計予算",
+      "number": "第12号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "令和8年度福井市駐車場特別会計予算",
+      "number": "第10号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "令和8年度福井市中央卸売市場特別会計予算",
+      "number": "第9号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "令和8年度福井市宅地造成特別会計予算",
+      "number": "第8号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "令和8年度福井市産業団地整備特別会計予算",
+      "number": "第7号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "令和8年度福井市競輪特別会計予算",
+      "number": "第6号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "令和8年度福井市母子父子寡婦福祉資金貸付特別会計予算",
+      "number": "第5号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "令和8年度福井市一般会計予算",
+      "number": "",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "令和8年度福井市国民健康保険特別会計予算",
+      "number": "",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "令和8年度福井市後期高齢者医療特別会計予算",
+      "number": "",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "令和8年度福井市介護保険特別会計予算",
+      "number": "",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "令和8年度福井市水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "令和8年度福井市下水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R803t.pdf"
+    },
+    {
+      "name": "固定資産評価審査委員会委員の選任について",
+      "number": "第112号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "公平委員会委員の選任について",
+      "number": "第111号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "教育委員会委員の任命について",
+      "number": "第110号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "令和7年度福井市一般会計補正予算",
+      "number": "第109号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "令和7年度福井市一般会計補正予算",
+      "number": "第108号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "令和7年度福井市一般会計補正予算",
+      "number": "第107号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "福井市常勤の特別職職員の給与に関する条例の一部改正について",
+      "number": "第105号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "福井市職員の給与に関する条例及び福井市一般職の任期付職員の採用等に関する条例の一部改正について",
+      "number": "第104号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "令和7年度福井市集落排水事業会計補正予算",
+      "number": "第103号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "令和7年度福井市下水道事業会計補正予算",
+      "number": "第102号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "令和7年度福井市簡易水道事業会計補正予算",
+      "number": "第101号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "令和7年度福井市水道事業会計補正予算",
+      "number": "第100号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "令和7年度福井市中央卸売市場特別会計補正予算",
+      "number": "第99号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "令和7年度福井市宅地造成特別会計補正予算",
+      "number": "第98号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "令和7年度福井市競輪特別会計補正予算",
+      "number": "第97号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "令和7年度福井市介護保険特別会計補正予算",
+      "number": "第96号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "令和7年度福井市後期高齢者医療特別会計補正予算",
+      "number": "第95号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "令和7年度福井市国民健康保険特別会計補正予算",
+      "number": "第94号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "令和7年度福井市一般会計補正予算",
+      "number": "第93号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "福井坂井地区広域市町村圏事務組合規約の変更について",
+      "number": "第92号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "鯖江広域衛生施設組合の規約の変更及び財産処分について",
+      "number": "第91号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "福井市少年自然の家の指定管理者の指定について",
+      "number": "第90号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "福井市東山健康運動公園の指定管理者の指定について",
+      "number": "第89号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "福井市自動車駐車場の指定管理者の指定について",
+      "number": "第88号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "福井市自然史博物館分館の指定管理者の指定について",
+      "number": "第87号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "福井市一乗谷朝倉氏遺跡復原町並の指定管理者の指定について",
+      "number": "第86号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "フェニックス・プラザ及びフェニックス・プラザ自動車駐車場の指定管理者の指定について",
+      "number": "第85号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "福井市学校設置条例の一部改正について",
+      "number": "第80号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "福井市火災予防条例の一部改正について",
+      "number": "第79号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "福井市火入れに関する条例の一部改正について",
+      "number": "第78号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "福井市児童福祉施設の設備及び運営に関する基準を定める条例等の一部改正について",
+      "number": "第77号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "福井市市税賦課徴収条例の一部改正について",
+      "number": "第76号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "福井市行政手続条例等の一部改正について",
+      "number": "第75号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "令和7年度福井市競輪特別会計補正予算",
+      "number": "第74号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "令和7年度福井市介護保険特別会計補正予算",
+      "number": "第73号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "令和7年度福井市国民健康保険特別会計補正予算",
+      "number": "第72号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "令和7年度福井市一般会計補正予算",
+      "number": "第71号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "令和6年度福井市集落排水事業会計剰余金の処分及び決算の認定について",
+      "number": "第70号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "令和6年度福井市下水道事業会計剰余金の処分及び決算の認定について",
+      "number": "第69号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "令和6年度福井市簡易水道事業会計決算の認定について",
+      "number": "第68号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "令和6年度福井市水道事業会計剰余金の処分及び決算の認定について",
+      "number": "第67号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "令和6年度福井市各会計歳入歳出決算の認定について",
+      "number": "第66号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0712t.pdf"
+    },
+    {
+      "name": "市道の路線の認定について",
+      "number": "第64号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0709t.pdf"
+    },
+    {
+      "name": "福井市議会議員及び福井市長の選挙における選挙運動用自動車の使用等の公営に関する条例の一部改正について",
+      "number": "第54号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0709t.pdf"
+    },
+    {
+      "name": "福井市職員の勤務時間、休暇等に関する条例の一部改正について",
+      "number": "第53号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0709t.pdf"
+    },
+    {
+      "name": "福井市職員の育児休業等に関する条例の一部改正について",
+      "number": "第52号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0709t.pdf"
+    },
+    {
+      "name": "令和7年度福井市一般会計補正予算",
+      "number": "第51号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0709t.pdf"
+    },
+    {
+      "name": "福井市常勤の特別職職員の給与に関する条例の一部改正について",
+      "number": "第50号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0706t.pdf"
+    },
+    {
+      "name": "令和7年度福井市一般会計補正予算",
+      "number": "第49号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0706t.pdf"
+    },
+    {
+      "name": "監査委員の選任について",
+      "number": "第48号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0706t.pdf"
+    },
+    {
+      "name": "監査委員の選任について",
+      "number": "第47号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0706t.pdf"
+    },
+    {
+      "name": "監査委員の選任について",
+      "number": "第46号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0706t.pdf"
+    },
+    {
+      "name": "フェニックス・プラザ及びフェニックス・プラザ自動車駐車場の指定管理者の指定期間の変更について",
+      "number": "第45号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0706t.pdf"
+    },
+    {
+      "name": "福井市自動車駐車場の設置及び管理に関する条例の一部改正について",
+      "number": "第39号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0706t.pdf"
+    },
+    {
+      "name": "福井市子ども一時預かり所の設置及び管理に関する条例の一部改正について",
+      "number": "第38号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0706t.pdf"
+    },
+    {
+      "name": "福井市民生委員定数条例の一部改正について",
+      "number": "第37号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0706t.pdf"
+    },
+    {
+      "name": "令和7年度福井市一般会計補正予算",
+      "number": "第36号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0706t.pdf"
+    },
+    {
+      "name": "固定資産評価員の選任について",
+      "number": "第35号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0705r.pdf"
+    },
+    {
+      "name": "令和7年度福井市一般会計補正予算",
+      "number": "第34号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0705r.pdf"
+    },
+    {
+      "name": "令和6年度福井市一般会計補正予算",
+      "number": "第108号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "市道の路線の認定について",
+      "number": "第107号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "福井市退隠料条例等の廃止について",
+      "number": "第104号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "福井市地域包括支援センターの人員及び運営に関する基準を定める条例の一部改正について",
+      "number": "第103号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "福井市職員の給与に関する条例及び福井市職員の給与に関する条例及び福井市一般職の任期付職員の採用等に関する条例の一部を改正する条例の一部改正について",
+      "number": "第102号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "令和6年度福井市中央卸売市場特別会計補正予算",
+      "number": "第101号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "令和6年度福井市国民健康保険特別会計補正予算",
+      "number": "第100号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "令和6年度福井市一般会計補正予算",
+      "number": "第99号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "福井市職員の定年等に関する条例等の一部を改正する等の条例の一部改正について",
+      "number": "第33号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "福井市非常勤の特別職職員の報酬等に関する条例の一部改正について",
+      "number": "第32号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "福井県市町総合事務組合規約の変更について",
+      "number": "第31号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "包括外部監査契約の締結について",
+      "number": "第30号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "福井市公民館設置に関する条例の一部改正について",
+      "number": "第29号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "福井市手数料徴収条例の一部改正について",
+      "number": "第28号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "福井市一乗滝小次郎の里ファミリーパークの設置及び管理に関する条例の一部改正について",
+      "number": "第27号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "福井市児童館条例の一部改正について",
+      "number": "第26号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "福井市軽費老人ホームの設備及び運営に関する基準を定める条例等の一部改正について",
+      "number": "第25号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "福井市行政手続等における情報通信の技術の利用に関する条例等の一部改正について",
+      "number": "第23号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "福井市職員等旅費支給条例の一部改正について",
+      "number": "第22号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "職員の退職手当に関する条例の一部改正について",
+      "number": "第21号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "福井市職員の勤務時間、休暇等に関する条例の一部改正について",
+      "number": "第20号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "福井市水道の布設工事の監督及び水道技術管理者に関する条例の全部改正について",
+      "number": "第19号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "福井市いじめ問題対策連絡協議会等条例の制定について",
+      "number": "第18号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "福井市犯罪被害者等支援条例の制定について",
+      "number": "第17号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "福井市乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について",
+      "number": "第16号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "福井市こども未来条例の制定について",
+      "number": "第15号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "令和7年度福井市集落排水事業会計予算",
+      "number": "第14号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "令和7年度福井市簡易水道事業会計予算",
+      "number": "第12号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "令和7年度福井市駐車場特別会計予算",
+      "number": "第10号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "令和7年度福井市中央卸売市場特別会計予算",
+      "number": "第9号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "令和7年度福井市宅地造成特別会計予算",
+      "number": "第8号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "令和7年度福井市産業団地整備特別会計予算",
+      "number": "第7号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "令和7年度福井市競輪特別会計予算",
+      "number": "第6号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "令和7年度福井市母子父子寡婦福祉資金貸付特別会計予算",
+      "number": "第5号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "令和7年度福井市後期高齢者医療特別会計予算",
+      "number": "第3号議案",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "令和7年度福井市一般会計予算",
+      "number": "",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "令和7年度福井市国民健康保険特別会計予算",
+      "number": "",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "令和7年度福井市介護保険特別会計予算",
+      "number": "",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "令和7年度福井市水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    },
+    {
+      "name": "令和7年度福井市下水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.fukui.lg.jp/sisei/gikai/shingigian/p004023_d/fil/R0703t.pdf"
+    }
+  ]
 }

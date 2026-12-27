@@ -64,6 +64,20 @@
       "topics": ""
     },
     {
+      "year": 2026,
+      "title": "令和8年第1回白川村議会臨時会上程議案一覧",
+      "url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_rinji_gian.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回白川村議会定例会上程議案一覧",
+      "url": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "令和7年第4回白川村議会定例会日程",
       "url": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_4_teirei_nittei.pdf",
@@ -81,8 +95,43 @@
     },
     {
       "year": 2025,
+      "title": "令和7年第5回白川村議会臨時会上程議案一覧",
+      "url": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_5_rinji_gian.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
       "title": "令和7年第4回白川村議会臨時会上程議案一覧",
       "url": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_4_rinji_gian.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第3回白川村議会臨時会上程議案一覧",
+      "url": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_3_rinji_gian.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第3回白川村議会定例会上程議案一覧",
+      "url": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_3_teirei_gian.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回白川村議会臨時会上程議案一覧",
+      "url": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_2_rinji_gian.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回白川村議会定例会上程議案一覧",
+      "url": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_2_teirei_gian.pdf",
       "checked": "2026-12-27",
       "topics": ""
     },
@@ -110,6 +159,34 @@
       "topics": ""
     },
     {
+      "year": 2024,
+      "title": "令和6年第3回白川村議会臨時会上程議案一覧",
+      "url": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_3_rinji_gian.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第3回白川村議会定例会上程議案一覧",
+      "url": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_3_teirei_gian.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第2回白川村議会臨時会上程議案一覧",
+      "url": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_2_gikai_gian2.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回白川村議会定例会上程議案一覧",
+      "url": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_1_gian_2.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2023,
       "title": "令和5年第4回白川村議会定例会日程",
       "url": "https://www.vill.shirakawa.lg.jp/secure/3011/R5_4nittei.pdf",
@@ -128,5 +205,912 @@
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "工事請負変更契約の締結について",
+      "number": "82",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_teirei_gian.pdf"
+    },
+    {
+      "name": "令和8年度白川村下水道事業補正予算(第1号)について",
+      "number": "81",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_teirei_gian.pdf"
+    },
+    {
+      "name": "令和8年度白川村簡易水道事業会計補正予算(第1号)について",
+      "number": "80",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_teirei_gian.pdf"
+    },
+    {
+      "name": "令和8年度白川村後期高齢者医療特別会計補正予算(第2号)について",
+      "number": "79",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_teirei_gian.pdf"
+    },
+    {
+      "name": "令和8年度白川村介護保険特別会計補正予算(第3号)について",
+      "number": "78",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_teirei_gian.pdf"
+    },
+    {
+      "name": "令和8年度白川村国民健康保険特別会計補正予算(第3号)について",
+      "number": "77",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_teirei_gian.pdf"
+    },
+    {
+      "name": "令和8年度白川村一般会計補正予算(第5号)について",
+      "number": "76",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_teirei_gian.pdf"
+    },
+    {
+      "name": "白川村産米ブランド化推進施設の設置及び管理に関する条例の制定について",
+      "number": "75",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_teirei_gian.pdf"
+    },
+    {
+      "name": "白川村起業創出支援事業選定委員会設置条例の制定について",
+      "number": "74",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_teirei_gian.pdf"
+    },
+    {
+      "name": "白川村認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について",
+      "number": "73",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_teirei_gian.pdf"
+    },
+    {
+      "name": "白川村職員の勤務時間、休暇等に関する条例の一部を改正する条例について",
+      "number": "72",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_teirei_gian.pdf"
+    },
+    {
+      "name": "白川村議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
+      "number": "71",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_teirei_gian.pdf"
+    },
+    {
+      "name": "白川村常勤の特別職職員の給与に関する条例の一部を改正する条例について",
+      "number": "70",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_teirei_gian.pdf"
+    },
+    {
+      "name": "白川村職員の給与に関する条例の一部を改正する条例について",
+      "number": "69",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_teirei_gian.pdf"
+    },
+    {
+      "name": "白川村議会議員及び白川村長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について",
+      "number": "62",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_3_teirei_gian.pdf"
+    },
+    {
+      "name": "白川村地域農産物等活用型総合交流促進施設の設置及び管理に関する条例の一部を改正する条例について",
+      "number": "61",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_3_teirei_gian.pdf"
+    },
+    {
+      "name": "村有財産の無償譲渡について",
+      "number": "60",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_3_teirei_gian.pdf"
+    },
+    {
+      "name": "白川村教育委員会の委員の任命につき同意を求めることについて",
+      "number": "59",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村温泉開発特別会計歳入歳出決算の認定について",
+      "number": "58",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村下水道事業歳入歳出決算の認定について",
+      "number": "57",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村簡易水道事業歳入歳出決算の認定について",
+      "number": "56",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村後期高齢者医療特別会計歳入歳出決算の認定について",
+      "number": "55",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村介護保険特別会計歳入歳出決算の認定について",
+      "number": "54",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村国民健康保険特別会計歳入歳出決算の認定について",
+      "number": "53",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村一般会計歳入歳出決算の認定について",
+      "number": "52",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和8年度白川村一般会計補正予算(第4号)について",
+      "number": "68",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_5_rinji_gian.pdf"
+    },
+    {
+      "name": "令和8年度白川村一般会計補正予算(第2号)について",
+      "number": "51",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_rinji_gian.pdf"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "50",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_rinji_gian.pdf"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "49",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_4_rinji_gian.pdf"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "41",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_rinji_3_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村一般会計補正予算(第8号)について",
+      "number": "40",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_rinji_gian.pdf"
+    },
+    {
+      "name": "旧花植家住宅の設置及び管理に関する条例の全部を改正する条例について",
+      "number": "39",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_2_rinji_gian.pdf"
+    },
+    {
+      "name": "先決処分の報告について",
+      "number": "2",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_rinji_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村一般会計補正予算(第6号)について",
+      "number": "1",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_rinji_gian.pdf"
+    },
+    {
+      "name": "令和8年度白川村一般会計予算について",
+      "number": "30",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "令和7年度白川村簡易水道事業補正予算(第2号)について",
+      "number": "29",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "令和7年度白川村温泉開発特別会計補正予算(第3号)について",
+      "number": "28",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "令和7年度白川村後期高齢者医療特別会計補正予算(第2号)について",
+      "number": "27",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "令和7年度白川村介護保険特別会計補正予算(第4号)について",
+      "number": "26",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "令和7年度白川村国民健康保険特別会計補正予算(第4号)について",
+      "number": "25",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "令和7年度白川村一般会計補正予算(第7号)について",
+      "number": "24",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "過疎地域持続的発展計画の変更について",
+      "number": "23",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "白川村固定資産評価審査委員会の委員の選任につき同意を求めることについて",
+      "number": "22",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "白川村いこいの広場条例の制定について",
+      "number": "21",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "せせらぎ公園小呂駐車場の設置及び管理に関する条例の一部を改正する条例について",
+      "number": "20",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "白川村非常勤の特別職職員の報酬及び費用弁償に関する条例の一部を改正する条例について",
+      "number": "19",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "白川村道路線の変更について",
+      "number": "18",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "白川村道路線の認定について",
+      "number": "17",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "白川村道路線の廃止について",
+      "number": "16",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "白川村残土処理場条例の一部を改正する条例について",
+      "number": "15",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "白川村介護保険条例の一部を改正する条例について",
+      "number": "14",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "白川村国民健康保険条例の一部を改正する条例について",
+      "number": "13",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "白川村福祉医療費助成に関する条例の一部を改正する条例について",
+      "number": "12",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "白川村放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "11",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "白川村指定管理者の指定について",
+      "number": "10",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "白川村消防団員等公務災害補償条例の一部を改正する条例について",
+      "number": "9",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "白川村消防団員の定員、任免、給与、服務に関する条例の一部を改正する条例について",
+      "number": "8",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "白川村集会施設に関する条例の一部を改正する条例について",
+      "number": "7",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "白川村条件付採用職員の分限に関する条例の制定について",
+      "number": "6",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "白川村職員の給与に関する条例の一部を改正する条例について",
+      "number": "5",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "白川村常勤の特別職職員の給与に関する条例の一部を改正する条例について",
+      "number": "4",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "白川村議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
+      "number": "3",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R8_1_teirei_gian1.pdf"
+    },
+    {
+      "name": "白川村固定資産評価審査委員会の委員の選任につき同意を求めることについて",
+      "number": "76",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_4_gian.pdf"
+    },
+    {
+      "name": "工事請負変更契約の締結について",
+      "number": "75",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_4_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村温泉開発特別会計補正予算(第2号)について",
+      "number": "74",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_4_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村下水道事業補正予算(第2号)について",
+      "number": "73",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_4_gian.pdf"
+    },
+    {
+      "name": "和7年度白川村介護保険特別会計補正予算(第3号)について",
+      "number": "72",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_4_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村国民健康保険特別会計補正予算(第3号)について",
+      "number": "71",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_4_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村一般会計補正予算(第4号)について",
+      "number": "70",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_4_gian.pdf"
+    },
+    {
+      "name": "白川村下水道条例の一部を改正する条例について",
+      "number": "69",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_4_gian.pdf"
+    },
+    {
+      "name": "白川村簡易水道事業給水条例の一部を改正する条例について",
+      "number": "68",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_4_gian.pdf"
+    },
+    {
+      "name": "白川村乳児等通園支援事業の設備及び運営に関する基準を定める条例について",
+      "number": "67",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_4_gian.pdf"
+    },
+    {
+      "name": "白川村営残土処理場条例の一部を改正する条例について",
+      "number": "66",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_5_rinji_gian.pdf"
+    },
+    {
+      "name": "白弓スキー場リフト施設解体撤去工事請負変更契約について",
+      "number": "65",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_5_rinji_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村一般会計補正予算(第1号)について",
+      "number": "35",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_4_rinji_gian.pdf"
+    },
+    {
+      "name": "白川村監査委員の選任につき同意を求めることについて",
+      "number": "34",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_3_rinji_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村温泉開発特別会計補正予算(第1号)について",
+      "number": "64",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村下水道事業補正予算(第1号)について",
+      "number": "63",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村簡易水道事業補正予算(第1号)について",
+      "number": "62",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村後期高齢者医療特別会計補正予算(第1号)について",
+      "number": "61",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村介護保険特別会計補正予算(第2号)について",
+      "number": "60",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村国民健康保険特別会計補正予算(第2号)について",
+      "number": "59",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村一般会計補正予算(第3号)について",
+      "number": "58",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_3_teirei_gian.pdf"
+    },
+    {
+      "name": "砺波広域圏事務組合の公の施設(CATV)を白川村小白川地区住民の使用に供する事の廃止について",
+      "number": "57",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_3_teirei_gian.pdf"
+    },
+    {
+      "name": "白川村積立基金条例の一部を改正する条例について",
+      "number": "56",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_3_teirei_gian.pdf"
+    },
+    {
+      "name": "岐阜県市町村職員退職手当組合を組織する地方公共団体の数の減少及び岐阜県市町村職員退職手当組合規約の変更に関する協議について",
+      "number": "55",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_3_teirei_gian.pdf"
+    },
+    {
+      "name": "岐阜県市町村会館組合規約の変更に関する協議について",
+      "number": "54",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_3_teirei_gian.pdf"
+    },
+    {
+      "name": "岐阜県市町村会館組合の解散及び財産処分並びに事務の継承等に関する協議について",
+      "number": "53",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_3_teirei_gian.pdf"
+    },
+    {
+      "name": "白川村教育委員会の委員の任命につき同意を求めることについて",
+      "number": "52",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和6年度白川村温泉開発特別会計歳入歳出決算の認定について",
+      "number": "51",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和6年度白川村下水道事業歳入歳出決算の認定について",
+      "number": "50",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和6年度白川村簡易水道事業歳入歳出決算の認定について",
+      "number": "49",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和6年度白川村後期高齢者医療特別会計歳入歳出決算の認定について",
+      "number": "48",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和6年度白川村介護保険特別会計歳入歳出決算の認定について",
+      "number": "47",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和6年度白川村国民健康保険特別会計歳入歳出決算の認定について",
+      "number": "46",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和6年度白川村一般会計歳入歳出決算の認定について",
+      "number": "45",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和6年度白川村一般会計補正予算(第9号)について",
+      "number": "31",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_2_rinji_gian.pdf"
+    },
+    {
+      "name": "白川村職員の給与に関する条例の一部を改正する条例について",
+      "number": "30",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_2_rinji_gian.pdf"
+    },
+    {
+      "name": "白川村課等設置条例の一部を改正する条例について",
+      "number": "29",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_2_rinji_gian.pdf"
+    },
+    {
+      "name": "工事請負変更契約の締結について",
+      "number": "44",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_2_teirei_gian.pdf"
+    },
+    {
+      "name": "白川村常勤の特別職職員の給与に関する条例について",
+      "number": "43",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_2_teirei_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村介護保険特別会計補正予算(第1号)について",
+      "number": "42",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_2_teirei_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村国民健康保険特別会計補正予算(第1号)について",
+      "number": "41",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_2_teirei_gian.pdf"
+    },
+    {
+      "name": "令和7年度白川村一般会計補正予算(第2号)について",
+      "number": "40",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_2_teirei_gian.pdf"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "39",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_2_teirei_gian.pdf"
+    },
+    {
+      "name": "白川村税条例の一部を改正する条例について",
+      "number": "38",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_2_teirei_gian.pdf"
+    },
+    {
+      "name": "白川村職員の給与に関する条例の一部を改正する条例について",
+      "number": "37",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_2_teirei_gian.pdf"
+    },
+    {
+      "name": "白川村職員の育児休業等に関する条例の一部を改正する条例について",
+      "number": "36",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R7_2_teirei_gian.pdf"
+    },
+    {
+      "name": "工事請負変更契約の締結について",
+      "number": "67",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_4_gikai_teirei_gian.pdf"
+    },
+    {
+      "name": "白川村第2次総合戦略(後期)いつまでも住み続けたい村づくりマスタープランについて",
+      "number": "66",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_4_gikai_teirei_gian.pdf"
+    },
+    {
+      "name": "令和6年度白川村温泉開発特別会計補正予算(第2号)について",
+      "number": "65",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_4_gikai_teirei_gian.pdf"
+    },
+    {
+      "name": "令和6年度白川村公共下水道事業補正予算(第2号)について",
+      "number": "64",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_4_gikai_teirei_gian.pdf"
+    },
+    {
+      "name": "令和6年度白川村簡易水道事業補正予算(第2号)について",
+      "number": "63",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_4_gikai_teirei_gian.pdf"
+    },
+    {
+      "name": "令和6年度白川村国民健康保険特別会計補正予算(第3号)について",
+      "number": "62",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_4_gikai_teirei_gian.pdf"
+    },
+    {
+      "name": "令和6年度白川村一般会計補正予算(第6号)について",
+      "number": "61",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_4_gikai_teirei_gian.pdf"
+    },
+    {
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例について",
+      "number": "60",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_4_gikai_teirei_gian.pdf"
+    },
+    {
+      "name": "過疎地域の持続的発展の支援に関する特別措置法の施行に伴う白川村固定資産税の特例に関する条例について",
+      "number": "59",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_4_gikai_teirei_gian.pdf"
+    },
+    {
+      "name": "白川村職員等の旅費に関する条例の一部を改正する条例について",
+      "number": "58",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_4_gikai_teirei_gian.pdf"
+    },
+    {
+      "name": "令和6年度白川村一般会計補正予算(第2号)について",
+      "number": "39",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_4_rinji_gian.pdf"
+    },
+    {
+      "name": "令和6年度白川村一般会計補正予算(第1号)について",
+      "number": "28",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_3_rinji_gian.pdf"
+    },
+    {
+      "name": "令和6年度白川村下水道事業補正予算(第1号)について",
+      "number": "56",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和6年度白川村簡易水道事業補正予算(第1号)について",
+      "number": "55",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和6年度白川村後期高齢者医療特別会計補正予算(第1号)について",
+      "number": "54",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和6年度白川村介護保険特別会計補正予算(第1号)について",
+      "number": "53",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和6年度白川村国民健康保険特別会計補正予算(第2号)について",
+      "number": "52",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和6年度白川村一般会計補正予算(第4号)について",
+      "number": "51",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_3_teirei_gian.pdf"
+    },
+    {
+      "name": "白川村国民健康保険条例の一部を改正する条例について",
+      "number": "50",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_3_teirei_gian.pdf"
+    },
+    {
+      "name": "白川村福祉医療費助成に関する条例の一部を改正する条例について",
+      "number": "49",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_3_teirei_gian.pdf"
+    },
+    {
+      "name": "白川村教育委員会の委員の任命につき同意を求めることについて",
+      "number": "48",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_3_teirei_gian.pdf"
+    },
+    {
+      "name": "白川村教育委員会教育長の任命につき同意を求めることについて",
+      "number": "47",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和5年度白川村温泉開発特別会計歳入歳出決算の認定について",
+      "number": "46",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和5年度白川村公共下水道特別会計歳入歳出決算の認定について",
+      "number": "45",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和5年度白川村簡易水道特別会計歳入歳出決算の認定について",
+      "number": "44",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和5年度白川村後期高齢者医療特別会計歳入歳出決算の認定について",
+      "number": "43",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和5年度白川村介護保険特別会計歳入歳出決算の認定について",
+      "number": "42",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和5年度白川村国民健康保険特別会計歳入歳出決算の認定について",
+      "number": "41",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和5年度白川村一般会計歳入歳出決算の認定について",
+      "number": "40",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_3_teirei_gian.pdf"
+    },
+    {
+      "name": "令和5年度白川村温泉開発特別会計補正予算(第5号)について",
+      "number": "27",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_2_gikai_gian2.pdf"
+    },
+    {
+      "name": "令和5年度白川村介護保険特別会計補正予算(第4号)について",
+      "number": "26",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_2_gikai_gian2.pdf"
+    },
+    {
+      "name": "令和5年度白川村国民健康保険特別会計補正予算(第6号)について",
+      "number": "25",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_2_gikai_gian2.pdf"
+    },
+    {
+      "name": "令和5年度白川村一般会計補正予算(第8号)について",
+      "number": "24",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_2_gikai_gian2.pdf"
+    },
+    {
+      "name": "証明書の交付等に関する事務の委託の廃止について",
+      "number": "23",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_1_gian_2.pdf"
+    },
+    {
+      "name": "令和6年度白川村下水道事業会計予算について",
+      "number": "22",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_1_gian_2.pdf"
+    },
+    {
+      "name": "令和6年度白川村簡易水道事業会計予算について",
+      "number": "21",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_1_gian_2.pdf"
+    },
+    {
+      "name": "令和6年度白川村温泉開発特別会計予算について",
+      "number": "20",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_1_gian_2.pdf"
+    },
+    {
+      "name": "令和6年度白川村後期高齢者医療特別会計予算について",
+      "number": "19",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_1_gian_2.pdf"
+    },
+    {
+      "name": "令和6年度白川村介護保険特別会計予算について",
+      "number": "18",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_1_gian_2.pdf"
+    },
+    {
+      "name": "令和6年度白川村国民健康保険特別会計予算について",
+      "number": "17",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_1_gian_2.pdf"
+    },
+    {
+      "name": "令和6年度白川村一般会計予算について",
+      "number": "16",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_1_gian_2.pdf"
+    },
+    {
+      "name": "令和5年度白川村温泉開発特別会計補正予算(第4号)について",
+      "number": "15",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_1_gian_2.pdf"
+    },
+    {
+      "name": "令和5年度白川村公共下水道特別会計補正予算(第3号)について",
+      "number": "14",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_1_gian_2.pdf"
+    },
+    {
+      "name": "令和5年度白川村簡易水道特別会計補正予算(第4号)について",
+      "number": "13",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_1_gian_2.pdf"
+    },
+    {
+      "name": "令和5年度白川村後期高齢者医療特別会計補正予算(第3号)について",
+      "number": "12",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_1_gian_2.pdf"
+    },
+    {
+      "name": "令和5年度白川村介護保険特別会計補正予算(第3号)について",
+      "number": "11",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_1_gian_2.pdf"
+    },
+    {
+      "name": "令和5年度白川村国民健康保険特別会計補正予算(第5号)について",
+      "number": "10",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_1_gian_2.pdf"
+    },
+    {
+      "name": "令和5年度白川村一般会計補正予算(第7号)について",
+      "number": "9",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_1_gian_2.pdf"
+    },
+    {
+      "name": "工事請負変更契約の締結について",
+      "number": "8",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_1_gian_2.pdf"
+    },
+    {
+      "name": "白川村みだしま農村公園駐車場の設置及び管理に関する条例の一部を改正する条例について",
+      "number": "7",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_1_gian_2.pdf"
+    },
+    {
+      "name": "白川村介護保険条例の一部を改正する条例について",
+      "number": "6",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_1_gian_2.pdf"
+    },
+    {
+      "name": "白川村国民健康保険診療所条例の一部を改正する条例について",
+      "number": "5",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_1_gian_2.pdf"
+    },
+    {
+      "name": "白川村国民健康保険条例の一部を改正する条例について",
+      "number": "4",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_1_gian_2.pdf"
+    },
+    {
+      "name": "白川村積立基金条例の一部を改正する条例について",
+      "number": "3",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_1_gian_2.pdf"
+    },
+    {
+      "name": "白川村会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
+      "number": "2",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R6_1_gian_2.pdf"
+    },
+    {
+      "name": "白川村手数料徴収条例の一部を改正する条例について",
+      "number": "74",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R5_4gian_2.pdf"
+    },
+    {
+      "name": "令和5年度白川村温泉開発特別会計補正予算(第3号)について",
+      "number": "73",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R5_4gian_2.pdf"
+    },
+    {
+      "name": "令和5年度白川村公共下水道特別会計補正予算(第2号)について",
+      "number": "72",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R5_4gian_2.pdf"
+    },
+    {
+      "name": "令和5年度白川村簡易水道特別会計補正予算(第3号)について",
+      "number": "71",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R5_4gian_2.pdf"
+    },
+    {
+      "name": "令和5年度白川村後期高齢者医療特別会計補正予算(第2号)について",
+      "number": "70",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R5_4gian_2.pdf"
+    },
+    {
+      "name": "令和5年度白川村介護保険特別会計補正予算(第2回)について",
+      "number": "69",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R5_4gian_2.pdf"
+    },
+    {
+      "name": "令和5年度白川村国民健康保険特別会計補正予算(第4号)について",
+      "number": "68",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R5_4gian_2.pdf"
+    },
+    {
+      "name": "令和5年度白川村一般会計補正予算(第5号)について",
+      "number": "67",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R5_4gian_2.pdf"
+    },
+    {
+      "name": "白川村下水道事業の剰余金の処分等に関する条例の新規制定について",
+      "number": "66",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R5_4gian_2.pdf"
+    },
+    {
+      "name": "白川村下水道事業の設置等に関する条例の新規制定について",
+      "number": "65",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R5_4gian_2.pdf"
+    },
+    {
+      "name": "白川村簡易水道事業の剰余金の処分等に関する条例の新規制定について",
+      "number": "64",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R5_4gian_2.pdf"
+    },
+    {
+      "name": "白川村簡易水道事業の設置等に関する条例の新規制定について",
+      "number": "63",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R5_4gian_2.pdf"
+    },
+    {
+      "name": "白川村簡易水道事業及び下水道事業に地方公営企業法の財務規定等を適用することに伴う関係条例の整備に関する条例について",
+      "number": "62",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R5_4gian_2.pdf"
+    },
+    {
+      "name": "白川村国民健康保険条例の一部を改正する条例について",
+      "number": "61",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R5_4gian_2.pdf"
+    },
+    {
+      "name": "白川村職員の勤務時間、休暇等に関する条例の一部を改正する条例について",
+      "number": "60",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R5_4gian_2.pdf"
+    },
+    {
+      "name": "白川村議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
+      "number": "59",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R5_4gian_2.pdf"
+    },
+    {
+      "name": "白川村常勤の特別職職員の給与に関する条例の一部を改正する条例について",
+      "number": "58",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R5_4gian_2.pdf"
+    },
+    {
+      "name": "白川村職員の給与に関する条例の一部を改正する条例について",
+      "number": "57",
+      "source": "https://www.vill.shirakawa.lg.jp/secure/3011/R5_4gian_2.pdf"
+    }
+  ]
 }

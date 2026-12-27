@@ -68,8 +68,29 @@
     },
     {
       "year": 2026,
+      "title": "令和8年第2回安八町議会臨時会会議録",
+      "url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2752/2026_10_30.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第2回安八町議会定例会会議録",
+      "url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2654/202606.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
       "title": "令和8年第1回安八町議会臨時会会議録|安八町",
       "url": "https://www.town.anpachi.lg.jp/0000002656.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回安八町議会臨時会会議録",
+      "url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2656/20260716.pdf",
       "checked": "2026-12-27",
       "topics": ""
     },
@@ -140,5 +161,52 @@
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8年度安八郡安八町一般会計補正予算(第4号)",
+      "number": "議第47号",
+      "source": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2752/2026_10_30.pdf"
+    },
+    {
+      "name": "令和8年度安八郡安八町水道事業会計補正予算(第1号)",
+      "number": "議第34号",
+      "source": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2654/202606.pdf"
+    },
+    {
+      "name": "安八町中小企業及び小規模企業振興基本条例の制定について",
+      "number": "議第32号",
+      "source": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2654/202606.pdf"
+    },
+    {
+      "name": "安八町印鑑条例の一部を改正する条例制定について",
+      "number": "議第30号",
+      "source": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2654/202606.pdf"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "議第28号",
+      "source": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2654/202606.pdf"
+    },
+    {
+      "name": "専決処分の承認について",
+      "number": "議第26号",
+      "source": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2654/202606.pdf"
+    },
+    {
+      "name": "令和8年度安八郡安八町一般会計補正予算(第2号)",
+      "number": "議第37号",
+      "source": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2656/20260716.pdf"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "議第36号",
+      "source": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2656/20260716.pdf"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "議第35号",
+      "source": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2656/20260716.pdf"
+    }
+  ]
 }

@@ -213,6 +213,14 @@
     },
     {
       "year": 2023,
+      "title": "令和5年6月市議会定例会提出予定案件(PDFファイル:10.2MB)",
+      "url": "https://www.city.ibaraki.osaka.jp/material/files/group/14/R506gikairinjiteisyutuyoteiannken.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
       "title": "提出案件・議決結果(令和5年4月臨時会)/茨木市",
       "url": "https://www.city.ibaraki.osaka.jp/shisei_info/gikai/anken_kekka_ichiran/anken_kekka/reiwa5nenteisyutsuankengiketukekka/60842.html",
       "checked": "2026-12-27",
@@ -279,5 +287,12 @@
   "bills": [],
   "guides": [],
   "municipal": true,
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "茨木市農業委員会委員任命につき同意を求めることについて",
+      "number": "",
+      "source": "https://www.city.ibaraki.osaka.jp/material/files/group/14/R506gikairinjiteisyutuyoteiannken.pdf"
+    }
+  ]
 }

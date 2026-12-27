@@ -13,8 +13,24 @@
     },
     {
       "year": 2026,
+      "title": "令和8年11月香川県議会定例会の議決一覧|香川県議会",
+      "url": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1029500.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2026,
       "title": "令和8年9月県議会定例会提出議案知事説明要旨|香川県公式ホームページ",
       "url": "https://www.pref.kagawa.lg.jp/kensei/zaisei-kansa/1016297/1016332/1016333/1024761/1025536.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年9月香川県議会定例会の議決一覧|香川県議会",
+      "url": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1026557.html",
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 90
@@ -44,6 +60,13 @@
       "sequence": 20
     },
     {
+      "year": 2026,
+      "title": "2026年 議案一覧(予算外議案)(PDF119.2KB)",
+      "url": "https://www.pref.kagawa.lg.jp/_res/projects/default_project/_page_/001/024/370/r8_4gian_gaiyou.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "令和7年12月県議会臨時会提出議案知事説明要旨|香川県公式ホームページ",
       "url": "https://www.pref.kagawa.lg.jp/kensei/zaisei-kansa/1016297/1016332/1016333/1016334/1016336.html",
@@ -63,6 +86,14 @@
       "year": 2024,
       "title": "令和6年11月県議会定例会提出議案知事説明要旨|香川県公式ホームページ",
       "url": "https://www.pref.kagawa.lg.jp/kensei/zaisei-kansa/1016297/1016332/1016333/1016341/1016343.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2024,
+      "title": "令和6年11月香川県議会定例会の議決一覧|香川県議会",
+      "url": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022558/1019676.html",
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 110
@@ -90,9 +121,173 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 110
+    },
+    {
+      "year": 2022,
+      "title": "2022年 議案一覧(予算外議案)(PDF75.1KB)",
+      "url": "https://www.pref.kagawa.lg.jp/_res/projects/default_project/_page_/001/016/441/r4-4yosangaigiangaiyou.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "香川県監査委員の選任同意について",
+      "number": "第30号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1029500.html"
+    },
+    {
+      "name": "当せん金付証票の発売について",
+      "number": "第23号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1029500.html"
+    },
+    {
+      "name": "香川県立丸亀競技場の指定管理者の指定について",
+      "number": "第22号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1029500.html"
+    },
+    {
+      "name": "香川県立武道館の指定管理者の指定について",
+      "number": "第21号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1029500.html"
+    },
+    {
+      "name": "さぬき空港公園の指定管理者の指定について",
+      "number": "第20号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1029500.html"
+    },
+    {
+      "name": "土器川公園の指定管理者の指定について",
+      "number": "第19号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1029500.html"
+    },
+    {
+      "name": "坂出緩衝緑地(番の州球場)の指定管理者の指定について",
+      "number": "第18号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1029500.html"
+    },
+    {
+      "name": "坂出緩衝緑地(番の州球場を除く)の指定管理者の指定について",
+      "number": "第17号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1029500.html"
+    },
+    {
+      "name": "瀬戸大橋記念公園の指定管理者の指定について",
+      "number": "第16号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1029500.html"
+    },
+    {
+      "name": "香川県ふじみ園及び香川県ふじみ園福祉ホームの指定管理者の指定について",
+      "number": "第15号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1029500.html"
+    },
+    {
+      "name": "かがわ総合リハビリテーションセンター及び香川県障害者支援施設たまも園の指定管理者の指定について",
+      "number": "第14号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1029500.html"
+    },
+    {
+      "name": "権利の放棄について",
+      "number": "第11号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1029500.html"
+    },
+    {
+      "name": "香川県国土強靱化地域計画の策定について",
+      "number": "第10号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1029500.html"
+    },
+    {
+      "name": "令和7年度香川県流域下水道事業会計の決算の認定について",
+      "number": "第16号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1026557.html"
+    },
+    {
+      "name": "令和7年度香川県立病院事業会計の決算の認定について",
+      "number": "第15号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1026557.html"
+    },
+    {
+      "name": "令和7年度香川県特別会計の決算の認定について",
+      "number": "第14号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1026557.html"
+    },
+    {
+      "name": "令和7年度香川県一般会計の決算の認定について",
+      "number": "第13号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1026557.html"
+    },
+    {
+      "name": "訴訟の提起について",
+      "number": "第12号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1026557.html"
+    },
+    {
+      "name": "独立行政法人水資源機構営事業に対する市町負担金について",
+      "number": "第9号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1026557.html"
+    },
+    {
+      "name": "建設事業に対する市町の負担金について",
+      "number": "第8号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1026557.html"
+    },
+    {
+      "name": "第5次県立病院中期経営目標の策定について",
+      "number": "第7号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1026557.html"
+    },
+    {
+      "name": "専決処分事項の承認について",
+      "number": "第1号",
+      "source": "https://www.pref.kagawa.lg.jp/_res/projects/default_project/_page_/001/024/370/r8_4gian_gaiyou.pdf"
+    },
+    {
+      "name": "香川県監査委員の選任同意について",
+      "number": "第19号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022558/1019676.html"
+    },
+    {
+      "name": "香川県教育委員会委員の任命同意について",
+      "number": "第18号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022558/1019676.html"
+    },
+    {
+      "name": "和解について",
+      "number": "第10号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022558/1019676.html"
+    },
+    {
+      "name": "和解による損害賠償の額の決定について",
+      "number": "第9号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022558/1019676.html"
+    },
+    {
+      "name": "当せん金付証票の発売について",
+      "number": "第8号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022558/1019676.html"
+    },
+    {
+      "name": "香川県立アリーナの指定管理者の指定の変更について",
+      "number": "第7号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022558/1019676.html"
+    },
+    {
+      "name": "香川県産業交流センターの指定管理者の指定について",
+      "number": "第6号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022558/1019676.html"
+    },
+    {
+      "name": "財産の処分について",
+      "number": "第5号",
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022558/1019676.html"
+    },
+    {
+      "name": "専決処分事項の承認について",
+      "number": "第1号",
+      "source": "https://www.pref.kagawa.lg.jp/_res/projects/default_project/_page_/001/016/441/r4-4yosangaigiangaiyou.pdf"
+    }
+  ]
 }

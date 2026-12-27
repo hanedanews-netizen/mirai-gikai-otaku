@@ -13,8 +13,32 @@
     },
     {
       "year": 2026,
+      "title": "令和8年第3回(6月)定例会",
+      "url": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0803.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第2回(4月)臨時会",
+      "url": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0802.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 40
+    },
+    {
+      "year": 2026,
       "title": "会期日程(令和8年3月定例会)|高浜町公式ホームページ",
       "url": "https://www.town.takahama.fukui.jp/page/gikai/p008729.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回(3月)定例会",
+      "url": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf",
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 30
@@ -35,6 +59,14 @@
     },
     {
       "year": 2024,
+      "title": "令和6年第1回(3月)定例会(PDF形式211キロバイト)",
+      "url": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
       "title": "会議結果(令和6年)|高浜町公式ホームページ",
       "url": "https://www.town.takahama.fukui.jp/page/gikai/p008382.html",
       "checked": "2026-12-27",
@@ -42,10 +74,74 @@
     },
     {
       "year": 2023,
+      "title": "令和5年第4回(6月)定例会(PDF形式126キロバイト)",
+      "url": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0506.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第3回(5月)臨時会(PDF形式98キロバイト)",
+      "url": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0505rinji.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 50
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回(3月)定例会(PDF形式179キロバイト)",
+      "url": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第2回(3月)臨時会(PDF形式66キロバイト)",
+      "url": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503rinji.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
       "title": "会議結果(令和5年)|高浜町公式ホームページ",
       "url": "https://www.town.takahama.fukui.jp/page/gikai/p008383.html",
       "checked": "2026-12-27",
       "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回(8月)臨時会(PDF形式75キロバイト)",
+      "url": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0408.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 80
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第3回(6月)定例会(PDF形式150キロバイト)",
+      "url": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0406.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第2回(5月)臨時会(PDF形式84キロバイト)",
+      "url": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0405.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 50
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回(3月)定例会(PDF形式196キロバイト)",
+      "url": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
     },
     {
       "year": 2022,
@@ -57,5 +153,862 @@
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "損害賠償の額の決定について",
+      "number": "議案42",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0803.pdf"
+    },
+    {
+      "name": "高浜公園ソラノワの指定管理者の指定について",
+      "number": "議案41",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0803.pdf"
+    },
+    {
+      "name": "旧給食センター解体工事請負契約について",
+      "number": "議案40",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0803.pdf"
+    },
+    {
+      "name": "原子力災害制圧道路新設工事R7-2工区請負契約について",
+      "number": "議案39",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0803.pdf"
+    },
+    {
+      "name": "原子力災害制圧道路新設工事R7-1工区請負契約について",
+      "number": "議案38",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0803.pdf"
+    },
+    {
+      "name": "上瀬漁港(日引)防波堤改修工事請負契約について",
+      "number": "議案37",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0803.pdf"
+    },
+    {
+      "name": "高浜町景観条例の制定について",
+      "number": "議案36",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0803.pdf"
+    },
+    {
+      "name": "令和8年度高浜町水道事業特別会計補正予算(第1号)について",
+      "number": "議案35",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0803.pdf"
+    },
+    {
+      "name": "高浜町議会議員政治倫理調査特別委員会の設置について",
+      "number": "発議1",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0803.pdf"
+    },
+    {
+      "name": "令和8年度高浜町一般会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0803.pdf"
+    },
+    {
+      "name": "令和8年度高浜町国民健康保険特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0803.pdf"
+    },
+    {
+      "name": "高浜町道の駅の指定管理者の指定について",
+      "number": "議案32",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0802.pdf"
+    },
+    {
+      "name": "若狭広域行政事務組合規約の変更について",
+      "number": "議案31",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "高浜町地域福祉総合センターの指定管理者の指定について",
+      "number": "議案30",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "高浜まちなか交流館の指定管理者の指定について",
+      "number": "議案29",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "はまなすパークの指定管理者の指定について",
+      "number": "議案28",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "高浜町広瀬山自然公園オートキャンプ場の指定管理者の指定について",
+      "number": "議案27",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "高浜町海釣り桟橋施設及び遊歩道の指定管理者の指定について",
+      "number": "議案26",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "(仮称)高浜町公園整備工事(土木)請負契約の一部変更について",
+      "number": "議案25",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "水産物供給基盤機能保全事業上瀬漁港(日引)浮消波堤補修工事その2請負契約について",
+      "number": "議案23",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "高浜町共同墓地管理条例の一部を改正する条例について",
+      "number": "議案22",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "高浜町国民健康保険税条例の一部を改正する条例について",
+      "number": "議案21",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "高浜町一般職の職員の給与に関する条例及び高浜町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
+      "number": "議案20",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "高浜町行政手続条例の一部を改正する条例について",
+      "number": "議案19",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "督促手数料の見直しに伴う関係条例の整備に関する条例の制定について",
+      "number": "議案18",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "高浜町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "number": "議案17",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "高浜町乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について",
+      "number": "議案16",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "令和8年度高浜町下水道事業特別会計予算について",
+      "number": "議案15",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "令和8年度高浜町水道事業特別会計予算について",
+      "number": "議案14",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "令和8年度高浜町道路用地先行取得事業特別会計予算について",
+      "number": "議案13",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "令和8年度高浜町宅地分譲事業特別会計予算について",
+      "number": "議案12",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "令和8年度高浜町国民健康保険診療所特別会計予算について",
+      "number": "議案9",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "令和7年度高浜町下水道事業特別会計補正予算(第3号)について",
+      "number": "議案6",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "令和7年度高浜町国民健康保険診療所特別会計補正予算(第4号)について",
+      "number": "議案3",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "令和8年度高浜町一般会計補正予算(第9号)について",
+      "number": "議案1",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "令和7年度高浜町国民健康保険特別会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "令和7年度高浜町後期高齢者医療特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "令和7年度高浜町介護保険特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "令和8年度高浜町一般会計予算",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "令和8年度高浜町国民健康保険特別会計予算",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "令和8年度高浜町後期高齢者医療特別会計予算",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "令和8年度高浜町介護保険特別会計予算",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008876_d/fil/kekkahoukoku0801.pdf"
+    },
+    {
+      "name": "高浜町立衛生センター設置及び管理条例を廃止する条例について",
+      "number": "議案35",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "高浜町公共用施設運営基金条例を廃止する条例について",
+      "number": "議案34",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "高浜町町道認定及び管理条例の一部を改正する条例について",
+      "number": "議案33",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "高浜町空き家等対策の推進に関する条例の一部を改正する条例について",
+      "number": "議案32",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "高浜町青葉山健康長寿の里の設置及び管理に関する条例の一部を改正する条例について",
+      "number": "議案31",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "高浜町漁港管理条例の一部を改正する条例について",
+      "number": "議案30",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "高浜町指定地域密着型サービスの事業の人員、設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案29",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "高浜町指定地域密着型サービスの事業の人員、設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案28",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "高浜町指定介護予防支援事業者の指定に関し必要な事項並びに指定介護予防支援等の事業の人員及び運営並びに指定介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案27",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "高浜町指定居宅介護支援等の事業の人員及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案26",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "高浜町介護保険条例の一部を改正する条例について",
+      "number": "議案25",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "高浜町ひとり親家庭医療費の助成に関する条例の一部を改正する条例について",
+      "number": "議案24",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "高浜町会計年度任用職員の給与及び費用弁償に関する条例及び高浜町職員の育児休業等に関する条例の一部を改正する条例について",
+      "number": "議案23",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "高浜町監査委員条例の一部を改正する条例について",
+      "number": "議案22",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "高浜町学校給食の実施に関する条例の制定について",
+      "number": "議案20",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "高浜町残土処理場管理条例の制定について",
+      "number": "議案19",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "令和6年度高浜町下水道事業特別会計予算について",
+      "number": "議案18",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "令和6年度高浜町水道事業特別会計予算について",
+      "number": "議案17",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "令和6年度高浜町道路用地先行取得事業特別会計予算について",
+      "number": "議案16",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "令和6年度高浜町宅地分譲事業特別会計予算について",
+      "number": "議案15",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "令和6年度高浜町国民健康保険診療所特別会計予算について",
+      "number": "議案12",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "令和5年度高浜町水道事業特別会計補正予算(第2号)について",
+      "number": "議案9",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "令和5年度高浜町集落排水事業特別会計補正予算(第2号)について",
+      "number": "議案8",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "令和5年度高浜町公共下水道事業特別会計補正予算(第2号)について",
+      "number": "議案7",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "令和5年度高浜町簡易水道事業特別会計補正予算(第2号)について",
+      "number": "議案6",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "令和5年度高浜町国民健康保険診療所特別会計補正予算(第3号)について",
+      "number": "議案3",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "令和5年度高浜町一般会計補正予算(第7号)",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "令和5年度高浜町国民健康保険特別会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "令和5年度高浜町後期高齢者医療特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "令和5年度高浜町介護保険特別会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "令和6年度高浜町一般会計予算",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "令和6年度高浜町国民健康保険特別会計予算",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "令和6年度高浜町後期高齢者医療特別会計予算",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "令和6年度高浜町介護保険特別会計予算",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008382_d/fil/kekkahoukoku0603.pdf"
+    },
+    {
+      "name": "高浜中学校トイレ改修工事請負契約について",
+      "number": "議案47",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0506.pdf"
+    },
+    {
+      "name": "高浜町営住宅緑ヶ丘団地3号棟改修工事請負契約について",
+      "number": "議案46",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0506.pdf"
+    },
+    {
+      "name": "高浜町防災行政無線再整備工事請負契約について",
+      "number": "議案45",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0506.pdf"
+    },
+    {
+      "name": "高浜消防団第2分団詰所新築工事(建築)請負契約について",
+      "number": "議案44",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0506.pdf"
+    },
+    {
+      "name": "高浜町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について",
+      "number": "議案43",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0506.pdf"
+    },
+    {
+      "name": "高浜町町税条例の一部を改正する条例について",
+      "number": "議案42",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0506.pdf"
+    },
+    {
+      "name": "高浜町学校給食事業運営基金条例の制定について",
+      "number": "議案41",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0506.pdf"
+    },
+    {
+      "name": "令和5年度高浜町国民健康保険診療所特別会計補正予算(第1号)について",
+      "number": "議案40",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0506.pdf"
+    },
+    {
+      "name": "令和5年度高浜町一般会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0506.pdf"
+    },
+    {
+      "name": "令和5年度高浜町国民健康保険特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0506.pdf"
+    },
+    {
+      "name": "令和5年度高浜町一般会計補正予算(第1号)について",
+      "number": "議案37",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0505rinji.pdf"
+    },
+    {
+      "name": "高浜町議会第三セクター問題調査特別委員会の設置について",
+      "number": "発議4",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0505rinji.pdf"
+    },
+    {
+      "name": "高浜町議会広報特別委員会の設置について",
+      "number": "発議3",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0505rinji.pdf"
+    },
+    {
+      "name": "高浜町議会議会改革調査特別委員会の設置について",
+      "number": "発議2",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0505rinji.pdf"
+    },
+    {
+      "name": "高浜町議会原子力対策特別委員会の設置について",
+      "number": "発議1",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0505rinji.pdf"
+    },
+    {
+      "name": "公有財産の取得について",
+      "number": "議案36",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503rinji.pdf"
+    },
+    {
+      "name": "高浜町休養施設の指定管理者の指定について",
+      "number": "議案35",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "高浜町青葉山健康長寿の里の指定管理者の指定について",
+      "number": "議案34",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "はまなすパークの指定管理者の指定について",
+      "number": "議案33",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "高浜町広瀬山自然公園オートキャンプ場の指定管理者の指定について",
+      "number": "議案32",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "高浜町海釣り桟橋施設及び遊歩道の指定管理者の指定について",
+      "number": "議案31",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "高浜町青葉山健康長寿の里の設置及び管理に関する条例の一部を改正する条例について",
+      "number": "議案30",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "高浜町廃棄物の処理及び清掃に関する条例の一部を改正する条例について",
+      "number": "議案29",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "高浜町国民健康保険条例の一部を改正する条例について",
+      "number": "議案28",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "高浜町特定教育・保育施設及び特定地域型保育事業並びに特定子ども・子育て支援施設等の運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案27",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "高浜町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案26",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "高浜町立認定こども園条例の一部を改正する条例について",
+      "number": "議案25",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "高浜町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
+      "number": "議案24",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "高浜町個人情報保護審査会条例の制定について",
+      "number": "議案22",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "高浜町個人情報保護法施行条例の制定について",
+      "number": "議案21",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "令和5年度高浜町水道事業特別会計予算について",
+      "number": "議案20",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "令和5年度高浜町道路用地先行取得事業特別会計予算について",
+      "number": "議案19",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "令和5年度高浜町宅地分譲事業特別会計予算について",
+      "number": "議案18",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "令和5年度高浜町集落排水事業特別会計予算について",
+      "number": "議案17",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "令和5年度高浜町公共下水道事業特別会計予算について",
+      "number": "議案16",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "令和5年度高浜町簡易水道事業特別会計予算について",
+      "number": "議案15",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "令和5年度高浜町国民健康保険診療所特別会計予算について",
+      "number": "議案12",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "令和4年度高浜町水道事業特別会計補正予算(第1号)について",
+      "number": "議案9",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "令和4年度高浜町集落排水事業特別会計補正予算(第2号)について",
+      "number": "議案8",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "令和4年度高浜町公共下水道事業特別会計補正予算(第3号)について",
+      "number": "議案7",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "令和4年度高浜町簡易水道事業特別会計補正予算(第3号)について",
+      "number": "議案6",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "令和4年度高浜町国民健康保険診療所特別会計補正予算(第2号)について",
+      "number": "議案3",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "令和4年度高浜町一般会計補正予算(第5号)",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "令和4年度高浜町国民健康保険特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "令和4年度高浜町後期高齢者医療特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "令和4年度高浜町介護保険特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "令和5年度高浜町一般会計予算",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "令和5年度高浜町国民健康保険特別会計予算",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "令和5年度高浜町後期高齢者医療特別会計予算",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "令和5年度高浜町介護保険特別会計予算",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008383_d/fil/kekkahoukoku0503.pdf"
+    },
+    {
+      "name": "道路改良工事(臨港線他)請負契約について",
+      "number": "議案45",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0408.pdf"
+    },
+    {
+      "name": "農地等高度利用促進事業車持工区第1号工事請負契約について",
+      "number": "議案44",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0408.pdf"
+    },
+    {
+      "name": "農地等高度利用促進事業(担い手育成型)農地耕作条件改善事業の計画変更について",
+      "number": "議案43",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0406.pdf"
+    },
+    {
+      "name": "高浜町道路線の認定について",
+      "number": "議案42",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0406.pdf"
+    },
+    {
+      "name": "脇坂公園園地整備工事請負契約について",
+      "number": "議案41",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0406.pdf"
+    },
+    {
+      "name": "高浜町一般職の職員の給与に関する条例等の一部を改正する条例について",
+      "number": "議案40",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0406.pdf"
+    },
+    {
+      "name": "高浜町町税条例等の一部を改正する条例について",
+      "number": "議案39",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0406.pdf"
+    },
+    {
+      "name": "高浜町固定資産評価審査委員会条例等の一部を改正する条例について",
+      "number": "議案38",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0406.pdf"
+    },
+    {
+      "name": "高浜町災害弔慰金の支給等に関する条例の制定について",
+      "number": "議案37",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0406.pdf"
+    },
+    {
+      "name": "令和4年度高浜町一般会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0406.pdf"
+    },
+    {
+      "name": "高浜中学校テニスコート整備工事請負契約について",
+      "number": "議案35",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0405.pdf"
+    },
+    {
+      "name": "高浜町道路線の変更について",
+      "number": "議案34",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "若狭広域行政事務組合規約の変更について",
+      "number": "議案33",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "高浜町駅併設観光振興施設の指定管理者の指定について",
+      "number": "議案32",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "高浜町まちの駅の指定管理者の指定について",
+      "number": "議案31",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "原子力災害制圧道路新設工事R3-3工区請負契約について",
+      "number": "議案30",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "原子力災害制圧道路新設工事R3-2工区請負契約について",
+      "number": "議案29",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "原子力災害制圧道路新設工事R3-1工区請負契約について",
+      "number": "議案28",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "高浜町漁港管理条例の一部を改正する条例について",
+      "number": "議案27",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "高浜町一般職の職員の給与に関する条例等の一部を改正する条例について",
+      "number": "議案26",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "高浜町特別職の職員の給与及び旅費等に関する条例の一部を改正する条例について",
+      "number": "議案25",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "高浜町職員の育児休業等に関する条例の一部を改正する条例について",
+      "number": "議案24",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "高浜町監査委員条例等の一部を改正する条例について",
+      "number": "議案23",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "高浜町暴力団排除条例の一部を改正する条例について",
+      "number": "議案22",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "高浜町個人情報保護条例等の一部を改正する条例について",
+      "number": "議案21",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "令和4年度高浜町水道事業特別会計予算について",
+      "number": "議案20",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "令和4年度高浜町道路用地先行取得事業特別会計予算について",
+      "number": "議案19",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "令和4年度高浜町宅地分譲事業特別会計予算について",
+      "number": "議案18",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "令和4年度高浜町集落排水事業特別会計予算について",
+      "number": "議案17",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "令和4年度高浜町公共下水道事業特別会計予算について",
+      "number": "議案16",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "令和4年度高浜町簡易水道事業特別会計予算について",
+      "number": "議案15",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "令和4年度高浜町国民健康保険診療所特別会計予算について",
+      "number": "議案12",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "令和3年度高浜町水道事業特別会計補正予算(第1号)について",
+      "number": "議案9",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "令和3年度高浜町集落排水事業特別会計補正予算(第2号)について",
+      "number": "議案8",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "令和3年度高浜町公共下水道事業特別会計補正予算(第2号)について",
+      "number": "議案7",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "令和3年度高浜町簡易水道事業特別会計補正予算(第1号)について",
+      "number": "議案6",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "令和3年度高浜町国民健康保険診療所特別会計補正予算(第2号)について",
+      "number": "議案3",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "令和3年度高浜町一般会計補正予算(第8号)について",
+      "number": "議案1",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "令和3年度高浜町国民健康保険特別会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "令和3年度高浜町後期高齢者医療特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "令和3年度高浜町介護保険特別会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "令和4年度高浜町一般会計予算",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "令和4年度高浜町国民健康保険特別会計予算",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "令和4年度高浜町後期高齢者医療特別会計予算",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    },
+    {
+      "name": "令和4年度高浜町介護保険特別会計予算",
+      "number": "",
+      "source": "https://www.town.takahama.fukui.jp/page/gikai/p008384_d/fil/kekkahoukoku0403.pdf"
+    }
+  ]
 }

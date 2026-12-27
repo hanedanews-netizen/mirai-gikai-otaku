@@ -2,9 +2,318 @@
   "code": "29385",
   "name": "曽爾村",
   "url": "https://www.vill.soni.nara.jp/",
-  "sources": [],
+  "sources": [
+    {
+      "year": 2025,
+      "title": "令和7年12月第4回定例会 議決結果",
+      "url": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/7_12giketu.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年9月第3回定例会 議決結果",
+      "url": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/79teire2.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年6月第2回定例会 議決結果",
+      "url": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R72teireigiketu.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年12月第4回定例会 議決結果",
+      "url": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/teireigiketu.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年9月第3回定例会 議決結果",
+      "url": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R63giketu.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年12月第4回定例会 議決結果",
+      "url": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R54giketu.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年9月第3回定例会 議決結果",
+      "url": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R53giketu.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    }
+  ],
   "bills": [],
   "guides": [],
   "municipal": true,
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和7年度曽爾村介護保険特別会計補正予算(第1号)",
+      "number": "議案第52号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/7_12giketu.pdf"
+    },
+    {
+      "name": "令和7年度曽爾村国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第51号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/7_12giketu.pdf"
+    },
+    {
+      "name": "令和7年度曽爾村一般会計補正予算(第3号)",
+      "number": "議案第50号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/7_12giketu.pdf"
+    },
+    {
+      "name": "令和7年度曽爾村後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第42号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/79teire2.pdf"
+    },
+    {
+      "name": "令和7年度曽爾村国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第41号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/79teire2.pdf"
+    },
+    {
+      "name": "令和7年度曽爾村一般会計補正予算(第2号)",
+      "number": "議案第40号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/79teire2.pdf"
+    },
+    {
+      "name": "曾爾村森林公園条例の一部を改正する条例について",
+      "number": "議案第39号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/79teire2.pdf"
+    },
+    {
+      "name": "令和7年度曽爾村一般会計補正予算(第1号)",
+      "number": "議案第37号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R72teireigiketu.pdf"
+    },
+    {
+      "name": "職員の勤務時間、休暇等に関する条例の一部を改正する条例について",
+      "number": "議案第36号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R72teireigiketu.pdf"
+    },
+    {
+      "name": "職員の育児休業等に関する条例の一部を改正する条例について",
+      "number": "議案第35号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R72teireigiketu.pdf"
+    },
+    {
+      "name": "損害賠償の額を定め和解することについて",
+      "number": "議案第34号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R72teireigiketu.pdf"
+    },
+    {
+      "name": "曽爾村公の施設の指定管理者の指定について",
+      "number": "議案第33号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R72teireigiketu.pdf"
+    },
+    {
+      "name": "曾爾村傍聴規則の一部を改正する規則について",
+      "number": "発議第1号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R72teireigiketu.pdf"
+    },
+    {
+      "name": "令和6年度曽爾村介護保険特別会計補正予算(第3号)",
+      "number": "議案第57号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/teireigiketu.pdf"
+    },
+    {
+      "name": "令和6年度曽爾村国民健康保険特別会計補正予算(第4号)",
+      "number": "議案第56号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/teireigiketu.pdf"
+    },
+    {
+      "name": "令和6年度曽爾村一般会計補正予算(第6号)",
+      "number": "議案第55号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/teireigiketu.pdf"
+    },
+    {
+      "name": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
+      "number": "議案第54号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/teireigiketu.pdf"
+    },
+    {
+      "name": "曾爾村印鑑登録及び証明に関する条例の一部を改正する条例について",
+      "number": "議案第53号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/teireigiketu.pdf"
+    },
+    {
+      "name": "曾爾村手数料徴収条例の一部を改正する条例について",
+      "number": "議案第52号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/teireigiketu.pdf"
+    },
+    {
+      "name": "曾爾村パートタイム会計年度任用職員の報酬、期末手当及び費用弁償に関する条例の一部を改正する条例について",
+      "number": "議案第51号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/teireigiketu.pdf"
+    },
+    {
+      "name": "曾爾村フルタイム会計年度任用職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案第50号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/teireigiketu.pdf"
+    },
+    {
+      "name": "曾爾村の一般職の職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案第49号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/teireigiketu.pdf"
+    },
+    {
+      "name": "令和6年度曽爾村介護保険特別会計補正予算(第2号)",
+      "number": "議案第48号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R63giketu.pdf"
+    },
+    {
+      "name": "令和6年度曽爾村一般会計補正予算(第4号)",
+      "number": "議案第47号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R63giketu.pdf"
+    },
+    {
+      "name": "奈良広域水質検査センター組合の解散に伴う財産処分について",
+      "number": "議案第46号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R63giketu.pdf"
+    },
+    {
+      "name": "奈良広域水質検査センター組合の解散について",
+      "number": "議案第45号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R63giketu.pdf"
+    },
+    {
+      "name": "奈良広域水質検査センター組合規約の変更について",
+      "number": "議案第44号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R63giketu.pdf"
+    },
+    {
+      "name": "奈良県後期高齢者医療広域連合規約の変更について",
+      "number": "議案第43号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R63giketu.pdf"
+    },
+    {
+      "name": "曾爾村国民健康保険条例の一部を改正する条例について",
+      "number": "議案第42号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R63giketu.pdf"
+    },
+    {
+      "name": "曾爾村体育施設使用条例の一部を改正する条例について",
+      "number": "議案第41号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R63giketu.pdf"
+    },
+    {
+      "name": "村道の路線変更について",
+      "number": "議案第52号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R54giketu.pdf"
+    },
+    {
+      "name": "村道の路線認定について",
+      "number": "議案第51号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R54giketu.pdf"
+    },
+    {
+      "name": "令和5年度曽爾村介護保険特別会計補正予算(第2号)",
+      "number": "議案第50号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R54giketu.pdf"
+    },
+    {
+      "name": "令和5年度曽爾村簡易水道事業特別会計補正予算(第2号)",
+      "number": "議案第49号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R54giketu.pdf"
+    },
+    {
+      "name": "令和5年度曽爾村国民健康保険特別会計補正予算(第4号)",
+      "number": "議案第48号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R54giketu.pdf"
+    },
+    {
+      "name": "令和5年度曽爾村一般会計補正予算(第8号)",
+      "number": "議案第47号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R54giketu.pdf"
+    },
+    {
+      "name": "曾爾村国民健康保険税条例の一部を改正する条例について",
+      "number": "議案第46号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R54giketu.pdf"
+    },
+    {
+      "name": "曾爾村の一般職の職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案第45号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R54giketu.pdf"
+    },
+    {
+      "name": "曾爾村パートタイム会計年度任用職員の報酬、期末手当及び費用弁償に関する条例の一部を改正する条例について",
+      "number": "議案第44号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R54giketu.pdf"
+    },
+    {
+      "name": "曾爾村フルタイム会計年度任用職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案第43号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R54giketu.pdf"
+    },
+    {
+      "name": "特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について",
+      "number": "議案第42号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R54giketu.pdf"
+    },
+    {
+      "name": "議会議員の報酬等に関する条例の一部を改正する条例について",
+      "number": "議案第41号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R54giketu.pdf"
+    },
+    {
+      "name": "曽爾村過疎地域持続的発展市町村計画書の変更について",
+      "number": "議案第39号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R53giketu.pdf"
+    },
+    {
+      "name": "令和5年度曽爾村介護保険特別会計補正予算(第1号)",
+      "number": "議案第38号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R53giketu.pdf"
+    },
+    {
+      "name": "令和5年度曽爾村国民健康保険特別会計補正予算(第3号)",
+      "number": "議案第37号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R53giketu.pdf"
+    },
+    {
+      "name": "令和5年度曽爾村一般会計補正予算(第6号)",
+      "number": "議案第36号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R53giketu.pdf"
+    },
+    {
+      "name": "曾爾村簡易水道事業の設置等に関する条例の全部を改正する条例について",
+      "number": "議案第35号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R53giketu.pdf"
+    },
+    {
+      "name": "曾爾村簡易水道事業特別会計条例を廃止する条例について",
+      "number": "議案第34号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R53giketu.pdf"
+    },
+    {
+      "name": "曾爾村簡易水道事業財政調整基金条例の一部を改正する条例について",
+      "number": "議案第33号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R53giketu.pdf"
+    },
+    {
+      "name": "曾爾ぬるべの郷歴史文化交流館設置条例の一部を改正する条例について",
+      "number": "議案第32号",
+      "source": "https://www.vill.soni.nara.jp/div/gikai/pdf/HP/R53giketu.pdf"
+    }
+  ]
 }

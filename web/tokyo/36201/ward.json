@@ -76,6 +76,20 @@
       "sequence": 30
     },
     {
+      "year": 2026,
+      "title": "2026年 条例議案の概要(PDF形式:919KB)",
+      "url": "https://www.city.tokushima.tokushima.jp/shisei/jorei/jorei_gian.files/r08_3_09_04_jourei_gaiyo.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 条例議案(PDF形式:2,651KB)",
+      "url": "https://www.city.tokushima.tokushima.jp/shisei/jorei/jorei_gian.files/r08_3_09_03_jourei_gian.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "令和7年12月定例会:徳島市公式ウェブサイト",
       "url": "https://www.city.tokushima.tokushima.jp/shigikai/assembly_animation/list/R7M12.html",
@@ -166,5 +180,27 @@
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "徳島市立徳島城博物館条例の一部を改正する条例",
+      "number": "議案第91号",
+      "source": "https://www.city.tokushima.tokushima.jp/shisei/jorei/jorei_gian.files/r08_3_09_03_jourei_gian.pdf"
+    },
+    {
+      "name": "徳島市景観まちづくり条例の一部を改正する条例",
+      "number": "議案第88号",
+      "source": "https://www.city.tokushima.tokushima.jp/shisei/jorei/jorei_gian.files/r08_3_09_03_jourei_gian.pdf"
+    },
+    {
+      "name": "徳島市農村環境改善センター条例の一部を改正する条例",
+      "number": "議案第86号",
+      "source": "https://www.city.tokushima.tokushima.jp/shisei/jorei/jorei_gian.files/r08_3_09_04_jourei_gaiyo.pdf"
+    },
+    {
+      "name": "徳島市勤労者福祉施設条例の一部を改正する条例",
+      "number": "議案第85号",
+      "source": "https://www.city.tokushima.tokushima.jp/shisei/jorei/jorei_gian.files/r08_3_09_03_jourei_gian.pdf"
+    }
+  ]
 }

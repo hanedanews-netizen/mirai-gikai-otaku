@@ -50,6 +50,13 @@
     },
     {
       "year": 2023,
+      "title": "令和5年第1回定例会[PDFファイル/144KB]",
+      "url": "https://www.city.bungotakada.oita.jp/uploaded/attachment/7144.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
       "title": "令和5年会議の議案・議員別表決結果一覧-市議会-豊後高田市ホームページ",
       "url": "https://www.city.bungotakada.oita.jp/site/gikai-subsite/14468.html",
       "checked": "2026-12-27",
@@ -349,6 +356,11 @@
       "name": "令和6年度豊後高田市一般会計予算",
       "number": "",
       "source": "https://www.city.bungotakada.oita.jp/uploaded/attachment/8963.pdf"
+    },
+    {
+      "name": "令和5年度豊後高田市一般会計予算",
+      "number": "",
+      "source": "https://www.city.bungotakada.oita.jp/uploaded/attachment/7144.pdf"
     }
   ]
 }

@@ -13,6 +13,14 @@
     },
     {
       "year": 2026,
+      "title": "2026年 9月8日議事日程(PDF:47KB)",
+      "url": "https://www.town.tosa.kochi.jp/download/?t=LD&id=494&fid=7203",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
       "title": "令和8年第3回土佐町議会定例会開会|土佐町役場",
       "url": "https://www.town.tosa.kochi.jp/life/detail.php?hdnKey=494",
       "checked": "2026-12-27",
@@ -166,5 +174,12 @@
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "工事請負契約を締結することについて",
+      "number": "議案第1号",
+      "source": "https://www.town.tosa.kochi.jp/download/?t=LD&id=494&fid=7203"
+    }
+  ]
 }

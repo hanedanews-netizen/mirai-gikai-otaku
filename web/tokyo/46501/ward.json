@@ -58,6 +58,14 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回(1月19日)臨時会会議録(PDF:98KB)",
+      "url": "https://town.nakatane.kagoshima.jp/gikai/kaigiroku/documents/20220119rinjikai.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 10
     }
   ],
   "bills": [],
@@ -418,6 +426,11 @@
       "name": "職員の給与に関する条例の一部を改正する条例",
       "number": "議案第38号",
       "source": "https://town.nakatane.kagoshima.jp/gikai/machinojoho/gikai/honkaigi/documents/12gatu13giketukekka.pdf"
+    },
+    {
+      "name": "令和3年度中種子町一般会計補正予算(第8号)",
+      "number": "議案第1号",
+      "source": "https://town.nakatane.kagoshima.jp/gikai/kaigiroku/documents/20220119rinjikai.pdf"
     }
   ]
 }

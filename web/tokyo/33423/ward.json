@@ -34,6 +34,54 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 10
+    },
+    {
+      "year": 2025,
+      "title": "令和7年3月定例会審議結果/早島町ホームページ",
+      "url": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年1月臨時会審議結果/早島町ホームページ",
+      "url": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4910.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 10
+    },
+    {
+      "year": 2024,
+      "title": "令和6年2月臨時会審議結果/早島町ホームページ",
+      "url": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa6shingi/4441.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2023,
+      "title": "令和5年3月定例会審議結果/早島町ホームページ",
+      "url": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年12月定例会審議結果/早島町ホームページ",
+      "url": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3932.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年9月定例会審議結果/早島町ホームページ",
+      "url": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3152.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
     }
   ],
   "bills": [
@@ -705,6 +753,501 @@
       "name": "教育委員会委員の任命について",
       "number": "議案第4号",
       "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa8shingi/5641.html"
+    },
+    {
+      "name": "令和7年度早島町公共下水道事業会計予算について",
+      "number": "議案第35号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "令和7年度早島町水道事業会計予算について",
+      "number": "議案第34号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "令和7年度早島町介護保険特別会計(介護サービス事業勘定)予算について",
+      "number": "議案第33号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "令和7年度早島町介護保険特別会計(保険事業勘定)予算について",
+      "number": "議案第32号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "令和7年度早島町後期高齢者医療特別会計予算について",
+      "number": "議案第31号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "令和7年度早島町国民健康保険特別会計予算について",
+      "number": "議案第30号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "令和7年度早島町一般会計予算について",
+      "number": "議案第29号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "令和6年度早島町公共下水道事業会計補正予算(第4号)について",
+      "number": "議案第28号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "令和6年度早島町介護保険特別会計(介護サービス事業勘定)補正予算(第1号)について",
+      "number": "議案第27号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "令和6年度早島町介護保険特別会計(保険事業勘定)補正予算(第4号)について",
+      "number": "議案第26号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "令和6年度早島町後期高齢者医療特別会計補正予算(第2号)について",
+      "number": "議案第25号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "令和6年度早島町国民健康保険特別会計補正予算(第3号)について",
+      "number": "議案第24号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "令和6年度早島町一般会計補正予算(第10号)について",
+      "number": "議案第23号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "早島町埋立行為等規制条例を廃止する条例について",
+      "number": "議案第21号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "早島町高額療養費貸付基金条例を廃止する条例について",
+      "number": "議案第20号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "早島町空家等の適正管理に関する条例の一部を改正する条例について",
+      "number": "議案第19号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "早島町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第18号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "早島町ひとり親家庭等医療費給付に関する条例の一部を改正する条例について",
+      "number": "議案第17号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "早島町心身障害者医療費給付条例の一部を改正する条例について",
+      "number": "議案第16号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "早島町事務手数料条例の一部を改正する条例について",
+      "number": "議案第15号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "早島町職員の管理職手当に関する条例の一部を改正する条例について",
+      "number": "議案第14号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "早島町職員定数条例の一部を改正する条例について",
+      "number": "議案第13号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "早島町避難行動要支援者名簿の名簿情報の提供等に関する条例の制定について",
+      "number": "議案第12号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "早島町職員の給与等に関する条例等の一部を改正する条例の制定について",
+      "number": "議案第11号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "職員の勤務時間、休暇等に関する条例等の一部を改正する条例の制定について",
+      "number": "議案第10号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "早島町部設置条例の制定について",
+      "number": "議案第9号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "早島町個人情報の保護に関する法律施行条例等の一部を改正する条例の制定について",
+      "number": "議案第8号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について",
+      "number": "議案第7号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "教育委員会委員の任命について",
+      "number": "議案第6号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "教育委員会教育長の任命について",
+      "number": "議案第5号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "高額療養費制度の上限額引上げの見直しを求める意見書の提出について",
+      "number": "発議第5号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "固定資産評価審査委員会委員の選任について",
+      "number": "議案第4号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "国立病院の機能強化を求める意見書の提出について",
+      "number": "発議第4号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "早島町議会委員会条例の一部を改正する条例について",
+      "number": "発議第3号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "早島町議会会議規則の一部を改正する規則について",
+      "number": "発議第2号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "早島町議会の個人情報の保護に関する条例の一部を改正する条例について",
+      "number": "発議第1号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4980.html"
+    },
+    {
+      "name": "令和6年度早島町一般会計補正予算(第9号)について",
+      "number": "議案第3号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4910.html"
+    },
+    {
+      "name": "備南競艇事業組合規約の変更について",
+      "number": "議案第2号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4910.html"
+    },
+    {
+      "name": "早島町児童館条例等の一部を改正する条例の制定について",
+      "number": "議案第1号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa7shingi_1/4910.html"
+    },
+    {
+      "name": "令和5年度早島町一般会計補正予算(第7号)",
+      "number": "議案第3号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa6shingi/4441.html"
+    },
+    {
+      "name": "早島町事務手数料条例の一部を改正する条例について",
+      "number": "議案第2号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa6shingi/4441.html"
+    },
+    {
+      "name": "早島町課設置条例の一部を改正する条例について",
+      "number": "議案第1号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa6shingi/4441.html"
+    },
+    {
+      "name": "令和5年度早島町水道事業会計予算について",
+      "number": "議案第25号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "令和5年度早島町公共下水道事業特別会計予算について",
+      "number": "議案第24号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "令和5年度早島町介護保険特別会計(介護サービス事業勘定)予算について",
+      "number": "議案第23号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "令和5年度早島町介護保険特別会計(保険事業勘定)予算について",
+      "number": "議案第22号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "令和5年度早島町後期高齢者医療特別会計予算について",
+      "number": "議案第21号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "令和5年度早島町国民健康保険特別会計予算について",
+      "number": "議案第20号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "令和5年度早島町一般会計予算について",
+      "number": "議案第19号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "令和4年度早島町公共下水道事業特別会計補正予算(第3号)について",
+      "number": "議案第18号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "令和4年度早島町介護保険特別会計(サービス事業勘定)補正予算(1号)について",
+      "number": "議案第17号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "令和4年度早島町介護保険特別会計(保険事業勘定)補正予算(第3号)について",
+      "number": "議案第16号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "令和4年度早島町後期高齢者医療特別会計補正予算(第1号)について",
+      "number": "議案第15号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "令和4年度早島町国民健康保険特別会計補正予算(第4号)について",
+      "number": "議案第14号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "令和4年度早島町一般会計補正予算(第8号)について",
+      "number": "議案第13号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "早島町地域福祉センターの指定管理者の指定について",
+      "number": "議案第12号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "岡山市及び早島町における連携中枢都市圏形成に係る連携協約の変更について",
+      "number": "議案第11号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "早島町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例等の一部を改正する条例について",
+      "number": "議案第10号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "早島町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第9号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "早島町家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例について",
+      "number": "議案第8号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "早島町小児医療費給付に関する条例の一部を改正する条例について",
+      "number": "議案第7号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "早島町子ども・子育て会議条例等の一部を改正する条例について",
+      "number": "議案第6号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "早島町立留守家庭児童会条例の一部を改正する条例について",
+      "number": "議案第5号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "早島町国民健康保険条例の一部を改正する条例について",
+      "number": "議案第4号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "早島町職員の定年前に退職する意思を有する職員の募集等に関する条例の一部を改正する条例について",
+      "number": "議案第3号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "早島町スポーツ施設条例の制定について",
+      "number": "議案第2号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "早島町議会の個人情報の保護に関する条例の制定について",
+      "number": "発議第2号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "早島町個人情報の保護に関する法律施行条例の制定について",
+      "number": "議案第1号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "国立病院の機能強化を求める意見書の提出について",
+      "number": "発議第1号",
+      "source": "https://www.town.hayashima.lg.jp/soshiki/gikai/gyomu/gikai/teireikai_rinjikai/shingikekka/reiwa5shingi/3934.html"
+    },
+    {
+      "name": "令和4年度早島町一般会計補正予算(第7号)について",
+      "number": "議案第77号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3932.html"
+    },
+    {
+      "name": "令和4年度早島町水道事業会計補正予算(第3号)について",
+      "number": "議案第76号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3932.html"
+    },
+    {
+      "name": "令和4年度早島町下水道事業特別会計補正予算(第2号)について",
+      "number": "議案第75号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3932.html"
+    },
+    {
+      "name": "令和4年度早島町介護保険特別会計(保険事業勘定)補正予算(第2号)について",
+      "number": "議案第74号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3932.html"
+    },
+    {
+      "name": "令和4年度早島町国民健康保険特別会計補正予算(第3号)について",
+      "number": "議案第73号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3932.html"
+    },
+    {
+      "name": "令和4年度早島町一般会計補正予算(第6号)について",
+      "number": "議案第72号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3932.html"
+    },
+    {
+      "name": "早島町いかしの舎の指定管理者の指定について",
+      "number": "議案第71号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3932.html"
+    },
+    {
+      "name": "早島町観光センターの指定管理者の指定について",
+      "number": "議案第70号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3932.html"
+    },
+    {
+      "name": "町税条例等の一部を改正する条例について",
+      "number": "議案第68号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3932.html"
+    },
+    {
+      "name": "早島町職員の育児休業等に関する条例の一部を改正する条例について",
+      "number": "議案第67号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3932.html"
+    },
+    {
+      "name": "早島町立学校給食費の管理に関する条例の制定について",
+      "number": "議案第66号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3932.html"
+    },
+    {
+      "name": "早島町職員の給与等に関する条例等の一部を改正する条例の制定について",
+      "number": "議案第65号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3932.html"
+    },
+    {
+      "name": "早島町職員の定年等に関する条例等の一部を改正する条例の制定について",
+      "number": "議案第64号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3932.html"
+    },
+    {
+      "name": "対面式セミセルフレジ(キャッシュレス決済対応)購入契約について",
+      "number": "議案第63号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3932.html"
+    },
+    {
+      "name": "監査委員の選任について",
+      "number": "議案第62号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3932.html"
+    },
+    {
+      "name": "監査委員の選任について",
+      "number": "議案第55号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3152.html"
+    },
+    {
+      "name": "令和3年度早島町水道事業会計歳入歳出決算の認定について",
+      "number": "議案第54号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3152.html"
+    },
+    {
+      "name": "令和3年度早島町公共下水道事業特別会計歳入歳出決算の認定について",
+      "number": "議案第53号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3152.html"
+    },
+    {
+      "name": "令和3年度早島町後期高齢者医療特別会計歳入歳出決算の認定について",
+      "number": "議案第52号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3152.html"
+    },
+    {
+      "name": "令和3年度早島町介護保険特別会計(介護サービス事業勘定)歳入歳出決算の認定について",
+      "number": "議案第51号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3152.html"
+    },
+    {
+      "name": "令和3年度早島町介護保険特別会計(保険事業勘定)歳入歳出決算の認定について",
+      "number": "議案第50号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3152.html"
+    },
+    {
+      "name": "令和3年度早島町国民健康保険特別会計歳入歳出決算の認定について",
+      "number": "議案第49号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3152.html"
+    },
+    {
+      "name": "令和3年度早島町一般会計歳入歳出決算の認定について",
+      "number": "議案第48号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3152.html"
+    },
+    {
+      "name": "令和4年度早島町国民健康保険特別会計補正予算(第2号)について",
+      "number": "議案第47号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3152.html"
+    },
+    {
+      "name": "令和4年度早島町一般会計補正予算(第4号)について",
+      "number": "議案第46号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3152.html"
+    },
+    {
+      "name": "早島町廃棄物の減量及び適正処理等に関する条例の一部を改正する条例について",
+      "number": "議案第45号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3152.html"
+    },
+    {
+      "name": "教育委員会委員の任命について",
+      "number": "議案第44号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3152.html"
+    },
+    {
+      "name": "教職員定数改善と義務教育費国庫負担率引き上げにかかる意見書の提出について",
+      "number": "発議第7号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3152.html"
+    },
+    {
+      "name": "医療・介護・保育・福祉などの職場で働くすべての労働者の大幅賃上げを求める意見書の提出について",
+      "number": "発議第6号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3152.html"
+    },
+    {
+      "name": "精神保健医療福祉の改善に関する意見書の提出について",
+      "number": "発議第5号",
+      "source": "https://www.town.hayashima.lg.jp/gyosei_joho/gikai/teireikai_rinjikai/r4/shingi_kekka/3152.html"
     }
   ]
 }

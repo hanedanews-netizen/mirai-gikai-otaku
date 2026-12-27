@@ -165,6 +165,14 @@
     },
     {
       "year": 2024,
+      "title": "令和6年1月加賀市議会臨時会議案一覧/加賀市 市長提出議案書(1月26日提出)(PDFファイル:1.8MB)",
+      "url": "https://www.city.kaga.ishikawa.jp/material/files/group/19/R0601_igian.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 10
+    },
+    {
+      "year": 2024,
       "title": "令和6年1月加賀市議会臨時会議案一覧/加賀市",
       "url": "https://www.city.kaga.ishikawa.jp/gikai/kaigi/gian_giketsu/6_12/11855.html",
       "checked": "2026-12-27",
@@ -205,6 +213,21 @@
       "name": "加賀市議会の議員の議員報酬及び費用弁償等に関する条例",
       "number": "議案第147号",
       "source": "https://www.city.kaga.ishikawa.jp/material/files/group/19/12gatsutuikagiann.pdf"
+    },
+    {
+      "name": "令和5年度加賀市下水道事業会計補正予算(第4号)",
+      "number": "議案第3号",
+      "source": "https://www.city.kaga.ishikawa.jp/material/files/group/19/R0601_igian.pdf"
+    },
+    {
+      "name": "令和5年度加賀市水道事業会計補正予算(第3号)",
+      "number": "議案第2号",
+      "source": "https://www.city.kaga.ishikawa.jp/material/files/group/19/R0601_igian.pdf"
+    },
+    {
+      "name": "令和5年度加賀市一般会計補正予算(第8号)",
+      "number": "議案第1号",
+      "source": "https://www.city.kaga.ishikawa.jp/material/files/group/19/R0601_igian.pdf"
     }
   ]
 }

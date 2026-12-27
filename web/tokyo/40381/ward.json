@@ -116,6 +116,20 @@
       "sequence": 30
     },
     {
+      "year": 2024,
+      "title": "令和6年第4回定例会議決結果[PDFファイル/222KB]",
+      "url": "https://www.town.ashiya.lg.jp/uploaded/attachment/18592.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回定例会議決結果[PDFファイル/334KB]",
+      "url": "https://www.town.ashiya.lg.jp/uploaded/attachment/16531.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2023,
       "title": "令和5年第4回定例会(12月)議決結果-芦屋町",
       "url": "https://www.town.ashiya.lg.jp/site/gikai/30391.html",
@@ -132,12 +146,33 @@
       "sequence": 30
     },
     {
+      "year": 2023,
+      "title": "令和5年第3回定例会議決結果[PDFファイル/208KB]",
+      "url": "https://www.town.ashiya.lg.jp/uploaded/attachment/15388.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "令和4年第4回定例会(12月)議決結果-芦屋町",
       "url": "https://www.town.ashiya.lg.jp/site/gikai/24041.html",
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第3回定例会議決結果[PDFファイル/251KB]",
+      "url": "https://www.town.ashiya.lg.jp/uploaded/attachment/13132.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第2回臨時会議決結果[PDFファイル/166KB]",
+      "url": "https://www.town.ashiya.lg.jp/uploaded/attachment/13267.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -188,6 +223,76 @@
       "name": "令和7年度芦屋町一般会計補正予算(第4号)",
       "number": "",
       "source": "https://www.town.ashiya.lg.jp/uploaded/attachment/20672.pdf"
+    },
+    {
+      "name": "令和6年度芦屋町一般会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.town.ashiya.lg.jp/uploaded/attachment/18592.pdf"
+    },
+    {
+      "name": "令和6年度芦屋町国民健康保険特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.town.ashiya.lg.jp/uploaded/attachment/18592.pdf"
+    },
+    {
+      "name": "令和6年度芦屋町後期高齢者医療特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.town.ashiya.lg.jp/uploaded/attachment/18592.pdf"
+    },
+    {
+      "name": "令和5年度芦屋町一般会計補正予算(第7号)",
+      "number": "",
+      "source": "https://www.town.ashiya.lg.jp/uploaded/attachment/16531.pdf"
+    },
+    {
+      "name": "令和5年度芦屋町一般会計補正予算(第8号)",
+      "number": "",
+      "source": "https://www.town.ashiya.lg.jp/uploaded/attachment/16531.pdf"
+    },
+    {
+      "name": "令和5年度芦屋町国民健康保険特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.town.ashiya.lg.jp/uploaded/attachment/16531.pdf"
+    },
+    {
+      "name": "令和5年度芦屋町後期高齢者医療特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.town.ashiya.lg.jp/uploaded/attachment/16531.pdf"
+    },
+    {
+      "name": "令和6年度芦屋町一般会計予算",
+      "number": "",
+      "source": "https://www.town.ashiya.lg.jp/uploaded/attachment/16531.pdf"
+    },
+    {
+      "name": "令和6年度芦屋町国民健康保険特別会計予算",
+      "number": "",
+      "source": "https://www.town.ashiya.lg.jp/uploaded/attachment/16531.pdf"
+    },
+    {
+      "name": "令和6年度芦屋町後期高齢者医療特別会計予算",
+      "number": "",
+      "source": "https://www.town.ashiya.lg.jp/uploaded/attachment/16531.pdf"
+    },
+    {
+      "name": "令和5年度芦屋町一般会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.town.ashiya.lg.jp/uploaded/attachment/15388.pdf"
+    },
+    {
+      "name": "令和5年度芦屋町国民健康保険特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.town.ashiya.lg.jp/uploaded/attachment/15388.pdf"
+    },
+    {
+      "name": "令和4年度芦屋町一般会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.town.ashiya.lg.jp/uploaded/attachment/13132.pdf"
+    },
+    {
+      "name": "令和4年度芦屋町一般会計補正予算(第5号)",
+      "number": "",
+      "source": "https://www.town.ashiya.lg.jp/uploaded/attachment/13267.pdf"
     }
   ]
 }

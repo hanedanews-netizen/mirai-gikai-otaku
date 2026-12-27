@@ -20,6 +20,14 @@
       "sequence": 30
     },
     {
+      "year": 2024,
+      "title": "2024年 令和5年度第1回西興部村地域公共交通会議日時令和6年2月19日(月)1",
+      "url": "https://www.vill.nishiokoppe.lg.jp/section/kikaku/nmn6fg0000000v41-att/nmn6fg0000000va7.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
+    },
+    {
       "year": 2023,
       "title": "令和5年度第1回地域公共交通会議結果について",
       "url": "https://www.vill.nishiokoppe.lg.jp/section/kikaku/nmn6fg0000000v41.html",
@@ -37,5 +45,12 @@
     }
   ],
   "bills": [],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "name": "西興部村福祉有償運送事業について",
+      "number": "議案第1号",
+      "source": "https://www.vill.nishiokoppe.lg.jp/section/kikaku/nmn6fg0000000v41-att/nmn6fg0000000va7.pdf"
+    }
+  ]
 }

@@ -13,6 +13,14 @@
     },
     {
       "year": 2026,
+      "title": "2026年 12月定例会結果|御所市",
+      "url": "https://www.city.gose.nara.jp/0000004810.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
       "title": "令和8年9月定例会会期日程表|御所市",
       "url": "https://www.city.gose.nara.jp/0000004676.html",
       "checked": "2026-12-27",
@@ -29,6 +37,14 @@
     },
     {
       "year": 2026,
+      "title": "2026年 6月定例会結果|御所市",
+      "url": "https://www.city.gose.nara.jp/0000004619.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
       "title": "令和8年5月臨時会会期日程表|御所市",
       "url": "https://www.city.gose.nara.jp/0000004583.html",
       "checked": "2026-12-27",
@@ -37,8 +53,24 @@
     },
     {
       "year": 2026,
+      "title": "2026年 5月臨時会結果|御所市",
+      "url": "https://www.city.gose.nara.jp/0000004608.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 50
+    },
+    {
+      "year": 2026,
       "title": "令和8年3月定例会会期日程表|御所市",
       "url": "https://www.city.gose.nara.jp/0000004493.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "2026年 3月定例会結果|御所市",
+      "url": "https://www.city.gose.nara.jp/0000004526.html",
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 30
@@ -142,5 +174,272 @@
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8年度御所市下水道事業会計補正予算(第2号)について",
+      "number": "議第70号",
+      "source": "https://www.city.gose.nara.jp/0000004810.html"
+    },
+    {
+      "name": "令和8年度御所市後期高齢者医療保険事業特別会計補正予算(第2号)について",
+      "number": "議第69号",
+      "source": "https://www.city.gose.nara.jp/0000004810.html"
+    },
+    {
+      "name": "令和8年度御所市介護保険事業特別会計補正予算(第3号)について",
+      "number": "議第68号",
+      "source": "https://www.city.gose.nara.jp/0000004810.html"
+    },
+    {
+      "name": "令和8年度御所市国民健康保険事業特別会計補正予算(第2号)について",
+      "number": "議第67号",
+      "source": "https://www.city.gose.nara.jp/0000004810.html"
+    },
+    {
+      "name": "令和8年度御所市一般会計補正予算(第5号)について",
+      "number": "議第66号",
+      "source": "https://www.city.gose.nara.jp/0000004810.html"
+    },
+    {
+      "name": "御所市一般職の職員の給与に関する条例等の一部改正について",
+      "number": "議第65号",
+      "source": "https://www.city.gose.nara.jp/0000004810.html"
+    },
+    {
+      "name": "御所市特別職の職員で常勤のものの給与に関する条例等の一部改正について",
+      "number": "議第64号",
+      "source": "https://www.city.gose.nara.jp/0000004810.html"
+    },
+    {
+      "name": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
+      "number": "議第63号",
+      "source": "https://www.city.gose.nara.jp/0000004810.html"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議第62号",
+      "source": "https://www.city.gose.nara.jp/0000004810.html"
+    },
+    {
+      "name": "葛城保育所大規模改修工事請負契約の変更について",
+      "number": "議第61号",
+      "source": "https://www.city.gose.nara.jp/0000004810.html"
+    },
+    {
+      "name": "御所市立小・中学校屋内運動場空調設備等整備工事請負契約の締結について",
+      "number": "議第60号",
+      "source": "https://www.city.gose.nara.jp/0000004810.html"
+    },
+    {
+      "name": "令和8年度御所市介護保険事業特別会計補正予算(第2号)について",
+      "number": "議第59号",
+      "source": "https://www.city.gose.nara.jp/0000004810.html"
+    },
+    {
+      "name": "令和8年度御所市一般会計補正予算(第4号)について",
+      "number": "議第58号",
+      "source": "https://www.city.gose.nara.jp/0000004810.html"
+    },
+    {
+      "name": "御所市子ども医療費の助成に関する条例等の一部改正について",
+      "number": "議第57号",
+      "source": "https://www.city.gose.nara.jp/0000004810.html"
+    },
+    {
+      "name": "御所市地域経済牽引事業の促進に係る固定資産税の課税免除に関する条例の一部改正について",
+      "number": "議第56号",
+      "source": "https://www.city.gose.nara.jp/0000004810.html"
+    },
+    {
+      "name": "御所市職員定数条例の一部改正について",
+      "number": "議第55号",
+      "source": "https://www.city.gose.nara.jp/0000004810.html"
+    },
+    {
+      "name": "御所市行政組織条例の一部改正について",
+      "number": "議第54号",
+      "source": "https://www.city.gose.nara.jp/0000004810.html"
+    },
+    {
+      "name": "御所市固定資産評価審査委員会委員の選任について",
+      "number": "議第36号",
+      "source": "https://www.city.gose.nara.jp/0000004619.html"
+    },
+    {
+      "name": "御所市監査委員の選任について",
+      "number": "議第35号",
+      "source": "https://www.city.gose.nara.jp/0000004619.html"
+    },
+    {
+      "name": "防災交流館駐車場整備工事請負契約の変更について",
+      "number": "議第34号",
+      "source": "https://www.city.gose.nara.jp/0000004619.html"
+    },
+    {
+      "name": "御所市道路線の廃止について",
+      "number": "議第33号",
+      "source": "https://www.city.gose.nara.jp/0000004619.html"
+    },
+    {
+      "name": "令和8年度御所市一般会計補正予算(第1号)について",
+      "number": "議第32号",
+      "source": "https://www.city.gose.nara.jp/0000004619.html"
+    },
+    {
+      "name": "御所市消防団員等公務災害補償条例の一部改正について",
+      "number": "議第31号",
+      "source": "https://www.city.gose.nara.jp/0000004619.html"
+    },
+    {
+      "name": "御所市税条例の一部改正について",
+      "number": "議第30号",
+      "source": "https://www.city.gose.nara.jp/0000004619.html"
+    },
+    {
+      "name": "御所市監査委員の選任について",
+      "number": "議第29号",
+      "source": "https://www.city.gose.nara.jp/0000004608.html"
+    },
+    {
+      "name": "御所市一般職の職員の給与に関する条例の一部を改正する条例等の一部改正について",
+      "number": "議第28号",
+      "source": "https://www.city.gose.nara.jp/0000004608.html"
+    },
+    {
+      "name": "御所市及び野迫川村における戸籍システムに関する事務の委託の廃止に関する協議について",
+      "number": "議第27号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "御所市教育委員会委員の任命について",
+      "number": "議第26号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "御所市過疎地域持続的発展計画を定めることについて",
+      "number": "議第25号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "道路改良工事請負契約の締結について",
+      "number": "議第24号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "令和8年度御所市下水道事業会計予算について",
+      "number": "議第23号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "令和8年度御所市公共用地先行取得事業特別会計予算について",
+      "number": "議第22号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "令和8年度御所市後期高齢者医療保険事業特別会計予算について",
+      "number": "議第21号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "令和8年度御所市介護保険事業特別会計予算について",
+      "number": "議第20号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "令和8年度御所市学校給食費特別会計予算について",
+      "number": "議第19号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "令和8年度御所市国民健康保険事業特別会計予算について",
+      "number": "議第18号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "令和8年度御所市一般会計予算について",
+      "number": "議第17号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "令和7年度御所市国民健康保険事業特別会計補正予算(第4号)について",
+      "number": "議第16号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "令和7年度御所市一般会計補正予算(第8号)について",
+      "number": "議第15号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "御所市消防団員等公務災害補償条例の一部改正について",
+      "number": "議第14号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "御所市営住宅条例及び御所市小集落改良住宅条例の一部改正について",
+      "number": "議第13号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "御所市介護保険条例の一部改正について",
+      "number": "議第12号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "御所市立保育所における一時預かり事業の実施に関する条例の一部改正について",
+      "number": "議第11号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "御所市立学校行政財産使用料条例の一部改正について",
+      "number": "議第10号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "御所市国民健康保険税条例の一部改正について",
+      "number": "議第9号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "御所市一般職の職員の給与に関する条例の一部改正について",
+      "number": "議第8号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "御所市行政手続条例の一部改正について",
+      "number": "議第7号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "御所市人権擁護に関する条例の全部改正について",
+      "number": "議第6号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "御所市職員等の旅費に関する条例の全部改正について",
+      "number": "議第5号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "御所市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "number": "議第4号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "御所市乳児等通園支援事業の実施に関する条例の制定について",
+      "number": "議第3号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "豊かな御所応援西辺豊彦基金条例の制定について",
+      "number": "議第2号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    },
+    {
+      "name": "御所市義務教育学校設計事業者選定プロポーザル審査会条例の制定について",
+      "number": "議第1号",
+      "source": "https://www.city.gose.nara.jp/0000004526.html"
+    }
+  ]
 }

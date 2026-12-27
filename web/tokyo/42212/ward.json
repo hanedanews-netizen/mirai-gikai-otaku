@@ -4,6 +4,34 @@
   "url": "https://www.city.saikai.nagasaki.jp/shisei/4/index.html",
   "sources": [
     {
+      "year": 2026,
+      "title": "令和8年第1回西海市議会臨時会提出議案/西海市",
+      "url": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13102.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回西海市議会定例会提出議案/西海市",
+      "url": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回西海市議会臨時会提出議案/西海市",
+      "url": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12131.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回西海市議会定例会提出議案/西海市",
+      "url": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2024,
       "title": "令和6年第4回西海市議会定例会提出議案/西海市",
       "url": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa4gian_2/11969.html",
@@ -108,6 +136,316 @@
   "guides": [],
   "checked": "2026-12-27",
   "titleIndex": [
+    {
+      "name": "令和7年度西海市一般会計補正予算(第6号)",
+      "number": "議案第3号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13102.html"
+    },
+    {
+      "name": "西海市下水道条例の一部を改正する条例の制定について",
+      "number": "議案第2号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13102.html"
+    },
+    {
+      "name": "西海市職員の給与に関する条例等の一部を改正する条例の制定について",
+      "number": "議案第1号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13102.html"
+    },
+    {
+      "name": "令和7年度西海市一般会計補正予算(第8号)",
+      "number": "議案第32号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "西海市史跡ホゲット石鍋製作遺跡活用委員会設置条例の制定について",
+      "number": "議案第31号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "西海市奨学資金貸付基金条例の一部を改正する条例の制定について",
+      "number": "議案第30号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "西海市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例の制定について",
+      "number": "議案第29号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "西海市スポーツ施設審議会条例の制定について",
+      "number": "議案第28号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "令和8年度西海市下水道事業会計予算",
+      "number": "議案第27号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "令和8年度西海市工業用水道事業会計予算",
+      "number": "議案第26号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "令和8年度西海市水道事業会計予算",
+      "number": "議案第25号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "令和8年度西海市介護保険特別会計予算",
+      "number": "議案第24号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "令和8年度西海市交通船特別会計予算",
+      "number": "議案第23号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "令和8年度西海市工業団地整備事業特別会計予算",
+      "number": "議案第22号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "令和8年度西海市後期高齢者医療特別会計予算",
+      "number": "議案第21号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "令和8年度西海市国民健康保険特別会計予算",
+      "number": "議案第20号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "令和8年度西海市一般会計予算",
+      "number": "議案第19号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "令和7年度西海市後期高齢者医療特別会計補正予算(第3号)",
+      "number": "議案第18号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "令和7年度西海市国民健康保険特別会計補正予算(第3号)",
+      "number": "議案第17号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "令和7年度西海市一般会計補正予算(第7号)",
+      "number": "議案第16号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "西海市水道事業給水条例等の一部を改正する条例の制定について",
+      "number": "議案第15号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "西海市営住宅管理条例の一部を改正する条例の制定について",
+      "number": "議案第14号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "西海市火入れに関する条例の一部を改正する条例の制定について",
+      "number": "議案第13号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "西海市中小企業振興条例の一部を改正する条例の制定について",
+      "number": "議案第12号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "西海市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議案第11号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "西海市有墓地利用条例の一部を改正する条例の制定について",
+      "number": "議案第10号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "西海市会計年度任用職員の報酬等に関する条例の一部を改正する条例の制定について",
+      "number": "議案第9号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "西海市過疎地域持続的発展計画の策定について",
+      "number": "議案第8号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "西海市消防団条例の一部を改正する条例の制定について",
+      "number": "議案第7号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "西海市職員等の旅費に関する条例の一部を改正する条例の制定について",
+      "number": "議案第6号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "西海市職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "議案第5号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "西海市地方教育行政の組織及び運営に関する法律第23条の規定に基づく職務権限の特例に関する条例の制定について",
+      "number": "議案第4号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa8gian/13144.html"
+    },
+    {
+      "name": "令和6年度西海市一般会計補正予算(第6号)",
+      "number": "議案第2号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12131.html"
+    },
+    {
+      "name": "西海市職員の給与に関する条例等の一部を改正する条例の制定について",
+      "number": "議案第1号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12131.html"
+    },
+    {
+      "name": "令和7年度西海市一般会計補正予算(第1号)",
+      "number": "議案第31号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "令和6年度西海市一般会計補正予算(第8号)",
+      "number": "議案第30号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "令和7年度西海市下水道事業会計予算",
+      "number": "議案第29号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "令和7年度西海市工業用水道事業会計予算",
+      "number": "議案第28号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "令和7年度西海市水道事業会計予算",
+      "number": "議案第27号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "令和7年度西海市介護保険特別会計予算",
+      "number": "議案第26号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "令和7年度西海市交通船特別会計予算",
+      "number": "議案第25号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "令和7年度西海市工業団地整備事業特別会計予算",
+      "number": "議案第24号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "令和7年度西海市後期高齢者医療特別会計予算",
+      "number": "議案第23号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "令和7年度西海市国民健康保険特別会計予算",
+      "number": "議案第22号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "令和7年度西海市一般会計予算",
+      "number": "議案第21号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "令和6年度西海市介護保険特別会計補正予算(第3号)",
+      "number": "議案第20号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "令和6年度西海市後期高齢者医療特別会計補正予算(第3号)",
+      "number": "議案第19号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "令和6年度西海市国民健康保険特別会計補正予算(第3号)",
+      "number": "議案第18号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "令和6年度西海市一般会計補正予算(第7号)",
+      "number": "議案第17号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "西海市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議案第16号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "西海市税条例の一部を改正する条例の制定について",
+      "number": "議案第15号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "西海市納税報奨金交付条例を廃止する条例の制定について",
+      "number": "議案第14号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "西海市有墓地利用条例の一部を改正する条例の制定について",
+      "number": "議案第13号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "西海市下水道事業の設置等に関する条例の一部を改正する条例の制定について",
+      "number": "議案第12号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "西海市水道事業、簡易水道事業及び工業用水道事業の設置等に関する条例の一部を改正する条例の制定について",
+      "number": "議案第11号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "西海市における高齢者、障害者等の移動等の円滑化のために必要な特定公園施設の設置の基準に関する条例の一部を改正する条例の制定について",
+      "number": "議案第10号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "公有水面埋立に係る意見について",
+      "number": "議案第9号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "字の区域の変更について",
+      "number": "議案第8号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "西海市長崎県証紙購買基金条例を廃止する条例の制定について",
+      "number": "議案第7号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "西海市会計年度任用職員の報酬等に関する条例の一部を改正する条例の制定について",
+      "number": "議案第6号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "西海市交通船使用条例の一部を改正する条例の制定について",
+      "number": "議案第5号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
+    {
+      "name": "西海市過疎地域持続的発展計画の変更について",
+      "number": "議案第4号",
+      "source": "https://www.city.saikai.nagasaki.jp/soshiki/somu/3/2/1/gian/reiwa7gian/12155.html"
+    },
     {
       "name": "令和6年度西海市一般会計補正予算(第5号)",
       "number": "議案第88号",

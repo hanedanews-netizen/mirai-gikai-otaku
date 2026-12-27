@@ -98,6 +98,13 @@
       "topics": ""
     },
     {
+      "year": 2024,
+      "title": "令和6年第5回岐阜県議会定例会提出議案(一覧)[PDFファイル/186KB]",
+      "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/433704.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2023,
       "title": "議案説明会(令和5年12月4日)開催記録等-岐阜県公式ホームページ",
       "url": "https://www.pref.gifu.lg.jp/site/gikai/348210.html",
@@ -114,6 +121,13 @@
       "sequence": 90
     },
     {
+      "year": 2023,
+      "title": "令和5年第5回岐阜県議会定例会提出議案(一覧)[PDFファイル/109KB]",
+      "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/385371.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "議案説明会(令和4年12月7日)開催記録等-岐阜県公式ホームページ",
       "url": "https://www.pref.gifu.lg.jp/site/gikai/291548.html",
@@ -128,6 +142,13 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第5回岐阜県議会定例会提出議案の概要(条例その他)[PDFファイル/390KB]",
+      "url": "https://www.pref.gifu.lg.jp/uploaded/attachment/348030.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -298,6 +319,116 @@
       "name": "岐阜県職員等旅費条例の一部を改正する条例について",
       "number": "議第96号",
       "source": "https://www.pref.gifu.lg.jp/uploaded/attachment/480261.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議第153号",
+      "source": "https://www.pref.gifu.lg.jp/uploaded/attachment/433704.pdf"
+    },
+    {
+      "name": "岐阜県県民ふれあい会館改修工事(空調設備)の請負契約について",
+      "number": "議第150号",
+      "source": "https://www.pref.gifu.lg.jp/uploaded/attachment/433704.pdf"
+    },
+    {
+      "name": "岐阜県警察関係手数料徴収条例の一部を改正する条例について",
+      "number": "議第146号",
+      "source": "https://www.pref.gifu.lg.jp/uploaded/attachment/433704.pdf"
+    },
+    {
+      "name": "岐阜県証紙条例を廃止する等の条例について",
+      "number": "議第145号",
+      "source": "https://www.pref.gifu.lg.jp/uploaded/attachment/433704.pdf"
+    },
+    {
+      "name": "岐阜県土木関係手数料徴収条例の一部を改正する条例について",
+      "number": "議第144号",
+      "source": "https://www.pref.gifu.lg.jp/uploaded/attachment/433704.pdf"
+    },
+    {
+      "name": "岐阜県屋外広告物条例の一部を改正する条例について",
+      "number": "議第142号",
+      "source": "https://www.pref.gifu.lg.jp/uploaded/attachment/433704.pdf"
+    },
+    {
+      "name": "岐阜県企画経済関係手数料徴収条例の一部を改正する条例について",
+      "number": "議第141号",
+      "source": "https://www.pref.gifu.lg.jp/uploaded/attachment/433704.pdf"
+    },
+    {
+      "name": "岐阜県厚生環境関係手数料徴収条例の一部を改正する条例について",
+      "number": "議第139号",
+      "source": "https://www.pref.gifu.lg.jp/uploaded/attachment/433704.pdf"
+    },
+    {
+      "name": "岐阜県職員退職手当条例の一部を改正する条例について",
+      "number": "議第137号",
+      "source": "https://www.pref.gifu.lg.jp/uploaded/attachment/433704.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議第125号",
+      "source": "https://www.pref.gifu.lg.jp/uploaded/attachment/385371.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議第124号",
+      "source": "https://www.pref.gifu.lg.jp/uploaded/attachment/385371.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議第123号",
+      "source": "https://www.pref.gifu.lg.jp/uploaded/attachment/385371.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議第122号",
+      "source": "https://www.pref.gifu.lg.jp/uploaded/attachment/385371.pdf"
+    },
+    {
+      "name": "岐阜県青少年健全育成条例及び岐阜県風俗案内業の規制に関する条例",
+      "number": "議第112号",
+      "source": "https://www.pref.gifu.lg.jp/uploaded/attachment/385371.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議第147号",
+      "source": "https://www.pref.gifu.lg.jp/uploaded/attachment/348030.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議第146号",
+      "source": "https://www.pref.gifu.lg.jp/uploaded/attachment/348030.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議第145号",
+      "source": "https://www.pref.gifu.lg.jp/uploaded/attachment/348030.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議第144号",
+      "source": "https://www.pref.gifu.lg.jp/uploaded/attachment/348030.pdf"
+    },
+    {
+      "name": "岐阜県木の国・山の国県産材利用促進条例について",
+      "number": "議第139号",
+      "source": "https://www.pref.gifu.lg.jp/uploaded/attachment/348030.pdf"
+    },
+    {
+      "name": "岐阜県情報公開条例の一部を改正する条例について",
+      "number": "議第137号",
+      "source": "https://www.pref.gifu.lg.jp/uploaded/attachment/348030.pdf"
+    },
+    {
+      "name": "岐阜県個人情報保護審査会条例について",
+      "number": "議第136号",
+      "source": "https://www.pref.gifu.lg.jp/uploaded/attachment/348030.pdf"
+    },
+    {
+      "name": "岐阜県個人情報の保護に関する法律施行条例について",
+      "number": "議第135号",
+      "source": "https://www.pref.gifu.lg.jp/uploaded/attachment/348030.pdf"
     }
   ]
 }

@@ -119,5 +119,3327 @@
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "宮崎市固定資産評価審査委員会委員の選任について",
+      "number": "176",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市監査委員の選任について",
+      "number": "175",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市教育委員会委員の任命について",
+      "number": "174",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市営住宅条例の一部改正について",
+      "number": "173",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市都市公園条例の一部改正について",
+      "number": "172",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市農業構造改善センター条例の一部改正について",
+      "number": "171",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市B&G海洋センター条例の一部改正について",
+      "number": "170",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市立体育館条例の一部改正について",
+      "number": "169",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市祇園スポーツパーク条例の一部改正について",
+      "number": "168",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市運動広場条例の一部改正について",
+      "number": "167",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市自転車の放置防止に関する条例の一部改正について",
+      "number": "166",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市公設合併処理浄化槽条例の一部改正について",
+      "number": "165",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市墓地及び納骨堂の設置等に関する条例の一部改正について",
+      "number": "164",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市化製場等に関する条例の一部改正について",
+      "number": "163",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市総合発達支援センター条例の一部改正について",
+      "number": "162",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市夜間急病センター条例の一部改正について",
+      "number": "161",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市保健所条例の一部改正について",
+      "number": "160",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市幼保連携型認定こども園以外の認定こども園の認定要件に関する条例の一部改正について",
+      "number": "159",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市幼保連携型認定こども園の学級の編制、職員、設備及び運営の基準に関する条例の一部改正について",
+      "number": "158",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市児童クラブ事業利用者負担金徴収条例の一部改正について",
+      "number": "157",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市きよたけ児童クラブ施設条例の廃止について",
+      "number": "156",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市公民館条例の一部改正について",
+      "number": "155",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市手数料条例の一部改正について",
+      "number": "154",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市認可地縁団体印鑑条例の一部改正について",
+      "number": "153",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市印鑑条例及び宮崎市手数料条例の一部改正について",
+      "number": "152",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市総合支所及び地域センター設置条例の一部改正について",
+      "number": "151",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市学習等供用施設条例の一部改正について",
+      "number": "150",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市交流センター条例の一部改正について",
+      "number": "149",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市行政手続条例の一部改正について",
+      "number": "148",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市男女共同参画社会づくり推進条例の一部改正について",
+      "number": "147",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市公告式条例の一部改正について",
+      "number": "146",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "訴えの提起について",
+      "number": "145",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "144",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "143",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "142",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "令和8年度宮崎市公設合併処理浄化槽事業会計補正予算(第2号)案",
+      "number": "139",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "令和8年度宮崎市介護保険特別会計補正予算(第2号)案",
+      "number": "138",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "令和8年度宮崎市公園墓地特別会計補正予算(第1号)案",
+      "number": "137",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "令和8年度宮崎市後期高齢者医療特別会計補正予算(第2号)案",
+      "number": "136",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "令和8年度宮崎市一般会計補正予算(第4号)案",
+      "number": "135",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "46",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "45",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "44",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "43",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "42",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "41",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "40",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "39",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "38",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "37",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "36",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "35",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "34",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "33",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "宮崎市フェニックス自然動物園管理株式会社の経営状況について",
+      "number": "32",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "公益財団法人宮崎市スポーツ協会の経営状況について",
+      "number": "31",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "公益財団法人宮崎文化振興協会の経営状況について",
+      "number": "30",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "公立大学法人宮崎公立大学の経営状況について",
+      "number": "29",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "令和7年度宮崎市資金不足比率について",
+      "number": "28",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "令和7年度宮崎市健全化判断比率について",
+      "number": "27",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "人権擁護委員候補者の推薦について",
+      "number": "7",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "人権擁護委員候補者の推薦について",
+      "number": "6",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "人権擁護委員候補者の推薦について",
+      "number": "5",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "人権擁護委員候補者の推薦について",
+      "number": "4",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "日中一時支援(地域生活支援事業)にかかる諸問題の改善について",
+      "number": "1",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/417191.html"
+    },
+    {
+      "name": "令和8年度宮崎市一般会計補正予算(第3号)案",
+      "number": "118",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "宮崎市消防団員等公務災害補償条例の一部改正について",
+      "number": "117",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "宮崎市幼保連携型認定こども園以外の認定こども園の認定要件に関する条例の一部改正について",
+      "number": "116",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "宮崎市幼保連携型認定こども園の学級の編制、職員、設備及び運営の基準に関する条例の一部改正について",
+      "number": "115",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "宮崎市保育所条例の一部改正について",
+      "number": "114",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "宮崎市手数料条例の一部改正について",
+      "number": "113",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "宮崎市税条例の一部改正について",
+      "number": "112",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "宮崎市職員の給与に関する条例の一部改正について",
+      "number": "111",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "地方自治法の一部改正に伴う関係条例の整理に関する条例の制定について",
+      "number": "110",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "109",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "108",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "107",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "106",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "令和8年度宮崎市公設合併処理浄化槽事業会計補正予算(第1号)案",
+      "number": "105",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "令和8年度宮崎市農業集落排水事業会計補正予算(第1号)案",
+      "number": "104",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "令和8年度宮崎市公共下水道事業会計補正予算(第1号)案",
+      "number": "103",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "令和8年度宮崎市水道事業会計補正予算(第1号)案",
+      "number": "102",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "令和8年度宮崎市介護保険特別会計補正予算(第1号)案",
+      "number": "101",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "令和8年度宮崎市卸売市場特別会計補正予算(第1号)案",
+      "number": "100",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "令和8年度宮崎市後期高齢者医療特別会計補正予算(第1号)案",
+      "number": "99",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "令和8年度宮崎市国民健康保険特別会計補正予算(第1号)案",
+      "number": "98",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "令和8年度宮崎市公営住宅建設資金特別会計補正予算(第1号)案",
+      "number": "97",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "令和8年度宮崎市一般会計補正予算(第2号)案",
+      "number": "96",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "22",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "21",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "宮崎市土地開発公社の経営状況について",
+      "number": "20",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/413259.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "90",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "89",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "88",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "87",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "86",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "85",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "84",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "83",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "82",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "81",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "80",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "79",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "78",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "77",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "76",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "75",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "74",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "73",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "72",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "71",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "70",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "69",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "68",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業委員会委員の任命について",
+      "number": "67",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市固定資産評価員の選任について",
+      "number": "66",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市監査委員の選任について",
+      "number": "65",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市消防団員等公務災害補償条例の一部改正について",
+      "number": "64",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市火災予防条例の一部改正について",
+      "number": "63",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市下水道条例の一部改正について",
+      "number": "62",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市水道事業給水条例の一部改正について",
+      "number": "61",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市都市公園条例の一部改正について",
+      "number": "60",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市公設地方卸売市場業務条例の一部改正について",
+      "number": "59",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市中央卸売市場業務条例の一部改正について",
+      "number": "58",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市ふるさと農産物加工センター条例の一部改正について",
+      "number": "57",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市農業構造改善センター条例の一部改正について",
+      "number": "56",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市介護保険条例の一部改正について",
+      "number": "55",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市北部老人福祉センターの管理に関する条例の制定について",
+      "number": "54",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市ひとり親家庭等医療費助成に関する条例の一部改正について",
+      "number": "53",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市子ども医療費助成に関する条例の一部改正について",
+      "number": "52",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市社会福祉審議会条例の一部改正について",
+      "number": "51",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市犯罪被害者等支援条例の制定について",
+      "number": "50",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市手数料条例の一部改正について",
+      "number": "49",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市原油・原材料高対策特別貸付利子補給基金条例の廃止について",
+      "number": "48",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市職員の給与に関する条例の一部改正について",
+      "number": "47",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市職員定数条例の一部改正について",
+      "number": "46",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市清武文化会館条例の一部改正について",
+      "number": "45",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市民プラザ条例の一部改正について",
+      "number": "44",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市事務分掌条例の一部改正について",
+      "number": "43",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "和解及び損害賠償の額を定めることについて",
+      "number": "42",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市の特定の事務を取り扱う郵便局の指定の一部変更について",
+      "number": "41",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "包括外部監査契約の締結について",
+      "number": "40",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市石崎の杜歓鯨館の指定管理者の指定について",
+      "number": "39",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市佐土原体育館等の指定管理者の指定について",
+      "number": "38",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "37",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "市道路線の廃止について",
+      "number": "36",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "35",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "34",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和7年度宮崎市田野病院事業会計補正予算(第1号)案",
+      "number": "33",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和7年度宮崎市公設合併処理浄化槽事業会計補正予算(第2号)案",
+      "number": "32",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和7年度宮崎市農業集落排水事業会計補正予算(第2号)案",
+      "number": "31",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和7年度宮崎市公共下水道事業会計補正予算(第2号)案",
+      "number": "30",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和7年度宮崎市工業用水道事業会計補正予算(第1号)案",
+      "number": "29",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和7年度宮崎市水道事業会計補正予算(第3号)案",
+      "number": "28",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和7年度宮崎市公債管理特別会計補正予算(第1号)案",
+      "number": "27",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和7年度宮崎市宅地造成事業特別会計補正予算(第1号)案",
+      "number": "26",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和7年度宮崎市介護保険特別会計補正予算(第4号)案",
+      "number": "25",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和7年度宮崎市母子父子寡婦福祉資金特別会計補正予算(第1号)案",
+      "number": "24",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和7年度宮崎市卸売市場特別会計補正予算(第2号)案",
+      "number": "23",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和7年度宮崎市公園墓地特別会計補正予算(第2号)案",
+      "number": "22",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和7年度宮崎市後期高齢者医療特別会計補正予算(第3号)案",
+      "number": "21",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和7年度宮崎市国民健康保険特別会計補正予算(第3号)案",
+      "number": "20",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和7年度宮崎市公営住宅建設資金特別会計補正予算(第3号)案",
+      "number": "19",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和7年度宮崎市一般会計補正予算(第8号)案",
+      "number": "18",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和8年度宮崎市田野病院事業会計予算案",
+      "number": "17",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和8年度宮崎市公設合併処理浄化槽事業会計予算案",
+      "number": "16",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和8年度宮崎市農業集落排水事業会計予算案",
+      "number": "15",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和8年度宮崎市公共下水道事業会計予算案",
+      "number": "14",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和8年度宮崎市工業用水道事業会計予算案",
+      "number": "13",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和8年度宮崎市水道事業会計予算案",
+      "number": "12",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和8年度宮崎市公債管理特別会計予算案",
+      "number": "11",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和8年度宮崎市宅地造成事業特別会計予算案",
+      "number": "10",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和8年度宮崎市介護保険特別会計予算案",
+      "number": "9",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和8年度宮崎市母子父子寡婦福祉資金特別会計予算案",
+      "number": "8",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和8年度宮崎市卸売市場特別会計予算案",
+      "number": "7",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和8年度宮崎市公園墓地特別会計予算案",
+      "number": "6",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和8年度宮崎市後期高齢者医療特別会計予算案",
+      "number": "5",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市議会委員会条例の一部を改正する条例案",
+      "number": "4",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和8年度宮崎市公営住宅建設資金特別会計予算案",
+      "number": "3",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "令和8年度宮崎市一般会計予算案",
+      "number": "2",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市議会委員会条例の一部を改正する条例案",
+      "number": "1",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/408938.html"
+    },
+    {
+      "name": "宮崎市公平委員会委員の選任について",
+      "number": "223",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "宮崎市副市長の選任について",
+      "number": "222",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "宮崎市会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
+      "number": "221",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "宮崎市常勤の特別職の給与に関する条例及び宮崎市教育長の給与等に関する条例の一部改正について",
+      "number": "220",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "宮崎市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+      "number": "219",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "宮崎市職員の給与に関する条例及び宮崎市一般職の任期付職員の採用等に関する条例の一部改正について",
+      "number": "218",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "令和8年度宮崎市公設合併処理浄化槽事業会計補正予算(第3号)案",
+      "number": "217",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "令和8年度宮崎市農業集落排水事業会計補正予算(第2号)案",
+      "number": "216",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "令和8年度宮崎市公共下水道事業会計補正予算(第3号)案",
+      "number": "215",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "令和8年度宮崎市水道事業会計補正予算(第3号)案",
+      "number": "214",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "令和8年度宮崎市介護保険特別会計補正予算(第4号)案",
+      "number": "213",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "令和8年度宮崎市卸売市場特別会計補正予算(第2号)案",
+      "number": "212",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "令和8年度宮崎市後期高齢者医療特別会計補正予算(第3号)案",
+      "number": "211",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "令和8年度宮崎市国民健康保険特別会計補正予算(第3号)案",
+      "number": "210",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "令和8年度宮崎市公営住宅建設資金特別会計補正予算(第3号)案",
+      "number": "209",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "令和8年度宮崎市一般会計補正予算(第6号)案",
+      "number": "208",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "宮崎市火災予防条例の一部改正について",
+      "number": "207",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "宮崎市地区計画の区域内における建築物の制限に関する条例の一部改正について",
+      "number": "206",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "宮崎市道の駅田野総合案内施設条例の一部改正について",
+      "number": "205",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "アメリカ合衆国軍隊の構成員等の所有に係る軽自動車等に対する軽自動車税の特例に関する条例の制定について",
+      "number": "204",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "宮崎市職員の特殊勤務手当に関する条例の一部改正について",
+      "number": "203",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "宮崎市交流センター条例及び宮崎市佐土原総合文化センター条例の一部改正について",
+      "number": "201",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "宮崎市監査委員条例の一部改正について",
+      "number": "200",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "宮崎市田野物産センターの指定管理者の指定について",
+      "number": "199",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "宮崎市城の駅の指定管理者の指定について",
+      "number": "198",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "宮崎市清武総合運動公園の指定管理者の指定について",
+      "number": "197",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "宮崎市清武体育館等の指定管理者の指定について",
+      "number": "196",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "宮崎市北部老人福祉センター等の指定管理者の指定について",
+      "number": "195",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "宮崎南部墓地公園の指定管理者の指定について",
+      "number": "194",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "宮崎みたま園の指定管理者の指定について",
+      "number": "193",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "宮崎市葬祭センターの指定管理者の指定について",
+      "number": "192",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "宮崎市清武文化会館の指定管理者の指定について",
+      "number": "191",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "製造請負契約の締結について",
+      "number": "189",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "188",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "187",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "令和8年度宮崎市公共下水道事業会計補正予算(第2号)案",
+      "number": "183",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "令和8年度宮崎市水道事業会計補正予算(第2号)案",
+      "number": "182",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "令和8年度宮崎市介護保険特別会計補正予算(第3号)案",
+      "number": "181",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "令和8年度宮崎市公園墓地特別会計補正予算(第2号)案",
+      "number": "180",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "令和8年度宮崎市国民健康保険特別会計補正予算(第2号)案",
+      "number": "179",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "令和8年度宮崎市公営住宅建設資金特別会計補正予算(第2号)案",
+      "number": "178",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "令和8年度宮崎市一般会計補正予算(第5号)案",
+      "number": "177",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "47",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "宮崎市子どもの権利に関する条例案",
+      "number": "8",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "宮崎市議会の個人情報の保護に関する条例の一部を改正する条例案",
+      "number": "7",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/420621.html"
+    },
+    {
+      "name": "令和7年度宮崎市公設合併処理浄化槽事業会計決算の認定について",
+      "number": "134",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/418129.html"
+    },
+    {
+      "name": "令和7年度宮崎市田野病院事業会計決算の認定について",
+      "number": "133",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/418129.html"
+    },
+    {
+      "name": "令和7年度宮崎市農業集落排水事業会計剰余金の処分及び令和7年度宮崎市農業集落排水事業会計決算の認定について",
+      "number": "132",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/418129.html"
+    },
+    {
+      "name": "令和7年度宮崎市公共下水道事業会計剰余金の処分及び令和7年度宮崎市公共下水道事業会計決算の認定について",
+      "number": "131",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/418129.html"
+    },
+    {
+      "name": "令和7年度宮崎市工業用水道事業会計剰余金の処分及び令和7年度宮崎市工業用水道事業会計決算の認定について",
+      "number": "130",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/418129.html"
+    },
+    {
+      "name": "令和7年度宮崎市水道事業会計剰余金の処分及び令和7年度宮崎市水道事業会計決算の認定について",
+      "number": "129",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/418129.html"
+    },
+    {
+      "name": "令和7年度宮崎市公債管理特別会計歳入歳出決算の認定について",
+      "number": "128",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/418129.html"
+    },
+    {
+      "name": "令和7年度宮崎市宅地造成事業特別会計歳入歳出決算の認定について",
+      "number": "127",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/418129.html"
+    },
+    {
+      "name": "令和7年度宮崎市介護保険特別会計歳入歳出決算の認定について",
+      "number": "126",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/418129.html"
+    },
+    {
+      "name": "令和7年度宮崎市母子父子寡婦福祉資金特別会計歳入歳出決算の認定について",
+      "number": "125",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/418129.html"
+    },
+    {
+      "name": "令和7年度宮崎市卸売市場特別会計歳入歳出決算の認定について",
+      "number": "124",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/418129.html"
+    },
+    {
+      "name": "令和7年度宮崎市公園墓地特別会計歳入歳出決算の認定について",
+      "number": "123",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/418129.html"
+    },
+    {
+      "name": "令和7年度宮崎市後期高齢者医療特別会計歳入歳出決算の認定について",
+      "number": "122",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/418129.html"
+    },
+    {
+      "name": "令和7年度宮崎市国民健康保険特別会計歳入歳出決算の認定について",
+      "number": "121",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/418129.html"
+    },
+    {
+      "name": "令和7年度宮崎市公営住宅建設資金特別会計歳入歳出決算の認定について",
+      "number": "120",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/418129.html"
+    },
+    {
+      "name": "令和7年度宮崎市一般会計歳入歳出決算の認定について",
+      "number": "119",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/418129.html"
+    },
+    {
+      "name": "宮崎市監査委員の選任について",
+      "number": "95",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/411122.html"
+    },
+    {
+      "name": "宮崎市監査委員の選任について",
+      "number": "94",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/411122.html"
+    },
+    {
+      "name": "令和8年度宮崎市一般会計補正予算(第1号)案",
+      "number": "91",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/411122.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "12",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/411122.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "11",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/411122.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "10",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/411122.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "9",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/411122.html"
+    },
+    {
+      "name": "宮崎市議会委員会条例の一部を改正する条例案",
+      "number": "5",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/411122.html"
+    },
+    {
+      "name": "宮崎市教育委員会委員の任命について",
+      "number": "155",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "154",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "153",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "令和7年度宮崎市一般会計補正予算(第3号)案",
+      "number": "152",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "宮崎市副市長の選任について",
+      "number": "151",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "宮崎市消防長及び消防署長の資格に関する条例の一部改正について",
+      "number": "150",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "宮崎市空家等対策の推進に関する条例の一部改正について",
+      "number": "149",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "宮崎市養護老人ホーム条例の廃止について",
+      "number": "148",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "宮崎市立学校条例の一部改正について",
+      "number": "147",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "宮崎市宿泊税条例の制定について",
+      "number": "146",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "宮崎市宿泊税基金条例の制定について",
+      "number": "145",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "宮崎市職員の特殊勤務手当に関する条例の一部改正について",
+      "number": "144",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "宮崎市現業職員の給与の種類及び基準に関する条例及び宮崎市上下水道局企業職員の給与の種類及び基準を定める条例の一部改正について",
+      "number": "143",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "宮崎市職員の育児休業等に関する条例の一部改正について",
+      "number": "142",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "宮崎市職員の勤務時間、休暇等に関する条例の一部改正について",
+      "number": "141",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "宮崎市職員定数条例の一部改正について",
+      "number": "140",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "宮崎市印鑑条例の一部改正について",
+      "number": "139",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "宮崎市議会議員及び宮崎市長の選挙における選挙運動の公営に関する条例の一部改正について",
+      "number": "137",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "136",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "財産の無償譲渡について",
+      "number": "135",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "133",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "132",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "131",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "130",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "129",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "128",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "令和7年度宮崎市水道事業会計補正予算(第1号)案",
+      "number": "127",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "令和7年度宮崎市介護保険特別会計補正予算(第1号)案",
+      "number": "126",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "令和7年度宮崎市一般会計補正予算(第2号)案",
+      "number": "125",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "令和6年度宮崎市公設合併処理浄化槽事業会計剰余金の処分及び令和6年度宮崎市公設合併処理浄化槽事業会計決算の認定について",
+      "number": "124",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "令和6年度宮崎市田野病院事業会計決算の認定について",
+      "number": "123",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "令和6年度宮崎市農業集落排水事業会計剰余金の処分及び令和6年度宮崎市農業集落排水事業会計決算の認定について",
+      "number": "122",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "令和6年度宮崎市公共下水道事業会計剰余金の処分及び令和6年度宮崎市公共下水道事業会計決算の認定について",
+      "number": "121",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "令和6年度宮崎市工業用水道事業会計剰余金の処分及び令和6年度宮崎市工業用水道事業会計決算の認定について",
+      "number": "120",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "令和6年度宮崎市水道事業会計剰余金の処分及び令和6年度宮崎市水道事業会計決算の認定について",
+      "number": "119",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "令和6年度宮崎市公債管理特別会計歳入歳出決算の認定について",
+      "number": "118",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "令和6年度宮崎市宅地造成事業特別会計歳入歳出決算の認定について",
+      "number": "117",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "令和6年度宮崎市介護保険特別会計歳入歳出決算の認定について",
+      "number": "116",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "令和6年度宮崎市母子父子寡婦福祉資金特別会計歳入歳出決算の認定について",
+      "number": "115",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "令和6年度宮崎市卸売市場特別会計歳入歳出決算の認定について",
+      "number": "114",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "令和6年度宮崎市公園墓地特別会計歳入歳出決算の認定について",
+      "number": "113",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "令和6年度宮崎市後期高齢者医療特別会計歳入歳出決算の認定について",
+      "number": "112",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "令和6年度宮崎市国民健康保険特別会計歳入歳出決算の認定について",
+      "number": "111",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "令和6年度宮崎市公営住宅建設資金特別会計歳入歳出決算の認定について",
+      "number": "110",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "令和6年度宮崎市一般会計歳入歳出決算の認定について",
+      "number": "109",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "45",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "44",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "43",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "42",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "41",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "40",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "39",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "38",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "37",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "36",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "公立大学法人宮崎公立大学の令和6年度業務実績及び第3期中期目標の期間における業務実績に関する評価結果について",
+      "number": "35",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "宮崎市フェニックス自然動物園管理株式会社の経営状況について",
+      "number": "34",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "公益財団法人宮崎市スポーツ協会の経営状況について",
+      "number": "33",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "公益財団法人宮崎文化振興協会の経営状況について",
+      "number": "32",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "公立大学法人宮崎公立大学の経営状況について",
+      "number": "31",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "令和6年度宮崎市資金不足比率について",
+      "number": "30",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "令和6年度宮崎市健全化判断比率について",
+      "number": "29",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "人権擁護委員候補者の推薦について",
+      "number": "17",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "人権擁護委員候補者の推薦について",
+      "number": "16",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "人権擁護委員候補者の推薦について",
+      "number": "15",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "人権擁護委員候補者の推薦について",
+      "number": "14",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "人権擁護委員候補者の推薦について",
+      "number": "13",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "人権擁護委員候補者の推薦について",
+      "number": "12",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "DV支援措置制度の運用に関する見直し及び支援体制の整備について",
+      "number": "2",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/404216.html"
+    },
+    {
+      "name": "宮崎市固定資産評価審査委員会委員の選任について",
+      "number": "219",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市公平委員会委員の選任について",
+      "number": "218",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市特定乳児等通園支援事業の運営の基準に関する条例の制定について",
+      "number": "217",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市常勤の特別職の給与に関する条例及び宮崎市教育長の給与等に関する条例の一部改正について",
+      "number": "216",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+      "number": "215",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市職員の給与に関する条例及び宮崎市一般職の任期付職員の採用等に関する条例の一部改正について",
+      "number": "214",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "令和7年度宮崎市公設合併処理浄化槽事業会計補正予算(第1号)案",
+      "number": "213",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "令和7年度宮崎市農業集落排水事業会計補正予算(第1号)案",
+      "number": "212",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "令和7年度宮崎市公共下水道事業会計補正予算(第1号)案",
+      "number": "211",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "令和7年度宮崎市水道事業会計補正予算(第2号)案",
+      "number": "210",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "令和7年度宮崎市介護保険特別会計補正予算(第3号)案",
+      "number": "209",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "令和7年度宮崎市卸売市場特別会計補正予算(第1号)案",
+      "number": "208",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "令和7年度宮崎市後期高齢者医療特別会計補正予算(第2号)案",
+      "number": "207",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "令和7年度宮崎市国民健康保険特別会計補正予算(第2号)案",
+      "number": "206",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "令和7年度宮崎市公営住宅建設資金特別会計補正予算(第2号)案",
+      "number": "205",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "令和7年度宮崎市一般会計補正予算(第5号)案",
+      "number": "204",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市上下水道事業の設置等に関する条例の一部改正について",
+      "number": "203",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市B&G海洋センター条例の一部改正について",
+      "number": "202",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市運動広場条例の一部改正について",
+      "number": "201",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市内海やっこ荘条例の廃止について",
+      "number": "200",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市幼保連携型認定こども園の学級の編制、職員、設備及び運営の基準に関する条例の一部改正について",
+      "number": "199",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市児童館条例の一部改正について",
+      "number": "198",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市児童遊園地条例の一部改正について",
+      "number": "197",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市青少年プラザ条例を廃止する等の条例について",
+      "number": "196",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市手数料条例及び宮崎市印鑑条例の一部改正について",
+      "number": "195",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市旅費支給条例等の一部改正について",
+      "number": "194",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市ハラスメントの防止等に関する条例の制定について",
+      "number": "193",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市営住宅等の指定管理者の指定について",
+      "number": "192",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市青島パークゴルフ場の指定管理者の指定について",
+      "number": "191",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市自然休養村センターの指定管理者の指定について",
+      "number": "190",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "青島参道南広場の指定管理者の指定について",
+      "number": "189",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市夜間急病センター小児科の指定管理者の指定について",
+      "number": "188",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市総合発達支援センターの指定管理者の指定について",
+      "number": "187",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市清武地域子育て支援センターの指定管理者の指定について",
+      "number": "186",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市かのう児童センター等の指定管理者の指定について",
+      "number": "185",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市住吉児童センター等の指定管理者の指定について",
+      "number": "184",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市倉岡児童館等の指定管理者の指定について",
+      "number": "183",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市本郷児童館等の指定管理者の指定について",
+      "number": "182",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市恒久児童館等の指定管理者の指定について",
+      "number": "181",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市大島児童館等の指定管理者の指定について",
+      "number": "180",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市霧島児童館等の指定管理者の指定について",
+      "number": "179",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市大塚台地域福祉コミュニティセンターの指定管理者の指定について",
+      "number": "178",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市南部老人福祉センター等の指定管理者の指定について",
+      "number": "176",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市清武総合福祉センターの指定管理者の指定について",
+      "number": "175",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市田野総合福祉館の指定管理者の指定について",
+      "number": "174",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市佐土原地域福祉センターの指定管理者の指定について",
+      "number": "173",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市総合福祉保健センターの指定管理者の指定について",
+      "number": "172",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市立共同利用施設月見ケ丘センター等の指定管理者の指定について",
+      "number": "171",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市生目台地区交流センター等の指定管理者の指定について",
+      "number": "170",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "西都市道路線の認定の承諾について",
+      "number": "167",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "財産の処分について",
+      "number": "166",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "財産の処分について",
+      "number": "165",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "財産の無償譲渡について",
+      "number": "164",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "財産の無償貸付について",
+      "number": "163",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "161",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "令和7年度宮崎市介護保険特別会計補正予算(第2号)案",
+      "number": "160",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "令和7年度宮崎市後期高齢者医療特別会計補正予算(第1号)案",
+      "number": "159",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "令和7年度宮崎市国民健康保険特別会計補正予算(第1号)案",
+      "number": "158",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "令和7年度宮崎市公営住宅建設資金特別会計補正予算(第1号)案",
+      "number": "157",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "令和7年度宮崎市一般会計補正予算(第4号)案",
+      "number": "156",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "54",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "53",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "52",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "51",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "50",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "49",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "48",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "47",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "46",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市議会議員政治倫理条例の一部を改正する条例案",
+      "number": "4",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/407132.html"
+    },
+    {
+      "name": "宮崎市教育長の任命について",
+      "number": "68",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和5年度宮崎市一般会計補正予算(第11号)案",
+      "number": "67",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市火災予防条例の一部改正について",
+      "number": "66",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市消防団員等公務災害補償条例の一部改正について",
+      "number": "65",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市消防団員の定員、任用、給与、分限、懲戒、服務等に関する条例の一部改正について",
+      "number": "64",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市農業集落排水処理施設条例の一部改正について",
+      "number": "63",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市水道事業給水条例の一部改正について",
+      "number": "62",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市空家等対策の推進に関する条例の一部改正について",
+      "number": "61",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市営住宅条例の一部改正について",
+      "number": "60",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市都市公園条例の一部改正について",
+      "number": "59",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市森林公園条例の一部改正について",
+      "number": "58",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市介護保険条例の一部改正について",
+      "number": "57",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市廃棄物の適正処理、減量化及び資源化等に関する条例の一部改正について",
+      "number": "56",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市総合発達支援センター条例の一部改正について",
+      "number": "55",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市指定介護療養型医療施設の人員、設備及び運営の基準に関する条例の廃止について",
+      "number": "54",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市立学校条例の一部改正について",
+      "number": "53",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市手数料条例の一部改正について",
+      "number": "52",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市手数料条例及び宮崎市印鑑条例の一部改正について",
+      "number": "51",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市新型コロナウイルス感染症緊急対策利子補給基金条例の廃止について",
+      "number": "50",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市会計年度任用職員の給与及び費用弁償に関する条例等の一部改正について",
+      "number": "49",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市職員の給与に関する条例の一部改正について",
+      "number": "48",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市職員の分限に関する手続及び効果に関する条例の一部改正について",
+      "number": "47",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市自治会及び地域まちづくり推進委員会の活動の活性化に関する条例の一部改正等について",
+      "number": "45",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "地方自治法の一部改正に伴う関係条例の整理に関する条例の制定について",
+      "number": "44",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市の特定の事務を取り扱う郵便局の指定の一部変更について",
+      "number": "43",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "包括外部監査契約の締結について",
+      "number": "42",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "公の施設の区域外設置に関する協定書の全部改正に係る協議について",
+      "number": "41",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "40",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "市道路線の廃止について",
+      "number": "39",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "字の区域の変更について",
+      "number": "38",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "あらたに生じた土地の確認について",
+      "number": "37",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "財産の処分について",
+      "number": "36",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "35",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "34",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "綾川地区国営造成施設管理体制整備促進事業の事務の委託の廃止に関する協議について",
+      "number": "33",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和5年度宮崎市田野病院事業会計補正予算(第1号)案",
+      "number": "32",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和5年度宮崎市農業集落排水事業会計補正予算(第2号)案",
+      "number": "31",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和5年度宮崎市公共下水道事業会計補正予算(第2号)案",
+      "number": "30",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和5年度宮崎市工業用水道事業会計補正予算(第2号)案",
+      "number": "29",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和5年度宮崎市水道事業会計補正予算(第3号)案",
+      "number": "28",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和5年度宮崎市公債管理特別会計補正予算(第1号)案",
+      "number": "27",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和5年度宮崎市宅地造成事業特別会計補正予算(第1号)案",
+      "number": "26",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和5年度宮崎市公設合併処理浄化槽事業特別会計補正予算(第1号)案",
+      "number": "25",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和5年度宮崎市介護保険特別会計補正予算(第4号)案",
+      "number": "24",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和5年度宮崎市卸売市場特別会計補正予算(第3号)案",
+      "number": "23",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和5年度宮崎市公園墓地特別会計補正予算(第2号)案",
+      "number": "22",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和5年度宮崎市後期高齢者医療特別会計補正予算(第2号)案",
+      "number": "21",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和5年度宮崎市国民健康保険特別会計補正予算(第2号)案",
+      "number": "20",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和5年度宮崎市公営住宅建設資金特別会計補正予算(第2号)案",
+      "number": "19",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和5年度宮崎市一般会計補正予算(第10号)案",
+      "number": "18",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和6年度宮崎市田野病院事業会計予算案",
+      "number": "17",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和6年度宮崎市公設合併処理浄化槽事業会計予算案",
+      "number": "16",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和6年度宮崎市農業集落排水事業会計予算案",
+      "number": "15",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和6年度宮崎市公共下水道事業会計予算案",
+      "number": "14",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和6年度宮崎市工業用水道事業会計予算案",
+      "number": "13",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和6年度宮崎市水道事業会計予算案",
+      "number": "12",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和6年度宮崎市公債管理特別会計予算案",
+      "number": "11",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和6年度宮崎市宅地造成事業特別会計予算案",
+      "number": "10",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和6年度宮崎市介護保険特別会計予算案",
+      "number": "9",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和6年度宮崎市母子父子寡婦福祉資金特別会計予算案",
+      "number": "8",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和6年度宮崎市卸売市場特別会計予算案",
+      "number": "7",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和6年度宮崎市公園墓地特別会計予算案",
+      "number": "6",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和6年度宮崎市後期高齢者医療特別会計予算案",
+      "number": "5",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "令和6年度宮崎市国民健康保険特別会計予算案",
+      "number": "4",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例案",
+      "number": "3",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例案",
+      "number": "2",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例案",
+      "number": "1",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/370855.html"
+    },
+    {
+      "name": "宮崎市固定資産評価審査委員会委員の選任について",
+      "number": "172",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "宮崎市固定資産評価審査委員会委員の選任について",
+      "number": "171",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "宮崎市固定資産評価審査委員会委員の選任について",
+      "number": "170",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "宮崎市職員の特殊勤務手当に関する条例の一部改正について",
+      "number": "169",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "宮崎市常勤の特別職の給与に関する条例及び宮崎市教育長の給与等に関する条例の一部改正について",
+      "number": "168",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "宮崎市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+      "number": "167",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "宮崎市職員の給与に関する条例等の一部改正について",
+      "number": "166",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "令和6年度宮崎市公設合併処理浄化槽事業会計補正予算(第2号)案",
+      "number": "163",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "令和6年度宮崎市農業集落排水事業会計補正予算(第1号)案",
+      "number": "162",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "令和6年度宮崎市公共下水道事業会計補正予算(第1号)案",
+      "number": "161",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "令和6年度宮崎市水道事業会計補正予算(第3号)案",
+      "number": "160",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "令和6年度宮崎市介護保険特別会計補正予算(第2号)案",
+      "number": "159",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "令和6年度宮崎市卸売市場特別会計補正予算(第1号)案",
+      "number": "158",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "令和6年度宮崎市後期高齢者医療特別会計補正予算(第3号)案",
+      "number": "157",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "令和6年度宮崎市国民健康保険特別会計補正予算(第2号)案",
+      "number": "156",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "令和6年度宮崎市公営住宅建設資金特別会計補正予算(第3号)案",
+      "number": "155",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "令和6年度宮崎市一般会計補正予算(第12号)案",
+      "number": "154",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "令和6年度宮崎市後期高齢者医療特別会計補正予算(第2号)案",
+      "number": "153",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "令和6年度宮崎市一般会計補正予算(第11号)案",
+      "number": "152",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "宮崎市営住宅条例及び宮崎市山村定住住宅条例の一部改正について",
+      "number": "151",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "宮崎市道路占用料条例の一部改正について",
+      "number": "150",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "宮崎市道の駅田野総合案内施設条例の一部改正について",
+      "number": "149",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "宮崎市児童遊園地条例の一部改正について",
+      "number": "148",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "宮崎市立学校体育施設使用料条例の一部改正について",
+      "number": "147",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "宮崎市手数料条例の一部改正について",
+      "number": "146",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "公立大学法人宮崎公立大学定款の一部変更について",
+      "number": "145",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "宮崎白浜オートキャンプ場の公共施設等運営権の設定及び指定管理者の指定について",
+      "number": "144",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "宮崎市交流プラザきよたけの指定管理者の指定について",
+      "number": "143",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "宮崎市橘通東3丁目駐車場の指定管理者の指定について",
+      "number": "142",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "139",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "138",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "137",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "令和6年度宮崎市公営住宅建設資金特別会計補正予算(第2号)案",
+      "number": "136",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "令和6年度宮崎市一般会計補正予算(第10号)案",
+      "number": "135",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "46",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "45",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "44",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "43",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "宮崎市議会100周年決議案",
+      "number": "11",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/392147.html"
+    },
+    {
+      "name": "宮崎市固定資産評価審査委員会委員の選任について",
+      "number": "167",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市公平委員会委員の選任について",
+      "number": "166",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市教育委員会委員の任命について",
+      "number": "165",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "和解及び損害賠償の額を定めることについて",
+      "number": "164",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "和解及び損害賠償の額を定めることについて",
+      "number": "163",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市中央卸売市場業務条例の一部改正について",
+      "number": "162",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市公設合併処理浄化槽事業の設置等に関する条例の制定について",
+      "number": "161",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市墓地及び納骨堂の設置等に関する条例の一部改正について",
+      "number": "160",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市高岡天ケ城麓地区武家住宅条例の一部改正について",
+      "number": "159",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市都市公園条例の一部改正について",
+      "number": "158",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市市民農園条例の一部改正について",
+      "number": "157",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市内山農村研修センター条例の一部改正について",
+      "number": "156",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市農業団地センター条例の一部改正について",
+      "number": "155",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市農業構造改善センター条例の一部改正について",
+      "number": "154",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市農村環境改善センター条例の一部改正について",
+      "number": "153",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市さどわら民俗芸能館条例の一部改正について",
+      "number": "152",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎テクノリサーチパーク交流研修センター条例の一部改正について",
+      "number": "151",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市B&G海洋センター条例の一部改正について",
+      "number": "150",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市武道館条例の一部改正について",
+      "number": "149",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市立体育館条例の一部改正について",
+      "number": "148",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市祇園スポーツパーク条例の一部改正について",
+      "number": "147",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市運動広場条例の一部改正について",
+      "number": "146",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市保健センター条例の一部改正について",
+      "number": "145",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市障がい者体育センター条例の一部改正について",
+      "number": "144",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市福祉文化公園条例の一部改正について",
+      "number": "143",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市田野伝承芸能館条例の一部改正について",
+      "number": "142",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市歴史資料館条例の一部改正について",
+      "number": "141",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市佐土原総合文化センター条例の一部改正について",
+      "number": "140",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市コミュニティセンター条例の一部改正について",
+      "number": "139",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市公民館条例の一部改正について",
+      "number": "138",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市教育情報研修センター条例の一部改正について",
+      "number": "137",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市高岡交流プラザ条例の一部改正について",
+      "number": "136",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市学習等供用施設条例の一部改正について",
+      "number": "135",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市交流センター条例の一部改正について",
+      "number": "134",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市民プラザ条例の一部改正について",
+      "number": "133",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市男女共同参画社会づくり推進条例の一部改正について",
+      "number": "132",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "令和5年度宮崎市介護保険特別会計補正予算(第1号)案",
+      "number": "131",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "令和5年度宮崎市一般会計補正予算(第5号)案",
+      "number": "130",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "令和4年度宮崎市田野病院事業会計決算の認定について",
+      "number": "128",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "令和4年度宮崎市農業集落排水事業会計剰余金の処分及び令和4年度宮崎市農業集落排水事業会計決算の認定について",
+      "number": "127",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "令和4年度宮崎市公共下水道事業会計決算の認定について",
+      "number": "126",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "令和4年度宮崎市工業用水道事業会計剰余金の処分及び令和4年度宮崎市工業用水道事業会計決算の認定について",
+      "number": "125",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "令和4年度宮崎市水道事業会計剰余金の処分及び令和4年度宮崎市水道事業会計決算の認定について",
+      "number": "124",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "令和4年度宮崎市公債管理特別会計歳入歳出決算の認定について",
+      "number": "123",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "令和4年度宮崎市宅地造成事業特別会計歳入歳出決算の認定について",
+      "number": "122",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "令和4年度宮崎市公設合併処理浄化槽事業特別会計歳入歳出決算の認定について",
+      "number": "121",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "令和4年度宮崎市介護保険特別会計歳入歳出決算の認定について",
+      "number": "120",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "令和4年度宮崎市母子父子寡婦福祉資金特別会計歳入歳出決算の認定について",
+      "number": "119",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "令和4年度宮崎市卸売市場特別会計歳入歳出決算の認定について",
+      "number": "118",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "令和4年度宮崎市公園墓地特別会計歳入歳出決算の認定について",
+      "number": "117",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "令和4年度宮崎市後期高齢者医療特別会計歳入歳出決算の認定について",
+      "number": "116",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "令和4年度宮崎市国民健康保険特別会計歳入歳出決算の認定について",
+      "number": "115",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "令和4年度宮崎市公営住宅建設資金特別会計歳入歳出決算の認定について",
+      "number": "114",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "令和4年度宮崎市一般会計歳入歳出決算の認定について",
+      "number": "113",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "35",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "34",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "公立大学法人宮崎公立大学の令和4年度業務実績及び第3期中期目標の期間の終了時に見込まれる業務実績に関する評価結果について",
+      "number": "33",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市フェニックス自然動物園管理株式会社の経営状況について",
+      "number": "32",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "公益財団法人宮崎市スポーツ協会の経営状況について",
+      "number": "31",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "公益財団法人宮崎文化振興協会の経営状況について",
+      "number": "30",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "公立大学法人宮崎公立大学の経営状況について",
+      "number": "29",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "令和4年度宮崎市資金不足比率について",
+      "number": "28",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "令和4年度宮崎市健全化判断比率について",
+      "number": "27",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "西本誠議員の議員辞職勧告決議案",
+      "number": "9",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "人権擁護委員候補者の推薦について",
+      "number": "5",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "人権擁護委員候補者の推薦について",
+      "number": "4",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/357647.html"
+    },
+    {
+      "name": "宮崎市国民健康保険税条例の一部改正について",
+      "number": "215",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市常勤の特別職の給与に関する条例及び宮崎市教育長の給与等に関する条例の一部改正について",
+      "number": "214",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+      "number": "213",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市職員の給与に関する条例等の一部改正について",
+      "number": "212",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "令和5年度宮崎市農業集落排水事業会計補正予算(第1号)案",
+      "number": "211",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "令和5年度宮崎市公共下水道事業会計補正予算(第1号)案",
+      "number": "210",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "令和5年度宮崎市水道事業会計補正予算(第1号)案",
+      "number": "209",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "令和5年度宮崎市介護保険特別会計補正予算(第3号)案",
+      "number": "208",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "令和5年度宮崎市卸売市場特別会計補正予算(第1号)案",
+      "number": "207",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "令和5年度宮崎市後期高齢者医療特別会計補正予算(第1号)案",
+      "number": "206",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "令和5年度宮崎市国民健康保険特別会計補正予算(第1号)案",
+      "number": "205",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "令和5年度宮崎市公営住宅建設資金特別会計補正予算(第1号)案",
+      "number": "204",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "令和5年度宮崎市一般会計補正予算(第7号)案",
+      "number": "203",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市火災予防条例の一部改正について",
+      "number": "202",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市工場立地法準則条例の一部改正について",
+      "number": "201",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市石崎の杜歓鯨館条例の一部改正について",
+      "number": "200",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市立体育館条例の一部改正について",
+      "number": "199",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市旅館業法施行条例等の一部改正について",
+      "number": "198",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市児童プール条例の一部改正について",
+      "number": "197",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市交流センター条例等の一部改正について",
+      "number": "196",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市きよたけ児童文化センターの指定管理者の指定について",
+      "number": "195",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市内山農村研修センターの指定管理者の指定について",
+      "number": "194",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市道の駅高岡の指定管理者の指定について",
+      "number": "193",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市高岡交流プラザの指定管理者の指定について",
+      "number": "192",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市田野物産センター等の指定管理者の指定について",
+      "number": "191",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市城の駅の指定管理者の指定について",
+      "number": "190",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市フェニックス自然動物園の指定管理者の指定について",
+      "number": "189",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "大淀川市民緑地等の指定管理者の指定について",
+      "number": "188",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "萩の台公園の指定管理者の指定について",
+      "number": "187",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "阿波岐原森林公園(国際海浜エントランスプラザ南エントランス)の指定管理者の指定について",
+      "number": "186",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "阿波岐原森林公園(市民の森等)の指定管理者の指定について",
+      "number": "185",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "阿波岐原森林公園(フローランテ宮崎)の指定管理者の指定について",
+      "number": "184",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市久峰総合公園等の指定管理者の指定について",
+      "number": "183",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市北部土地区画整理事業記念体育館等の指定管理者の指定について",
+      "number": "182",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市総合体育館等の指定管理者の指定について",
+      "number": "181",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市環境学習交流施設の指定管理者の指定について",
+      "number": "180",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市民文化ホールの指定管理者の指定について",
+      "number": "179",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市清武文化会館の指定管理者の指定について",
+      "number": "178",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市民プラザの指定管理者の指定について",
+      "number": "177",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市男女共同参画センターの指定管理者の指定について",
+      "number": "176",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市民活動センターの指定管理者の指定について",
+      "number": "175",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "174",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "大淀川左岸地区国営造成施設管理体制整備促進事業の事務の委託の廃止に関する協議について",
+      "number": "173",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "大淀川左岸地区国営造成施設管理体制整備促進事業の事務の委託の廃止に関する協議について",
+      "number": "172",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎東諸県地域介護認定審査会共同設置規約の一部変更に関する協議について",
+      "number": "171",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "令和5年度宮崎市介護保険特別会計補正予算(第2号)案",
+      "number": "170",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "令和5年度宮崎市公園墓地特別会計補正予算(第1号)案",
+      "number": "169",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "令和5年度宮崎市一般会計補正予算(第6号)案",
+      "number": "168",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "41",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "40",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "39",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "38",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "37",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "36",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例案",
+      "number": "16",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市議会委員会条例の一部を改正する条例案",
+      "number": "6",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/361777.html"
+    },
+    {
+      "name": "宮崎市固定資産評価審査委員会委員の選任について",
+      "number": "157",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "宮崎市公平委員会委員の選任について",
+      "number": "156",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "宮崎市副市長の選任について",
+      "number": "155",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "宮崎市常勤の特別職の給与に関する条例及び宮崎市教育長の給与等に関する条例の一部改正について",
+      "number": "154",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "宮崎市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+      "number": "153",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "宮崎市職員の給与に関する条例及び宮崎市一般職の任期付職員の採用等に関する条例の一部改正について",
+      "number": "152",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "令和4年度宮崎市農業集落排水事業会計補正予算(第1号)案",
+      "number": "151",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "令和4年度宮崎市公共下水道事業会計補正予算(第2号)案",
+      "number": "150",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "令和4年度宮崎市水道事業会計補正予算(第2号)案",
+      "number": "149",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "令和4年度宮崎市介護保険特別会計補正予算(第2号)案",
+      "number": "148",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "令和4年度宮崎市卸売市場特別会計補正予算(第4号)案",
+      "number": "147",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "令和4年度宮崎市後期高齢者医療特別会計補正予算(第1号)案",
+      "number": "146",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "令和4年度宮崎市国民健康保険特別会計補正予算(第1号)案",
+      "number": "145",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "令和4年度宮崎市公営住宅建設資金特別会計補正予算(第2号)案",
+      "number": "144",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "令和4年度宮崎市一般会計補正予算(第13号)案",
+      "number": "143",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "宮崎市営住宅条例及び宮崎市山村定住住宅条例の一部改正について",
+      "number": "142",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "宮崎市地区計画の区域内における建築物の制限に関する条例の一部改正について",
+      "number": "141",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "宮崎市駐車場条例の一部改正について",
+      "number": "140",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "宮崎市公設合併処理浄化槽条例の一部改正について",
+      "number": "139",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "宮崎市児童プール条例の一部改正について",
+      "number": "138",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "宮崎市原油・原材料高対策特別貸付利子補給基金条例の制定について",
+      "number": "137",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "宮崎市新型コロナウイルス感染症緊急対策利子補給基金条例の一部改正について",
+      "number": "136",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "宮崎市個人情報の保護に関する法律施行条例の制定について",
+      "number": "135",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "宮崎市安井息軒記念館の指定管理者の指定について",
+      "number": "134",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "宮崎市生目の杜遊古館等の指定管理者の指定について",
+      "number": "133",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "大淀川学習館の指定管理者の指定について",
+      "number": "132",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "宮崎科学技術館の指定管理者の指定について",
+      "number": "131",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "宮崎市天ケ城公園等の指定管理者の指定について",
+      "number": "130",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "宮崎市田野運動公園等の指定管理者の指定について",
+      "number": "129",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "宮崎市生目の杜運動公園の指定管理者の指定について",
+      "number": "128",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "宮崎市青島ビーチセンターの指定管理者の指定について",
+      "number": "127",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "宮崎市自然休養村センターの指定管理者の指定について",
+      "number": "126",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "みやざきアートセンターの指定管理者の指定について",
+      "number": "125",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "令和4年度宮崎市公共下水道事業会計補正予算(第1号)案",
+      "number": "123",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "令和4年度宮崎市水道事業会計補正予算(第1号)案",
+      "number": "122",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "令和4年度宮崎市宅地造成事業特別会計補正予算(第1号)案",
+      "number": "121",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "令和4年度宮崎市公設合併処理浄化槽事業特別会計補正予算(第1号)案",
+      "number": "120",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "令和4年度宮崎市卸売市場特別会計補正予算(第3号)案",
+      "number": "119",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "令和4年度宮崎市一般会計補正予算(第12号)案",
+      "number": "118",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "47",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "46",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "45",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "44",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "専決処分の報告について",
+      "number": "43",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "宮崎市議会基本条例の一部を改正する条例案",
+      "number": "5",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "宮崎市議会の個人情報の保護に関する条例案",
+      "number": "4",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    },
+    {
+      "name": "消費税インボイス制度の実施延期を求める意見書提出について",
+      "number": "3",
+      "source": "https://www.city.miyazaki.miyazaki.jp/parliament/result/331613.html"
+    }
+  ]
 }

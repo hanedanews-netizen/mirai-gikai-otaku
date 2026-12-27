@@ -21,6 +21,14 @@
     },
     {
       "year": 2026,
+      "title": "令和8年9月定例会9月11日提出",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1075289.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
       "title": "令和8年9月定例会提出議案|徳島県議会",
       "url": "https://www.pref.tokushima.lg.jp/gikai/honkaigi/r08/7316288/",
       "checked": "2026-12-27",
@@ -50,6 +58,14 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 20
+    },
+    {
+      "year": 2025,
+      "title": "2025年 各議員の表決態度(12月19日採決)",
+      "url": "https://www.pref.tokushima.lg.jp/file/attachment/1028727.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
     },
     {
       "year": 2025,
@@ -138,5 +154,102 @@
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "知事の専決処分事項の指定の一部改正について",
+      "number": "議第1号",
+      "source": "https://www.pref.tokushima.lg.jp/file/attachment/1075289.pdf"
+    },
+    {
+      "name": "徳島県鳴門ウチノ海総合公園の指定管理者の指定について",
+      "number": "第18号",
+      "source": "https://www.pref.tokushima.lg.jp/file/attachment/1028727.pdf"
+    },
+    {
+      "name": "徳島県日峯大神子広域公園等の指定管理者の指定について",
+      "number": "第17号",
+      "source": "https://www.pref.tokushima.lg.jp/file/attachment/1028727.pdf"
+    },
+    {
+      "name": "徳島県立椿泊漁港荷さばき所の指定管理者の指定について",
+      "number": "第16号",
+      "source": "https://www.pref.tokushima.lg.jp/file/attachment/1028727.pdf"
+    },
+    {
+      "name": "徳島県立木のおもちゃ美術館の指定管理者の指定について",
+      "number": "第15号",
+      "source": "https://www.pref.tokushima.lg.jp/file/attachment/1028727.pdf"
+    },
+    {
+      "name": "徳島県立文学書道館の指定管理者の指定について",
+      "number": "第14号",
+      "source": "https://www.pref.tokushima.lg.jp/file/attachment/1028727.pdf"
+    },
+    {
+      "name": "徳島県郷土文化会館の指定管理者の指定について",
+      "number": "第13号",
+      "source": "https://www.pref.tokushima.lg.jp/file/attachment/1028727.pdf"
+    },
+    {
+      "name": "徳島県蔵本公園等の指定管理者の指定について",
+      "number": "第12号",
+      "source": "https://www.pref.tokushima.lg.jp/file/attachment/1028727.pdf"
+    },
+    {
+      "name": "徳島県立あすたむらんどの指定管理者の指定について",
+      "number": "第11号",
+      "source": "https://www.pref.tokushima.lg.jp/file/attachment/1028727.pdf"
+    },
+    {
+      "name": "徳島県立産業観光交流センター等の指定管理者の指定について",
+      "number": "第10号",
+      "source": "https://www.pref.tokushima.lg.jp/file/attachment/1028727.pdf"
+    },
+    {
+      "name": "徳島県立西部防災館の指定管理者の指定について",
+      "number": "第9号",
+      "source": "https://www.pref.tokushima.lg.jp/file/attachment/1028727.pdf"
+    },
+    {
+      "name": "当せん金付証票の発売について",
+      "number": "第8号",
+      "source": "https://www.pref.tokushima.lg.jp/file/attachment/1028727.pdf"
+    },
+    {
+      "name": "徳島県県土整備関係手数料条例の一部改正について",
+      "number": "第7号",
+      "source": "https://www.pref.tokushima.lg.jp/file/attachment/1028727.pdf"
+    },
+    {
+      "name": "住民基本台帳法施行条例の一部改正について",
+      "number": "第6号",
+      "source": "https://www.pref.tokushima.lg.jp/file/attachment/1028727.pdf"
+    },
+    {
+      "name": "徳島県行政機関設置条例の制定について",
+      "number": "第5号",
+      "source": "https://www.pref.tokushima.lg.jp/file/attachment/1028727.pdf"
+    },
+    {
+      "name": "適用対象の消滅等に伴う関係条例の整理に関する条例の制定について",
+      "number": "第4号",
+      "source": "https://www.pref.tokushima.lg.jp/file/attachment/1028727.pdf"
+    },
+    {
+      "name": "徳島県条例の形式を左横書きに改正する等の条例の制定について",
+      "number": "第3号",
+      "source": "https://www.pref.tokushima.lg.jp/file/attachment/1028727.pdf"
+    },
+    {
+      "name": "徳島県企画総務関係手数料条例の一部改正について",
+      "number": "第2号",
+      "source": "https://www.pref.tokushima.lg.jp/file/attachment/1028727.pdf"
+    },
+    {
+      "name": "令和7年度徳島県一般会計補正予算(第5号)",
+      "number": "第1号",
+      "source": "https://www.pref.tokushima.lg.jp/file/attachment/1028727.pdf"
+    }
+  ]
 }

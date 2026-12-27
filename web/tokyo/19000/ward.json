@@ -29,6 +29,14 @@
     },
     {
       "year": 2026,
+      "title": "山梨県/令和8年12月定例会 提出議案(PDF:138KB)",
+      "url": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
       "title": "山梨県/可決された意見書・決議(令和8年9月定例会)",
       "url": "https://www.pref.yamanashi.jp/gikaisom/r8/ikensyo0809.html",
       "checked": "2026-12-27",
@@ -63,6 +71,22 @@
       "year": 2025,
       "title": "山梨県/令和7年12月定例会",
       "url": "https://www.pref.yamanashi.jp/gikaisom/r7/12gikainaiyou.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年12月定例会 議決結果(PDF:95KB)",
+      "url": "https://www.pref.yamanashi.jp/documents/123624/giketu.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "山梨県/令和7年12月定例会 議案に対する賛否一覧(PDF:226KB)",
+      "url": "https://www.pref.yamanashi.jp/documents/123624/sanpiitiran.pdf",
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
@@ -108,6 +132,14 @@
       "sequence": 120
     },
     {
+      "year": 2024,
+      "title": "山梨県/令和6年12月定例会(提出議案と議決結果)",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
       "year": 2023,
       "title": "山梨県/令和5年12月定例会会期並びに議事予定(会期18日間)",
       "url": "https://www.pref.yamanashi.jp/gikaisom/tenmure.html",
@@ -126,5 +158,82 @@
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8年度山梨県流域下水道事業会計補正予算(第3号)",
+      "number": "第107号",
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf"
+    },
+    {
+      "name": "令和8年度山梨県営電気事業会計補正予算(第2号)",
+      "number": "第106号",
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf"
+    },
+    {
+      "name": "令和8年度山梨県集中管理特別会計補正予算(第1号)",
+      "number": "第105号",
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf"
+    },
+    {
+      "name": "化学物質過敏症及び香害に関する対策の推進を求める意見書",
+      "number": "議第21号",
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf"
+    },
+    {
+      "name": "令和8年度山梨県一般会計補正予算(第11号)",
+      "number": "",
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf"
+    },
+    {
+      "name": "令和8年度山梨県一般会計補正予算(第12号)",
+      "number": "",
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf"
+    },
+    {
+      "name": "令和7年度山梨県流域下水道事業会計補正予算(第2号)",
+      "number": "第116号",
+      "source": "https://www.pref.yamanashi.jp/documents/123624/sanpiitiran.pdf"
+    },
+    {
+      "name": "令和7年度山梨県集中管理特別会計補正予算(第1号)",
+      "number": "第115号",
+      "source": "https://www.pref.yamanashi.jp/documents/123624/sanpiitiran.pdf"
+    },
+    {
+      "name": "令和7年度山梨県恩賜県有財産特別会計補正予算(第3号)",
+      "number": "第114号",
+      "source": "https://www.pref.yamanashi.jp/documents/123624/sanpiitiran.pdf"
+    },
+    {
+      "name": "令和7年度山梨県一般会計補正予算(第7号)",
+      "number": "",
+      "source": "https://www.pref.yamanashi.jp/documents/123624/giketu.pdf"
+    },
+    {
+      "name": "令和7年度山梨県一般会計補正予算(第8号)",
+      "number": "",
+      "source": "https://www.pref.yamanashi.jp/documents/123624/giketu.pdf"
+    },
+    {
+      "name": "令和6年度山梨県一般会計補正予算(第13号)",
+      "number": "第125号",
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html"
+    },
+    {
+      "name": "令和6年度山梨県集中管理特別会計補正予算(第1号)",
+      "number": "第112号",
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html"
+    },
+    {
+      "name": "令和6年度山梨県恩賜県有財産特別会計補正予算(第3号)",
+      "number": "第111号",
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html"
+    },
+    {
+      "name": "令和6年度山梨県一般会計補正予算(第12号)",
+      "number": "第110号",
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html"
+    }
+  ]
 }

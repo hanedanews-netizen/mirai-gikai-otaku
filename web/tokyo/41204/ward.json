@@ -29,6 +29,14 @@
     },
     {
       "year": 2026,
+      "title": "令和8年9月議会定例会議案概要説明書[PDFファイル/644KB]",
+      "url": "https://www.city.taku.lg.jp/uploaded/attachment/22481.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
       "title": "令和8年6月定例会議案及び提案理由-多久市ホームページ",
       "url": "https://www.city.taku.lg.jp/site/mayor/36657.html",
       "checked": "2026-12-27",
@@ -55,6 +63,14 @@
       "year": 2025,
       "title": "令和7年12月議会定例会議案[PDFファイル/414KB]",
       "url": "https://www.city.taku.lg.jp/uploaded/attachment/20681.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年12月多久市議会定例会議案概要説明書[PDFファイル/1.28MB]",
+      "url": "https://www.city.taku.lg.jp/uploaded/attachment/20683.pdf",
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
@@ -101,6 +117,14 @@
     },
     {
       "year": 2024,
+      "title": "令和6年12月多久市議会定例会議案概要説明書[PDFファイル/5.89MB]",
+      "url": "https://www.city.taku.lg.jp/uploaded/attachment/18820.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
       "title": "令和6年3月定例会議案および提案理由-多久市ホームページ",
       "url": "https://www.city.taku.lg.jp/site/mayor/29014.html",
       "checked": "2026-12-27",
@@ -126,5 +150,72 @@
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8年度多久市一般会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.taku.lg.jp/uploaded/attachment/22481.pdf"
+    },
+    {
+      "name": "令和8年度多久市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.taku.lg.jp/uploaded/attachment/22481.pdf"
+    },
+    {
+      "name": "令和8年度多久市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.taku.lg.jp/uploaded/attachment/22481.pdf"
+    },
+    {
+      "name": "令和8年度多久市下水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.taku.lg.jp/uploaded/attachment/22481.pdf"
+    },
+    {
+      "name": "令和8年度多久市一般会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.taku.lg.jp/uploaded/attachment/22481.pdf"
+    },
+    {
+      "name": "令和7年度多久市一般会計補正予算(第5号)",
+      "number": "",
+      "source": "https://www.city.taku.lg.jp/uploaded/attachment/20683.pdf"
+    },
+    {
+      "name": "令和7年度多久市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.taku.lg.jp/uploaded/attachment/20683.pdf"
+    },
+    {
+      "name": "令和7年度多久市下水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.taku.lg.jp/uploaded/attachment/20683.pdf"
+    },
+    {
+      "name": "令和6年度多久市一般会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.city.taku.lg.jp/uploaded/attachment/18820.pdf"
+    },
+    {
+      "name": "令和6年度多久市一般会計補正予算(第5号)",
+      "number": "",
+      "source": "https://www.city.taku.lg.jp/uploaded/attachment/18820.pdf"
+    },
+    {
+      "name": "令和6年度多久市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.taku.lg.jp/uploaded/attachment/18820.pdf"
+    },
+    {
+      "name": "令和6年度多久市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.taku.lg.jp/uploaded/attachment/18820.pdf"
+    },
+    {
+      "name": "令和6年度多久市下水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.taku.lg.jp/uploaded/attachment/18820.pdf"
+    }
+  ]
 }

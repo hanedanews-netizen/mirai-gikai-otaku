@@ -43,12 +43,27 @@
       "topics": ""
     },
     {
+      "year": 2026,
+      "title": "嬉野市|令和8年 議員提出議案(発議第10号)",
+      "url": "https://www.city.ureshino.lg.jp/var/rev0/0055/3044/1261214161140.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "嬉野市|令和7年第4回定例会(12月議会)",
       "url": "https://www.city.ureshino.lg.jp/gikai/annai/393/_25017/_33116/_33117.html",
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "第79号(令和7年11月12日発行)",
+      "url": "https://www.city.ureshino.lg.jp/var/rev0/0054/8618/1251120155659.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
     },
     {
       "year": 2025,
@@ -91,5 +106,22 @@
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "議会ICT化の推進に係る特別委員会の設置及び委員の選任並びに付託について",
+      "number": "発議第10号",
+      "source": "https://www.city.ureshino.lg.jp/var/rev0/0055/3044/1261214161140.pdf"
+    },
+    {
+      "name": "令和7年度嬉野市一般会計補正予算(第5号)",
+      "number": "議案第60号",
+      "source": "https://www.city.ureshino.lg.jp/var/rev0/0054/8618/1251120155659.pdf"
+    },
+    {
+      "name": "令和7年度嬉野市一般会計補正予算(第4号)",
+      "number": "議案第50号",
+      "source": "https://www.city.ureshino.lg.jp/var/rev0/0054/8618/1251120155659.pdf"
+    }
+  ]
 }

@@ -68,12 +68,44 @@
       "sequence": 30
     },
     {
+      "year": 2025,
+      "title": "賛否一覧【令和7年3月27日現在】[PDFファイル/406KB]",
+      "url": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
       "year": 2024,
       "title": "令和6年5月第2回臨時会議決結果-福知山市オフィシャルホームページ",
       "url": "https://www.city.fukuchiyama.lg.jp/site/shigikai/64897.html",
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 50
+    },
+    {
+      "year": 2023,
+      "title": "令和5年3月第1回定例会議決結果-福知山市オフィシャルホームページ 議決結果一覧(詳細)[PDFファイル/342KB]",
+      "url": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年3月第1回定例会議決結果-福知山市オフィシャルホームページ 議決結果一覧(詳細)[PDFファイル/378KB]",
+      "url": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/30645.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年3月第1回定例会議決結果-福知山市オフィシャルホームページ",
+      "url": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
     }
   ],
   "bills": [],
@@ -131,6 +163,206 @@
       "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/53069.pdf"
     },
     {
+      "name": "特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例の制定について",
+      "number": "議第127号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "令和6年度福知山市休日急患診療所費特別会計補正予算(第2号)",
+      "number": "議第126号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "令和6年度福知山市国民健康保険事業特別会計補正予算(第3号)",
+      "number": "議第125号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "令和6年度福知山市一般会計補正予算(第9号)",
+      "number": "議第124号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "令和6年度福知山市下水道事業会計補正予算(第1号)",
+      "number": "議第123号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "令和6年度福知山市水道事業会計補正予算(第1号)",
+      "number": "議第122号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "令和6年度福知山市一般会計補正予算(第8号)",
+      "number": "議第121号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "第3期福知山市子ども・子育て支援事業計画の認定について",
+      "number": "議第120号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "辺地総合整備計画の策定について",
+      "number": "議第119号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "財政調整基金の繰入れについて",
+      "number": "議第118号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "福知山市下水道条例の一部を改正する条例の制定について",
+      "number": "議第117号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "福知山市上下水道部の企業職員の給与の種類及び基準を定める条例の一部を改正する条例の制定について",
+      "number": "議第116号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "福知山市準用河川占用料条例の一部を改正する条例の制定について",
+      "number": "議第115号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "福知山市厚生会館条例の一部を改正する条例の制定について",
+      "number": "議第114号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "市立福知山市民病院の企業職員の給与の種類及び基準を定める条例の一部を改正する条例の制定について",
+      "number": "議第113号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "福知山市指定地域密着型サービスの事業の人員、設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議第112号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "福知山市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議第111号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "福知山市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議第110号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "福知山市子ども・子育て会議条例の一部を改正する条例の制定について",
+      "number": "議第109号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "福知山市非常勤消防団員に係る退職報償金の支給に関する条例の一部を改正する条例の制定について",
+      "number": "議第108号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "福知山市国民健康保険条例の一部を改正する条例の制定について",
+      "number": "議第107号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "福知山市旅費支給条例の一部を改正する条例の制定について",
+      "number": "議第106号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "福知山市一般職の任期付職員の採用並びに勤務時間及び給与等に関する条例の一部を改正する条例の制定について",
+      "number": "議第105号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "福知山市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
+      "number": "議第104号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "福知山市一般職職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "議第103号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "福知山市職員の勤務時間及び休暇等に関する条例の一部を改正する条例の制定について",
+      "number": "議第102号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理等に関する条例の制定について",
+      "number": "議第101号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "令和7年度福知山市病院事業会計予算",
+      "number": "議第100号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "令和7年度福知山市下水道事業会計予算",
+      "number": "議第99号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "令和7年度福知山市水道事業会計予算",
+      "number": "議第98号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "令和7年度福知山市後期高齢者医療事業特別会計予算",
+      "number": "議第97号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "令和7年度福知山市下夜久野地区財産区管理会特別会計予算",
+      "number": "議第96号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "令和7年度福知山市介護保険事業特別会計予算",
+      "number": "議第95号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "令和7年度福知山都市計画事業石原土地区画整理事業特別会計予算",
+      "number": "議第94号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "令和7年度福知山市休日急患診療所費特別会計予算",
+      "number": "議第93号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "令和7年度福知山市宅地造成事業特別会計予算",
+      "number": "議第92号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "令和7年度福知山市と畜場費特別会計予算",
+      "number": "議第91号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "令和7年度福知山市国民健康保険診療所費特別会計予算",
+      "number": "議第90号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "令和7年度福知山市国民健康保険事業特別会計予算",
+      "number": "議第89号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
+      "name": "令和7年度福知山市一般会計予算",
+      "number": "議第88号",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/47382.pdf"
+    },
+    {
       "name": "固定資産の評価員の選任について",
       "number": "議第6号",
       "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/64897.html"
@@ -159,6 +391,581 @@
       "name": "令和6年度福知山市一般会計補正予算(第1号)",
       "number": "議第1号",
       "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/64897.html"
+    },
+    {
+      "name": "人権擁護委員の候補者の推薦について",
+      "number": "139",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "人権擁護委員の候補者の推薦について",
+      "number": "138",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "固定資産評価審査委員会委員の選任について",
+      "number": "137",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "公立大学法人福知山公立大学定款の変更について",
+      "number": "135",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "市道の認定及び路線変更について",
+      "number": "134",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "財産の無償貸付について",
+      "number": "133",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "物品の取得について",
+      "number": "132",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "工事請負契約の変更について",
+      "number": "131",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "財政調整基金の繰入れについて",
+      "number": "130",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "福知山市教育施設整備事業及び都市計画事業基金条例を廃止する条例の制定について",
+      "number": "129",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "福知山市民生援護資金貸付基金条例を廃止する条例の制定について",
+      "number": "128",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "福知山市消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例の制定について",
+      "number": "127",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "福知山市情報公開・個人情報保護審査会条例の一部を改正する条例の制定について",
+      "number": "126",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "令和4年度福知山市休日急患診療所費特別会計補正予算(第1号)",
+      "number": "125",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "令和4年度福知山市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "124",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "122",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "第4次福知山市地域福祉計画の策定について",
+      "number": "120",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "福知山市エネルギー・環境基本計画の策定について",
+      "number": "119",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "第4次福知山市人権施策推進計画の策定について",
+      "number": "118",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "福知山市過疎地域持続的発展市町村計画の変更について",
+      "number": "117",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "辺地総合整備計画の変更について",
+      "number": "116",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "財政調整基金の繰入れについて",
+      "number": "115",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "福知山市地域住民センター条例の一部を改正する条例の制定について",
+      "number": "114",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "福知山市自転車等の放置防止に関する条例の一部を改正する条例の制定について",
+      "number": "113",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "福知山市都市公園条例の一部を改正する条例の制定について",
+      "number": "112",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "福知山市自転車等駐車場条例の一部を改正する条例の制定について",
+      "number": "111",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "福知山市企業誘致促進及び操業支援条例の一部を改正する条例の制定について",
+      "number": "110",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "福知山鉄道館ポッポランド(仮称)整備事業等浅田基金条例の一部を改正する条例の制定について",
+      "number": "109",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "福知山市佐藤太清記念美術館整備基金条例の一部を改正する条例の制定について",
+      "number": "108",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "福知山鉄道館条例の制定について",
+      "number": "107",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "福知山市人権尊重推進条例の制定について",
+      "number": "106",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "市立福知山市民病院の使用料及び手数料に関する条例の一部を改正する条例の制定について",
+      "number": "105",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "福知山市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "104",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "福知山市特定教育・保育施設及び特定地域型保育事業の利用者負担額等に関する条例の一部を改正する条例の制定について",
+      "number": "103",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "福知山市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "102",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "福知山市子ども・子育て会議条例等の一部を改正する条例の制定について",
+      "number": "101",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "福知山市国民健康保険条例の一部を改正する条例の制定について",
+      "number": "99",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "令和5年度福知山市病院事業会計予算",
+      "number": "98",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "令和5年度福知山市後期高齢者医療事業特別会計予算",
+      "number": "95",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "令和5年度福知山市下夜久野地区財産区管理会特別会計予算",
+      "number": "94",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "令和5年度福知山市介護保険事業特別会計予算",
+      "number": "93",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "令和5年度福知山都市計画事業石原土地区画整理事業特別会計予算",
+      "number": "92",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "令和5年度福知山市休日急患診療所費特別会計予算",
+      "number": "91",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "令和5年度福知山市宅地造成事業特別会計予算",
+      "number": "90",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "令和5年度福知山市と畜場費特別会計予算",
+      "number": "89",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "令和5年度福知山市国民健康保険診療所費特別会計予算",
+      "number": "88",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "令和5年度福知山市一般会計予算",
+      "number": "",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "令和5年度福知山市国民健康保険事業特別会計予算",
+      "number": "",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "令和5年度福知山市水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "令和5年度福知山市下水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "令和4年度福知山市一般会計補正予算(第8号)",
+      "number": "",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "令和4年度福知山市一般会計補正予算(第9号)",
+      "number": "",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "令和4年度福知山市一般会計補正予算(第10号)",
+      "number": "",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/35732.pdf"
+    },
+    {
+      "name": "人権擁護委員の候補者の推薦について",
+      "number": "162",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/30645.pdf"
+    },
+    {
+      "name": "人権擁護委員の候補者の推薦について",
+      "number": "161",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/30645.pdf"
+    },
+    {
+      "name": "人権擁護委員の候補者の推薦について",
+      "number": "160",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/30645.pdf"
+    },
+    {
+      "name": "教育長の任命について",
+      "number": "159",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/30645.pdf"
+    },
+    {
+      "name": "市道の認定及び廃止並びに路線変更について",
+      "number": "議第156号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "損害賠償の額について",
+      "number": "155",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/30645.pdf"
+    },
+    {
+      "name": "財産の無償貸付について",
+      "number": "154",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/30645.pdf"
+    },
+    {
+      "name": "財産の無償貸付について",
+      "number": "153",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/30645.pdf"
+    },
+    {
+      "name": "財産の無償貸付について",
+      "number": "152",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/30645.pdf"
+    },
+    {
+      "name": "福知山市開発関連公共施設等整備基金条例を廃止する条例の制定について",
+      "number": "議第151号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市職員退職年金等の支給に関する条例を廃止する条例の制定について",
+      "number": "議第150号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市消防団員等公務災害等補償条例の一部を改正する条例の制定について",
+      "number": "議第149号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "令和3年度福知山市病院事業会計補正予算(第3号)",
+      "number": "議第148号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "令和3年度福知山市介護保険事業特別会計補正予算(第4号)",
+      "number": "議第147号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "令和3年度福知山市農業集落排水施設事業特別会計補正予算(第1号)",
+      "number": "議第146号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "令和3年度福知山市休日急患診療所費特別会計補正予算(第1号)",
+      "number": "議第145号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "令和3年度福知山市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "議第144号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市地域公共交通計画の策定について",
+      "number": "議第141号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市都市計画マスタープランの策定について",
+      "number": "議第140号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "辺地総合整備計画の策定について",
+      "number": "議第139号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市教育集会所条例の一部を改正する条例の制定について",
+      "number": "議第138号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市三和町立地企業等従業員住宅条例の一部を改正する条例の制定について",
+      "number": "議第137号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市三和町林業者等健康増進施設条例の一部を改正する条例の制定について",
+      "number": "議第136号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市人権ふれあいセンター条例の一部を改正する条例の制定について",
+      "number": "議第135号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市大雲記念館等条例の一部を改正する条例の制定について",
+      "number": "議第134号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市三和町川合運動広場条例の一部を改正する条例の制定について",
+      "number": "議第133号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市三和町運動広場条例の一部を改正する条例の制定について",
+      "number": "議第132号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市三和荘条例の一部を改正する条例の制定について",
+      "number": "議第131号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市酒呑童子の里ふれあい広場条例の制定について",
+      "number": "議第130号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市地域住民センター条例の制定について",
+      "number": "議第129号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市みんなの多様な性を尊重する条例の制定について",
+      "number": "議第128号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市病院事業の設置等に関する条例の一部を改正する条例の制定について",
+      "number": "議第127号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市成和地域運動場条例の一部を改正する条例の制定について",
+      "number": "議第126号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市立体育館条例の一部を改正する条例の制定について",
+      "number": "議第125号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市立公民館条例等の一部を改正する条例の制定について",
+      "number": "議第124号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市認定こども園条例及び福知山市保育所条例の一部を改正する条例の制定について",
+      "number": "議第123号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市保育士育成修学資金の貸与に関する条例の制定について",
+      "number": "議第121号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "近畿圏都市開発区域指定に伴う市税特別措置条例を廃止する条例の制定について",
+      "number": "議第120号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例の制定について",
+      "number": "議第119号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市防災会議条例の一部を改正する条例の制定について",
+      "number": "議第118号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市国民健康保険条例の一部を改正する条例の制定について",
+      "number": "議第117号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例の制定について",
+      "number": "議第116号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "福知山市附属機関設置条例の一部を改正する条例の制定について",
+      "number": "議第115号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "令和4年度福知山市病院事業会計予算",
+      "number": "議第114号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "令和4年度福知山市後期高齢者医療事業特別会計予算",
+      "number": "議第111号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "令和4年度福知山市下夜久野地区財産区管理会特別会計予算",
+      "number": "議第110号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "令和4年度福知山市介護保険事業特別会計予算",
+      "number": "議第109号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "令和4年度福知山都市計画事業石原土地区画整理事業特別会計予算",
+      "number": "議第108号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "令和4年度福知山市農業集落排水施設事業特別会計予算",
+      "number": "議第107号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "令和4年度福知山市公設地方卸売市場事業特別会計予算",
+      "number": "議第106号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "令和4年度福知山市休日急患診療所費特別会計予算",
+      "number": "議第105号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "令和4年度福知山市宅地造成事業特別会計予算",
+      "number": "議第104号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "令和4年度福知山市と畜場費特別会計予算",
+      "number": "議第103号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "令和4年度福知山市国民健康保険診療所費特別会計予算",
+      "number": "議第102号",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/44506.html"
+    },
+    {
+      "name": "令和4年度福知山市一般会計予算",
+      "number": "",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/30645.pdf"
+    },
+    {
+      "name": "令和4年度福知山市国民健康保険事業特別会計予算",
+      "number": "",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/30645.pdf"
+    },
+    {
+      "name": "令和4年度福知山市水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/30645.pdf"
+    },
+    {
+      "name": "令和4年度福知山市下水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/30645.pdf"
+    },
+    {
+      "name": "令和3年度福知山市一般会計補正予算(第11号)",
+      "number": "",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/30645.pdf"
+    },
+    {
+      "name": "令和3年度福知山市一般会計補正予算(第12号)",
+      "number": "",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/30645.pdf"
+    },
+    {
+      "name": "令和3年度福知山市一般会計補正予算(第13号)",
+      "number": "",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/30645.pdf"
+    },
+    {
+      "name": "令和4年度福知山市一般会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.fukuchiyama.lg.jp/uploaded/attachment/30645.pdf"
     }
   ]
 }

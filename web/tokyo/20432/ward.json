@@ -84,6 +84,14 @@
     },
     {
       "year": 2025,
+      "title": "令和7年10月会議【議事日程・議案】-木曽町公式サイト",
+      "url": "https://www.town-kiso.com/gikai/kekka/100238/102299/",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 100
+    },
+    {
+      "year": 2025,
       "title": "令和7年議決結果-木曽町公式サイト",
       "url": "https://www.town-kiso.com/gikai/kekka/100312/102185/",
       "checked": "2026-12-27",
@@ -106,5 +114,232 @@
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "_財産の無償譲渡について",
+      "number": "議案第32号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_令和8年度木曽町簡易水道事業会計予算",
+      "number": "議案第30号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_令和8年度木曽町下水道事業会計予算",
+      "number": "議案第29号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_令和8年度木曽町水道事業会計予算",
+      "number": "議案第28号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_令和8年度木曽町後期高齢者医療特別会計予算",
+      "number": "議案第27号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_令和8年度木曽町国民健康保険特別会計予算",
+      "number": "議案第26号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_令和8年度木曽町一般会計予算",
+      "number": "議案第25号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_令和7年度木曽町簡易水道事業会計補正予算(第3号)",
+      "number": "議案第24号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_令和7年度木曽町下水道事業会計補正予算(第4号)",
+      "number": "議案第23号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_令和7年度木曽町水道事業会計補正予算(第3号)",
+      "number": "議案第22号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_令和7年度木曽町後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第21号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_令和7年度木曽町国民健康保険特別会計補正予算(第4号)",
+      "number": "議案第20号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_令和7年度木曽町一般会計補正予算(第8号)",
+      "number": "議案第19号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_木曽町御岳ロープウェイの指定管理者の指定について",
+      "number": "議案第18号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_木曽町御嶽山ビジターセンターの指定管理者の指定について",
+      "number": "議案第17号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_木曽町二本木温泉の指定管理者の指定について",
+      "number": "議案第16号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_町道路線の認定及び廃止について",
+      "number": "議案第14号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_木曽広域連合ふるさと基金に係る出資金の権利一部放棄について",
+      "number": "議案第13号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_松塩筑木曽老人福祉施設組合規約の一部を変更する規約について",
+      "number": "議案第12号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_木曽町体育施設条例の一部を改正する条例について",
+      "number": "議案第11号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_木曽町学校体育施設使用料徴収条例の一部を改正する条例について",
+      "number": "議案第10号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_木曽町歴史文化施設条例の一部を改正する条例について",
+      "number": "議案第9号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_木曽町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例等の一部を改正する条例について",
+      "number": "議案第8号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_木曽町優良肉用雌牛基金条例の一部を改正する条例について",
+      "number": "議案第7号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_木曽町国民健康保険条例の一部を改正する条例について",
+      "number": "議案第6号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_木曽町国民健康保険税条例の一部を改正する条例について",
+      "number": "議案第5号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_木曽町消防団員等公務災害補償条例の一部を改正する条例について",
+      "number": "議案第4号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_木曽町一般職の職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案第3号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_木曽町乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について",
+      "number": "議案第2号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102359/"
+    },
+    {
+      "name": "_令和7年度木曽町簡易水道事業会計補正予算(第2号)",
+      "number": "議案第95号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102320/"
+    },
+    {
+      "name": "_令和7年度木曽町下水道事業会計補正予算(第3号)",
+      "number": "議案第94号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102320/"
+    },
+    {
+      "name": "_令和7年度木曽町水道事業会計補正予算(第2号)",
+      "number": "議案第93号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102320/"
+    },
+    {
+      "name": "_木曽町国民健康保険特別会計補正予算(第3号)",
+      "number": "議案第92号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102320/"
+    },
+    {
+      "name": "_木曽町一般会計補正予算(第6号)",
+      "number": "議案第91号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102320/"
+    },
+    {
+      "name": "_木曽広域連合規約の変更について",
+      "number": "議案第90号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102320/"
+    },
+    {
+      "name": "_木曽町日義特産物等販売施設条例の一部を改正する条例について",
+      "number": "議案第89号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102320/"
+    },
+    {
+      "name": "_木曽町災害弔慰金の支給等に関する条例の一部を改正する条例について",
+      "number": "議案第88号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102320/"
+    },
+    {
+      "name": "_木曽町火入れに関する条例の一部を改正する条例について",
+      "number": "議案第87号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102320/"
+    },
+    {
+      "name": "_木曽町議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について",
+      "number": "議案第86号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102320/"
+    },
+    {
+      "name": "_木曽町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について",
+      "number": "議案第85号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102320/"
+    },
+    {
+      "name": "_木曽町一般職の職員の旅費に関する条例の一部を改正する条例について",
+      "number": "議案第84号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102320/"
+    },
+    {
+      "name": "_木曽町一般職の職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案第83号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102320/"
+    },
+    {
+      "name": "_木曽町長等の損害賠償責任の一部免責に関する条例の一部を改正する条例について",
+      "number": "議案第82号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102320/"
+    },
+    {
+      "name": "_建設工事請負変更契約の締結",
+      "number": "議案第78号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102299/"
+    },
+    {
+      "name": "_令和7年度木曽町一般会計補正予算(第5号)",
+      "number": "議案第76号",
+      "source": "https://www.town-kiso.com/gikai/kekka/100238/102299/"
+    }
+  ]
 }

@@ -18,11 +18,33 @@
       "topics": ""
     },
     {
+      "year": 2025,
+      "title": "令和7年議案・請願とその審議結果|北名古屋市公式ウェブサイト 議案第93号(PDF52.1KB)",
+      "url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/006/493/gian93.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2024,
       "title": "令和6年議案・請願とその審議結果|北名古屋市公式ウェブサイト",
       "url": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1005494.html",
       "checked": "2026-12-27",
       "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年議案・請願とその審議結果|北名古屋市公式ウェブサイト 議案第71号(PDF48.6KB)",
+      "url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/494/r6gian71.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年11月30日提出 北名古屋市議案第64号",
+      "url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/495/r5.12gianbassui64.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
     },
     {
       "year": 2023,
@@ -65,6 +87,21 @@
       "name": "北名古屋市副市長の選任について",
       "number": "議案第81号",
       "source": "https://www.city.kitanagoya.lg.jp/gikai/kekka/1005493/1007108.html"
+    },
+    {
+      "name": "令和7年度北名古屋市一般会計補正予算(第4号)",
+      "number": "議案第93号",
+      "source": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/006/493/gian93.pdf"
+    },
+    {
+      "name": "令和6年度北名古屋市一般会計補正予算(第4号)",
+      "number": "議案第71号",
+      "source": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/494/r6gian71.pdf"
+    },
+    {
+      "name": "北名古屋市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部改正について",
+      "number": "議案第64号",
+      "source": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/495/r5.12gianbassui64.pdf"
     }
   ]
 }

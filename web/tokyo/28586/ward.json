@@ -4,6 +4,30 @@
   "url": "https://www.town.shinonsen.hyogo.jp/p/list/C26/",
   "sources": [
     {
+      "year": 2026,
+      "title": "令和8年7月30日(440KB)",
+      "url": "https://www.town.shinonsen.hyogo.jp/uppdf/1797815985.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 70
+    },
+    {
+      "year": 2024,
+      "title": "令和6年7月26日第133回臨時会(371KB)",
+      "url": "https://www.town.shinonsen.hyogo.jp/uppdf/1726731807.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 70
+    },
+    {
+      "year": 2024,
+      "title": "令和6年2月5日第129回臨時会(383KB)",
+      "url": "https://www.town.shinonsen.hyogo.jp/uppdf/1713419763.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
+    },
+    {
       "year": 2023,
       "title": "令和5年7月31日第125回臨時会(301KB)",
       "url": "https://www.town.shinonsen.hyogo.jp/uppdf/1696569590.pdf",
@@ -32,6 +56,31 @@
   "guides": [],
   "checked": "2026-12-27",
   "titleIndex": [
+    {
+      "name": "令和8年度新温泉町一般会計補正予算(第3号)",
+      "number": "議案第76号",
+      "source": "https://www.town.shinonsen.hyogo.jp/uppdf/1797815985.pdf"
+    },
+    {
+      "name": "新温泉町役場本庁舎空調設備改修工事請負契約の締結について",
+      "number": "議案第74号",
+      "source": "https://www.town.shinonsen.hyogo.jp/uppdf/1797815985.pdf"
+    },
+    {
+      "name": "教育委員会委員の任命同意について",
+      "number": "議案第62号",
+      "source": "https://www.town.shinonsen.hyogo.jp/uppdf/1726731807.pdf"
+    },
+    {
+      "name": "町道釜屋海岸線法面吹付修繕工事請負契約の締結について",
+      "number": "議案第61号",
+      "source": "https://www.town.shinonsen.hyogo.jp/uppdf/1726731807.pdf"
+    },
+    {
+      "name": "令和5年度新温泉町一般会計補正予算(第8号)について",
+      "number": "議案第1号",
+      "source": "https://www.town.shinonsen.hyogo.jp/uppdf/1713419763.pdf"
+    },
     {
       "name": "令和5年度新温泉町一般会計補正予算(第3号)",
       "number": "議案第79号",

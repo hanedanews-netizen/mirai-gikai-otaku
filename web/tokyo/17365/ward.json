@@ -4,6 +4,22 @@
   "url": "https://www.town.uchinada.lg.jp/life/6/25/",
   "sources": [
     {
+      "year": 2026,
+      "title": "2026年 再開・提案理由の説明・委員長報告・採決【7月24日】[PDFファイル/325KB]",
+      "url": "https://www.town.uchinada.lg.jp/uploaded/attachment/11817.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 70
+    },
+    {
+      "year": 2024,
+      "title": "2024年 委員長報告・採決【12月12日】[PDFファイル/295KB]",
+      "url": "https://www.town.uchinada.lg.jp/uploaded/attachment/9349.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
       "year": 2024,
       "title": "本会議会議録(令和6年~)-内灘町公式ホームページ",
       "url": "https://www.town.uchinada.lg.jp/site/gikai/22389.html",
@@ -13,5 +29,22 @@
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "財産の取得について",
+      "number": "議案第65号",
+      "source": "https://www.town.uchinada.lg.jp/uploaded/attachment/11817.pdf"
+    },
+    {
+      "name": "令和8年度内灘町一般会計補正予算(第5号)",
+      "number": "議案第61号",
+      "source": "https://www.town.uchinada.lg.jp/uploaded/attachment/11817.pdf"
+    },
+    {
+      "name": "専決処分の承認を求めることについて",
+      "number": "議案第69号",
+      "source": "https://www.town.uchinada.lg.jp/uploaded/attachment/9349.pdf"
+    }
+  ]
 }

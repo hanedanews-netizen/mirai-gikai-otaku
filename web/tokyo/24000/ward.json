@@ -2,8 +2,55 @@
   "code": "24000",
   "name": "三重県",
   "url": "https://www.pref.mie.lg.jp/KENGIKAI/index.shtm",
-  "sources": [],
+  "sources": [
+    {
+      "year": 2023,
+      "title": "令和5年5月9日(会議録:第1号)(PDF:260KB)",
+      "url": "https://www.pref.mie.lg.jp/common/content/001120582.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 50
+    },
+    {
+      "year": 2022,
+      "title": "令和4年2月10日(会議録:第2号)(PDF:305KB)",
+      "url": "https://www.pref.mie.lg.jp/common/content/001059868.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2022,
+      "title": "令和4年1月18日(会議録:第1号)(PDF:394KB)",
+      "url": "https://www.pref.mie.lg.jp/common/content/001059867.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 10
+    }
+  ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和5年度三重県一般会計補正予算(第1号)",
+      "number": "議案第1号",
+      "source": "https://www.pref.mie.lg.jp/common/content/001120582.pdf"
+    },
+    {
+      "name": "令和3年度三重県一般会計補正予算(第17号)",
+      "number": "議案第3号",
+      "source": "https://www.pref.mie.lg.jp/common/content/001059868.pdf"
+    },
+    {
+      "name": "令和3年度三重県流域下水道事業会計補正予算(第3号)",
+      "number": "議案第2号",
+      "source": "https://www.pref.mie.lg.jp/common/content/001059867.pdf"
+    },
+    {
+      "name": "令和3年度三重県一般会計補正予算(第16号)",
+      "number": "議案第1号",
+      "source": "https://www.pref.mie.lg.jp/common/content/001059867.pdf"
+    }
+  ]
 }
