@@ -12,6 +12,14 @@
       "sequence": 120
     },
     {
+      "year": 2026,
+      "title": "令和8年第4回臨時会(10月9日)議案資料・議決結果",
+      "url": "https://www.town.koryo.nara.jp/0000008156.html",
+      "checked": "2026-12-28",
+      "topics": "",
+      "sequence": 100
+    },
+    {
       "year": 2025,
       "title": "令和7年第4回定例会(12月)議案資料・議決結果|広陵町",
       "url": "https://www.town.koryo.nara.jp/0000007656.html",
@@ -332,6 +340,30 @@
       "tags": [],
       "evidence": "https://www.town.koryo.nara.jp/0000008221.html",
       "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回臨時会(10月9日)議案資料・議決結果",
+      "number": "議案第78号",
+      "name": "中公民館新築工事に係る請負契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.koryo.nara.jp/0000008156.html",
+      "evidence": "https://www.town.koryo.nara.jp/0000008156.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回臨時会(10月9日)議案資料・議決結果",
+      "number": "議案第77号",
+      "name": "広陵町立小中学校屋内運動場空調設備新設工事(1期工事)に係る請負契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.koryo.nara.jp/0000008156.html",
+      "evidence": "https://www.town.koryo.nara.jp/0000008156.html",
+      "verified": "2026-12-28",
+      "tags": []
     },
     {
       "year": 2025,

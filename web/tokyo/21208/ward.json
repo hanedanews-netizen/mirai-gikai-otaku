@@ -58,6 +58,13 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 80
+    },
+    {
+      "year": 2022,
+      "title": "みずなみ議会ちゃんねる。No.59令和4年8月1日号(令和4年6月定例会)(PDF1.6MB)",
+      "url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/411/no59.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -208,6 +215,11 @@
       "name": "瑞浪市税条例の一部を改正する条例の制定について",
       "number": "議第41号",
       "source": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/411/no72.pdf"
+    },
+    {
+      "name": "瑞浪市の議会の議員及び長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例の制定について",
+      "number": "議第33号",
+      "source": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/411/no59.pdf"
     }
   ]
 }

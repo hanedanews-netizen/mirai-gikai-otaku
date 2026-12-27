@@ -7,7 +7,7 @@
       "year": 2026,
       "title": "令和8年6月定例会議議決結果/能勢町",
       "url": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/11001.html",
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "topics": "",
       "sequence": 60
     },
@@ -15,7 +15,7 @@
       "year": 2026,
       "title": "令和8年5月会議議決結果/能勢町",
       "url": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/11000.html",
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "topics": "",
       "sequence": 50
     },
@@ -23,7 +23,7 @@
       "year": 2026,
       "title": "令和8年3月定例会議議決結果/能勢町",
       "url": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "topics": "",
       "sequence": 30
     },
@@ -108,21 +108,276 @@
       "sequence": 10
     }
   ],
-  "bills": [],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年6月定例会議議決結果",
+      "number": "議案第43号",
+      "name": "大阪広域水道企業団の共同処理する事務の変更及びこれに伴う大阪広域水道企業団規約の変更に関する協議について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/11001.html",
+      "evidence": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/11001.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年6月定例会議議決結果",
+      "number": "議案第42号",
+      "name": "大阪府後期高齢者医療広域連合規約の一部を変更する協議について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/11001.html",
+      "evidence": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/11001.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年6月定例会議議決結果",
+      "number": "議案第23号",
+      "name": "令和8年度能勢町一般会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/11001.html",
+      "evidence": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/11001.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年5月会議議決結果",
+      "number": "議案第20号",
+      "name": "令和8年度能勢町一般会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/11000.html",
+      "evidence": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/11000.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議議決結果",
+      "number": "議案第19号",
+      "name": "動産の買入れについて",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "evidence": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議議決結果",
+      "number": "議案第18号",
+      "name": "能勢町B&G海洋センター及び能勢町営名月グラウンド指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "evidence": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議議決結果",
+      "number": "議案第17号",
+      "name": "令和8年度能勢町下水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "evidence": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議議決結果",
+      "number": "議案第16号",
+      "name": "令和8年度能勢町国民健康保険診療所特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "evidence": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議議決結果",
+      "number": "議案第15号",
+      "name": "令和8年度能勢町介護保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "evidence": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議議決結果",
+      "number": "議案第14号",
+      "name": "令和8年度能勢町後期高齢者医療特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "evidence": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議議決結果",
+      "number": "議案第13号",
+      "name": "令和8年度能勢町国民健康保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "evidence": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議議決結果",
+      "number": "議案第12号",
+      "name": "令和8年度能勢町一般会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "evidence": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議議決結果",
+      "number": "議案第11号",
+      "name": "令和7年度能勢町介護保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "evidence": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議議決結果",
+      "number": "議案第10号",
+      "name": "令和7年度能勢町国民健康保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "evidence": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議議決結果",
+      "number": "議案第9号",
+      "name": "令和7年度能勢町一般会計補正予算(第7号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "evidence": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議議決結果",
+      "number": "議案第8号",
+      "name": "能勢町下水道条例の一部を改正する条例について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "evidence": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議議決結果",
+      "number": "議案第7号",
+      "name": "能勢町介護保険条例の一部を改正する条例について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "evidence": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議議決結果",
+      "number": "議案第5号",
+      "name": "能勢町国民健康保険条例の一部を改正する条例について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "evidence": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議議決結果",
+      "number": "議案第4号",
+      "name": "能勢町職員旅費条例の全部を改正する条例について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "evidence": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議議決結果",
+      "number": "議案第3号",
+      "name": "一般職の職員の給与に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "evidence": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議議決結果",
+      "number": "議案第2号",
+      "name": "特別職の職員の給与に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "evidence": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議議決結果",
+      "number": "議案第1号",
+      "name": "議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "evidence": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html",
+      "verified": "2026-12-28",
+      "tags": []
+    }
+  ],
   "guides": [],
   "municipal": true,
   "checked": "2026-12-27",
   "titleIndex": [
-    {
-      "name": "大阪広域水道企業団の共同処理する事務の変更及びこれに伴う大阪広域水道企業団規約の変更に関する協議について",
-      "number": "議案第43号",
-      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/11001.html"
-    },
-    {
-      "name": "大阪府後期高齢者医療広域連合規約の一部を変更する協議について",
-      "number": "議案第42号",
-      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/11001.html"
-    },
     {
       "name": "能勢町農業委員会委員の任命につき同意を求めることについて",
       "number": "議案第40号",
@@ -209,113 +464,13 @@
       "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/11001.html"
     },
     {
-      "name": "令和8年度能勢町一般会計補正予算(第2号)",
-      "number": "議案第23号",
-      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/11001.html"
-    },
-    {
       "name": "能勢町消防団員等公務災害補償条例の一部を改正する条例について",
       "number": "議案第22号",
       "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/11001.html"
     },
     {
-      "name": "令和8年度能勢町一般会計補正予算(第1号)",
-      "number": "議案第20号",
-      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/11000.html"
-    },
-    {
-      "name": "動産の買入れについて",
-      "number": "議案第19号",
-      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html"
-    },
-    {
-      "name": "能勢町B&G海洋センター及び能勢町営名月グラウンド指定管理者の指定について",
-      "number": "議案第18号",
-      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html"
-    },
-    {
-      "name": "令和8年度能勢町下水道事業会計予算",
-      "number": "議案第17号",
-      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html"
-    },
-    {
-      "name": "令和8年度能勢町国民健康保険診療所特別会計予算",
-      "number": "議案第16号",
-      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html"
-    },
-    {
-      "name": "令和8年度能勢町介護保険特別会計予算",
-      "number": "議案第15号",
-      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html"
-    },
-    {
-      "name": "令和8年度能勢町後期高齢者医療特別会計予算",
-      "number": "議案第14号",
-      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html"
-    },
-    {
-      "name": "令和8年度能勢町国民健康保険特別会計予算",
-      "number": "議案第13号",
-      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html"
-    },
-    {
-      "name": "令和8年度能勢町一般会計予算",
-      "number": "議案第12号",
-      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html"
-    },
-    {
-      "name": "令和7年度能勢町介護保険特別会計補正予算(第3号)",
-      "number": "議案第11号",
-      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html"
-    },
-    {
-      "name": "令和7年度能勢町国民健康保険特別会計補正予算(第3号)",
-      "number": "議案第10号",
-      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html"
-    },
-    {
-      "name": "令和7年度能勢町一般会計補正予算(第7号)",
-      "number": "議案第9号",
-      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html"
-    },
-    {
-      "name": "能勢町下水道条例の一部を改正する条例について",
-      "number": "議案第8号",
-      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html"
-    },
-    {
-      "name": "能勢町介護保険条例の一部を改正する条例について",
-      "number": "議案第7号",
-      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html"
-    },
-    {
       "name": "能勢町消防団員等公務災害補償条例の一部を改正する条例について",
       "number": "議案第6号",
-      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html"
-    },
-    {
-      "name": "能勢町国民健康保険条例の一部を改正する条例について",
-      "number": "議案第5号",
-      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html"
-    },
-    {
-      "name": "能勢町職員旅費条例の全部を改正する条例について",
-      "number": "議案第4号",
-      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html"
-    },
-    {
-      "name": "一般職の職員の給与に関する条例の一部を改正する条例について",
-      "number": "議案第3号",
-      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html"
-    },
-    {
-      "name": "特別職の職員の給与に関する条例の一部を改正する条例について",
-      "number": "議案第2号",
-      "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html"
-    },
-    {
-      "name": "議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について",
-      "number": "議案第1号",
       "source": "https://www.town.nose.osaka.jp/soshiki/gikai/ichiran/R8/10999.html"
     },
     {

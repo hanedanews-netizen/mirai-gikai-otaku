@@ -7,7 +7,7 @@
       "year": 2026,
       "title": "議決結果(令和8年第5回定例会)-唐津市議会-唐津市ホームページ(議会事務局)",
       "url": "https://www.city.karatsu.lg.jp/site/shigikai/54189.html",
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "topics": ""
     },
     {
@@ -607,6 +607,18 @@
       "tags": [],
       "evidence": "https://www.city.karatsu.lg.jp/site/shigikai/54189.html",
       "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "議決結果(令和8年第5回定例会)-唐津市議会-唐津市ホームページ(議会事務局)",
+      "number": "議員提出議案第1号",
+      "name": "市長の専決処分事項に関する条例の一部を改正する条例制定について",
+      "result": "継続審査",
+      "status": "introduced",
+      "source": "https://www.city.karatsu.lg.jp/site/shigikai/54189.html",
+      "evidence": "https://www.city.karatsu.lg.jp/site/shigikai/54189.html",
+      "verified": "2026-12-28",
+      "tags": []
     }
   ],
   "guides": [],
@@ -615,11 +627,6 @@
     {
       "name": "唐津市教育委員会委員の任命につき市議会の同意を求めることについて",
       "number": "議案第153号",
-      "source": "https://www.city.karatsu.lg.jp/site/shigikai/54189.html"
-    },
-    {
-      "name": "市長の専決処分事項に関する条例の一部を改正する条例制定について",
-      "number": "議員提出議案第1号",
       "source": "https://www.city.karatsu.lg.jp/site/shigikai/54189.html"
     },
     {

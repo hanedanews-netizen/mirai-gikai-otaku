@@ -7,9 +7,25 @@
       "year": 2026,
       "title": "令和8年12月定例会の議決結果/たつの市ホームページ",
       "url": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/11452.html",
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "topics": "",
       "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年5月臨時会の議決結果",
+      "url": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/10599.html",
+      "checked": "2026-12-28",
+      "topics": "",
+      "sequence": 50
+    },
+    {
+      "year": 2026,
+      "title": "令和8年3月定例会議決結果",
+      "url": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/9815.html",
+      "checked": "2026-12-28",
+      "topics": "",
+      "sequence": 30
     },
     {
       "year": 2025,
@@ -60,6 +76,18 @@
   "bills": [
     {
       "year": 2026,
+      "session": "令和8年12月定例会の議決結果",
+      "number": "議案第67号",
+      "name": "たつの市特別職の職員の給料の特例に関する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/11452.html",
+      "evidence": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/11452.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
       "session": "令和8年12月定例会の議決結果/たつの市ホームページ",
       "name": "たつの市行政運営に関する基本構想の策定について",
       "number": "議案第54号",
@@ -69,6 +97,198 @@
       "evidence": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/11452.html",
       "source": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/11452.html",
       "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会の議決結果",
+      "number": "議案第53号",
+      "name": "工事請負契約について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/11452.html",
+      "evidence": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/11452.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年5月臨時会の議決結果",
+      "number": "議案第32号",
+      "name": "たつの市本社機能立地等を重点的に促進すべき区域における固定資産税の不均一課税に関する条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/10599.html",
+      "evidence": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/10599.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年5月臨時会の議決結果",
+      "number": "議案第31号",
+      "name": "たつの市公告式条例の一部を改正する条例制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/10599.html",
+      "evidence": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/10599.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年5月臨時会の議決結果",
+      "number": "議案第29号",
+      "name": "財産の取得について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/10599.html",
+      "evidence": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/10599.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年5月臨時会の議決結果",
+      "number": "議員提出第3号",
+      "name": "予算決算特別委員会の設置について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/10599.html",
+      "evidence": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/10599.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年5月臨時会の議決結果",
+      "number": "議員提出第2号",
+      "name": "地域産業・観光戦略調査特別委員会の設置について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/10599.html",
+      "evidence": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/10599.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年5月臨時会の議決結果",
+      "number": "議員提出第1号",
+      "name": "子育て支援・少子化問題調査特別委員会の設置について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/10599.html",
+      "evidence": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/10599.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第28号",
+      "name": "工事請負変更契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/9815.html",
+      "evidence": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/9815.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第8号",
+      "name": "令和7年度たつの市国民宿舎事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/9815.html",
+      "evidence": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/9815.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第7号",
+      "name": "令和7年度たつの市下水道事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/9815.html",
+      "evidence": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/9815.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第6号",
+      "name": "令和7年度たつの市水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/9815.html",
+      "evidence": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/9815.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第5号",
+      "name": "令和7年度たつの市介護保険事業特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/9815.html",
+      "evidence": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/9815.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第4号",
+      "name": "令和7年度たつの市後期高齢者医療事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/9815.html",
+      "evidence": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/9815.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第3号",
+      "name": "令和7年度たつの市国民健康保険事業特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/9815.html",
+      "evidence": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/9815.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第2号",
+      "name": "令和7年度たつの市土地取得造成事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/9815.html",
+      "evidence": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/9815.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月定例会議決結果",
+      "number": "議案第1号",
+      "name": "令和7年度たつの市一般会計補正予算(第9号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/9815.html",
+      "evidence": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/9815.html",
+      "verified": "2026-12-28",
+      "tags": []
     },
     {
       "year": 2023,
@@ -135,11 +355,6 @@
   "checked": "2026-12-27",
   "titleIndex": [
     {
-      "name": "たつの市特別職の職員の給料の特例に関する条例制定について",
-      "number": "議案第67号",
-      "source": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/11452.html"
-    },
-    {
       "name": "令和8年度たつの市介護保険事業特別会計補正予算(第2号)",
       "number": "議案第66号",
       "source": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/11452.html"
@@ -197,11 +412,6 @@
     {
       "name": "たつの市職員の給与に関する条例等の一部を改正する条例制定について",
       "number": "議案第55号",
-      "source": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/11452.html"
-    },
-    {
-      "name": "工事請負契約について",
-      "number": "議案第53号",
       "source": "https://www.city.tatsuno.lg.jp/soshiki/1042/gyomu/1/5/3/reiwa8nen/11452.html"
     },
     {

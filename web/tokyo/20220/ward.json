@@ -7,7 +7,7 @@
       "year": 2026,
       "title": "令和8年12月定例会議案等と議決結果-安曇野市公式ホームページ",
       "url": "https://www.city.azumino.nagano.jp/site/gikai/147841.html",
-      "checked": "2026-12-27",
+      "checked": "2026-12-28",
       "topics": "",
       "sequence": 120
     },
@@ -52,7 +52,56 @@
       "sequence": 120
     }
   ],
-  "bills": [],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議案等と議決結果-安曇野市公式ホームページ",
+      "number": "議案第127号",
+      "name": "令和8年度(債務負担行為)南穂高児童館別館(豊科北小児童クラブ)建設工事請負契約について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.azumino.nagano.jp/site/gikai/147841.html",
+      "evidence": "https://www.city.azumino.nagano.jp/site/gikai/147841.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議案等と議決結果-安曇野市公式ホームページ",
+      "number": "議員提出第10号",
+      "name": "持続可能な介護保険制度と介護提供体制の確保を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.azumino.nagano.jp/site/gikai/147841.html",
+      "evidence": "https://www.city.azumino.nagano.jp/site/gikai/147841.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議案等と議決結果-安曇野市公式ホームページ",
+      "number": "議員提出第9号",
+      "name": "夜勤規制と大幅増員で安全・安心の医療・介護の実現を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.azumino.nagano.jp/site/gikai/147841.html",
+      "evidence": "https://www.city.azumino.nagano.jp/site/gikai/147841.html",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議案等と議決結果-安曇野市公式ホームページ",
+      "number": "議員提出第8号",
+      "name": "安曇野市議会の個人情報の保護に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.azumino.nagano.jp/site/gikai/147841.html",
+      "evidence": "https://www.city.azumino.nagano.jp/site/gikai/147841.html",
+      "verified": "2026-12-28",
+      "tags": []
+    }
+  ],
   "guides": [],
   "checked": "2026-12-27",
   "titleIndex": [
@@ -64,11 +113,6 @@
     {
       "name": "安曇野市特別職の職員の給与等に関する条例の一部を改正する条例",
       "number": "議案第128号",
-      "source": "https://www.city.azumino.nagano.jp/site/gikai/147841.html"
-    },
-    {
-      "name": "令和8年度(債務負担行為)南穂高児童館別館(豊科北小児童クラブ)建設工事請負契約について",
-      "number": "議案第127号",
       "source": "https://www.city.azumino.nagano.jp/site/gikai/147841.html"
     },
     {
