@@ -53,8 +53,29 @@
     },
     {
       "year": 2026,
+      "title": "令和8年第2回定例会件名一覧(PDFファイル:65.4KB)",
+      "url": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai2kaiteireikaikennmeiitirann.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
       "title": "令和8年第1回臨時会/白浜町ホームページ",
       "url": "https://www.town.shirahama.wakayama.jp/soshiki/gikai/gyomu/nittei/hongikai/reiwa8nenhongikainittei/rinjikai1/index.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回定例会件名一覧(PDFファイル:51.5KB)",
+      "url": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回定例会議案書(PDFファイル:11.9MB)",
+      "url": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteireikaikaigiansyo.pdf",
       "checked": "2026-12-27",
       "topics": ""
     },
@@ -127,6 +148,191 @@
   "guides": [],
   "checked": "2026-12-27",
   "titleIndex": [
+    {
+      "name": "令和8年度白浜町介護保険特別会計補正予算(第1号)議定について",
+      "number": "議案第69号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai2kaiteireikaikennmeiitirann.pdf"
+    },
+    {
+      "name": "令和8年度白浜町後期高齢者医療特別会計補正予算(第1号)議定について",
+      "number": "議案第68号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai2kaiteireikaikennmeiitirann.pdf"
+    },
+    {
+      "name": "令和8年度白浜町国民健康保険事業特別会計補正予算(第2号)議定について",
+      "number": "議案第67号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai2kaiteireikaikennmeiitirann.pdf"
+    },
+    {
+      "name": "令和8年度白浜町一般会計補正予算(第1号)議定について",
+      "number": "議案第66号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai2kaiteireikaikennmeiitirann.pdf"
+    },
+    {
+      "name": "訴えの提起について",
+      "number": "議案第65号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai2kaiteireikaikennmeiitirann.pdf"
+    },
+    {
+      "name": "白浜町宿泊税条例の制定について",
+      "number": "議案第64号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai2kaiteireikaikennmeiitirann.pdf"
+    },
+    {
+      "name": "白浜町農林業産業育成団地共同管理施設条例の一部を改正する条例について",
+      "number": "議案第63号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai2kaiteireikaikennmeiitirann.pdf"
+    },
+    {
+      "name": "白浜町監査委員条例等の一部を改正する条例について",
+      "number": "議案第62号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai2kaiteireikaikennmeiitirann.pdf"
+    },
+    {
+      "name": "工事請負契約の一部変更について",
+      "number": "議案第55号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai2kaiteireikaikennmeiitirann.pdf"
+    },
+    {
+      "name": "令和8年度白浜町土地開発公社事業計画及び会計予算の提出について",
+      "number": "議案第37号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "令和8年度白浜町水道事業特別会計予算議定について",
+      "number": "議案第36号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "令和8年度白浜町下水道事業特別会計予算議定について",
+      "number": "議案第35号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "令和8年度白浜町農業集落排水事業特別会計予算議定について",
+      "number": "議案第34号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "令和8年度白浜町簡易水道事業特別会計予算議定について",
+      "number": "議案第33号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "令和8年度白浜町土地取得特別会計予算議定について",
+      "number": "議案第32号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "令和8年度白浜町介護保険特別会計予算議定について",
+      "number": "議案第31号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "令和8年度白浜町後期高齢者医療特別会計予算議定について",
+      "number": "議案第30号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "令和8年度白浜町国民健康保険事業特別会計予算議定について",
+      "number": "議案第29号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "令和8年度白浜町一般会計予算議定について",
+      "number": "議案第28号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "令和7年度白浜町国民健康保険事業特別会計補正予算(第5号)議定について",
+      "number": "議案第27号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "令和7年度白浜町一般会計補正予算(第9号)議定について",
+      "number": "議案第26号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "白浜町の辺地(久木辺地)に係る公共的施設の総合整備計画の変更について",
+      "number": "議案第25号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "白浜町の辺地(椿辺地)に係る公共的施設の総合整備計画の変更について",
+      "number": "議案第24号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "白浜町の辺地(川添辺地)に係る公共的施設の総合整備計画の変更について",
+      "number": "議案第23号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "白浜町特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "number": "議案第22号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "白浜町東白浜防災センター条例の制定について",
+      "number": "議案第19号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "白浜町健康交流拠点施設条例を廃止する条例について",
+      "number": "議案第18号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "白浜町共同作業場条例の一部を改正する条例について",
+      "number": "議案第17号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "白浜町簡易水道事業の設置等に関する条例の一部を改正する条例について",
+      "number": "議案第16号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "白浜町火災予防条例の一部を改正する条例について",
+      "number": "議案第15号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "白浜町国民健康保険税条例の一部を改正する条例について",
+      "number": "議案第14号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "白浜町税条例等の一部を改正する条例について",
+      "number": "議案第13号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "白浜町各種基金条例の一部を改正する条例について",
+      "number": "議案第12号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "白浜町課設置に関する条例の一部を改正する条例について",
+      "number": "議案第11号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "町道路線の廃止について",
+      "number": "議案第9号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "専決処分の承認について",
+      "number": "議案第8号",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteirikaikenmei.pdf"
+    },
+    {
+      "name": "令和7年度白浜町一般会計補正予算(第8号)",
+      "number": "",
+      "source": "https://www.town.shirahama.wakayama.jp/material/files/group/51/r8dai1kaiteireikaikaigiansyo.pdf"
+    },
     {
       "name": "白浜町の辺地(久木辺地)に係る公共的施設の総合整備計画の変更について",
       "number": "議案第46号",

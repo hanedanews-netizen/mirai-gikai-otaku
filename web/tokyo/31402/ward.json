@@ -91,6 +91,20 @@
     },
     {
       "year": 2026,
+      "title": "令和8年第4回日野町議会定例会会議録(第1日)",
+      "url": "https://www.town.hino.tottori.jp/secure/44211/04R080904.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第2回日野町議会定例会会議録(第1日)",
+      "url": "https://www.town.hino.tottori.jp/secure/43849/02R080306.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
       "title": "令和8年第1回日野町議会臨時会議案/【鳥取県】日野町",
       "url": "https://www.town.hino.tottori.jp/4366.htm",
       "checked": "2026-12-27",
@@ -277,6 +291,13 @@
       "topics": ""
     },
     {
+      "year": 2023,
+      "title": "令和5年第1回日野町議会臨時会会議録(第1日)PDF",
+      "url": "https://www.town.hino.tottori.jp/secure/41224/01R050116.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "令和4年第10回日野町議会定例会議案/【鳥取県】日野町",
       "url": "https://www.town.hino.tottori.jp/3690.htm",
@@ -317,12 +338,54 @@
       "url": "https://www.town.hino.tottori.jp/3564.htm",
       "checked": "2026-12-27",
       "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回日野町議会臨時会会議録/【鳥取県】日野町 第1回日野町議会臨時会会議録PDF",
+      "url": "https://www.town.hino.tottori.jp/secure/40527/R040118kaigiroku.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
   "guides": [],
   "checked": "2026-12-27",
   "titleIndex": [
+    {
+      "name": "令和8年度日野町介護保険特別会計補正予算(第2号)",
+      "number": "議案第38号",
+      "source": "https://www.town.hino.tottori.jp/secure/44211/04R080904.pdf"
+    },
+    {
+      "name": "令和8年度日野町国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第37号",
+      "source": "https://www.town.hino.tottori.jp/secure/44211/04R080904.pdf"
+    },
+    {
+      "name": "令和8年度日野町一般会計補正予算(第3号)",
+      "number": "議案第36号",
+      "source": "https://www.town.hino.tottori.jp/secure/44211/04R080904.pdf"
+    },
+    {
+      "name": "令和8年度日野町下水道事業会計予算",
+      "number": "議案第16号",
+      "source": "https://www.town.hino.tottori.jp/secure/43849/02R080306.pdf"
+    },
+    {
+      "name": "令和8年度日野町介護保険特別会計予算",
+      "number": "議案第13号",
+      "source": "https://www.town.hino.tottori.jp/secure/43849/02R080306.pdf"
+    },
+    {
+      "name": "令和8年度日野町国民健康保険特別会計予算",
+      "number": "議案第12号",
+      "source": "https://www.town.hino.tottori.jp/secure/43849/02R080306.pdf"
+    },
+    {
+      "name": "令和8年度日野町一般会計予算",
+      "number": "議案第11号",
+      "source": "https://www.town.hino.tottori.jp/secure/43849/02R080306.pdf"
+    },
     {
       "name": "令和7年度日野町下水道事業会計予算",
       "number": "議案第26号",
@@ -382,6 +445,16 @@
       "name": "令和5年度日野町一般会計補正予算(第9号)",
       "number": "議案第6号",
       "source": "https://www.town.hino.tottori.jp/secure/42166/02R060305.pdf"
+    },
+    {
+      "name": "令和4年度日野町一般会計補正予算(第9号)",
+      "number": "議案第3号",
+      "source": "https://www.town.hino.tottori.jp/secure/41224/01R050116.pdf"
+    },
+    {
+      "name": "令和3年度日野町一般会計補正予算(第12号)",
+      "number": "議案第1号",
+      "source": "https://www.town.hino.tottori.jp/secure/40527/R040118kaigiroku.pdf"
     }
   ]
 }

@@ -148,6 +148,14 @@
     },
     {
       "year": 2025,
+      "title": "令和7年2月定例会議議決結果一覧/那賀町公式ホームページ 2月定例会議議決結果一覧(PDFファイル:70.8KB)",
+      "url": "https://www.town.tokushima-naka.lg.jp/material/files/group/13/reiwa7nenn2tukigiketukekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2025,
       "title": "本会議の概要(令和7年)/那賀町公式ホームページ",
       "url": "https://www.town.tokushima-naka.lg.jp/gikai/honkaigi/r7/index.html",
       "checked": "2026-12-27",
@@ -348,6 +356,11 @@
   "guides": [],
   "checked": "2026-12-27",
   "titleIndex": [
+    {
+      "name": "物品購入契約の締結について(令和6年度 町単独中学校教科書・指導書・デジタル教科書等購入について)",
+      "number": "議案第2号",
+      "source": "https://www.town.tokushima-naka.lg.jp/material/files/group/13/reiwa7nenn2tukigiketukekka.pdf"
+    },
     {
       "name": "令和6年度那賀町一般会計補正予算(第1号)について",
       "number": "議案第58号",

@@ -84,6 +84,27 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会議案",
+      "url": "https://www.city.kashiwara.lg.jp/_files/00489256/R4-4gian.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第3回定例会",
+      "url": "https://www.city.kashiwara.lg.jp/_files/00486910/r4-3kaigikekkahoukoku.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第2回定例会",
+      "url": "https://www.city.kashiwara.lg.jp/_files/00481359/r4-2kaigikextuka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [],
@@ -664,6 +685,206 @@
       "name": "業務委託契約の締結について",
       "number": "議案第62号",
       "source": "https://www.city.kashiwara.lg.jp/_files/00511360/r5-4kaigikextuka.pdf"
+    },
+    {
+      "name": "令和4年度柏原市市立柏原病院事業会計補正予算(第2号)",
+      "number": "議案第67号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00489256/R4-4gian.pdf"
+    },
+    {
+      "name": "令和4年度柏原市後期高齢者医療事業特別会計補正予算(第1号)",
+      "number": "議案第66号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00489256/R4-4gian.pdf"
+    },
+    {
+      "name": "令和4年度柏原市国民健康保険事業特別会計(事業勘定)補正予算(第1号)",
+      "number": "議案第65号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00489256/R4-4gian.pdf"
+    },
+    {
+      "name": "令和4年度柏原市一般会計補正予算(第10号)",
+      "number": "議案第64号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00489256/R4-4gian.pdf"
+    },
+    {
+      "name": "市立柏原病院訪問看護ステーション条例の制定について",
+      "number": "議案第63号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00489256/R4-4gian.pdf"
+    },
+    {
+      "name": "柏原市重度障害者の医療費の助成に関する条例等の一部改正について",
+      "number": "議案第62号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00489256/R4-4gian.pdf"
+    },
+    {
+      "name": "柏原市情報公開条例の一部改正について",
+      "number": "議案第61号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00489256/R4-4gian.pdf"
+    },
+    {
+      "name": "柏原市個人情報の保護に関する法律施行条例の制定について",
+      "number": "議案第60号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00489256/R4-4gian.pdf"
+    },
+    {
+      "name": "公平委員会委員の選任につき同意を求めることについて",
+      "number": "議案第59号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00489256/R4-4gian.pdf"
+    },
+    {
+      "name": "固定資産評価員の選任につき同意を求めることについて",
+      "number": "議案第58号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00489256/R4-4gian.pdf"
+    },
+    {
+      "name": "公の施設(柏原市体育施設)の指定管理者の指定について",
+      "number": "議案第57号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00489256/R4-4gian.pdf"
+    },
+    {
+      "name": "財産の処分について",
+      "number": "議案第56号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00489256/R4-4gian.pdf"
+    },
+    {
+      "name": "普通財産の貸付けについて",
+      "number": "議案第55号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00489256/R4-4gian.pdf"
+    },
+    {
+      "name": "令和4年度柏原市一般会計補正予算(第7号)",
+      "number": "議案第53号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00486910/r4-3kaigikekkahoukoku.pdf"
+    },
+    {
+      "name": "和解について",
+      "number": "議案第52号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00486910/r4-3kaigikekkahoukoku.pdf"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "議案第51号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00486910/r4-3kaigikekkahoukoku.pdf"
+    },
+    {
+      "name": "令和4年度柏原市下水道事業会計補正予算(第1号)",
+      "number": "議案第50号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00486910/r4-3kaigikekkahoukoku.pdf"
+    },
+    {
+      "name": "令和4年度柏原市介護保険事業特別会計補正予算(第1号)",
+      "number": "議案第49号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00486910/r4-3kaigikekkahoukoku.pdf"
+    },
+    {
+      "name": "令和4年度柏原市一般会計補正予算(第6号)",
+      "number": "議案第48号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00486910/r4-3kaigikekkahoukoku.pdf"
+    },
+    {
+      "name": "令和4年度柏原市一般会計補正予算(第5号)",
+      "number": "議案第47号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00486910/r4-3kaigikekkahoukoku.pdf"
+    },
+    {
+      "name": "地方公務員法の一部を改正する法律の施行に伴う関係条例の整備に関する条例の制定について",
+      "number": "議案第46号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00486910/r4-3kaigikekkahoukoku.pdf"
+    },
+    {
+      "name": "職員の退職手当に関する条例の一部改正について",
+      "number": "議案第45号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00486910/r4-3kaigikekkahoukoku.pdf"
+    },
+    {
+      "name": "職員の育児休業等に関する条例の一部改正について",
+      "number": "議案第44号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00486910/r4-3kaigikekkahoukoku.pdf"
+    },
+    {
+      "name": "教育委員会委員の任命につき同意を求めることについて",
+      "number": "議案第43号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00486910/r4-3kaigikekkahoukoku.pdf"
+    },
+    {
+      "name": "教育長の任命につき同意を求めることについて",
+      "number": "議案第42号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00486910/r4-3kaigikekkahoukoku.pdf"
+    },
+    {
+      "name": "令和3年度柏原市市立柏原病院事業会計未処分利益剰余金の処分について",
+      "number": "議案第41号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00486910/r4-3kaigikekkahoukoku.pdf"
+    },
+    {
+      "name": "令和3年度柏原市水道事業会計未処分利益剰余金の処分について",
+      "number": "議案第40号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00486910/r4-3kaigikekkahoukoku.pdf"
+    },
+    {
+      "name": "有功者表彰推薦について",
+      "number": "議案第39号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00486910/r4-3kaigikekkahoukoku.pdf"
+    },
+    {
+      "name": "有功者表彰推薦について",
+      "number": "議案第38号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00486910/r4-3kaigikekkahoukoku.pdf"
+    },
+    {
+      "name": "令和4年度柏原市市立柏原病院事業会計補正予算(第1号)",
+      "number": "議案第37号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00481359/r4-2kaigikextuka.pdf"
+    },
+    {
+      "name": "令和4年度柏原市一般会計補正予算(第4号)",
+      "number": "議案第36号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00481359/r4-2kaigikextuka.pdf"
+    },
+    {
+      "name": "令和4年度柏原市一般会計補正予算(第3号)",
+      "number": "議案第35号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00481359/r4-2kaigikextuka.pdf"
+    },
+    {
+      "name": "柏原市国民健康保険条例及び柏原市介護保険条例の一部改正について",
+      "number": "議案第34号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00481359/r4-2kaigikextuka.pdf"
+    },
+    {
+      "name": "柏原市後期高齢者医療に関する条例の一部改正について",
+      "number": "議案第33号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00481359/r4-2kaigikextuka.pdf"
+    },
+    {
+      "name": "柏原市市税条例の一部改正について",
+      "number": "議案第32号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00481359/r4-2kaigikextuka.pdf"
+    },
+    {
+      "name": "柏原市市税条例等の一部改正について",
+      "number": "議案第31号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00481359/r4-2kaigikextuka.pdf"
+    },
+    {
+      "name": "特別職の非常勤職員の報酬及び費用弁償に関する条例の一部改正について",
+      "number": "議案第30号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00481359/r4-2kaigikextuka.pdf"
+    },
+    {
+      "name": "柏原市の議会議員及び長の選挙における選挙運動の公費負担に関する条例の一部改正について",
+      "number": "議案第29号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00481359/r4-2kaigikextuka.pdf"
+    },
+    {
+      "name": "人権擁護委員の推薦につき意見を求めることについて",
+      "number": "議案第28号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00481359/r4-2kaigikextuka.pdf"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "議案第27号",
+      "source": "https://www.city.kashiwara.lg.jp/_files/00481359/r4-2kaigikextuka.pdf"
     }
   ]
 }

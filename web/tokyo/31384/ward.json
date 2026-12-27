@@ -89,6 +89,14 @@
     },
     {
       "year": 2022,
+      "title": "令和4年第1回臨時会(令和4年4月)(PDF形式)",
+      "url": "https://www.hiezu.jp/wp-content/uploads/2026/03/ling-he-4nian-di-1hui-lin-shi-hui-shen-yi-jie-guo.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 40
+    },
+    {
+      "year": 2022,
       "title": "審議結果-令和4年–日吉津村",
       "url": "https://www.hiezu.jp/%e5%af%a9%e8%ad%b0%e7%b5%90%e6%9e%9c-%e4%bb%a4%e5%92%8c4%e5%b9%b4/",
       "checked": "2026-12-27",
@@ -528,6 +536,16 @@
       "name": "日吉津村個人情報保護法施行条例",
       "number": "議案第1号",
       "source": "https://www.hiezu.jp/wp-content/uploads/2026/03/3yue-ding-li-hui-shen-yi-jie-guo.pdf"
+    },
+    {
+      "name": "専決処分の承認を求めることについて(日吉津村国民健康保険税条例の一部を改正する条例)",
+      "number": "議案第19号",
+      "source": "https://www.hiezu.jp/wp-content/uploads/2026/03/ling-he-4nian-di-1hui-lin-shi-hui-shen-yi-jie-guo.pdf"
+    },
+    {
+      "name": "専決処分の承認を求めることについて(日吉津村税条例等の一部を改正する条例)",
+      "number": "議案第18号",
+      "source": "https://www.hiezu.jp/wp-content/uploads/2026/03/ling-he-4nian-di-1hui-lin-shi-hui-shen-yi-jie-guo.pdf"
     }
   ]
 }

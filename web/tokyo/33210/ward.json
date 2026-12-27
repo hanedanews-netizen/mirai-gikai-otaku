@@ -77,6 +77,14 @@
     },
     {
       "year": 2025,
+      "title": "令和7年9月定例会分",
+      "url": "https://www.city.niimi.okayama.jp/media_images_01/files/r7_9gatuteirei0926_sannpi.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
       "title": "令和7年3月定例会会期日程(2月10日変更)",
       "url": "https://www.city.niimi.okayama.jp/media_images_01/files/R7.3teireikai_nittei20250210.pdf",
       "checked": "2026-12-27",
@@ -106,6 +114,14 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年9月定例会分",
+      "url": "https://www.city.niimi.okayama.jp/media_images_01/files/R6.9_sanpigawakaretagian.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
     },
     {
       "year": 2024,
@@ -143,6 +159,14 @@
       "year": 2023,
       "title": "令和5年9月定例会会期日程",
       "url": "https://www.city.niimi.okayama.jp/media_images_01/files/R5.6teireikai_nittei20230605.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年9月定例会分",
+      "url": "https://www.city.niimi.okayama.jp/media_images_01/files/R5.9_sanpigawakaretagian.pdf",
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 90
@@ -333,6 +357,41 @@
       "name": "令和8年度新見市一般会計補正予算(第1号)",
       "number": "",
       "source": "https://www.city.niimi.okayama.jp/media_images_01/files/r8_3gatuteirei0323.pdf"
+    },
+    {
+      "name": "令和7年度新見市一般会計補正予算(第5号)",
+      "number": "予算第24号",
+      "source": "https://www.city.niimi.okayama.jp/media_images_01/files/r7_9gatuteirei0926_sannpi.pdf"
+    },
+    {
+      "name": "新見市の特定の事務を取り扱う郵便局の指定について",
+      "number": "議案第8号",
+      "source": "https://www.city.niimi.okayama.jp/media_images_01/files/r7_9gatuteirei0926_sannpi.pdf"
+    },
+    {
+      "name": "新見市哲西老人福祉施設条例の一部を改正する条例",
+      "number": "条例第12号",
+      "source": "https://www.city.niimi.okayama.jp/media_images_01/files/2025%203teirei%20sanpi.pdf"
+    },
+    {
+      "name": "新見市哲多介護老人保健施設条例の一部を改正する条例",
+      "number": "条例第11号",
+      "source": "https://www.city.niimi.okayama.jp/media_images_01/files/2025%203teirei%20sanpi.pdf"
+    },
+    {
+      "name": "岡山県後期高齢者医療広域連合規約の変更について",
+      "number": "議案第10号",
+      "source": "https://www.city.niimi.okayama.jp/media_images_01/files/R6.9_sanpigawakaretagian.pdf"
+    },
+    {
+      "name": "新見市介護保険条例の一部を改正する条例",
+      "number": "条例第27号",
+      "source": "https://www.city.niimi.okayama.jp/media_images_01/files/R6.3_sanpigawakaretagian.pdf"
+    },
+    {
+      "name": "新見市議会議員政治倫理条例の一部を改正する条例(案)",
+      "number": "発議第6号",
+      "source": "https://www.city.niimi.okayama.jp/media_images_01/files/R5.9_sanpigawakaretagian.pdf"
     },
     {
       "name": "新見市移住交流支援センターの指定管理者の指定について",

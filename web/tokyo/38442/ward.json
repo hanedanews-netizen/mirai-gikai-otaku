@@ -42,6 +42,54 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年7月23日開会伊方町議会第63回伊方町議会臨時会 第63回臨時会[PDFファイル/158KB]",
+      "url": "https://www.town.ikata.ehime.jp/uploaded/attachment/14341.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 70
+    },
+    {
+      "year": 2024,
+      "title": "令和6年2月9日開会伊方町議会第62回伊方町議会臨時会 第62回臨時会[PDFファイル/211KB]",
+      "url": "https://www.town.ikata.ehime.jp/uploaded/attachment/13615.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2023,
+      "title": "令和5年7月27日開会伊方町議会第60回伊方町議会臨時会 第60回臨時会[PDFファイル/176KB]",
+      "url": "https://www.town.ikata.ehime.jp/uploaded/attachment/13613.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 70
+    },
+    {
+      "year": 2023,
+      "title": "令和5年4月28日開会伊方町議会第59回伊方町議会臨時会 第59回臨時会[PDFファイル/256KB]",
+      "url": "https://www.town.ikata.ehime.jp/uploaded/attachment/13612.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 40
+    },
+    {
+      "year": 2022,
+      "title": "令和4年11月4日開会伊方町議会第57回伊方町議会臨時会 第57回臨時会[PDFファイル/375KB]",
+      "url": "https://www.town.ikata.ehime.jp/uploaded/attachment/11629.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2022,
+      "title": "令和4年2月7日開会伊方町議会第56回伊方町議会臨時会 第56回臨時会[PDFファイル/310KB]",
+      "url": "https://www.town.ikata.ehime.jp/uploaded/attachment/9937.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
     }
   ],
   "bills": [],
@@ -162,6 +210,46 @@
       "name": "令和7年度伊方町一般会計補正予算(第5号)",
       "number": "議案第104号",
       "source": "https://www.town.ikata.ehime.jp/uploaded/attachment/17011.pdf"
+    },
+    {
+      "name": "令和6年度伊方町一般会計補正予算(第3号)",
+      "number": "議案第49号",
+      "source": "https://www.town.ikata.ehime.jp/uploaded/attachment/14341.pdf"
+    },
+    {
+      "name": "令和5年度伊方町一般会計補正予算(第7号)",
+      "number": "議案第1号",
+      "source": "https://www.town.ikata.ehime.jp/uploaded/attachment/13615.pdf"
+    },
+    {
+      "name": "令和5年度伊方町一般会計補正予算(第4号)",
+      "number": "議案第68号",
+      "source": "https://www.town.ikata.ehime.jp/uploaded/attachment/13613.pdf"
+    },
+    {
+      "name": "令和5年度伊方町一般会計補正予算(第1号)",
+      "number": "議案第40号",
+      "source": "https://www.town.ikata.ehime.jp/uploaded/attachment/13612.pdf"
+    },
+    {
+      "name": "令和4年度伊方町一般会計補正予算(第7号)",
+      "number": "議案第92号",
+      "source": "https://www.town.ikata.ehime.jp/uploaded/attachment/11629.pdf"
+    },
+    {
+      "name": "令和4年度伊方町一般会計補正予算(第6号)",
+      "number": "議案第91号",
+      "source": "https://www.town.ikata.ehime.jp/uploaded/attachment/11629.pdf"
+    },
+    {
+      "name": "令和4年度伊方町一般会計補正予算(第5号)",
+      "number": "議案第90号",
+      "source": "https://www.town.ikata.ehime.jp/uploaded/attachment/11629.pdf"
+    },
+    {
+      "name": "令和3年度伊方町一般会計補正予算(第10号)",
+      "number": "議案第1号",
+      "source": "https://www.town.ikata.ehime.jp/uploaded/attachment/9937.pdf"
     }
   ]
 }

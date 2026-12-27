@@ -66,6 +66,54 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 70
+    },
+    {
+      "year": 2024,
+      "title": "令和6年12月臨時会 議決結果一覧表(PDFファイル:44.2KB)",
+      "url": "https://www.town.wakasa.tottori.jp/material/files/group/2/2024122401.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年12月定例会 議決結果一覧表(PDFファイル:75.9KB)",
+      "url": "https://www.town.wakasa.tottori.jp/material/files/group/2/20241122004.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年3月定例会 議決結果一覧表(PDFファイル:88.5KB)",
+      "url": "https://www.town.wakasa.tottori.jp/material/files/group/2/202403291.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年12月議会定例会 議決結果一覧表(PDFファイル:62.2KB)",
+      "url": "https://www.town.wakasa.tottori.jp/material/files/group/2/2312191.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年11月議会臨時会 議決結果一覧表(PDFファイル:48.4KB)",
+      "url": "https://www.town.wakasa.tottori.jp/material/files/group/2/231128.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2023,
+      "title": "令和5年9月議会定例会 議決結果一覧表(PDFファイル:89.6KB)",
+      "url": "https://www.town.wakasa.tottori.jp/material/files/group/2/2310031.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
     }
   ],
   "bills": [],
@@ -146,6 +194,61 @@
       "name": "令和7年度若桜町一般会計補正予算(第3号)",
       "number": "議案第56号",
       "source": "https://www.town.wakasa.tottori.jp/material/files/group/2/20250819002.pdf"
+    },
+    {
+      "name": "令和6年度若桜町一般会計補正予算(第6号)",
+      "number": "議案第91号",
+      "source": "https://www.town.wakasa.tottori.jp/material/files/group/2/2024122401.pdf"
+    },
+    {
+      "name": "令和6年度若桜町下水道事業会計補正予算(第3号)",
+      "number": "議案第84号",
+      "source": "https://www.town.wakasa.tottori.jp/material/files/group/2/20241122004.pdf"
+    },
+    {
+      "name": "令和6年度若桜町一般会計補正予算(第5号)",
+      "number": "議案第80号",
+      "source": "https://www.town.wakasa.tottori.jp/material/files/group/2/20241122004.pdf"
+    },
+    {
+      "name": "令和5年度若桜町一般会計補正予算(第8号)",
+      "number": "議案第15号",
+      "source": "https://www.town.wakasa.tottori.jp/material/files/group/2/202403291.pdf"
+    },
+    {
+      "name": "令和6年度若桜町下水道事業会計予算",
+      "number": "議案第14号",
+      "source": "https://www.town.wakasa.tottori.jp/material/files/group/2/202403291.pdf"
+    },
+    {
+      "name": "令和6年度若桜町後期高齢者医療特別会計予算",
+      "number": "議案第8号",
+      "source": "https://www.town.wakasa.tottori.jp/material/files/group/2/202403291.pdf"
+    },
+    {
+      "name": "令和6年度若桜町国民健康保険事業特別会計予算",
+      "number": "議案第6号",
+      "source": "https://www.town.wakasa.tottori.jp/material/files/group/2/202403291.pdf"
+    },
+    {
+      "name": "令和6年度若桜町一般会計予算",
+      "number": "議案第5号",
+      "source": "https://www.town.wakasa.tottori.jp/material/files/group/2/202403291.pdf"
+    },
+    {
+      "name": "令和5年度若桜町一般会計補正予算(第3号)",
+      "number": "議案第117号",
+      "source": "https://www.town.wakasa.tottori.jp/material/files/group/2/2312191.pdf"
+    },
+    {
+      "name": "令和5年度若桜町一般会計補正予算(第5号)",
+      "number": "議案第111号",
+      "source": "https://www.town.wakasa.tottori.jp/material/files/group/2/231128.pdf"
+    },
+    {
+      "name": "令和5年度若桜町一般会計補正予算(第4号)",
+      "number": "議案第106号",
+      "source": "https://www.town.wakasa.tottori.jp/material/files/group/2/2310031.pdf"
     }
   ]
 }

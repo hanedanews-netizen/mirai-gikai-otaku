@@ -2,8 +2,169 @@
   "code": "39206",
   "name": "須崎市",
   "url": "https://www.city.susaki.lg.jp/gikai/",
-  "sources": [],
+  "sources": [
+    {
+      "year": 2025,
+      "title": "2025年 第492回11月臨時会・第493回12月定例会",
+      "url": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
+    }
+  ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和7年度須崎市一般会計補正予算(第8号)について",
+      "number": "市議案第127号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "工事請負契約の変更について",
+      "number": "市議案第126号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "固定資産評価審査委員会委員の選任について",
+      "number": "市議案第125号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "工事請負契約の変更について",
+      "number": "市議案第124号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "工事請負契約の変更について",
+      "number": "市議案第123号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "工事請負契約の変更について",
+      "number": "市議案第122号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "市議案第121号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "高幡広域市町村圏事務組合規約の変更に伴う財産処分について",
+      "number": "市議案第120号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "高幡広域市町村圏事務組合の共同処理する事務の変更及び高幡広域市町村圏事務組合規約の変更について",
+      "number": "市議案第119号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "令和7年度須崎市下水道事業会計補正予算(第4号)について",
+      "number": "市議案第118号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "令和7年度須崎市水道事業会計補正予算(第2号)について",
+      "number": "市議案第117号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "令和7年度須崎市介護保険特別会計補正予算(第3号)について",
+      "number": "市議案第116号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "令和7年度須崎市国民健康保険特別会計補正予算(第3号)について",
+      "number": "市議案第115号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "令和7年度須崎市巡航船事業特別会計補正予算(第2号)について",
+      "number": "市議案第114号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "令和7年度須崎市一般会計補正予算(第7号)について",
+      "number": "市議案第113号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "須崎市火入れに関する条例の一部を改正する条例について",
+      "number": "市議案第112号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "須崎市市営住宅の設置及び管理条例の一部を改正する条例について",
+      "number": "市議案第111号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "須崎市税条例の一部を改正する条例について",
+      "number": "市議案第110号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "須崎市立小学校及び中学校設置条例の一部を改正する条例について",
+      "number": "市議案第108号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "須崎市学校給食費条例の制定について",
+      "number": "市議案第107号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "須崎市乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について",
+      "number": "市議案第106号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "令和7年度須崎市下水道事業会計補正予算(第3号)について",
+      "number": "市議案第105号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "令和7年度須崎市水道事業会計補正予算(第1号)について",
+      "number": "市議案第104号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "令和7年度須崎市介護保険特別会計補正予算(第2号)について",
+      "number": "市議案第103号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "令和7年度須崎市後期高齢者医療特別会計補正予算(第2号)について",
+      "number": "市議案第102号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "令和7年度須崎市国民健康保険特別会計補正予算(第2号)について",
+      "number": "市議案第101号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "令和7年度須崎市巡航船事業特別会計補正予算(第1号)について",
+      "number": "市議案第100号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "令和7年度須崎市一般会計補正予算(第6号)について",
+      "number": "市議案第99号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "須崎市一般職員の給与に関する条例等の一部を改正する条例について",
+      "number": "市議案第98号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    },
+    {
+      "name": "令和7年度須崎市一般会計補正予算(第5号)について",
+      "number": "市議案第97号",
+      "source": "https://www.city.susaki.lg.jp/data/fd_08ak5gudnl0tvh/downfile8659588881.pdf"
+    }
+  ]
 }

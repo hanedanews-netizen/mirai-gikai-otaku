@@ -69,6 +69,14 @@
     },
     {
       "year": 2025,
+      "title": "令和7年市議会定例会12月議会提出議案-亀岡市公式ホームページ 提出予定議案の概要[PDFファイル/2.94MB]",
+      "url": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/44110.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
       "title": "令和7年市議会定例会9月議会提出議案-亀岡市公式ホームページ",
       "url": "https://www.city.kameoka.kyoto.jp/soshiki/14/79895.html",
       "checked": "2026-12-27",
@@ -111,6 +119,14 @@
       "year": 2024,
       "title": "令和6年市議会定例会12月議会提出議案-亀岡市公式ホームページ 議案の送付について(その4)[PDFファイル/89KB]",
       "url": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/39609.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年市議会定例会12月議会提出議案-亀岡市公式ホームページ 議案の送付について(その2)[PDFファイル/106KB]",
+      "url": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/39425.pdf",
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
@@ -885,6 +901,56 @@
       "name": "令和7年度亀岡市一般会計決算認定について",
       "number": "9",
       "source": "https://www.city.kameoka.kyoto.jp/site/gikai/93729.html"
+    },
+    {
+      "name": "令和7年度亀岡市一般会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/44110.pdf"
+    },
+    {
+      "name": "令和7年度亀岡市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/44110.pdf"
+    },
+    {
+      "name": "令和7年度亀岡市介護保険事業特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/44110.pdf"
+    },
+    {
+      "name": "令和7年度亀岡市後期高齢者医療事業特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/44110.pdf"
+    },
+    {
+      "name": "令和7年度亀岡市水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/44110.pdf"
+    },
+    {
+      "name": "令和7年度亀岡市下水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/44110.pdf"
+    },
+    {
+      "name": "令和7年度亀岡市病院事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/44110.pdf"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "第22号議案",
+      "source": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/39425.pdf"
+    },
+    {
+      "name": "損害賠償額の決定について",
+      "number": "第15号議案",
+      "source": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/34093.pdf"
+    },
+    {
+      "name": "亀岡運動公園競技場照明塔設置工事請負契約の締結について",
+      "number": "第56号議案",
+      "source": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/27972.pdf"
     }
   ]
 }

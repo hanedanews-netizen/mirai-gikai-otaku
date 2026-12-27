@@ -4,6 +4,20 @@
   "url": "https://city.shimanto.gsl-service.net/",
   "sources": [
     {
+      "year": 2026,
+      "title": "令和8年|四万十市議会 議決結果一覧表",
+      "url": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 議決結果一覧表",
+      "url": "https://city.shimanto.gsl-service.net/_files/00096898/8gatu1.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "令和7年3月四万十市議会定例会議決結果一覧表|四万十市議会",
       "url": "https://city.shimanto.gsl-service.net/result/2025032400015/",
@@ -71,6 +85,37 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年四万十市議会12月定例会議決結果一覧表|四万十市議会",
+      "url": "https://city.shimanto.gsl-service.net/result/2023011900020/",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年四万十市議会9月定例会議決結果一覧表|四万十市議会",
+      "url": "https://city.shimanto.gsl-service.net/result/2022091600011/",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年四万十市議会6月定例会議決結果一覧表|四万十市議会",
+      "url": "https://city.shimanto.gsl-service.net/result/2022071900018/",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "令和4年四万十市議会第3回臨時会議決結果一覧表|四万十市議会",
+      "url": "https://city.shimanto.gsl-service.net/result/2022090700019/",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [
@@ -2107,6 +2152,226 @@
   "checked": "2026-12-27",
   "titleIndex": [
     {
+      "name": "令和7年度四万十市一般会計補正予算(第8号)について",
+      "number": "43",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "動産の買入れについて",
+      "number": "42",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "四万十市道路線の認定について",
+      "number": "41",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "四万十市道路線の廃止について",
+      "number": "40",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "四万十市道路線の認定について",
+      "number": "39",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "四万十市過疎地域持続的発展計画を定めることについて",
+      "number": "38",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "四万十市総合計画の基本構想を定めることについて",
+      "number": "37",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "四万十市の特定の事務を取り扱わせる郵便局の指定の取消しについて",
+      "number": "36",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "四万十市高知県収入証紙購入基金条例を廃止する条例",
+      "number": "35",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "四万十市産業振興計画フォローアップ委員会設置条例を廃止する条例",
+      "number": "34",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "四万十市水道事業の給水に関する条例の一部を改正する条例",
+      "number": "33",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "四万十市下水道条例の一部を改正する条例",
+      "number": "32",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "四万十市公園条例の一部を改正する条例",
+      "number": "31",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "四万十市都市公園条例の一部を改正する条例",
+      "number": "30",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "四万十市火入れに関する条例の一部を改正する条例",
+      "number": "29",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "四万十市生活改善センター等の設置及び管理に関する条例の一部を改正する条例",
+      "number": "28",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "四万十市老人憩の家設置及び管理に関する条例の一部を改正する条例",
+      "number": "27",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "四万十市国民健康保険税条例の一部を改正する条例",
+      "number": "26",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "四万十市職員の退職手当に関する条例の一部を改正する条例",
+      "number": "25",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "四万十市職員の旅費に関する条例の全部を改正する条例",
+      "number": "24",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "しまんとこどもプロジェクト基金条例",
+      "number": "23",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "四万十市犯罪被害者等支援条例",
+      "number": "22",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "令和8年度四万十市病院事業会計予算について",
+      "number": "21",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "令和8年度四万十市下水道事業会計予算について",
+      "number": "20",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "令和8年度四万十市水道事業会計予算について",
+      "number": "19",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "令和8年度四万十市園芸作物価格安定事業会計予算について",
+      "number": "18",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "令和8年度四万十市介護保険会計保険事業勘定予算について",
+      "number": "17",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "令和8年度幡多中央介護認定審査会会計予算について",
+      "number": "16",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "令和8年度四万十市鉄道経営助成基金会計予算について",
+      "number": "15",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "令和8年度幡多公設地方卸売市場事業会計予算について",
+      "number": "14",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "令和8年度四万十市と畜場会計予算について",
+      "number": "13",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "令和8年度四万十市後期高齢者医療会計予算について",
+      "number": "12",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "令和8年度四万十市国民健康保険会計診療施設勘定予算について",
+      "number": "11",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "令和8年度四万十市国民健康保険会計事業勘定予算について",
+      "number": "10",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "令和8年度四万十市一般会計予算について",
+      "number": "9",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "令和7年度四万十市下水道事業会計補正予算(第4号)について",
+      "number": "8",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "令和7年度四万十市水道事業会計補正予算(第4号)について",
+      "number": "7",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "令和7年度四万十市介護保険会計保険事業勘定補正予算(第4号)について",
+      "number": "6",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "令和7年度幡多公設地方卸売市場事業会計補正予算(第2号)について",
+      "number": "5",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "令和7年度四万十市と畜場会計補正予算(第3号)について",
+      "number": "4",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "令和7年度四万十市国民健康保険会計診療施設勘定補正予算(第6号)について",
+      "number": "3",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "令和7年度四万十市国民健康保険会計事業勘定補正予算(第4号)について",
+      "number": "2",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
+      "name": "令和7年度四万十市一般会計補正予算(第6号)について",
+      "number": "2",
+      "source": "https://city.shimanto.gsl-service.net/_files/00096898/8gatu1.pdf"
+    },
+    {
+      "name": "令和7年度四万十市一般会計補正予算(第7号)について",
+      "number": "1",
+      "source": "https://city.shimanto.gsl-service.net/_files/00098472/R8-3.pdf"
+    },
+    {
       "name": "令和7年度四万十市一般会計予算について",
       "number": "11",
       "source": "https://city.shimanto.gsl-service.net/result/2025032400015/"
@@ -2190,6 +2455,241 @@
       "name": "令和5年度四万十市下水道事業会計予算について",
       "number": "18",
       "source": "https://city.shimanto.gsl-service.net/result/2023032000013/"
+    },
+    {
+      "name": "四万十市道路線の認定について",
+      "number": "23",
+      "source": "https://city.shimanto.gsl-service.net/result/2023011900020/"
+    },
+    {
+      "name": "動産の買入れについて",
+      "number": "22",
+      "source": "https://city.shimanto.gsl-service.net/result/2023011900020/"
+    },
+    {
+      "name": "動産の買入れについて",
+      "number": "21",
+      "source": "https://city.shimanto.gsl-service.net/result/2023011900020/"
+    },
+    {
+      "name": "動産の買入れについて",
+      "number": "20",
+      "source": "https://city.shimanto.gsl-service.net/result/2023011900020/"
+    },
+    {
+      "name": "動産の買入れについて",
+      "number": "19",
+      "source": "https://city.shimanto.gsl-service.net/result/2023011900020/"
+    },
+    {
+      "name": "四万十市都市公園条例の一部を改正する条例",
+      "number": "18",
+      "source": "https://city.shimanto.gsl-service.net/result/2023011900020/"
+    },
+    {
+      "name": "四万十市立学校設置条例の一部を改正する条例",
+      "number": "17",
+      "source": "https://city.shimanto.gsl-service.net/result/2023011900020/"
+    },
+    {
+      "name": "四万十市特別職の職員で常勤のものの給与及び旅費に関する条例及び四万十市議会議員の議員報酬等に関する条例の一部を改正する条例",
+      "number": "16",
+      "source": "https://city.shimanto.gsl-service.net/result/2023011900020/"
+    },
+    {
+      "name": "四万十市一般職員の給与に関する条例等の一部を改正する条例",
+      "number": "15",
+      "source": "https://city.shimanto.gsl-service.net/result/2023011900020/"
+    },
+    {
+      "name": "地方公務員法の一部を改正する法律の施行に伴う関係条例の整備に関する条例",
+      "number": "14",
+      "source": "https://city.shimanto.gsl-service.net/result/2023011900020/"
+    },
+    {
+      "name": "四万十市情報通信技術を活用した行政の推進に関する条例",
+      "number": "13",
+      "source": "https://city.shimanto.gsl-service.net/result/2023011900020/"
+    },
+    {
+      "name": "四万十市職員の高齢者部分休業に関する条例",
+      "number": "12",
+      "source": "https://city.shimanto.gsl-service.net/result/2023011900020/"
+    },
+    {
+      "name": "四万十市道路線の認定について",
+      "number": "28",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "動産の買入れについて",
+      "number": "27",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "工事請負契約について",
+      "number": "26",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "四万十市過疎地域持続的発展計画の変更について",
+      "number": "25",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "辺地総合整備計画の変更について",
+      "number": "24",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "四万十市営住宅設置及び管理に関する条例の一部を改正する条例",
+      "number": "23",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "四万十市税条例の一部を改正する条例",
+      "number": "22",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "四万十市職員の退職手当に関する条例の一部を改正する条例",
+      "number": "21",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "四万十市職員の育児休業等に関する条例の一部を改正する条例",
+      "number": "20",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "令和4年度四万十市介護保険会計保険事業勘定補正予算(第1号)について",
+      "number": "19",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "令和4年度四万十市国民健康保険会計診療施設勘定補正予算(第2号)について",
+      "number": "18",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "令和4年度四万十市国民健康保険会計事業勘定補正予算(第1号)について",
+      "number": "17",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "令和4年度四万十市一般会計予算(第5号)について",
+      "number": "16",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "令和3年度四万十市病院事業会計決算の認定について",
+      "number": "15",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "令和3年度四万十市下水道事業会計決算の認定の認定について",
+      "number": "14",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "令和3年度四万十市水道事業会計決算の認定及び利益の処分について",
+      "number": "13",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "令和3年度四万十市園芸作物価格安定事業会計決算の認定について",
+      "number": "12",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "令和3年度四万十市介護保険会計保険事業勘定決算の認定について",
+      "number": "11",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "令和3年度幡多中央介護認定審査会会計決算の認定について",
+      "number": "10",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "令和3年度四万十市鉄道経営助成基金会計決算の認定について",
+      "number": "9",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "令和3年度四万十市住宅新築資金等貸付事業会計決算の認定について",
+      "number": "8",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "令和3年度幡多公設地方卸売市場事業会計決算の認定について",
+      "number": "7",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "令和3年度四万十市と畜場会計決算の認定について",
+      "number": "6",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "令和3年度四万十市後期高齢者医療会計決算の認定について",
+      "number": "5",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "令和3年度四万十市奥屋内へき地出張診療所会計決算の認定について",
+      "number": "4",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "令和3年度四万十市国民健康保険会計診療施設勘定決算の認定について",
+      "number": "3",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "令和3年度四万十市国民健康保険会計事業勘定決算の認定について",
+      "number": "2",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "令和3年度四万十市一般会計決算の認定について",
+      "number": "1",
+      "source": "https://city.shimanto.gsl-service.net/result/2022091600011/"
+    },
+    {
+      "name": "令和4年度四万十市一般会計予算(第3号)について",
+      "number": "7",
+      "source": "https://city.shimanto.gsl-service.net/result/2022071900018/"
+    },
+    {
+      "name": "四万十市都市公園条例の一部を改正する条例",
+      "number": "6",
+      "source": "https://city.shimanto.gsl-service.net/result/2022071900018/"
+    },
+    {
+      "name": "四万十市立四万十農園あぐりっこの設置及び管理に関する条例の一部を改正する条例",
+      "number": "5",
+      "source": "https://city.shimanto.gsl-service.net/result/2022071900018/"
+    },
+    {
+      "name": "四万十市地球温暖化対策実行計画協議会設置条例",
+      "number": "4",
+      "source": "https://city.shimanto.gsl-service.net/result/2022071900018/"
+    },
+    {
+      "name": "令和4年度四万十市一般会計補正予算(第2号)について",
+      "number": "3",
+      "source": "https://city.shimanto.gsl-service.net/result/2022071900018/"
+    },
+    {
+      "name": "四万十市議会会議規則の一部を改正する規則",
+      "number": "1",
+      "source": "https://city.shimanto.gsl-service.net/result/2022071900018/"
+    },
+    {
+      "name": "令和4年度四万十市一般会計補正予算(第4号)について",
+      "number": "1",
+      "source": "https://city.shimanto.gsl-service.net/result/2022090700019/"
     }
   ]
 }

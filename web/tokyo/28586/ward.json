@@ -2,8 +2,50 @@
   "code": "28586",
   "name": "新温泉町",
   "url": "https://www.town.shinonsen.hyogo.jp/p/list/C26/",
-  "sources": [],
+  "sources": [
+    {
+      "year": 2023,
+      "title": "令和5年7月31日第125回臨時会(301KB)",
+      "url": "https://www.town.shinonsen.hyogo.jp/uppdf/1696569590.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 70
+    },
+    {
+      "year": 2023,
+      "title": "令和5年5月16日第123回臨時会(376KB)",
+      "url": "https://www.town.shinonsen.hyogo.jp/uppdf/1689740976.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 50
+    },
+    {
+      "year": 2023,
+      "title": "令和5年2月3日第121回臨時会(345KB)",
+      "url": "https://www.town.shinonsen.hyogo.jp/uppdf/1680511824.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
+    }
+  ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和5年度新温泉町一般会計補正予算(第3号)",
+      "number": "議案第79号",
+      "source": "https://www.town.shinonsen.hyogo.jp/uppdf/1696569590.pdf"
+    },
+    {
+      "name": "令和5年度新温泉町一般会計補正予算(第1号)",
+      "number": "議案第56号",
+      "source": "https://www.town.shinonsen.hyogo.jp/uppdf/1689740976.pdf"
+    },
+    {
+      "name": "令和4年度新温泉町一般会計補正予算(第7号)",
+      "number": "議案第1号",
+      "source": "https://www.town.shinonsen.hyogo.jp/uppdf/1680511824.pdf"
+    }
+  ]
 }

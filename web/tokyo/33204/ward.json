@@ -317,6 +317,14 @@
     },
     {
       "year": 2022,
+      "title": "議案等結果一覧(令和4年7月第6回臨時会)[PDFファイル/101KB]",
+      "url": "https://www.city.tamano.lg.jp/uploaded/attachment/19310.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 70
+    },
+    {
+      "year": 2022,
       "title": "議案等結果一覧(令和4年6月第4回定例会)-玉野市公式ウェブサイト",
       "url": "https://www.city.tamano.lg.jp/site/gikai/29213.html",
       "checked": "2026-12-27",
@@ -398,6 +406,11 @@
       "name": "令和5年度玉野市一般会計補正予算(第7号)",
       "number": "議案第50号",
       "source": "https://www.city.tamano.lg.jp/uploaded/attachment/23874.pdf"
+    },
+    {
+      "name": "令和4年度玉野市一般会計補正予算(第4号)",
+      "number": "議案第44号",
+      "source": "https://www.city.tamano.lg.jp/uploaded/attachment/19310.pdf"
     }
   ]
 }

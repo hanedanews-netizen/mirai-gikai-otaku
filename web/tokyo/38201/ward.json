@@ -125,6 +125,14 @@
     },
     {
       "year": 2023,
+      "title": "令和5年12月定例会議案書(PDF:5,138KB)",
+      "url": "https://www.city.matsuyama.ehime.jp/shigikai/20200318gian.files/20231124giansho.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
       "title": "令和5年(2023年)3月定例会議案等議員別表決結果(PDF:212KB)",
       "url": "https://www.city.matsuyama.ehime.jp/shigikai/giketu/hyouketsu.files/R0503209giketuketuka.pdf",
       "checked": "2026-12-27",
@@ -135,6 +143,14 @@
       "year": 2022,
       "title": "令和4年(2022年)12月定例会議案等議員別表決結果(PDF:148KB)",
       "url": "https://www.city.matsuyama.ehime.jp/shigikai/giketu/hyouketsu.files/20221228giketuketuka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年12月定例会議案書(追加提出分その1)(PDF:111KB)",
+      "url": "https://www.city.matsuyama.ehime.jp/shigikai/20200318gian.files/R041220giantuika1.pdf",
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
@@ -286,6 +302,16 @@
       "name": "令和6年度松山市下水道事業会計補正予算(第1号)",
       "number": "",
       "source": "https://www.city.matsuyama.ehime.jp/shigikai/20200318gian.files/20241129-giansyo.pdf"
+    },
+    {
+      "name": "令和5年度松山市一般会計補正予算(第8号)",
+      "number": "議案第89号",
+      "source": "https://www.city.matsuyama.ehime.jp/shigikai/20200318gian.files/20231124giansho.pdf"
+    },
+    {
+      "name": "令和4年度松山市一般会計補正予算(第9号)",
+      "number": "議案第107号",
+      "source": "https://www.city.matsuyama.ehime.jp/shigikai/20200318gian.files/R041220giantuika1.pdf"
     }
   ]
 }

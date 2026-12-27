@@ -85,6 +85,14 @@
     },
     {
       "year": 2026,
+      "title": "令和8年3月定例会議決結果|豊岡市公式ウェブサイト 3月定例会議案の賛否一覧表(PDF44.1KB)",
+      "url": "https://www.city.toyooka.lg.jp/_res/projects/default_project/_page_/001/037/601/sanpi2026.3.26.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
       "title": "令和8年2月臨時会提出議案|豊岡市公式ウェブサイト",
       "url": "https://www.city.toyooka.lg.jp/shigikai/gian/1035192.html",
       "checked": "2026-12-27",
@@ -200,6 +208,14 @@
     },
     {
       "year": 2022,
+      "title": "令和4年12月定例会提出議案|豊岡市公式ウェブサイト 市長提出議案(12月15日追加)(PDF3.2MB)",
+      "url": "https://www.city.toyooka.lg.jp/_res/projects/default_project/_page_/001/024/141/zilyuunigatutuikagian.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
       "title": "令和4年12月定例会提出議案|豊岡市公式ウェブサイト",
       "url": "https://www.city.toyooka.lg.jp/shigikai/gian/1024934/1024141.html",
       "checked": "2026-12-27",
@@ -234,6 +250,11 @@
   "checked": "2026-12-27",
   "titleIndex": [
     {
+      "name": "令和8年度豊岡市一般会計予算",
+      "number": "",
+      "source": "https://www.city.toyooka.lg.jp/_res/projects/default_project/_page_/001/037/601/sanpi2026.3.26.pdf"
+    },
+    {
       "name": "令和7年度豊岡市一般会計補正予算(第6号)",
       "number": "",
       "source": "https://www.city.toyooka.lg.jp/_res/projects/default_project/_page_/001/034/793/20251128gian.pdf"
@@ -247,6 +268,21 @@
       "name": "令和7年度豊岡市下水道事業会計補正予算(第2号)",
       "number": "",
       "source": "https://www.city.toyooka.lg.jp/_res/projects/default_project/_page_/001/034/793/20251128gian.pdf"
+    },
+    {
+      "name": "令和4年度豊岡市一般会計補正予算(第9号)",
+      "number": "",
+      "source": "https://www.city.toyooka.lg.jp/_res/projects/default_project/_page_/001/024/141/zilyuunigatutuikagian.pdf"
+    },
+    {
+      "name": "令和4年度豊岡市水道事業会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.toyooka.lg.jp/_res/projects/default_project/_page_/001/024/141/zilyuunigatutuikagian.pdf"
+    },
+    {
+      "name": "令和4年度豊岡市下水道事業会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.toyooka.lg.jp/_res/projects/default_project/_page_/001/024/141/zilyuunigatutuikagian.pdf"
     }
   ]
 }

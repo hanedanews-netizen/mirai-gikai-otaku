@@ -100,6 +100,27 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "議決結果(令和4年第3回臨時会)-三原市ホームページ",
+      "url": "https://www.city.mihara.hiroshima.jp/site/gikai/142335.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "議決結果(令和4年第2回定例会)-三原市ホームページ",
+      "url": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "議決結果(令和4年第1回臨時会)-三原市ホームページ",
+      "url": "https://www.city.mihara.hiroshima.jp/site/gikai/136975.html",
+      "checked": "2026-12-27",
+      "topics": ""
     }
   ],
   "bills": [
@@ -3633,6 +3654,296 @@
       "name": "令和6年度三原市下水道事業会計決算の認定について",
       "number": "議第86号",
       "source": "https://www.city.mihara.hiroshima.jp/site/gikai/189888.html"
+    },
+    {
+      "name": "三原市特別職の職員で常勤のものの給与に関する条例及び三原市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "number": "議第58号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/142335.html"
+    },
+    {
+      "name": "三原市職員の給与に関する条例及び三原市一般職の任期付職員の採用等に関する条例の一部改正について",
+      "number": "議第57号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/142335.html"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議第56号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "市道路線の廃止について",
+      "number": "議第55号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "三原市道の駅設置及び管理条例の一部改正について",
+      "number": "議第54号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "都市計画法に基づく開発行為等の許可の基準に関する条例の一部改正について",
+      "number": "議第53号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "三原市火災予防条例の一部改正について",
+      "number": "議第52号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "三原市総合保健福祉センター等設置及び管理条例及び三原市久井運動公園設置及び管理条例の一部改正について",
+      "number": "議第51号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "三原市公民館設置及び管理条例の一部を改正する等の条例制定について",
+      "number": "議第50号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "三原市国民健康保険財政調整基金条例の一部改正について",
+      "number": "議第49号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "三原市本郷ケーブルネットワークセンター新設・移転設計・施工一括請負契約の変更について",
+      "number": "議第48号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "財産の減額貸付けについて",
+      "number": "議第47号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "財産の減額貸付けについて",
+      "number": "議第46号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "三原市普通財産減額処分条例制定について",
+      "number": "議第45号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "三原市職員の育児休業等に関する条例の一部改正について",
+      "number": "議第44号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "三原市財政調整基金条例の一部改正について",
+      "number": "議第43号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "三原市個人情報保護条例の一部改正について",
+      "number": "議第42号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和3年度三原市介護保険特別会計補正予算(第2号)",
+      "number": "議第41号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和3年度三原市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議第40号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和3年度三原市国民健康保険(直営診療施設勘定)特別会計補正予算(第2号)",
+      "number": "議第39号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和3年度三原市国民健康保険(事業勘定)特別会計補正予算(第2号)",
+      "number": "議第38号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和3年度三原市土地区画整理事業特別会計補正予算(第1号)",
+      "number": "議第37号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和3年度三原市駐車場事業特別会計補正予算(第1号)",
+      "number": "議第36号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和3年度三原市港湾事業特別会計補正予算(第1号)",
+      "number": "議第35号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和3年度三原市公共用地先行取得事業特別会計補正予算(第1号)",
+      "number": "議第34号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和3年度三原市ケーブルネットワーク事業特別会計補正予算(第2号)",
+      "number": "議第33号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和3年度三原市一般会計補正予算(第12号)",
+      "number": "議第32号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "三原市国民健康保険税条例の一部改正について",
+      "number": "議第31号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "財産の減額貸付けについて",
+      "number": "議第30号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "財産の減額貸付けについて",
+      "number": "議第29号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "財産の減額貸付けについて",
+      "number": "議第28号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "三原市建築手数料徴収条例の一部改正について",
+      "number": "議第27号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "三原市消防団条例の一部改正について",
+      "number": "議第26号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "三原市大和農産物販売施設設置及び管理条例の廃止について",
+      "number": "議第25号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "三原市特別職の職員で常勤のものの給与に関する条例及び三原市議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "number": "議第24号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "三原市職員の給与に関する条例及び三原市一般職の任期付職員の採用等に関する条例の一部改正について",
+      "number": "議第23号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和4年度三原市水道事業会計予算",
+      "number": "議第22号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和4年度三原市下水道事業会計予算",
+      "number": "議第21号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和4年度三原市本郷町北方財産区特別会計予算",
+      "number": "議第20号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和4年度三原市本郷町船木財産区特別会計予算",
+      "number": "議第19号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和4年度三原市本郷町本郷財産区特別会計予算",
+      "number": "議第18号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和4年度三原市小泉町財産区特別会計予算",
+      "number": "議第17号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和4年度三原市沼田西町松江財産区特別会計予算",
+      "number": "議第16号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和4年度三原市中之町財産区特別会計予算",
+      "number": "議第15号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和4年度三原市東町財産区特別会計予算",
+      "number": "議第14号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和4年度三原市介護保険特別会計予算",
+      "number": "議第13号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和4年度三原市後期高齢者医療特別会計予算",
+      "number": "議第12号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和4年度三原市国民健康保険(直営診療施設勘定)特別会計予算",
+      "number": "議第11号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和4年度三原市国民健康保険(事業勘定)特別会計予算",
+      "number": "議第10号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和4年度三原市土地区画整理事業特別会計予算",
+      "number": "議第9号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和4年度三原市駐車場事業特別会計予算",
+      "number": "議第8号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和4年度三原市港湾事業特別会計予算",
+      "number": "議第7号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和4年度三原市公共用地先行取得事業特別会計予算",
+      "number": "議第6号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和4年度三原市ケーブルネットワーク事業特別会計予算",
+      "number": "議第5号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "令和4年度三原市一般会計予算",
+      "number": "議第4号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/138893.html"
+    },
+    {
+      "name": "三原市国民健康保険税条例の一部改正について",
+      "number": "議第3号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/136975.html"
+    },
+    {
+      "name": "令和3年度三原市ケーブルネットワーク事業特別会計補正予算(第1号)",
+      "number": "議第2号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/136975.html"
+    },
+    {
+      "name": "令和3年度三原市一般会計補正予算(第11号)",
+      "number": "議第1号",
+      "source": "https://www.city.mihara.hiroshima.jp/site/gikai/136975.html"
     }
   ]
 }

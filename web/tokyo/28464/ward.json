@@ -20,6 +20,14 @@
     },
     {
       "year": 2025,
+      "title": "第4日(令和7年3月3日)(PDFファイル:252.0KB)",
+      "url": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/R7-3-3.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
       "title": "令和7年本会議会議録/兵庫県太子町",
       "url": "https://www.town.hyogo-taishi.lg.jp/soshikikarasagasu/taishityougikai/honkaiginnokaigiroku/7320.html",
       "checked": "2026-12-27",
@@ -57,6 +65,14 @@
     },
     {
       "year": 2022,
+      "title": "第1日目(令和4年11月28日)(PDFファイル:310.7KB)",
+      "url": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/R4-12-1.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2022,
       "title": "令和4年本会議会議録/兵庫県太子町",
       "url": "https://www.town.hyogo-taishi.lg.jp/soshikikarasagasu/taishityougikai/honkaiginnokaigiroku/1653884101338.html",
       "checked": "2026-12-27",
@@ -83,6 +99,11 @@
       "source": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/R8-3-24.pdf"
     },
     {
+      "name": "令和6年度兵庫県太子町一般会計補正予算(第7号)",
+      "number": "議案第9号",
+      "source": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/R7-3-3.pdf"
+    },
+    {
       "name": "長寿祝金条例の一部を改正する条例の制定について",
       "number": "議案第61号",
       "source": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/R6-12-20.pdf"
@@ -106,6 +127,11 @@
       "name": "太子町個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例の制定について",
       "number": "議案第52号",
       "source": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/R5-12-18teireikaikaigiroku.pdf"
+    },
+    {
+      "name": "令和4年度太子町国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第45号",
+      "source": "https://www.town.hyogo-taishi.lg.jp/material/files/group/16/R4-12-1.pdf"
     }
   ]
 }
