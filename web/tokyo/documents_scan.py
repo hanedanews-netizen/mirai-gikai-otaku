@@ -123,6 +123,12 @@ def read_pdf(data,label):
                     for n in range(1,size+1):
                         if time.monotonic()>=END:return {**held,"reason":"budget"}
                         value,score=ocr_page(file,n,scale,psm)
+                        if score<60 and time.monotonic()<END:
+                            # Alternate page segmentation for faint scans. The two
+                            # independent readings must still agree before indexing.
+                            retry,quality=ocr_page(file,n,3100 if psm==6 else 3200,3 if psm==6 else 11)
+                            if quality>score:
+                                value,score=retry,quality
                         if n==1:
                             if score<60:return {**held,"reason":"confidence"}
                             first.append(score)

@@ -74,7 +74,7 @@ with sync_playwright() as automation:
     page.wait_for_selector(".years")
     assert page.get_by_role("button",name="直近5年分").get_attribute("aria-pressed")=="true"
     page.fill("input", "補正予算")
-    page.locator("summary").first.click()
+    page.locator("details:not(.coverage) summary").first.click()
     assert page.locator("details[open] a").count() > 0
     page.fill("input","存在しない検索語0000")
     page.get_by_role("button", name="否決").click()
@@ -107,16 +107,16 @@ with sync_playwright() as automation:
         latest = next((s["year"] for s in ward["sources"] if s["year"] in window),None)
         current = [b for b in ward["bills"] if b["year"] == latest]
         if current:
-            page.wait_for_selector("summary")
-            assert current[0]["name"] in page.locator("summary").first.inner_text()
+            page.wait_for_selector("details:not(.coverage) summary")
+            assert current[0]["name"] in page.locator("details:not(.coverage) summary").first.inner_text()
         else:
-            assert page.locator("details").count() == 0
+            assert page.locator("details:not(.coverage)").count() == 0
         for label,status in [("審議中","introduced"),("提出予定","preparing")]:
             if not any(x["status"]==status for x in ward["bills"]):
                 assert not page.get_by_role("button", name=label).count()
                 continue
             page.get_by_role("button", name=label).click()
-            assert page.locator("details").count()==min(20,sum(x["status"]==status for x in ward["bills"]))
+            assert page.locator("details:not(.coverage)").count()==min(20,sum(x["status"]==status for x in ward["bills"]))
         page.get_by_role("button", name="最新順").click()
         assert page.locator(".years button").first.get_attribute("aria-pressed")=="true"
         page.get_by_role("button", name="議会資料").click()
@@ -130,9 +130,9 @@ with sync_playwright() as automation:
         if sum(b["year"] in window for b in ward["bills"])>40:
             page.get_by_role("button", name="議案一覧").click()
             page.get_by_role("button", name="年分").click()
-            assert page.locator("details").count() == 20
+            assert page.locator("details:not(.coverage)").count() == 20
             page.get_by_role("button",name="さらに表示").click()
-            assert page.locator("details").count() == 40
+            assert page.locator("details:not(.coverage)").count() == 40
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
     page.locator("header a").last.click()
     page.wait_for_url(base+code[:2]+"/")

@@ -1,5 +1,6 @@
 """Replay the last accepted changes on the source snapshot, then validate new ones."""
 import copy
+from integrity import DATE as DECISION_DATE, year_of, split_sessions, validate
 import hashlib
 import json
 import re
@@ -20,7 +21,7 @@ CODES = json.loads((ROOT/"councils.json").read_text())
 RESULTS = {"原案可決":"enacted","可決":"enacted","否決":"rejected","原案否決":"rejected",
            "審議中":"introduced","継続審査":"introduced","提出予定":"preparing"}
 RESULTS.update({label:label for label in EXPLICIT})
-NUMBER = r"(?:(?:議案|議)[0-9]{1,4}|第[0-9]{1,4}号議案|(?:発議|承認|会|報告議案|専決|委員会|議員)第[0-9]{1,4}号|発委第[0-9]{1,4}号|(?:(?:市長|町長|村長|区長|知事|議員|委員会)?(?:提出)?議案|議)?第[0-9]{1,4}号)"
+NUMBER = r"(?:[定臨]第[0-9]{1,4}号議案|議案議第[0-9]{1,4}号|(?:議案|議)[0-9]{1,4}|第[0-9]{1,4}号議案|(?:発議|承認|会|報告議案|専決|委員会|議員)第[0-9]{1,4}号|発委第[0-9]{1,4}号|(?:(?:市長|町長|村長|区長|知事|議員|委員会)?(?:提出)?議案|議)?第[0-9]{1,4}号)"
 SESSION = r"(?:令和[0-9]{1,2}|20[0-9]{2})年(?:第[0-9]{1,2}回(?:\([0-9]{1,2}月\)|[0-9]{1,2}月)?[^第年月]{0,18}?|(?:[1-9]|1[012])月)(?:定例会|臨時会|定例議会|臨時議会|通常会議|定例月会議|(?<=月)会議)"
 HEAD = {"議案番号","番号","議案第","議案の番号","議案番号等","議案等番号","議案等の番号","議案No.","議案番号・種別"}
 NAME = {"議案名","件名","議案件名","議案の名称","議題","案名","議事事件","議案件名等","議案等の件名","議案等の名称","議案等名","議案等","議案の件名","議案の題名","議案名称","議件名","題名","事件名","付議事件名","議案等件名","案件名","議件","件名・題名"}
@@ -87,7 +88,7 @@ def parse_tables(tables,*,titles_only=False):
         for row in body:
             if row==head:continue
             if len(row)!=len(head):raise ValueError("ragged table")
-            number=strip_attachment(row[no])
+            number=re.sub(r"(?<=号)議会資料$", "", strip_attachment(row[no]))
             if re.fullmatch(r"\d{1,4}",number) and head[no]=="議案番号":number="議案"+number
             if not row[no] and row[name] in ("議員派遣の件","議員派遣の件について"):
                 last=""
@@ -262,6 +263,16 @@ def document(page,code,*,titles_only=False):
         if len(months)!=1:return
         year-=int(next(iter(months)))<4
     if not 2022<=year<=NOW.year:return
+    for table in page.get("tables", []):
+        dated = {i for row in table[:5] for i, text in enumerate(row)
+                 if re.fullmatch(r"(?:本会議)?(?:議決|採決|決定|議了|可決)(?:年月|月)?日",norm(text))}
+        for row in table:
+            for i,cell in enumerate(row):
+                date = DECISION_DATE.match(norm(cell))
+                if date and (i in dated or re.search("可決|否決|承認|認定|同意|撤回",cell)):
+                    expected = year_of(date) - int(code in ("13107","13118") and int(date["month"]) < 4)
+                    if expected != year:
+                        raise ValueError("decision year conflict")
     rows=pdf_rows(page) if page.get("pdf") else parse_tables(page.get("tables",[]),titles_only=titles_only)
     if not rows:
         if page.get("pdf") or re.search("一覧|議決結果|審議結果|採決結果",title):
@@ -276,7 +287,7 @@ def document(page,code,*,titles_only=False):
             raise ValueError("bad bill")
         if re.search(r"[<>\x00-\x1f�…]|\.\.\.|(?:PDF|ダウンロード|ファイルサイズ)",name,re.I):
             raise ValueError("truncated or link")
-    if titles_only:
+    if titles_only or page.get("office"):
         rows=[[number,title,""] for number,title,_ in rows]
     return dict(url=page["url"],year=year,session=session,rows=rows)
 
@@ -294,7 +305,7 @@ def complete_pages(raw,code):
 
 def batch(raw,code,*,titles_only=False):
     result=[]
-    for p in complete_pages(raw,code):
+    for p in (part for page in complete_pages(raw,code) for part in split_sessions(page)):
         d=document(p,code,titles_only=titles_only)
         if d and p.get("method","").startswith("ocr-"):
             evidence=scan_evidence(p,raw)
@@ -336,7 +347,9 @@ def official_records(raw,code):
     if code in ("13107","13118"):return records
     for page in complete_pages(raw,code):
         if not page.get("pdf"):
-            identity=html_source(page)
+            parts=split_sessions(page)
+            if len(parts)>1:continue
+            identity=html_source(parts[0])
             if identity:
                 session,kind=identity
                 year=int(re.search(r"\d+",session)[0])+(2018 if session.startswith("令和") else 0)
@@ -459,11 +472,72 @@ def feed(ward):
         ET.SubElement(item,"link",href=change["url"])
     ET.ElementTree(root).write(dest,encoding="utf-8",xml_declaration=True)
 
-def main(folder,portal,version):
+def replace_sources(ward,raw):
+    """Repair verified 404s only if the new listing confirms every prior title."""
+    from recovery import same_meeting
+    w = copy.deepcopy(ward)
+    known = {s["url"]:s for s in w["sources"]}
+    for old,new in raw.get("replacements",{}).items():
+        if old not in known or new in known:
+            continue
+        page = next((p for p in raw["pages"] if p["url"]==new), None)
+        if not page or not same_meeting(known[old]["title"],page):
+            continue
+        doc = document(page,w["code"],titles_only=True)
+        if not doc or doc["year"]!=known[old]["year"]:
+            continue
+        prior = [b for b in w["bills"] + w.get("titleIndex",[]) if b["source"]==old]
+        rows = {(n,t) for n,t,_ in doc["rows"]}
+        if any((norm(b["number"]),norm(b["name"])) not in rows or b.get("evidence")==old for b in prior):
+            continue
+        known[old]["url"]=new
+        known[new]=known.pop(old)
+        for b in prior:
+            b["source"]=new
+        w["changes"]=([dict(date=raw["checked"][:10],type="原典リンク更新",
+                            title=known[new]["title"],url=new)] + w.get("changes",[]))[:30]
+    return w
+
+
+def supplement(ward, raw):
+    """One entire file at a time, all rows validated, titles only."""
+    from recovery import gaps
+    code = ward["code"]
+    if raw["code"] != code or raw["errors"] or raw["remaining"]:
+        raise ValueError("incomplete")
+    hosts = {urlsplit(u).netloc for u in CODES[code]}
+    fiscal = code in ("13107", "13118")
+    missing = gaps(ward, NOW.year - int(fiscal and NOW.month < 4))
+    accepted = 0
+    for page in raw.get("supplements", []):
+        try:
+            url = urlsplit(page["url"])
+            if url.scheme!="https" or url.netloc not in hosts or url.username:
+                raise ValueError("untrusted")
+            docs = [document(p, code, titles_only=True) for p in split_sessions(page)]
+            if not docs or not all(docs) or not any(d["year"] in missing for d in docs):
+                continue
+            if page.get("method","").startswith("ocr-"):
+                proof = scan_evidence(page, raw)
+                if not proof or proof[0]!=docs[0]["session"]:
+                    continue
+            updated = merge(copy.deepcopy(ward), docs, raw["checked"][:10])
+            validate(updated, fiscal)
+            if updated != ward:
+                accepted += 1
+                ward = updated
+        except (ValueError, IndexError, KeyError, TypeError):
+            continue
+    return ward, accepted
+
+
+def main(folder,portal,version,archive_only=False):
     state=portal/"updates.json"
     old=json.loads(state.read_text()) if state.exists() else {}
     if not state.exists() and (portal/"regions").exists():raise ValueError("missing previous snapshot")
     saved=copy.deepcopy(old.get("wards",{}))
+    seed=json.loads((ROOT/"recovered.json").read_text())
+    initial = old.get("recoveryBatch") != seed["date"]
     counts=Counter()
     stats=Counter()
     if len(CODES)!=1788:raise ValueError("incomplete registry")
@@ -472,6 +546,16 @@ def main(folder,portal,version):
         base=json.loads(path.read_text())
         w=sort_ward(saved.get(code,base))
         if w["code"]!=code:raise ValueError(code)
+        if initial and code in seed["docs"]:
+            docs = seed["docs"][code]
+            refs = {s["url"]:s["year"] for s in w["sources"]}
+            for d in docs:
+                if refs.get(d["url"]) != d["year"] or any(r[2] for r in d["rows"]):
+                    raise ValueError("unverified recovery batch")
+            w = merge(copy.deepcopy(w),docs,seed["date"])
+            validate(w, code in ("13107","13118"))
+            saved[code] = w
+            path.write_text(json.dumps(w,ensure_ascii=False,indent=2)+"\n")
         if folder is None:
             if w.get("changes"):feed(w)
             counts["restored"]+=1
@@ -482,26 +566,33 @@ def main(folder,portal,version):
         title_pass=False
         try:
             raw=json.loads((folder/(code+".json")).read_text())
-            records=official_records(raw,code)
-            new=add_records(copy.deepcopy(w),records)
-            try:
-                docs=batch(raw,code)
-                new=merge(copy.deepcopy(new),docs,raw["checked"][:10])
-            except ValueError as exc:
-                document_hold=True
-                docs=[]
-                # Only the decision column is optional for name indexing.
-                # Re-check all pages and rows from scratch. Do not downgrade existing bills.
-                if str(exc) in ("unknown decision","unclear decision header","committee vote","inconsistent result"):
-                    try:
-                        names=batch(raw,code,titles_only=True)
-                        new=merge(copy.deepcopy(new),names,raw["checked"][:10])
-                        docs=names
-                        title_pass=bool(names)
-                    except ValueError:
-                        pass
-                if not docs and not records:raise
-                print(code,"bill extraction held")
+            if archive_only:
+                new, docs, records = w, [], []
+            else:
+                records=official_records(raw,code)
+                new=add_records(replace_sources(w,raw),records)
+                try:
+                    docs=batch(raw,code)
+                    new=merge(copy.deepcopy(new),docs,raw["checked"][:10])
+                except ValueError as exc:
+                    document_hold=True
+                    docs=[]
+                    # Only the decision column is optional for name indexing.
+                    # Re-check all pages and rows from scratch. Do not downgrade existing bills.
+                    if str(exc) in ("unknown decision","unclear decision header","committee vote","inconsistent result"):
+                        try:
+                            names=batch(raw,code,titles_only=True)
+                            new=merge(copy.deepcopy(new),names,raw["checked"][:10])
+                            docs=names
+                            title_pass=bool(names)
+                        except ValueError:
+                            pass
+                    if not docs and not records:raise
+                    print(code,"bill extraction held")
+            new, accepted = supplement(new, raw)
+            stats["extraAccepted"] += accepted
+            stats.update(raw.get("recovery",{}))
+            validate(new, code in ("13107","13118"))
             if new!=w:
                 saved[code]=w=new
                 counts["updated"]+=1
@@ -528,7 +619,7 @@ def main(folder,portal,version):
         if code in saved:
             path.write_text(json.dumps(w,ensure_ascii=False,indent=2)+"\n")
         if w.get("changes"):feed(w)
-    snapshot=dict(version=version,period=[NOW.year,NOW.month>=4],wards=saved)
+    snapshot=dict(version=version,recoveryBatch=seed["date"],period=[NOW.year,NOW.month>=4],wards=saved)
     print("Scan totals",dict(stats))
     print("Summary",dict(counts))
     (ROOT/"public").mkdir(exist_ok=True)
@@ -547,4 +638,4 @@ def restore(portal):
 
 if __name__=="__main__":
     if sys.argv[1]=="restore":restore(Path(sys.argv[2]))
-    else:main(None if sys.argv[1]=="rebuild" else Path(sys.argv[1]),Path(sys.argv[2]),sys.argv[3])
+    else:main(None if sys.argv[1]=="rebuild" else Path(sys.argv[1]),Path(sys.argv[2]),sys.argv[3],"--archive" in sys.argv)

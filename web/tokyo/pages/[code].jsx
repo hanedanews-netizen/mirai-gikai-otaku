@@ -169,6 +169,16 @@ function Council({ ward, entries, names, endYear, fiscal }) {
         {records.some(r=>!["introduced","preparing"].includes(r.status)) && <small>議決結果あり</small>}
         {ward.sources.some(s=>/\.pdf(?:$|[?#])/i.test(s.url)) && <small>PDF資料あり</small>}
       </div>
+      <details className="coverage">
+        <summary>収録状況　議案名検索 {recentYears.filter(y => titles.some(t => t.year === y)).length} / 5{suffix}</summary>
+        <ul>{recentYears.map(y => {
+          const count = records.filter(b => b.year === y).length;
+          const total = titles.filter(t => t.year === y).length;
+          return <li key={y}>{y}{suffix}　{count ? "議案一覧 " + count + "件" : total ? "議案名候補のみ" : available.has(y) ? "資料のみ" : "未収録"}
+            {total > 0 && "（検索対象 " + total + "件）"}</li>;
+        })}</ul>
+        <p>件数は収録分です。未収録の年にも議案がある場合があります。候補の提出や採決は原資料でご確認ください。</p>
+      </details>
       <nav aria-label="最新の状況" className="current">
         <button
           type="button"

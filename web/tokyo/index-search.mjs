@@ -25,3 +25,7 @@ for(const pref of Object.keys(read("regions.json"))){
   });
   fs.writeFileSync("out/regions/"+pref+".json", JSON.stringify({rows:selected,urls:refs,councils:Object.fromEntries(Object.entries(councils).filter(([c])=>c.startsWith(pref)))}));
 }
+
+const paths = ["", ...Object.keys(read("regions.json")), ...Object.keys(councils)];
+fs.writeFileSync("out/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+  paths.map(code => "<url><loc>https://hanedanews.com/gikai/" + (code ? code + "/" : "") + "</loc></url>").join("\n") + "\n</urlset>");

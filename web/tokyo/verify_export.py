@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 from bs4 import BeautifulSoup
+from integrity import validate
 
 root = Path(__file__).resolve().parent
 regions = json.loads((root/"regions.json").read_text())
@@ -34,9 +35,13 @@ def verify():
             assert w["name"] in items[f"/gikai/{code}/"]
             detail = page(code)
             assert w["name"] in detail.h1.text
+            assert detail.title and w["name"] in detail.title.get_text()
+            assert detail.select_one("link[rel=canonical]")["href"] == f"https://hanedanews.com/gikai/{code}/"
+            assert len(detail.select(".coverage li")) == 5
             assert url in links(detail,"header a")
             assert w["url"] in links(detail,".hero a")
             props = json.loads(detail.select_one("#__NEXT_DATA__").string)["props"]["pageProps"]
+            validate(w, props["fiscal"])
             assert props["ward"]["sources"] == w["sources"]
             assert len(props["entries"]) == len(w["bills"])
             assert "議案名検索" in [b.text for b in detail.select("button")]
@@ -53,7 +58,7 @@ def verify():
             docs = [s for s in w["sources"] if s["year"] in years]
             bills = [b for b in w["bills"] if b["year"] in years]
             if bills and bills[0]["year"] == docs[0]["year"]:
-                shown = detail.select("details summary")
+                shown = detail.select("details:not(.coverage) summary")
                 assert len(shown)==min(20,len(bills)), code
                 assert all(b["name"] in tag.text and str(b["year"]) in tag.small.text for b,tag in zip(bills,shown)),code
                 assert detail.select_one(".record")["href"] == docs[0]["url"],code

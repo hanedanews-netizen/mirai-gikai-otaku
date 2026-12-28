@@ -13,7 +13,8 @@ import requests
 AUTO = os.getenv("GIKAI_DAILY") == "1"
 from pdf_review import extract
 from documents_scan import read_pdf, expand_table
-from bs4 import BeautifulSoup
+import recovery
+from integrity import parse_html, table_session
 
 ROOT = Path(__file__).resolve().parent
 SEEDS = json.loads((ROOT/"councils.json").read_text())
@@ -37,7 +38,7 @@ def recent(label):
 LOCKS=defaultdict(threading.Lock)
 LAST={}
 
-def collect(code):
+def collect(code, archive_only=False):
     urls = SEEDS[code]
     hosts = {urlsplit(x).netloc for x in urls}
     session = requests.Session()
@@ -45,9 +46,18 @@ def collect(code):
     robots, seen, errors, pages = {}, set(), [], []
     queue = [(0,x,"入口") for x in urls]
     archive=json.loads((ROOT/code/"ward.json").read_text())
-    queue.extend((0,s["url"],s["title"]) for s in archive["sources"][:2] if not AUTO or recent(clean(s["title"])))
+    queue.extend((0,urldefrag(s["url"]).url,s["title"]) for s in archive["sources"][:2] if not AUTO or recent(clean(s["title"])))
     if AUTO:
         queue.extend((0,b["source"],"未決") for b in archive["bills"] if b["status"] in ("preparing","introduced"))
+    end = NOW.year - int(code in ("13107","13118") and NOW.month < 4)
+    missing = recovery.gaps(archive, end) if AUTO else set()
+    extra = {}
+    stale = {}
+    replacements = {}
+    supplements = []
+    stats = defaultdict(int)
+    if archive_only:
+        queue = []
     def allowed(url):
         p=urlsplit(url)
         return p.scheme=="https" and p.netloc in hosts and not p.username
@@ -60,6 +70,17 @@ def collect(code):
             return read(response,redirects+1)
         return response,url
     def download(url,host):
+        for attempt in range(2):
+            try:
+                return fetch(url,host,attempt)
+            except TemporaryFailure:
+                stats["retry503"]+=1
+                time.sleep(15)
+
+    class TemporaryFailure(Exception):
+        pass
+
+    def fetch(url,host,attempt):
         if host not in robots:
             robots[host]=None
             r=session.get("https://"+host+"/robots.txt",timeout=12,allow_redirects=False)
@@ -79,6 +100,8 @@ def collect(code):
         time.sleep(max(0,delay-(time.monotonic()-LAST.get(host,time.monotonic()))))
         LAST[host]=time.monotonic()
         with session.get(url,timeout=17,stream=True,allow_redirects=False) as r:
+            if r.status_code==503 and not attempt and "Retry-After" not in r.headers:
+                raise TemporaryFailure()
             if r.status_code in (403,429,503) or "Retry-After" in r.headers:
                 robots[host]=None
                 raise ValueError("host deferred")
@@ -102,6 +125,10 @@ def collect(code):
         try:
             body,base=read(url)
             item=dict(url=url,label=label,digest=hashlib.sha256(body).hexdigest())
+            if AUTO and body.startswith(b"PK\x03\x04"):
+                item.update(recovery.office(body))
+                pages.append(item)
+                continue
             if body.startswith(b"%PDF"):
                 item["pdf"]=True
                 previous=ROOT/"fingerprints.json"
@@ -117,9 +144,15 @@ def collect(code):
                 continue
             if AUTO and not re.search(br"</html\s*>", body, re.I):
                 raise ValueError("incomplete HTML")
-            soup=BeautifulSoup(body,"html.parser")
+            soup=parse_html(body)
             if AUTO:
-                item["tables"]=[expand_table(table) for table in soup.select("table") if not table.find("table") and re.search("議案|議決|採決|議事事件|議題|件名|審議結果",clean(table.get_text()))]
+                for dest,text in recovery.alternatives(soup,base):
+                    if allowed(dest):
+                        extra[dest]=text
+            if AUTO:
+                tables=[table for table in soup.select("table") if not table.find("table") and re.search("議案|議決|採決|議事事件|議題|件名|審議結果",clean(table.get_text()))]
+                item["tables"]=[expand_table(t) for t in tables]
+                item["table_sessions"]=[table_session(t) for t in tables]
                 item["captions"]=[clean(t.get_text())[:140] for t in soup.select("caption")]
                 item["heading"]=[clean(h.get_text())[:150] for h in soup.select("h1,h2")[:10]]
                 item["merged"]=any(t.select_one("[rowspan],[colspan]") for t in soup.select("table") if "議案" in t.get_text())
@@ -186,15 +219,64 @@ def collect(code):
                 if 3<len(text)<190 and (PENDING.search(text) or PENDING.search(title) or (not code.startswith("131") and STATE.search(text)) or (code=="13102" and tag.name=="h4")):
                     item["notices"].append(text)
         except Exception as e:
+            if AUTO and str(e) in ("HTTP 404","HTTP 410"):
+                stale[url] = label
             pages[:] = [p for p in pages if p["url"] != url]
             errors.append([url,str(e)[:150]])
-    return dict(code=code,remaining=any(u not in seen and allowed(u) for _,u,_ in queue),checked=NOW.isoformat(timespec="seconds"),pages=pages,errors=errors)
+    # Only repair an obsolete optional source when an official parent now links
+    # the exact same, fully identified meeting under one new address.
+    if AUTO:
+        for old, label in stale.items():
+            if old in urls or label in ("入口","未決"):
+                continue
+            matches = [u for u,t in extra.items() if t==clean(label) and u!=old]
+            if len(matches)!=1:
+                continue
+            new = matches[0]
+            page = next((p for p in pages if p["url"]==new),None)
+            if not page or not recovery.same_meeting(label,page):
+                continue
+            replacements[old]=new
+            for parent in pages:
+                parent.get("links",{}).pop(old,None)
+            errors[:] = [e for e in errors if e[0]!=old]
+            stats["alternateFound"]+=1
+    if missing and not errors and not any(u not in seen and allowed(u) for _,u,_ in queue):
+        # Rotate missing years. Extra documents have an independent completeness
+        # boundary and are never merged into an incomplete primary crawl.
+        candidates = [(urldefrag(s["url"]).url,s["title"]) for s in archive["sources"]
+                      if s["year"] in missing and allowed(s["url"])]
+        if candidates:
+            offset = NOW.toordinal() % len(candidates)
+            candidates = candidates[offset:] + candidates[:offset]
+        alternate = [(u,t) for u,t in extra.items() if u not in seen]
+        if alternate:
+            offset = NOW.toordinal() % len(alternate)
+            alternate = alternate[offset:] + alternate[:offset]
+        todo = candidates[:1]+alternate+candidates[1:]
+        while todo and stats["attempted"]<3 and len(seen)<48:
+            dest,label = todo.pop(0)
+            if dest in seen or not allowed(dest):
+                continue
+            seen.add(dest)
+            stats["attempted"]+=1
+            try:
+                body,base = read(dest)
+                page,links = recovery.source(body,base,label)
+                if page:
+                    supplements.append(page)
+                if not page:
+                    todo[:0] = [(u,t) for u,t in links if allowed(u) and u not in seen]
+            except Exception:
+                stats["deferred"]+=1
+    return dict(code=code,replacements=replacements,supplements=supplements,recovery=dict(stats),remaining=any(u not in seen and allowed(u) for _,u,_ in queue),checked=NOW.isoformat(timespec="seconds"),pages=pages,errors=errors)
 
 if __name__=="__main__":
     out=Path(sys.argv[1])
     out.mkdir(parents=True,exist_ok=True)
     with concurrent.futures.ThreadPoolExecutor(32 if AUTO else 8) as pool:
-        tasks={pool.submit(collect,code) for code in SEEDS}
+        pilot = "--archive" in sys.argv
+        tasks={pool.submit(collect,code,pilot) for code in SEEDS}
         for task in concurrent.futures.as_completed(tasks):
             tasks.remove(task)
             data=task.result()

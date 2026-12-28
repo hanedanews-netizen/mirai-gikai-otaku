@@ -7,7 +7,10 @@ export default function Frame({ ward, pref = ward?.code.slice(0,2), children }) 
   return (
     <>
       <Head>
-        <title>{title} | 羽田ゆきまさ版</title>
+        <title>{title + " | 羽田ゆきまさ版"}</title>
+        <meta name="description" content={title + "の議案名検索と公式資料への案内。羽田ゆきまさ個人が作成した非公式サイトです。"} />
+        <meta property="og:title" content={title + " | 羽田ゆきまさ版"} />
+        <link rel="canonical" href={"https://hanedanews.com/gikai/" + (pref ? (ward?.code || pref) + "/" : "")} />
       </Head>
       <a className="skip" href="#main">本文へ移動</a><header>
         <Link href="/">
