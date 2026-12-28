@@ -12,17 +12,18 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
-from order import ROOT, sort_ward
+from order import ROOT, sort_ward, EXPLICIT
 
 NOW = datetime.now(ZoneInfo("Asia/Tokyo"))
 DATE = NOW.date().isoformat()
 CODES = json.loads((ROOT/"councils.json").read_text())
 RESULTS = {"原案可決":"enacted","可決":"enacted","否決":"rejected","原案否決":"rejected",
            "審議中":"introduced","継続審査":"introduced","提出予定":"preparing"}
-NUMBER = r"(?:(?:市長|町長|村長|区長|知事|議員|委員会)?(?:提出)?議案|議)?第[0-9]{1,4}号"
+RESULTS.update({label:label for label in EXPLICIT})
+NUMBER = r"(?:議案[0-9]{1,4}|発委第[0-9]{1,4}号|(?:(?:市長|町長|村長|区長|知事|議員|委員会)?(?:提出)?議案|議)?第[0-9]{1,4}号)"
 SESSION = r"(?:令和[0-9]{1,2}|20[0-9]{2})年第[0-9]{1,2}回[^第年月]{0,18}?(?:定例会|臨時会)"
 HEAD = {"議案番号","番号","議案第","議案の番号"}
-NAME = {"議案名","件名","議案件名","議案の名称","議題","案名"}
+NAME = {"議案名","件名","議案件名","議案の名称","議題","案名","議事事件"}
 STATE = {"議決結果","採決結果","審議結果","結果","審議状況","議決の結果"}
 
 def norm(s):
@@ -46,15 +47,20 @@ def parse_tables(tables):
         if len(table)<2: raise ValueError("empty table")
         for row in table[1:]:
             if len(row)!=len(head):raise ValueError("ragged table")
+            if not row[no] and row[name] in ("議員派遣の件","議員派遣の件について"):continue
+            if re.fullmatch(r"報告[0-9]+",row[no]):continue
             if re.fullmatch(r"(?:報告|陳情|請願|諮問|認定|同意|選挙|決議案|意見書案)第[0-9]+号",row[no]):continue
             result=row[state] if state is not None else ""
             if state is not None and result not in RESULTS:raise ValueError("unknown decision")
-            rows.append([row[no],row[name],result])
+            title=re.sub(r"\(PDF形式[0-9.,]+(?:キロバイト|メガバイト|KB|MB)\)$","",row[name])
+            rows.append([row[no],title,result])
     return rows
 
 def pdf_rows(page):
     # Only text PDFs with a declared total and complete single-line records.
     if page.get("method")!="text":return []
+    if not page["text"].rstrip("\n\r ").endswith("\f") or "�" in page["text"]:
+        raise ValueError("incomplete PDF")
     text=unicodedata.normalize("NFKC",page["text"])
     total=re.findall(r"(?:合計|全)\s*(\d+)\s*件",text)
     if len(total)!=1 or not re.search(r"議案番号\s+件名\s+議決結果",text):return []
@@ -70,7 +76,10 @@ def document(page,code):
 
     title=page.get("title","") if not page.get("pdf") else norm(page.get("text","")[:150])
     meetings=re.findall(SESSION,title)
-    if len(meetings)!=1 or not re.search("議案|議決|採決|審議結果",title):return
+    labelled=any(t and any(c in HEAD for c in t[0]) and any(c in NAME for c in t[0])
+                 for t in page.get("tables",[]))
+    if len(meetings)!=1 or not (labelled or re.search("議案|議決|採決|審議結果",title)):return
+    if re.search(r"速報|結果(?:表)?(?:予[定想]|\(案\))",title):raise ValueError("provisional")
     if page.get("more"):raise ValueError("pagination")
     session=meetings[0]
     year=int(re.search(r"\d+",session)[0])+(2018 if session.startswith("令和") else 0)
@@ -92,20 +101,56 @@ def document(page,code):
             raise ValueError("truncated or link")
     return dict(url=page["url"],year=year,session=session,rows=rows)
 
-def batch(raw,code):
+def complete_pages(raw,code):
     pages=raw["pages"]
     urls={p["url"] for p in pages}
     if (raw["code"]!=code or raw["errors"] or raw["remaining"] or len(urls)!=len(pages)
         or not set(CODES[code])<=urls or any(set(p.get("links",{}))-urls for p in pages)):
         raise ValueError("incomplete")
     hosts={urlsplit(u).netloc for u in CODES[code]}
-    result=[]
     for p in pages:
         u=urlsplit(p["url"])
         if u.scheme!="https" or u.netloc not in hosts or u.username:raise ValueError("untrusted")
+    return pages
+
+def batch(raw,code):
+    result=[]
+    for p in complete_pages(raw,code):
         d=document(p,code)
         if d:result.append(d)
     return result
+
+def official_records(raw,code):
+    # The publication unit here is the official file, independent of extracted rows.
+    records=[]
+    if code in ("13107","13118"):return records
+    for page in complete_pages(raw,code):
+        if not page.get("pdf") or page.get("method")!="text":continue
+        text=page["text"]
+        if not text.rstrip("\n\r ").endswith("\f") or "�" in text:continue
+        header=norm(text[:180])
+        match=re.match("("+SESSION+")(議決結果表?|採決結果表?|提出議案一覧|議案一覧|審議結果)",header)
+        if not match or len(re.findall(SESSION,norm(text)))!=1:continue
+        if re.search(r"速報|予定|\(案\)",header[:match.end()+6]):continue
+        if not re.search(r"(?:議案番号|番号.{0,8}議案|議案件名)",header):continue
+        if not re.search(r"(?:議案|議決|採決|可決|否決)",norm(text[180:])):continue
+        meeting,kind=match.groups()
+        year=int(re.search(r"\d+",meeting)[0])+(2018 if meeting.startswith("令和") else 0)
+        if 2022<=year<=NOW.year:
+            records.append(dict(year=year,url=page["url"],title=meeting+"・"+kind,
+                                topics="",checked=raw["checked"][:10]))
+    return records
+
+def add_records(ward,records):
+    known={s["url"] for s in ward["sources"]}
+    changes=[]
+    for source in records:
+        if source["url"] in known:continue
+        known.add(source["url"])
+        ward["sources"].append(source)
+        changes.append(dict(date=source["checked"],type="公式資料追加",title=source["title"],url=source["url"]))
+    if changes:ward["changes"]=(changes+ward.get("changes",[]))[:30]
+    return sort_ward(ward)
 
 def merge(ward,docs,date):
     sources={s["url"]:s for s in ward["sources"]}
@@ -120,6 +165,10 @@ def merge(ward,docs,date):
                 return (sources[b["source"]]["year"]==year and norm(b["name"])==name
                         and (norm(b["number"])==number))
             related=[b for b in ward["bills"]+ward.get("titleIndex",[]) if sources[b["source"]]["year"]==year and norm(b["name"])==name]
+            unnumbered=[b for b in related if b["source"]==url and not b["number"] and b in ward.get("titleIndex",[])]
+            if len(unnumbered)==1 and sum(row[1]==name for row in d["rows"])==1:
+                unnumbered[0]["number"]=number
+                kinds.add("議案番号補完")
             if any(not same(b) and (not b["number"] or norm(b["number"]).split("第")[-1]==number.split("第")[-1]) for b in related):
                 raise ValueError("ambiguous proposer or number")
             if any(b["source"]!=url and same(b) and session not in norm(sources[b["source"]]["title"]) for b in related):
@@ -141,7 +190,7 @@ def merge(ward,docs,date):
                 ward.setdefault("titleIndex",[]).append(dict(source=url,name=name,number=number))
             else:
                 if len(bills)>1:raise ValueError("ambiguous result")
-                if bills and bills[0]["status"] in ("enacted","rejected") and RESULTS[result] in ("introduced","preparing"):
+                if bills and bills[0]["status"] not in ("introduced","preparing") and RESULTS[result] in ("introduced","preparing"):
                     raise ValueError("status regression")
                 bill=bills[0] if bills else dict(name=name,number=number,source=url,year=year,session=src["title"],tags=[])
                 bill.update(status=RESULTS[result],result=result,evidence=url,verified=date)
@@ -187,21 +236,32 @@ def main(folder,portal,version):
         base=json.loads(path.read_text())
         w=sort_ward(saved.get(code,base))
         if w["code"]!=code:raise ValueError(code)
+        if folder is None:
+            if w.get("changes"):feed(w)
+            counts["restored"]+=1
+            continue
         try:
             raw=json.loads((folder/(code+".json")).read_text())
-            docs=batch(raw,code)
-            new=merge(copy.deepcopy(w),docs,raw["checked"][:10])
+            records=official_records(raw,code)
+            new=add_records(copy.deepcopy(w),records)
+            try:
+                docs=batch(raw,code)
+                new=merge(copy.deepcopy(new),docs,raw["checked"][:10])
+            except ValueError:
+                if not records:raise
+                docs=[]
+                print(code,"bill extraction held")
             if new!=w:
                 saved[code]=w=new
                 counts["updated"]+=1
-            elif docs:counts["unchanged"]+=1
+            elif docs or records:counts["unchanged"]+=1
             else:counts["no_supported_source"]+=1
         except (ValueError,KeyError,TypeError,FileNotFoundError) as e:
             counts["held"]+=1
             print(code,"held",type(e).__name__)
         if code in saved:
             path.write_text(json.dumps(w,ensure_ascii=False,indent=2)+"\n")
-            feed(w)
+        if w.get("changes"):feed(w)
     snapshot=dict(version=version,period=[NOW.year,NOW.month>=4],wards=saved)
     print("Summary",dict(counts))
     (ROOT/"public").mkdir(exist_ok=True)
@@ -220,4 +280,4 @@ def restore(portal):
 
 if __name__=="__main__":
     if sys.argv[1]=="restore":restore(Path(sys.argv[2]))
-    else:main(Path(sys.argv[1]),Path(sys.argv[2]),sys.argv[3])
+    else:main(None if sys.argv[1]=="rebuild" else Path(sys.argv[1]),Path(sys.argv[2]),sys.argv[3])

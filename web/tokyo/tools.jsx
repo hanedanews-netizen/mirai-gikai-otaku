@@ -22,7 +22,8 @@ export function Theme({value,onChange}) {
 export function Tags({name}) {
   return <small>{Object.entries(topics).filter(([,re])=>re.test(name)).map(([t,re])=>t+"（"+name.match(re)[0]+"）").join("　")}</small>;
 }
-export const kindLabel = {candidate:"議案名候補", enacted:"可決", rejected:"否決", introduced:"審議中", preparing:"提出予定"};
+const explicit = ["承認","同意","認定","適任","原案同意","原案認定","原案承認","原案可決及び認定","撤回","取下げ","延期","廃案"];
+export const kindLabel = {...Object.fromEntries(explicit.map(k=>[k,k])),candidate:"議案名候補", enacted:"可決", rejected:"否決", introduced:"審議中", preparing:"提出予定"};
 export function readLink() {
   return Object.fromEntries(new URLSearchParams(location.hash.slice(1)));
 }

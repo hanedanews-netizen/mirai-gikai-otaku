@@ -29,6 +29,27 @@
     },
     {
       "year": 2026,
+      "url": "https://www.city.takikawa.lg.jp/uploaded/attachment/21126.pdf",
+      "title": "令和8年第3回滝川市議会臨時会・議決結果表",
+      "topics": "",
+      "checked": "2026-12-28"
+    },
+    {
+      "year": 2026,
+      "url": "https://www.city.takikawa.lg.jp/uploaded/attachment/19716.pdf",
+      "title": "令和8年第2回滝川市議会臨時会・議決結果表",
+      "topics": "",
+      "checked": "2026-12-28"
+    },
+    {
+      "year": 2026,
+      "url": "https://www.city.takikawa.lg.jp/uploaded/attachment/18429.pdf",
+      "title": "令和8年第1回滝川市議会臨時会・議決結果表",
+      "topics": "",
+      "checked": "2026-12-28"
+    },
+    {
+      "year": 2026,
       "title": "令和8年本会議会議録",
       "url": "https://www.city.takikawa.lg.jp/page/24011.html",
       "checked": "2026-12-26",
@@ -506,6 +527,26 @@
       "name": "滝川市下水道事業の設置等に関する条例の一部を改正する条例",
       "number": "",
       "source": "https://www.city.takikawa.lg.jp/uploaded/attachment/9905.pdf"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-28",
+      "type": "公式資料追加",
+      "title": "令和8年第3回滝川市議会臨時会・議決結果表",
+      "url": "https://www.city.takikawa.lg.jp/uploaded/attachment/21126.pdf"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "公式資料追加",
+      "title": "令和8年第2回滝川市議会臨時会・議決結果表",
+      "url": "https://www.city.takikawa.lg.jp/uploaded/attachment/19716.pdf"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "公式資料追加",
+      "title": "令和8年第1回滝川市議会臨時会・議決結果表",
+      "url": "https://www.city.takikawa.lg.jp/uploaded/attachment/18429.pdf"
     }
   ]
 }

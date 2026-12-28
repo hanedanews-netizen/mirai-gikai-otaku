@@ -7,6 +7,8 @@ def extract(data, scan=True):
     with tempfile.TemporaryDirectory() as temp:
         f=Path(temp)/"source.pdf"
         f.write_bytes(data)
+        if not scan and not data.rstrip().endswith(b"%%EOF"):
+            raise ValueError("partial PDF")
         text=subprocess.run(["pdftotext","-layout",str(f),"-"],capture_output=True,
                             timeout=35,check=True).stdout.decode("utf-8","replace")
         if len(re.findall("[一-龠ぁ-んァ-ン]",text))>60:

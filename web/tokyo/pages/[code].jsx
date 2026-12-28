@@ -112,7 +112,7 @@ function Council({ ward, entries, names, endYear, fiscal }) {
   );
   const found = searchBills(active ? inProgress : records.filter(inYear), q);
   const counts = countByStatusGroup(found);
-  const results = filterByStatusGroup(found, group);
+  const results = filterByStatusGroup(group==="waiting"?found.filter(b=>b.status==="preparing"):found, group);
   const sources = docs.filter((s) =>
     (s.title + s.topics).normalize("NFKC").includes(q.normalize("NFKC").trim()),
   );
@@ -166,7 +166,7 @@ function Council({ ward, entries, names, endYear, fiscal }) {
       </div>
       <div className="utilities" aria-label="収録内容">
         {titles.length>0 && <small>議案名 {titles.length}件</small>}
-        {records.some(r=>["enacted","rejected"].includes(r.status)) && <small>議決結果あり</small>}
+        {records.some(r=>!["introduced","preparing"].includes(r.status)) && <small>議決結果あり</small>}
         {ward.sources.some(s=>/\.pdf(?:$|[?#])/i.test(s.url)) && <small>PDF資料あり</small>}
       </div>
       <nav aria-label="最新の状況" className="current">
@@ -295,7 +295,7 @@ function Council({ ward, entries, names, endYear, fiscal }) {
           <details key={[year, group, q, i].join("/")}>
             <summary>
               <small>
-                {b.year}{suffix}　{b.session}　{labels[toBillStatusGroup(b.status)]}
+                {b.year}{suffix}　{b.session}　{kindLabel[b.status]||labels[toBillStatusGroup(b.status)]}
               </small>
               <br />
               {b.number} {b.name}

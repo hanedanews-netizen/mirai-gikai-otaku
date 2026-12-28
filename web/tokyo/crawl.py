@@ -7,6 +7,8 @@ from urllib.robotparser import RobotFileParser
 from zoneinfo import ZoneInfo
 
 import os
+import threading
+from collections import defaultdict
 import requests
 AUTO = os.getenv("GIKAI_DAILY") == "1"
 from pdf_review import extract
@@ -31,6 +33,9 @@ def recent(label):
     y = int(match[1])+2018 if match[1] else int(match[2])
     return NOW.year-1 <= y <= NOW.year+1
 
+LOCKS=defaultdict(threading.Lock)
+LAST={}
+
 def collect(code):
     urls = SEEDS[code]
     hosts = {urlsplit(x).netloc for x in urls}
@@ -47,7 +52,11 @@ def collect(code):
         return p.scheme=="https" and p.netloc in hosts and not p.username
     def read(url):
         host=urlsplit(url).netloc
+        with LOCKS[host]:
+            return download(url,host)
+    def download(url,host):
         if host not in robots:
+            robots[host]=None
             r=session.get("https://"+host+"/robots.txt",timeout=12,allow_redirects=False)
             bot=RobotFileParser()
             if r.status_code not in (200,404,410):
@@ -55,10 +64,19 @@ def collect(code):
             bot.parse(r.text.splitlines() if r.ok else [])
             robots[host]=bot
         bot=robots[host]
+        if not bot:raise ValueError("robots unavailable")
         if not bot.can_fetch(UA,url):
             raise ValueError("robots excluded")
-        time.sleep(max(1,bot.crawl_delay(UA) or bot.crawl_delay("*") or 0))
+        rate=bot.request_rate(UA)
+        delay=max(1,bot.crawl_delay(UA) or bot.crawl_delay("*") or 0,
+                  rate.seconds/rate.requests if rate and rate.requests else 0)
+        if delay>60:raise ValueError("long crawl delay: defer")
+        time.sleep(max(0,delay-(time.monotonic()-LAST.get(host,time.monotonic()))))
+        LAST[host]=time.monotonic()
         with session.get(url,timeout=17,stream=True,allow_redirects=False) as r:
+            if r.status_code in (403,429,503) or "Retry-After" in r.headers:
+                robots[host]=None
+                raise ValueError("host deferred")
             if AUTO and r.status_code != 200:raise ValueError("HTTP "+str(r.status_code))
             if r.is_redirect:
                 raise ValueError("redirect")

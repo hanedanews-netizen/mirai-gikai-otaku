@@ -7,7 +7,8 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parent
 KANJI = str.maketrans("一二三四五六七八九", "123456789")
 ACTIVE = {"preparing": "提出予定", "introduced": "審議中"}
-FINAL = {"enacted": "可決", "rejected": "否決"}
+EXPLICIT = ("承認","同意","認定","適任","原案同意","原案認定","原案承認","原案可決及び認定","撤回","取下げ","延期","廃案")
+FINAL = {"enacted": "可決", "rejected": "否決",**{value:value for value in EXPLICIT}}
 
 
 def number(value):
