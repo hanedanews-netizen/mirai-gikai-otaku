@@ -1,8 +1,6 @@
 import regions from "./regions.json";
 import Head from "next/head";
 import Link from "next/link";
-const source =
-  "https://github.com/hanedanews-netizen/mirai-gikai-otaku/tree/haneda/tokyo23";
 export default function Frame({ ward, pref = ward?.code.slice(0,2), children }) {
   const title = pref ? "みらい議会＠" + (ward?.name || regions[pref]) : "みらい議会";
   return (
@@ -47,11 +45,6 @@ export default function Frame({ ward, pref = ward?.code.slice(0,2), children }) 
         </section>
         {children}
       </main>
-      <footer>
-        これは政党チームみらいが運営しているものではありません。
-        <br />
-        <a href={source}>ソースコード（AGPL-3.0）↗</a>
-      </footer>
     </>
   );
 }
