@@ -128,7 +128,7 @@ def counted_rows(text,ocr=False):
                 raise ValueError("ambiguous vote boundary")
             if not heading[1] and re.search("可決|否決|承認$|同意$",match[2]):raise ValueError("unexpected result")
             rows.append([match[1],match[2],"" if ocr else match[3]])
-        elif rows and value and not re.fullmatch(r"(?:全|合計)\d+件|\d+|議案番号(?:議案名|件名)(?:議決結果)?",value):
+        elif rows and value and not re.fullmatch(r"(?:全|合計)\d+件|\d+|-\d+-|\d+ページ|\d+\/\d+|議案番号(?:議案名|件名)(?:議決結果)?",value):
             raise ValueError("possible wrapped title")
     if not rows or len(rows)!=int(total[0]) or len(re.findall(r"第\s*\d+\s*号",text))!=len(rows):
         raise ValueError("partial PDF")
@@ -160,7 +160,50 @@ def pdf_rows(page):
     return counted_rows(text)
 
 
+def scan_evidence(page,raw):
+    """An official listing and *both* readings must identify the same meeting."""
+    if page.get("method") not in ("ocr-consensus","ocr-review","ocr-reference"):return None
+    if page.get("confidence",100)<60:return None
+    if page["method"]!="ocr-consensus" and not page.get("alternate"):return None
+    readings=[page["text"],page.get("alternate",page["text"])]
+    if any(t.count("\f")!=page["pageCount"] or not t.endswith("\f") for t in readings):return None
+    parents=[p for p in raw["pages"] if page["url"] in p.get("links",{})]
+    for parent in parents:
+        label=norm(parent["links"][page["url"]])
+        kind=re.search(r"議決結果|採決結果|議案一覧|議案目録|議案件名|提出議案|審議結果|議案等一覧",label)
+        if not kind or re.search(r"予定|速報|\(案\)|議会だより",label):continue
+        meetings=set(re.findall(SESSION,label)) or set(re.findall(SESSION,parent.get("title","")))
+        if len(meetings)!=1:continue
+        session=next(iter(meetings))
+        if not all(session in norm(t[:180]) for t in readings):continue
+        if any(re.search(r"速報|予定|\(案\)|委員会報告",norm(t[:100])) for t in readings):continue
+        if not all(re.search("議案|議決|採決",norm(t[:200])) for t in readings):continue
+        return session,kind[0]
+    return None
+
+
+def verified_scan(page):
+    if page.get("method")=="ocr-reference":raise ValueError("OCR reference only")
+    if page.get("method")!="ocr-review":return page
+    if page["confidence"]<80:raise ValueError("low OCR confidence")
+    left,right=page["text"],page["alternate"]
+    a,b=(set(re.findall(SESSION,norm(t[:150]))) for t in (left,right))
+    if len(a)!=1 or a!=b:raise ValueError("OCR meeting mismatch")
+    normalized=[]
+    for text in (left,right):
+        # Drop only explicit page counters; compare all remaining rows and their order.
+        lines=[norm(line) for line in text.splitlines() if norm(line) and
+               not re.fullmatch(r"(?:-\d+-|\d+/\d+|\d+ページ)",norm(line))]
+        normalized.append(lines)
+    if normalized[0]!=normalized[1]:raise ValueError("OCR disagreement")
+    rows=counted_rows(left,True)
+    if not rows or rows!=counted_rows(right,True):
+        raise ValueError("OCR count")
+    return {**page,"method":"ocr-consensus"}
+
+
 def document(page,code):
+    page=verified_scan(page)
 
     title=page.get("title","") if not page.get("pdf") else norm(page.get("text","")[:150])
     meetings=list(dict.fromkeys(re.findall(SESSION,title)))
@@ -215,6 +258,9 @@ def batch(raw,code):
     result=[]
     for p in complete_pages(raw,code):
         d=document(p,code)
+        if d and p.get("method","").startswith("ocr-"):
+            evidence=scan_evidence(p,raw)
+            if not evidence or evidence[0]!=d["session"]:raise ValueError("OCR metadata conflict")
         if d:result.append(d)
     return result
 
@@ -223,17 +269,30 @@ def official_records(raw,code):
     records=[]
     if code in ("13107","13118"):return records
     for page in complete_pages(raw,code):
-        if not page.get("pdf") or page.get("method") not in ("text","ocr-consensus"):continue
+        if not page.get("pdf"):continue
+        if page.get("method") in ("ocr-consensus","ocr-review","ocr-reference"):
+            identity=scan_evidence(page,raw)
+            if identity:
+                meeting,kind=identity
+                year=int(re.search(r"\d+",meeting)[0])+(2018 if meeting.startswith("令和") else 0)
+                if 2022<=year<=NOW.year:
+                    records.append(dict(year=year,url=page["url"],title=meeting+"・"+kind,
+                                        topics="",checked=raw["checked"][:10]))
+            continue
+        if page.get("method")!="text":continue
         text=page["text"]
         if not text.rstrip("\n\r ").endswith("\f") or "�" in text:continue
         header=norm(text[:180])
-        match=re.match("("+SESSION+")(議決結果表?|採決結果表?|提出議案一覧|議案一覧|審議結果)",header)
+        match=re.match(r"("+SESSION+r")(?:\(\d{1,2}月\))?(議決結果表?|採決結果表?|提出議案一覧|議案一覧|審議結果|議案目録|議案件名表|付議事件表|議案等一覧)",header)
         if not match or len(re.findall(SESSION,norm(text)))!=1:continue
-        if re.search(r"速報|予定|\(案\)",header[:match.end()+6]):continue
-        if not re.search(r"(?:議案番号|番号.{0,8}議案|議案件名)",header):continue
-        if not re.search(r"(?:議案|議決|採決|可決|否決)",norm(text[180:])):continue
+        if re.search(r"速報|予定|\(案\)|委員会報告",header[:match.end()+6]):continue
+        body=norm(text)[match.end():]
+        if re.search(r"議案第[0-9]{1,4}号[一-龠ぁ-んァ-ン]",body):
+            pass
+        elif (not re.search(r"(?:議案番号|番号.{0,8}議案|議案件名|番号件名)",header)
+              or not re.search(r"(?:議案|議決|採決|可決|否決|第[0-9]+号)",body[8:])):
+            continue
         meeting,kind=match.groups()
-        if page["method"]=="ocr-consensus" and meeting not in norm(page.get("label","")):continue
         year=int(re.search(r"\d+",meeting)[0])+(2018 if meeting.startswith("令和") else 0)
         if 2022<=year<=NOW.year:
             records.append(dict(year=year,url=page["url"],title=meeting+"・"+kind,
@@ -372,6 +431,8 @@ def main(folder,portal,version):
                      merged=sum(bool(p.get("merged")) for p in pages),
                      grid=sum(bool(p.get("grids")) for p in pages),
                      ocr=sum(p.get("method")=="ocr-consensus" for p in pages),
+                     ocr_source=sum(bool(scan_evidence(p,raw)) for p in pages),
+                     ocr_review=sum(p.get("method") in ("ocr-review","ocr-reference") for p in pages),
                      ocr_hold=sum("OCR" in err or "scan over" in err for _,err in errors),
                      restricted=sum("robots" in err or "deferred" in err for _,err in errors),
                      bill_hold=int(document_hold))

@@ -79,8 +79,21 @@ def ocr_page(path,n,scale,psm):
         key=tuple(word[k] for k in ("block_num","par_num","line_num"))
         lines.setdefault(key,[]).append(word["text"])
         scores.append(float(word["conf"]))
-    if not scores or sum(scores)/len(scores)<80:raise ValueError("low OCR confidence")
-    return "\n".join("".join(tokens) for tokens in lines.values())
+    if not scores:return "",0
+    return "\n".join("".join(tokens) for tokens in lines.values()),sum(scores)/len(scores)
+
+
+def reconcile(readings,confidence,size):
+    """Keep independent readings private. Distinguish a file match from a row match."""
+    if len(readings)!=2 or any(t.count("\f")!=size or not t.endswith("\f") for t in readings):
+        raise ValueError("incomplete OCR")
+    for left,right in zip(*(value.split("\f")[:-1] for value in readings)):
+        if not clean(left) or not clean(right):raise ValueError("empty OCR")
+    if confidence>=80 and readings[0]==readings[1] and re.search("[一-龠]",readings[0]):
+        return dict(method="ocr-consensus",text=readings[0],pageCount=size)
+    # Only keep text locally, for independent comparison with official metadata.
+    return dict(method="ocr-review",text=readings[0],alternate=readings[1],
+                confidence=confidence,pageCount=size)
 
 
 def read_pdf(data,label):
@@ -100,16 +113,23 @@ def read_pdf(data,label):
             if size>12:raise ValueError("scan over page budget")
             with CPU:
                 readings=[]
+                scores=[]
+                first=[]
                 for scale,psm in ((2700,6),(2900,4)):
                     parts=[]
                     for n in range(1,size+1):
                         if time.monotonic()>=END:raise ValueError("OCR budget")
-                        parts.append(ocr_page(file,n,scale,psm))
+                        value,score=ocr_page(file,n,scale,psm)
+                        if n==1:
+                            if score<60:raise ValueError("low OCR confidence")
+                            first.append(score)
+                        parts.append(value)
+                        scores.append(score)
                     readings.append("\f".join(parts)+"\f")
-                if readings[0]!=readings[1]:
-                    raise ValueError("OCR disagreement")
-                if not re.search("[一-龠]",readings[0]):raise ValueError("no Japanese text")
-                return dict(method="ocr-consensus",text=readings[0],pageCount=size)
+                if min(scores)<60:
+                    return dict(method="ocr-reference",text=readings[0],alternate=readings[1],
+                                confidence=min(first),pageCount=size)
+                return reconcile(readings,min(scores),size)
         result=dict(method="text",text=text,pageCount=size)
         header=clean(text[:650])
         if (size<=14 and AGENDA.search(header) and re.search(r"議案番号|議案件名|番号.{0,15}(?:件名|議案名|議案等)",header)

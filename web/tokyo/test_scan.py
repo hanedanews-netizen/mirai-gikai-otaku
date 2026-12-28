@@ -1,8 +1,8 @@
 import unittest
 from unittest.mock import patch
 from bs4 import BeautifulSoup
-from daily import document, parse_tables, NOW, pdf_rows
-from documents_scan import expand_table, read_pdf
+from daily import CODES, batch, scan_evidence, document, parse_tables, NOW, pdf_rows
+from documents_scan import reconcile, expand_table, read_pdf
 
 YEAR=NOW.year
 SESSION=f"{YEAR}年第1回定例会"
@@ -55,9 +55,38 @@ class Tables(unittest.TestCase):
 
     def test_disagreement(self):
         with patch("documents_scan.command",side_effect=["Pages: 1","\f"]),patch(
-                "documents_scan.ocr_page",side_effect=["子育て支援条例 可決","子育て支援条例 否決"]):
-            with self.assertRaisesRegex(ValueError,"OCR disagreement"):
-                read_pdf(b"%PDF test %%EOF","議案")
+                "documents_scan.ocr_page",side_effect=[("子育て支援条例 可決",90),("子育て支援条例 否決",90)]):
+            scan=read_pdf(b"%PDF test %%EOF","議案")
+            with self.assertRaises(ValueError):document(scan,"13111")
+
+    def test_reference_only(self):
+        p=dict(method="ocr-review",pageCount=1,url="https://example.org/file",
+               text=SESSION+"議案一覧\n可決\f",alternate=SESSION+"議案一覧\n否決\f",confidence=88)
+        raw=dict(pages=[dict(links={p["url"]:SESSION+"議案一覧"})])
+        self.assertEqual(scan_evidence(p,raw),(SESSION,"議案一覧"))
+        with self.assertRaises(ValueError):document(p,"13111")
+        self.assertIsNone(scan_evidence({**p,"alternate":"別の議会\f"},raw))
+
+    def test_ignore_page_counter_not_content(self):
+        text=SESSION+"議案一覧\n全1件\n議案番号件名\n議案第1号保育施設条例の改正について"
+        p=dict(pdf=True,url="https://example.org",method="ocr-review",text=text+"\n-1-\f",
+               alternate=text+"\n1ページ\f",pageCount=1,confidence=93)
+        self.assertEqual(document(p,"13111")["rows"][0][2],"")
+        with self.assertRaises(ValueError):document({**p,"alternate":p["alternate"].replace("改正","廃止")},"13111")
+        with self.assertRaises(ValueError):document({**p,"method":"ocr-reference"},"13111")
+
+    def test_official_session_required(self):
+        text=SESSION+"議案一覧\n全1件\n議案番号件名\n議案第1号保育施設条例の改正について\f"
+        pages=[dict(url=u) for u in CODES["13111"]]
+        url=pages[0]["url"]+"agenda.pdf"
+        pages[0]["links"]={url:SESSION+"議案一覧"}
+        pages.append(dict(url=url,pdf=True,**reconcile([text,text],79.999,1)))
+        raw=dict(code="13111",pages=pages,remaining=False,errors=[])
+        with self.assertRaises(ValueError):batch(raw,"13111")
+        pages[-1]=dict(url=url,pdf=True,**reconcile([text,text],93,1))
+        self.assertEqual(len(batch(raw,"13111")),1)
+        pages[0]["links"][url]=SESSION.replace("第1","第2")+"議案一覧"
+        with self.assertRaises(ValueError):batch(raw,"13111")
 
     def test_grid(self):
         p=dict(url="https://example.org",pdf=True,method="text",pageCount=1,
