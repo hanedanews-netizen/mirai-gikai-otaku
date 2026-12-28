@@ -110,7 +110,10 @@ def read_pdf(data,label):
             raise ValueError("incomplete PDF pages")
         scan=any(len(re.findall("[一-龠ぁ-んァ-ン]",p))<10 or "�" in p for p in pages[:-1])
         if scan:
-            if size>12:raise ValueError("scan over page budget")
+            # A complete binary can coexist with unsupported text. Never extract
+            # a partial set of bills or a source title from an unreadable file.
+            held=dict(method="unreadable",pageCount=size,text="")
+            if size>12:return {**held,"reason":"page_limit"}
             with CPU:
                 readings=[]
                 scores=[]
@@ -118,10 +121,10 @@ def read_pdf(data,label):
                 for scale,psm in ((2700,6),(2900,4)):
                     parts=[]
                     for n in range(1,size+1):
-                        if time.monotonic()>=END:raise ValueError("OCR budget")
+                        if time.monotonic()>=END:return {**held,"reason":"budget"}
                         value,score=ocr_page(file,n,scale,psm)
                         if n==1:
-                            if score<60:raise ValueError("low OCR confidence")
+                            if score<60:return {**held,"reason":"confidence"}
                             first.append(score)
                         parts.append(value)
                         scores.append(score)
@@ -132,6 +135,8 @@ def read_pdf(data,label):
                 return reconcile(readings,min(scores),size)
         result=dict(method="text",text=text,pageCount=size)
         header=clean(text[:650])
+        if size==1 and len(text)<8000 and re.search(r"議案目録|提出議案一覧|議案件名表|議案一覧|付議事件表",header):
+            result["rawOrder"]=command(["pdftotext","-raw",str(file),"-"])
         if (size<=14 and AGENDA.search(header) and re.search(r"議案番号|議案件名|番号.{0,15}(?:件名|議案名|議案等)",header)
                 and not re.search("だより|会議録|議事録",header)):
             with CPU:

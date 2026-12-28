@@ -20,8 +20,8 @@ CODES = json.loads((ROOT/"councils.json").read_text())
 RESULTS = {"原案可決":"enacted","可決":"enacted","否決":"rejected","原案否決":"rejected",
            "審議中":"introduced","継続審査":"introduced","提出予定":"preparing"}
 RESULTS.update({label:label for label in EXPLICIT})
-NUMBER = r"(?:(?:議案|議)[0-9]{1,4}|第[0-9]{1,4}号議案|(?:発議|承認|会|報告議案)第[0-9]{1,4}号|発委第[0-9]{1,4}号|(?:(?:市長|町長|村長|区長|知事|議員|委員会)?(?:提出)?議案|議)?第[0-9]{1,4}号)"
-SESSION = r"(?:令和[0-9]{1,2}|20[0-9]{2})年(?:第[0-9]{1,2}回(?:\([0-9]{1,2}月\))?[^第年月]{0,18}?|(?:[1-9]|1[012])月)(?:定例会|臨時会|定例議会|臨時議会)"
+NUMBER = r"(?:(?:議案|議)[0-9]{1,4}|第[0-9]{1,4}号議案|(?:発議|承認|会|報告議案|専決|委員会|議員)第[0-9]{1,4}号|発委第[0-9]{1,4}号|(?:(?:市長|町長|村長|区長|知事|議員|委員会)?(?:提出)?議案|議)?第[0-9]{1,4}号)"
+SESSION = r"(?:令和[0-9]{1,2}|20[0-9]{2})年(?:第[0-9]{1,2}回(?:\([0-9]{1,2}月\)|[0-9]{1,2}月)?[^第年月]{0,18}?|(?:[1-9]|1[012])月)(?:定例会|臨時会|定例議会|臨時議会|通常会議|定例月会議|(?<=月)会議)"
 HEAD = {"議案番号","番号","議案第","議案の番号","議案番号等","議案等番号","議案等の番号","議案No.","議案番号・種別"}
 NAME = {"議案名","件名","議案件名","議案の名称","議題","案名","議事事件","議案件名等","議案等の件名","議案等の名称","議案等名","議案等","議案の件名","議案の題名","議案名称","議件名","題名","事件名","付議事件名","議案等件名","案件名","議件","件名・題名"}
 STATE = {"議決結果","採決結果","審議結果","結果","審議状況","議決の結果","本会議議決結果","本会議の結果","本会議採決結果","議決等の結果","採決の結果","議決・採決結果","議決状況","議決区分","議決内容","審議の結果","議決結果等"}
@@ -66,12 +66,12 @@ def strip_attachment(value):
     return re.sub(r"[（(【\[]PDF(?:形式|ファイル)?[:・/]?[0-9.,]+(?:キロバイト|メガバイト|KB|MB)[）)】\]]$","",value,flags=re.I)
 
 
-def parse_tables(tables):
+def parse_tables(tables,*,titles_only=False):
     rows=[]
     for table in tables:
         if not table:continue
         head,body=headers(table)
-        if any(re.search("委員会|委員長|審査結果",cell) for row in table[:len(table)-len(body)] for cell in row):
+        if not titles_only and any(re.search("委員会|委員長|審査結果",cell) for row in table[:len(table)-len(body)] for cell in row):
             raise ValueError("committee vote")
         if not head:continue
         def col(options):
@@ -79,8 +79,8 @@ def parse_tables(tables):
             if len(matches)!=1:raise ValueError("ambiguous header")
             return matches[0]
         no,name=col({"議案番号"} if "議案番号" in head else HEAD),col(NAME)
-        state=col(STATE) if STATE.intersection(head) else None
-        if state is None and any(re.search("結果|議決内容|議決状況",h) for h in head):
+        state=col(STATE) if not titles_only and STATE.intersection(head) else None
+        if not titles_only and state is None and any(re.search("結果|議決内容|議決状況",h) for h in head):
             raise ValueError("unclear decision header")
         if not body:raise ValueError("empty table")
         last=""
@@ -135,6 +135,20 @@ def counted_rows(text,ocr=False):
     return rows
 
 
+def short_list(page,text):
+    """One-page, titles-only catalogs with explicit sequential row numbers."""
+    if page.get("pageCount")!=1 or not page.get("rawOrder"):return []
+    if norm(text)!=norm(page["rawOrder"]):return []
+    lines=[norm(line) for line in text.splitlines() if norm(line)]
+    if not lines or not re.fullmatch(SESSION+r"(?:議案目録|提出議案一覧|議案件名表|議案一覧|付議事件表)",lines[0]):return []
+    result=[]
+    for n,line in enumerate(lines[1:],1):
+        m=re.fullmatch(r"([0-9]+)[.、]?(議案第[0-9]{1,4}号)(.+)",line)
+        if not m or int(m[1])!=n or re.search("否決|可決|同意$|承認$|議案第|…",m[3]):return []
+        result.append([m[2],m[3],""])
+    return result
+
+
 def pdf_rows(page):
     if page.get("method") not in ("text","ocr-consensus"):return []
     text=unicodedata.normalize("NFKC",page["text"])
@@ -157,7 +171,7 @@ def pdf_rows(page):
             totals=re.findall(r"(?:合計|全)(\d+)件",flat)
             if totals and totals!=[str(len(rows))]:raise ValueError("PDF total")
             return rows
-    return counted_rows(text)
+    return counted_rows(text) or short_list(page,text)
 
 
 def scan_evidence(page,raw):
@@ -202,21 +216,43 @@ def verified_scan(page):
     return {**page,"method":"ocr-consensus"}
 
 
-def document(page,code):
+def meeting_text(value):
+    """Accept paired era/calendar dates only when they agree."""
+    def pair(match):
+        if int(match[1])+2018!=int(match[2]):raise ValueError("year conflict")
+        return "令和"+match[1]+"年"
+    value=re.sub(r"令和([0-9]{1,2})年?\((20[0-9]{2})年?\)年?",pair,norm(value))
+    return re.sub(r"年】([0-9]{1,2}月(?:通常)?会議)",r"年\1",value)
+
+
+def context(page):
+    return " ".join(norm(t) for t in [page.get("title",""),*page.get("heading",[]),*page.get("captions",[])])
+
+
+def html_meeting(page):
+    texts=[page.get("title",""),*page.get("heading",[]),*page.get("captions",[])]
+    found={m for text in texts for m in re.findall(SESSION,meeting_text(text))}
+    if len(found)>1:raise ValueError("ambiguous session")
+    return next(iter(found),None)
+
+
+def document(page,code,*,titles_only=False):
+    if page.get("method")=="unreadable":raise ValueError("unreadable PDF")
     page=verified_scan(page)
 
     title=page.get("title","") if not page.get("pdf") else norm(page.get("text","")[:150])
-    meetings=list(dict.fromkeys(re.findall(SESSION,title)))
-    if not meetings and page.get("tables"):
-        headings=page.get("heading",[])
-        meetings=list(dict.fromkeys(re.findall(SESSION," ".join(headings))))
-        if len(meetings)==1:title+=" "+meetings[0]
+    if page.get("pdf"):
+        meetings=list(dict.fromkeys(re.findall(SESSION,meeting_text(title))))
+    else:
+        session=html_meeting(page) if page.get("tables") or re.search("議案|議決|採決|審議結果",title) else None
+        meetings=[session] if session else []
     labelled=any(t and any(c in HEAD for c in t[0]) and any(c in NAME for c in t[0])
                  for t in page.get("tables",[]))
     if len(meetings)!=1 and labelled:raise ValueError("missing or ambiguous session")
     if len(meetings)!=1 or not (labelled or re.search("議案|議決|採決|審議結果",title)):return
-    if re.search(r"速報|結果(?:表)?(?:予[定想]|\(案\))",title):raise ValueError("provisional")
-    if re.search("委員会|委員長|審査報告",title+" ".join(page.get("heading",[]))):
+    evidence=title if page.get("pdf") else context(page)
+    if re.search(r"速報|結果(?:表)?(?:予[定想]|\(案\))",evidence):raise ValueError("provisional")
+    if re.search("委員会|委員長|審査報告",evidence):
         raise ValueError("committee document")
     if page.get("more"):raise ValueError("pagination")
     session=meetings[0]
@@ -226,13 +262,13 @@ def document(page,code):
         if len(months)!=1:return
         year-=int(next(iter(months)))<4
     if not 2022<=year<=NOW.year:return
-    rows=pdf_rows(page) if page.get("pdf") else parse_tables(page.get("tables",[]))
+    rows=pdf_rows(page) if page.get("pdf") else parse_tables(page.get("tables",[]),titles_only=titles_only)
     if not rows:
         if page.get("pdf") or re.search("一覧|議決結果|審議結果|採決結果",title):
             raise ValueError("unreadable agenda")
         return
     if not page.get("pdf"):
-        totals=[int(x) for h in page.get("heading",[]) for x in re.findall(r"(?:全|合計)([0-9]+)件",h)]
+        totals=[int(x) for x in re.findall(r"(?:全|合計)([0-9]+)件",evidence)]
         if totals and set(totals)!={len(rows)}:raise ValueError("HTML count")
     if len(rows)>600 or len(set(r[0] for r in rows))!=len(rows):raise ValueError("numbers")
     for number,name,result in rows:
@@ -240,6 +276,8 @@ def document(page,code):
             raise ValueError("bad bill")
         if re.search(r"[<>\x00-\x1f�…]|\.\.\.|(?:PDF|ダウンロード|ファイルサイズ)",name,re.I):
             raise ValueError("truncated or link")
+    if titles_only:
+        rows=[[number,title,""] for number,title,_ in rows]
     return dict(url=page["url"],year=year,session=session,rows=rows)
 
 def complete_pages(raw,code):
@@ -254,22 +292,58 @@ def complete_pages(raw,code):
         if u.scheme!="https" or u.netloc not in hosts or u.username:raise ValueError("untrusted")
     return pages
 
-def batch(raw,code):
+def batch(raw,code,*,titles_only=False):
     result=[]
     for p in complete_pages(raw,code):
-        d=document(p,code)
+        d=document(p,code,titles_only=titles_only)
         if d and p.get("method","").startswith("ocr-"):
             evidence=scan_evidence(p,raw)
             if not evidence or evidence[0]!=d["session"]:raise ValueError("OCR metadata conflict")
         if d:result.append(d)
     return result
 
+CATALOG_KIND=re.compile(r"提出予定議案|議案等の?議決結果|議決結果|採決結果|審議結果|議案(?:等)?一覧|議案件名|提出議案|付議事件|審議案件|議案の概要")
+
+
+def html_source(page):
+    """Identify a complete official table page, without promoting individual rows."""
+    if not page.get("tables") or page.get("more"):return None
+    title=context(page)
+    totals={int(x) for x in re.findall(r"(?:全|合計)([0-9]+)件",title)}
+    if totals:
+        try:
+            if totals!={len(parse_tables(page["tables"],titles_only=True))}:return None
+        except ValueError:return None
+    if re.search(r"委員会|委員長|速報|審査報告|結果(?:表)?(?:予[定想]|\(案\))",title):return None
+    kind=CATALOG_KIND.search(title)
+    try:session=html_meeting(page)
+    except ValueError:return None
+    if not session or not kind:return None
+    for t in page["tables"]:
+        if not t:continue
+        try:head,body=headers(t)
+        except ValueError:continue
+        if not NAME.intersection(head) or not body:continue
+        if not all(len(row)==len(head) for row in body):return None
+        if any(any(re.fullmatch(NUMBER,strip_attachment(c)) for c in row) for row in body):
+            return session,kind[0]
+    return None
+
+
 def official_records(raw,code):
     # The publication unit here is the official file, independent of extracted rows.
     records=[]
     if code in ("13107","13118"):return records
     for page in complete_pages(raw,code):
-        if not page.get("pdf"):continue
+        if not page.get("pdf"):
+            identity=html_source(page)
+            if identity:
+                session,kind=identity
+                year=int(re.search(r"\d+",session)[0])+(2018 if session.startswith("令和") else 0)
+                if 2022<=year<=NOW.year:
+                    records.append(dict(year=year,url=page["url"],title=session+"・"+kind,
+                                        topics="",checked=raw["checked"][:10]))
+            continue
         if page.get("method") in ("ocr-consensus","ocr-review","ocr-reference"):
             identity=scan_evidence(page,raw)
             if identity:
@@ -405,6 +479,7 @@ def main(folder,portal,version):
         raw={}
         before=copy.copy(counts)
         document_hold=False
+        title_pass=False
         try:
             raw=json.loads((folder/(code+".json")).read_text())
             records=official_records(raw,code)
@@ -412,10 +487,20 @@ def main(folder,portal,version):
             try:
                 docs=batch(raw,code)
                 new=merge(copy.deepcopy(new),docs,raw["checked"][:10])
-            except ValueError:
-                if not records:raise
-                docs=[]
+            except ValueError as exc:
                 document_hold=True
+                docs=[]
+                # Only the decision column is optional for name indexing.
+                # Re-check all pages and rows from scratch. Do not downgrade existing bills.
+                if str(exc) in ("unknown decision","unclear decision header","committee vote","inconsistent result"):
+                    try:
+                        names=batch(raw,code,titles_only=True)
+                        new=merge(copy.deepcopy(new),names,raw["checked"][:10])
+                        docs=names
+                        title_pass=bool(names)
+                    except ValueError:
+                        pass
+                if not docs and not records:raise
                 print(code,"bill extraction held")
             if new!=w:
                 saved[code]=w=new
@@ -433,9 +518,10 @@ def main(folder,portal,version):
                      ocr=sum(p.get("method")=="ocr-consensus" for p in pages),
                      ocr_source=sum(bool(scan_evidence(p,raw)) for p in pages),
                      ocr_review=sum(p.get("method") in ("ocr-review","ocr-reference") for p in pages),
-                     ocr_hold=sum("OCR" in err or "scan over" in err for _,err in errors),
+                     unreadable=sum(p.get("method")=="unreadable" for p in pages),
+                     ocr_hold=sum(p.get("method")=="unreadable" for p in pages)+sum("OCR" in err or "scan over" in err for _,err in errors),
                      restricted=sum("robots" in err or "deferred" in err for _,err in errors),
-                     bill_hold=int(document_hold))
+                     bill_hold=int(document_hold),titles_only=int(title_pass))
         stats.update(metrics)
         outcome=next(iter(counts-before))
         print("COUNCIL",code,outcome,json.dumps(metrics,separators=(",",":")))

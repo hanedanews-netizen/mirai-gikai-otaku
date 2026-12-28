@@ -94,7 +94,7 @@ def collect(code):
                 if len(data)>12582912:
                     raise ValueError("size limit")
             return bytes(data)
-    while queue and len(seen)<(32 if AUTO else 18):
+    while queue and len(seen)<(48 if AUTO else 18):
         queue.sort(key=lambda row:row[0])
         priority,url,label=queue.pop(0)
         if url in seen or not allowed(url):continue
@@ -120,6 +120,7 @@ def collect(code):
             soup=BeautifulSoup(body,"html.parser")
             if AUTO:
                 item["tables"]=[expand_table(table) for table in soup.select("table") if not table.find("table") and re.search("議案|議決|採決|議事事件|議題|件名|審議結果",clean(table.get_text()))]
+                item["captions"]=[clean(t.get_text())[:140] for t in soup.select("caption")]
                 item["heading"]=[clean(h.get_text())[:150] for h in soup.select("h1,h2")[:10]]
                 item["merged"]=any(t.select_one("[rowspan],[colspan]") for t in soup.select("table") if "議案" in t.get_text())
                 item["more"] = any(clean(a.text) in ("次へ","次のページ","次ページ") for a in soup.select("a[href]"))
