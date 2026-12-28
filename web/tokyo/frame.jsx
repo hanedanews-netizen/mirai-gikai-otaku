@@ -1,3 +1,4 @@
+import { Reading } from "./tools";
 import regions from "./regions.json";
 import Head from "next/head";
 import Link from "next/link";
@@ -8,13 +9,13 @@ export default function Frame({ ward, pref = ward?.code.slice(0,2), children }) 
       <Head>
         <title>{title} | 羽田ゆきまさ版</title>
       </Head>
-      <header>
+      <a className="skip" href="#main">本文へ移動</a><header>
         <Link href="/">
           <b>羽</b> 羽田ゆきまさ版 <strong>みらい議会</strong>
         </Link>
         {pref && <Link href={ward ? "/" + pref + "/" : "/"}>← {ward ? regions[pref] + "一覧" : "都道府県一覧"}</Link>}
       </header>
-      <main>
+      <main id="main" tabIndex={-1}>
         <section className="hero">
           <div>
             <small>{ward ? (ward.code.endsWith("000") ? "都道府県議会" : regions[pref]) + "　/　" + ward.code : pref ? "都道府県コード　" + pref : "全国47都道府県"}</small>
@@ -43,7 +44,7 @@ export default function Frame({ ward, pref = ward?.code.slice(0,2), children }) 
             />
           </svg>
         </section>
-        {children}
+        <Reading />{children}
       </main>
     </>
   );

@@ -112,6 +112,9 @@ with sync_playwright() as automation:
         else:
             assert page.locator("details").count() == 0
         for label,status in [("審議中","introduced"),("提出予定","preparing")]:
+            if not any(x["status"]==status for x in ward["bills"]):
+                assert not page.get_by_role("button", name=label).count()
+                continue
             page.get_by_role("button", name=label).click()
             assert page.locator("details").count()==min(20,sum(x["status"]==status for x in ward["bills"]))
         page.get_by_role("button", name="最新順").click()

@@ -44,7 +44,7 @@ def verify():
             assert props["names"] == [[refs[t["source"]], t["number"], t["name"]] for t in w.get("titleIndex",[])]
             for b in w["bills"] + w.get("titleIndex",[]):
                 year = w["sources"][refs[b["source"]]]["year"]
-                expected[year, code, b["number"], b["name"], b["source"]] += 1
+                expected[year, code, b["number"], b["name"], b["source"],b.get("status","candidate")] += 1
             end = props["endYear"]
             years = list(range(end, end-5, -1))
             buttons = detail.select(".years button")
@@ -63,7 +63,15 @@ def verify():
             assert [b["year"] for b in bills]==sorted((b["year"] for b in bills), reverse=True), code
             if not w["sources"]:assert "未収録" in detail.select_one(".notice").text
             seen.add(code)
-    assert expected == Counter((y,c,n,t,index["urls"][i]) for y,c,n,t,i in index["rows"])
+    assert expected == Counter((y,c,n,t,index["urls"][i],k) for y,c,n,t,i,k in index["rows"])
+    regional=Counter()
+    for pref in regions:
+        part=json.loads((root/"out/regions"/(pref+".json")).read_text())
+        assert part["councils"]=={k:v for k,v in index["councils"].items() if k.startswith(pref)}
+        for y,c,n,t,i,k in part["rows"]:
+            assert c.startswith(pref)
+            regional[y,c,n,t,part["urls"][i],k]+=1
+    assert regional==expected
     assert seen == set(codes) and len(seen)==1788
     print(f"Verified {len(regions)} prefectures and {len(codes)} councils")
 

@@ -388,3 +388,13 @@ footer nav a { overflow-wrap: anywhere; }
   padding-top: 14px;
   border-top: 1px solid #dae0ea;
 }
+
+.skip {position:absolute;left:-9999px}
+.skip:focus {left:1rem;top:1rem;background:white;padding:1rem;z-index:5}
+.utilities {display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.utilities button,.utilities select {font:inherit;font-size:14px;background:#f2f6ff;color:#193c77;border:1px solid #bccde6;border-radius:8px;padding:7px 10px;max-width:100%}
+.utilities button[aria-pressed=true],.utilities button:hover {background:#204b91;color:white}
+.reading {margin-bottom:24px}
+.reading dt {font-weight:bold}
+.large main :is(p,button,input,select,span,small,a,summary,strong,dt,dd) {font-size:1.24rem!important;line-height:1.85;overflow-wrap:anywhere}
+.large main .bar {flex-wrap:wrap}

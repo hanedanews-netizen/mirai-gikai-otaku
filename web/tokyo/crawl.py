@@ -6,7 +6,9 @@ from urllib.parse import urljoin, urlsplit, urldefrag, urlencode
 from urllib.robotparser import RobotFileParser
 from zoneinfo import ZoneInfo
 
+import os
 import requests
+AUTO = os.getenv("GIKAI_DAILY") == "1"
 from pdf_review import extract
 from bs4 import BeautifulSoup
 
@@ -37,7 +39,9 @@ def collect(code):
     robots, seen, errors, pages = {}, set(), [], []
     queue = [(0,x,"入口") for x in urls]
     archive=json.loads((ROOT/code/"ward.json").read_text())
-    queue.extend((0,s["url"],s["title"]) for s in archive["sources"][:2])
+    queue.extend((0,s["url"],s["title"]) for s in archive["sources"][:2] if not AUTO or recent(clean(s["title"])))
+    if AUTO:
+        queue.extend((0,b["source"],"未決") for b in archive["bills"] if b["status"] in ("preparing","introduced"))
     def allowed(url):
         p=urlsplit(url)
         return p.scheme=="https" and p.netloc in hosts and not p.username
@@ -55,6 +59,7 @@ def collect(code):
             raise ValueError("robots excluded")
         time.sleep(max(1,bot.crawl_delay(UA) or bot.crawl_delay("*") or 0))
         with session.get(url,timeout=17,stream=True,allow_redirects=False) as r:
+            if AUTO and r.status_code != 200:raise ValueError("HTTP "+str(r.status_code))
             if r.is_redirect:
                 raise ValueError("redirect")
             r.raise_for_status()
@@ -77,13 +82,19 @@ def collect(code):
                 previous=ROOT/"fingerprints.json"
                 known=json.loads(previous.read_text()) if previous.exists() else {}
                 fingerprint=hashlib.sha256(json.dumps({"url":url,"pdf":True,"digest":item["digest"]},sort_keys=True).encode()).hexdigest()
-                if known.get(hashlib.sha256(url.encode()).hexdigest())!=fingerprint:
-                    item["method"], item["text"]=extract(body)
+                if AUTO or known.get(hashlib.sha256(url.encode()).hexdigest())!=fingerprint:
+                    item["method"], item["text"]=extract(body, scan=not AUTO)
                     if not item["text"].strip():
                         raise ValueError("PDF text unavailable")
                 pages.append(item)
                 continue
+            if AUTO and not re.search(br"</html\s*>", body, re.I):
+                raise ValueError("incomplete HTML")
             soup=BeautifulSoup(body,"html.parser")
+            if AUTO:
+                item["tables"] = [[[clean(c.get_text(" ",strip=True)) for c in tr.find_all(["th","td"],recursive=False)]
+                    for tr in table.select("tr")] for table in soup.select("table") if not table.find("table")]
+                item["more"] = any(clean(a.text) in ("次へ","次のページ","次ページ") for a in soup.select("a[href]"))
             if code=="13402" and url.endswith("/php/press.php"):
                 item.update(title="広報あおがしま", links={}, rows=[], notices=[])
                 for a in soup.select('a[href]'):
@@ -103,6 +114,8 @@ def collect(code):
                 dest=urldefrag(urljoin(url,a["href"]))[0]
                 t=clean(a.get_text(strip=True) or "".join(i.get("alt","") for i in a.select("img")))
                 if not t or len(t)>155 or not allowed(dest) or not recent(t) or EXCLUDE.search(t):continue
+                if AUTO and (re.search("だより|会議録|議事録|議会報|議会の動き|中継",t)
+                             or re.search(r"令和"+str(NOW.year-2019)+"年",t) and NOW.month>3):continue
                 if archive.get("municipal") and t in {"議会","市議会","町議会","村議会",archive["name"]+"議会","議会事務局"}:
                     rank=1
                 elif PENDING.search(t) or 'yoteianken' in dest:
@@ -142,12 +155,15 @@ def collect(code):
         except Exception as e:
             pages[:] = [p for p in pages if p["url"] != url]
             errors.append([url,str(e)[:150]])
-    return dict(code=code,checked=NOW.isoformat(timespec="seconds"),pages=pages,errors=errors)
+    return dict(code=code,remaining=any(u not in seen and allowed(u) for _,u,_ in queue),checked=NOW.isoformat(timespec="seconds"),pages=pages,errors=errors)
 
 if __name__=="__main__":
     out=Path(sys.argv[1])
     out.mkdir(parents=True,exist_ok=True)
-    with concurrent.futures.ThreadPoolExecutor(8) as pool:
-        for data in pool.map(collect,SEEDS):
+    with concurrent.futures.ThreadPoolExecutor(32 if AUTO else 8) as pool:
+        tasks={pool.submit(collect,code) for code in SEEDS}
+        for task in concurrent.futures.as_completed(tasks):
+            tasks.remove(task)
+            data=task.result()
             (out/(data["code"]+".json")).write_text(json.dumps(data,ensure_ascii=False))
             print(data["code"],len(data["pages"]),len(data["errors"]),flush=True)

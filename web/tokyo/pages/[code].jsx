@@ -1,4 +1,5 @@
-import { useMemo, useState } from "react";
+import { Actions, Tags, Theme, themeMatch, kindLabel, readLink } from "../tools";
+import { useEffect, useMemo, useState } from "react";
 import Frame from "../frame";
 import { codes, loadWard, directory } from "../data";
 import regions from "../regions.json";
@@ -69,7 +70,7 @@ function Council({ ward, entries, names, endYear, fiscal }) {
   );
   const titles = useMemo(() => [...entries, ...names]
     .sort((a,b) => a[0]-b[0])
-    .map(([id, number, name]) => ({...ward.sources[id], number, name})), [entries, names, ward]);
+    .map(([id, number, name,, ,status]) => ({...ward.sources[id], number, name,status:status||"candidate"})), [entries, names, ward]);
   const [q, set] = useState("");
   const [group, select] = useState("all");
   const recentYears = Array.from({ length: 5 }, (_, i) => endYear - i);
@@ -83,10 +84,24 @@ function Council({ ward, entries, names, endYear, fiscal }) {
   const latest = ward.sources.find(s => recentYears.includes(s.year));
   const defaultView = records.some(b => b.year === latest?.year) ? "bills" : "sources";
   const [view, show] = useState(defaultView);
+  const [theme, pick] = useState("");
+  const [target, focus] = useState("");
+  useEffect(()=>{
+    function restore(){
+      const x=readLink();
+      if(!x.view)return;
+      if(["names","sources","bills"].includes(x.view)) show(x.view);
+      set(x.q||"");choose(years.includes(+x.year)?+x.year:0);
+      select(BILL_STATUS_GROUPS.includes(x.group)?x.group:"all");
+      pick(x.theme||"");focus(x.target||"");expand(20);
+    }
+    restore();window.addEventListener("hashchange",restore);
+    return ()=>window.removeEventListener("hashchange",restore);
+  },[]);
   const bills = view === "bills";
   const searching = view === "names";
   const words = q.normalize("NFKC").trim().split(/\s+/);
-  const matches = searching ? titles.filter(t => inYear(t) &&
+  const matches = searching ? titles.filter(t => inYear(t) && themeMatch(t.name,theme) && (!target || target===JSON.stringify([t.url,t.number,t.name])) &&
     words.every(w => (t.number+t.name).normalize("NFKC").replace(/\s/g,"").includes(w))) : [];
   const query = ["site:"+new URL(ward.url).hostname, ward.name, "議案", year ? "令和"+(year-2018)+suffix : "", q].join(" ");
   const covered = new Set((bills ? records : searching ? titles : ward.sources).map(x => x.year));
@@ -102,6 +117,7 @@ function Council({ ward, entries, names, endYear, fiscal }) {
     (s.title + s.topics).normalize("NFKC").includes(q.normalize("NFKC").trim()),
   );
   function reset() {
+    focus("");pick("");
     select("all");
     expand(20);
     set("");
@@ -132,7 +148,7 @@ function Council({ ward, entries, names, endYear, fiscal }) {
           <button
             type="button"
             aria-pressed={searching}
-            onClick={() => { show("names"); select("all"); expand(20); }}
+            onClick={() => { focus(""); show("names"); select("all"); expand(20); }}
           >
             議案名検索
           </button>
@@ -148,6 +164,11 @@ function Council({ ward, entries, names, endYear, fiscal }) {
           </button>
         </nav>
       </div>
+      <div className="utilities" aria-label="収録内容">
+        {titles.length>0 && <small>議案名 {titles.length}件</small>}
+        {records.some(r=>["enacted","rejected"].includes(r.status)) && <small>議決結果あり</small>}
+        {ward.sources.some(s=>/\.pdf(?:$|[?#])/i.test(s.url)) && <small>PDF資料あり</small>}
+      </div>
       <nav aria-label="最新の状況" className="current">
         <button
           type="button"
@@ -160,7 +181,7 @@ function Council({ ward, entries, names, endYear, fiscal }) {
         >
           最新順
         </button>
-        {["deliberating", "waiting"].map((k) => (
+        {["deliberating", "waiting"].filter(k=>countByStatusGroup(inProgress)[k]>0).map((k) => (
           <button
             type="button"
             key={k}
@@ -182,7 +203,7 @@ function Council({ ward, entries, names, endYear, fiscal }) {
               title={y && !available.has(y) ? "資料未収録" : undefined}
               onClick={() => {
                 if (bills && !records.some(b => y ? b.year === y : recentYears.includes(b.year))) show("sources");
-                choose(y);
+                focus("");choose(y);
                 reset();
               }}
             >
@@ -237,11 +258,19 @@ function Council({ ward, entries, names, endYear, fiscal }) {
           }
           value={q}
           onChange={(e) => {
-            set(e.target.value);
+            focus("");set(e.target.value);
             expand(20);
           }}
         />
       </div>
+      <Actions params={{view,year,group,q,theme,target}} label={[ward.name,year||"直近5年",q,theme,labels[group]].filter(Boolean).join(" ")} />
+      {searching && titles.length>0 && <div className="utilities">
+        <Theme value={theme} onChange={v=>{focus("");pick(v);expand(20);}}/>
+        {target && <button onClick={()=>focus("")}>共有した議案の絞り込みを解除</button>}
+      </div>}
+      {ward.changes?.length>0 && <section><h3>更新履歴</h3>
+        {ward.changes.slice(0,5).map((x,i)=><p key={i}>{x.date}　{x.type}　<a href={x.url}>{x.title} ↗</a></p>)}
+        <a href={"/gikai/"+ward.code+"/feed.xml"}>この議会の更新を購読（Atom）</a></section>}
       {bills && !active && (
         <nav aria-label="審議状況">
           {BILL_STATUS_GROUPS.filter(
@@ -280,6 +309,7 @@ function Council({ ward, entries, names, endYear, fiscal }) {
               </p>
             )}
             <a href={b.source}>議会の原資料を見る ↗</a>
+            <Actions label={ward.name+" "+b.number+" "+b.name} source={b.source} params={{view:"names",year:b.year,target:JSON.stringify([b.source,b.number,b.name])}}/>
           </details>
         ))}
       {bills && results.length > limit && (
@@ -301,10 +331,11 @@ function Council({ ward, entries, names, endYear, fiscal }) {
             </a>（クリック時に検索語を送信）
           </p>
           {matches.slice(0,limit).map((t,i) => (
-            <a className="record name-hit" key={i} href={t.url}>
-              <small>{t.year}{suffix}　{t.title}</small>
-              <strong>{t.number} {t.name} ↗</strong>
+            <div key={i}><a className="record name-hit" href={t.url}>
+              <small>{t.year}{suffix}　{t.title}　{kindLabel[t.status]}</small>
+              <strong>{t.number} {t.name} ↗</strong><Tags name={t.name}/>
             </a>
+            <Actions label={ward.name+" "+t.number+" "+t.name} source={t.url} params={{view:"names",year:t.year,target:JSON.stringify([t.url,t.number,t.name])}}/></div>
           ))}
           {matches.length > limit && <button className="more" onClick={() => expand(limit+20)}>さらに表示</button>}
         </>

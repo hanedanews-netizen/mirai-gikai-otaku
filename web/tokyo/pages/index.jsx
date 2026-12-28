@@ -1,5 +1,6 @@
 import OtherSites from "../OtherSites";
-import { useState } from "react";
+import { Actions, Theme, Tags, themeMatch, readLink, kindLabel } from "../tools";
+import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/router";
 import Link from "next/link";
 import Frame from "../frame";
@@ -21,33 +22,48 @@ export function getStaticProps() {
     { name: "九州・沖縄", items: prefs.filter(p => p.id >= "40") },
   ];
   const end = new Date(Date.now()+9*3600000).getUTCFullYear();
-  return { props: { areas, total: all.length, end } };
+  return { props: { areas, total: all.length, end, early:new Date(Date.now()+9*3600000).getUTCMonth()<3 } };
 }
 
-export default function Home({ areas, total, end }) {
+export default function Home({ areas, total, end, early }) {
   const {basePath} = useRouter();
   const [data, loaded] = useState(null);
   const [query, search] = useState("");
   const [limit, expand] = useState(20);
   const [state, status] = useState("");
-  async function submit(e) {
-    e.preventDefault();
-    const q = new FormData(e.currentTarget).get("keyword").normalize("NFKC").trim();
-    search(q);
-    expand(20);
-    if (data || !q) return;
+  const [filters,change]=useState({pref:"",year:"",kind:"",theme:"",q:""});
+  const [active,run]=useState(null);
+  const request=useRef(0);
+  const edit=(k,v)=>change({...filters,[k]:v});
+  async function submit(x) {
+    const n=++request.current;
+    search(x.q.normalize("NFKC").trim());
+    expand(20);run(x);
+    if(data?.pref===x.pref){status("");return;}
     status("検索中…");
     try {
-      const response = await fetch(basePath+"/titles.json");
-      if (!response.ok) throw Error();
-      loaded(await response.json());
-      status("");
-    } catch { status("検索データを読み込めませんでした。もう一度お試しください。"); }
+      const response=await fetch(basePath+(x.pref?"/regions/"+x.pref+".json":"/titles.json"));
+      if(!response.ok)throw Error();
+      const value=await response.json();
+      if(n===request.current){loaded({...value,pref:x.pref});status("");}
+    } catch {if(n===request.current)status("検索データを読み込めませんでした。もう一度お試しください。");}
   }
+  useEffect(()=>{
+    function restore(){
+      const x=readLink();
+      if(x.search!=="1")return;
+      const f={pref:Object.hasOwn(regions,x.pref)?x.pref:"",q:x.q||"",year:x.year||"",kind:x.kind||"",theme:x.theme||""};
+      change(f);submit(f);document.getElementById("national")?.scrollIntoView();
+    }
+    restore();window.addEventListener("hashchange",restore);
+    return ()=>window.removeEventListener("hashchange",restore);
+  },[]);
   const terms = query.split(/\s+/);
-  const hits = data && query ? data.rows.filter(([year,code,no,name]) => {
+  const hits = data && active && data.pref===active.pref ? data.rows.filter(([year,code,no,name,,kind]) => {
+    const last=end-Number(["13107","13118"].includes(code)&&early);
+    if(year<last-4 || year>last || (active.year && +active.year!==year) || (active.kind && active.kind!==kind) || !themeMatch(name,active.theme)) return false;
     const text = ((code.endsWith("000") ? data.councils[code]+"議会" : regions[code.slice(0,2)]+data.councils[code])+no+name).normalize("NFKC").replace(/\s/g,"");
-    return year >= end-4 && year <= end && terms.every(t => text.includes(t));
+    return terms.every(t => text.includes(t));
   }) : [];
   return (
     <Frame>
@@ -70,18 +86,26 @@ export default function Home({ areas, total, end }) {
         </section>
       ))}
       <p className="notice">各都道府県のページから都道府県議会と市区町村議会を選べます。東京都の特別区は区ごとに、政令指定都市の行政区は市ごとに掲載しています。</p>
-      <h2>全地域の議案名をまとめて検索</h2>
+      <h2 id="national">全地域の議案名をまとめて検索</h2>
       <p className="notice">都道府県名・自治体名・議案名を空白で区切って検索できます。直近5年の収録分が対象です。議案名の候補も含みます。年は資料の掲載年・会期に基づき、提出年と異なる場合があります。未収録の自治体は各ページの「議案名検索」から公式サイトを外部検索できます。</p>
-      <form className="bar" onSubmit={submit}>
-        <input name="keyword" type="search" aria-label="全地域の議案名検索" placeholder="例　大田区 補正予算" />
+      <form onSubmit={e=>{e.preventDefault();submit(filters);}}>
+        <div className="utilities">
+          <select aria-label="地域" value={filters.pref} onChange={e=>edit("pref",e.target.value)}><option value="">全国</option>{Object.keys(regions).sort().map(c=><option key={c} value={c}>{regions[c]}</option>)}</select>
+          <select aria-label="年・年度" value={filters.year} onChange={e=>edit("year",e.target.value)}><option value="">直近5年</option>{Array.from({length:early?6:5},(_,i)=><option key={i} value={end-i}>{end-i}年・年度</option>)}</select>
+          <select aria-label="種別" value={filters.kind} onChange={e=>edit("kind",e.target.value)}><option value="">全種別</option>{Object.entries(kindLabel).map(([k,v])=><option value={k} key={k}>{v}</option>)}</select>
+          <Theme value={filters.theme} onChange={v=>edit("theme",v)}/>
+        </div>
+        <div className="bar">
+        <input value={filters.q} onChange={e=>edit("q",e.target.value)} name="keyword" type="search" aria-label="全地域の議案名検索" placeholder="例　大田区 補正予算" />
         <button type="submit" disabled={state==="検索中…"}>検索</button>
-      </form>
-      <p aria-live="polite">{state || (query && data && "「"+query+"」の検索結果　"+hits.length+"件")}</p>
-      {hits.slice(0,limit).map(([y,c,no,name,id],i) => (
-        <a key={i} className="record name-hit" href={data.urls[id]}>
-          <small>{y}{["13107","13118"].includes(c) ? "年度" : "年"}　{c.endsWith("000") ? data.councils[c]+"議会" : regions[c.slice(0,2)]+" "+data.councils[c]}</small>
-          <strong>{no} {name} ↗</strong>
-        </a>
+      </div></form>
+      <Actions params={{search:1,...filters}} label={[regions[filters.pref]||"全国",filters.year,kindLabel[filters.kind],filters.theme,filters.q].filter(Boolean).join(" ")} />
+      <p aria-live="polite">{state || (active && data && (query?"「"+query+"」の":"")+"検索結果　"+hits.length+"件")}</p>
+      {hits.slice(0,limit).map(([y,c,no,name,id,kind],i) => (
+        <div key={i}><a className="record name-hit" href={data.urls[id]}>
+          <small>{kindLabel[kind]}　{y}{["13107","13118"].includes(c) ? "年度" : "年"}　{c.endsWith("000") ? data.councils[c]+"議会" : regions[c.slice(0,2)]+" "+data.councils[c]}</small>
+          <strong>{no} {name} ↗</strong><Tags name={name}/>
+        </a><Actions code={c} source={data.urls[id]} label={data.councils[c]+" "+no+" "+name} params={{view:"names",year:y,target:JSON.stringify([data.urls[id],no,name])}}/></div>
       ))}
       {hits.length>limit && <button className="more" onClick={()=>expand(limit+20)}>さらに表示</button>}
       <OtherSites areas={areas} />

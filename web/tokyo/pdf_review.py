@@ -3,7 +3,7 @@ from pathlib import Path
 import os, subprocess, tempfile, re
 
 
-def extract(data):
+def extract(data, scan=True):
     with tempfile.TemporaryDirectory() as temp:
         f=Path(temp)/"source.pdf"
         f.write_bytes(data)
@@ -11,6 +11,7 @@ def extract(data):
                             timeout=35,check=True).stdout.decode("utf-8","replace")
         if len(re.findall("[一-龠ぁ-んァ-ン]",text))>60:
             return "text",text
+        if not scan:return "unverified-scan",""
         subprocess.run(["pdftoppm","-f","1","-l","8","-scale-to","2700","-png",
                         str(f),str(f.parent/"scan")],timeout=75,check=True)
         result=[]
