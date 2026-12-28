@@ -1,0 +1,126 @@
+"""Local-only table extraction. Incomplete pages never form a candidate batch."""
+import csv
+import io
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+import threading
+import time
+import unicodedata
+from pathlib import Path
+
+CPU = threading.BoundedSemaphore(2)
+END = time.monotonic() + 115 * 60
+AGENDA = re.compile(r"議案|議決|採決|審議結果|付議|議事事件|会議結果|可決|臨時会|定例会")
+def clean(value):
+    return re.sub(r"\s+", "", unicodedata.normalize("NFKC",value or ""))
+
+
+def expand_table(table):
+    """Resolve actual HTML spans. Do not invent merged titles or bill numbers."""
+    rows = []
+    pending = {}
+    for tr in table.select("tr"):
+        row = {i:v for i,(v,n) in pending.items()}
+        pending = {i:(v,n-1) for i,(v,n) in pending.items() if n>1}
+        x=0
+        for cell in tr.find_all(["td","th"],recursive=False):
+            while x in row:x+=1
+            h,w=(int(cell.get(attr,"1")) for attr in ("rowspan","colspan"))
+            if not 1<=h<=600 or not 1<=w<=100 or x+w>150:
+                raise ValueError("invalid span")
+            text=clean(cell.get_text(" ",strip=True))
+            for col in range(x,x+w):
+                if col in row:raise ValueError("overlapping cells")
+                row[col]=text
+                if h>1:pending[col]=(text,h-1)
+            x+=w
+        if row and any(row.values()):
+            if sorted(row)!=list(range(len(row))):raise ValueError("cell gap")
+            rows.append([row[i] for i in range(len(row))])
+        if len(rows)>3000:raise ValueError("large table")
+    if pending:raise ValueError("truncated rowspan")
+    return rows
+
+
+def command(args,timeout=35):
+    return subprocess.run(args,check=True,capture_output=True,timeout=timeout,
+        env={**os.environ,"LC_ALL":"C","OMP_THREAD_LIMIT":"1"}).stdout.decode("utf8","strict")
+
+
+def grid_worker(filename):
+    # Run PDF parsing out of process with fixed memory/time bounds.
+    import resource
+    resource.setrlimit(resource.RLIMIT_AS,(900*1024**2,900*1024**2))
+    import pdfplumber
+    tables=[]
+    with pdfplumber.open(filename) as pdf:
+        for page in pdf.pages:
+            if len(page.lines)+len(page.rects)>6000:raise ValueError("dense PDF")
+            section=page.extract_tables()
+            if not section:return []
+            tables.extend([[[clean(c) for c in row] for row in t] for t in section])
+            page.close()
+    return tables
+
+
+def ocr_page(path,n,scale,psm):
+    prefix=path.parent/"image"
+    command(["pdftoppm","-f",str(n),"-l",str(n),"-singlefile","-scale-to",str(scale),
+             "-gray","-png",str(path),str(prefix)],40)
+    data=command(["tesseract",str(prefix)+".png","stdout","-l","jpn","--psm",str(psm),"tsv"],50)
+    lines={}
+    scores=[]
+    for word in csv.DictReader(io.StringIO(data),delimiter="\t",quoting=csv.QUOTE_NONE):
+        if word["level"]!="5" or not word["text"]:continue
+        key=tuple(word[k] for k in ("block_num","par_num","line_num"))
+        lines.setdefault(key,[]).append(word["text"])
+        scores.append(float(word["conf"]))
+    if not scores or sum(scores)/len(scores)<80:raise ValueError("low OCR confidence")
+    return "\n".join("".join(tokens) for tokens in lines.values())
+
+
+def read_pdf(data,label):
+    if not data.rstrip().endswith(b"%%EOF"):raise ValueError("incomplete PDF")
+    with tempfile.TemporaryDirectory() as tmp:
+        file=Path(tmp)/"source.pdf"
+        file.write_bytes(data)
+        count=re.search(r"^Pages:\s+(\d+)",command(["pdfinfo",str(file)]),re.M)
+        if not count or not 1<=int(count[1])<=400:raise ValueError("unknown page count")
+        size=int(count[1])
+        text=command(["pdftotext","-layout",str(file),"-"])
+        pages=text.split("\f")
+        if len(pages)!=size+1 or pages[-1].strip() or len(text)>3000000:
+            raise ValueError("incomplete PDF pages")
+        scan=any(len(re.findall("[一-龠ぁ-んァ-ン]",p))<10 or "�" in p for p in pages[:-1])
+        if scan:
+            if size>12:raise ValueError("scan over page budget")
+            with CPU:
+                readings=[]
+                for scale,psm in ((2700,6),(2900,4)):
+                    parts=[]
+                    for n in range(1,size+1):
+                        if time.monotonic()>=END:raise ValueError("OCR budget")
+                        parts.append(ocr_page(file,n,scale,psm))
+                    readings.append("\f".join(parts)+"\f")
+                if readings[0]!=readings[1]:
+                    raise ValueError("OCR disagreement")
+                if not re.search("[一-龠]",readings[0]):raise ValueError("no Japanese text")
+                return dict(method="ocr-consensus",text=readings[0],pageCount=size)
+        result=dict(method="text",text=text,pageCount=size)
+        header=clean(text[:650])
+        if (size<=14 and AGENDA.search(header) and re.search(r"議案番号|議案件名|番号.{0,15}(?:件名|議案名|議案等)",header)
+                and not re.search("だより|会議録|議事録",header)):
+            with CPU:
+                try:
+                    result["grids"]=json.loads(command([sys.executable,__file__,str(file)],25))
+                except (subprocess.SubprocessError,ValueError):
+                    result["grids"]=[]
+        return result
+
+
+if __name__=="__main__":
+    print(json.dumps(grid_worker(sys.argv[1])))

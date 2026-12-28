@@ -12,6 +12,7 @@ from collections import defaultdict
 import requests
 AUTO = os.getenv("GIKAI_DAILY") == "1"
 from pdf_review import extract
+from documents_scan import read_pdf, expand_table
 from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parent
@@ -50,10 +51,14 @@ def collect(code):
     def allowed(url):
         p=urlsplit(url)
         return p.scheme=="https" and p.netloc in hosts and not p.username
-    def read(url):
+    def read(url, redirects=0):
         host=urlsplit(url).netloc
         with LOCKS[host]:
-            return download(url,host)
+            response=download(url,host)
+        if isinstance(response,str):
+            if redirects>=3 or not allowed(response):raise ValueError("unapproved redirect")
+            return read(response,redirects+1)
+        return response,url
     def download(url,host):
         if host not in robots:
             robots[host]=None
@@ -77,6 +82,8 @@ def collect(code):
             if r.status_code in (403,429,503) or "Retry-After" in r.headers:
                 robots[host]=None
                 raise ValueError("host deferred")
+            if AUTO and r.is_redirect:
+                return urldefrag(urljoin(url,r.headers["Location"]))[0]
             if AUTO and r.status_code != 200:raise ValueError("HTTP "+str(r.status_code))
             if r.is_redirect:
                 raise ValueError("redirect")
@@ -87,20 +94,22 @@ def collect(code):
                 if len(data)>12582912:
                     raise ValueError("size limit")
             return bytes(data)
-    while queue and len(seen)<18:
+    while queue and len(seen)<(32 if AUTO else 18):
         queue.sort(key=lambda row:row[0])
         priority,url,label=queue.pop(0)
         if url in seen or not allowed(url):continue
         seen.add(url)
         try:
-            body=read(url)
+            body,base=read(url)
             item=dict(url=url,label=label,digest=hashlib.sha256(body).hexdigest())
             if body.startswith(b"%PDF"):
                 item["pdf"]=True
                 previous=ROOT/"fingerprints.json"
                 known=json.loads(previous.read_text()) if previous.exists() else {}
                 fingerprint=hashlib.sha256(json.dumps({"url":url,"pdf":True,"digest":item["digest"]},sort_keys=True).encode()).hexdigest()
-                if AUTO or known.get(hashlib.sha256(url.encode()).hexdigest())!=fingerprint:
+                if AUTO:
+                    item.update(read_pdf(body,label))
+                elif known.get(hashlib.sha256(url.encode()).hexdigest())!=fingerprint:
                     item["method"], item["text"]=extract(body, scan=not AUTO)
                     if not item["text"].strip():
                         raise ValueError("PDF text unavailable")
@@ -110,8 +119,9 @@ def collect(code):
                 raise ValueError("incomplete HTML")
             soup=BeautifulSoup(body,"html.parser")
             if AUTO:
-                item["tables"] = [[[clean(c.get_text(" ",strip=True)) for c in tr.find_all(["th","td"],recursive=False)]
-                    for tr in table.select("tr")] for table in soup.select("table") if not table.find("table")]
+                item["tables"]=[expand_table(table) for table in soup.select("table") if not table.find("table") and re.search("議案|議決|採決|議事事件|議題|件名|審議結果",clean(table.get_text()))]
+                item["heading"]=[clean(h.get_text())[:150] for h in soup.select("h1,h2")[:10]]
+                item["merged"]=any(t.select_one("[rowspan],[colspan]") for t in soup.select("table") if "議案" in t.get_text())
                 item["more"] = any(clean(a.text) in ("次へ","次のページ","次ページ") for a in soup.select("a[href]"))
             if code=="13402" and url.endswith("/php/press.php"):
                 item.update(title="広報あおがしま", links={}, rows=[], notices=[])
@@ -129,9 +139,11 @@ def collect(code):
             pages.append(item)
             if not recent(title):continue
             for a in soup.select("a[href]"):
-                dest=urldefrag(urljoin(url,a["href"]))[0]
+                dest=urldefrag(urljoin(base,a["href"]))[0]
                 t=clean(a.get_text(strip=True) or "".join(i.get("alt","") for i in a.select("img")))
                 if not t or len(t)>155 or not allowed(dest) or not recent(t) or EXCLUDE.search(t):continue
+                if AUTO and a.find_parent(["header","footer","nav","aside"]) and priority>0:
+                    continue
                 if AUTO and (re.search("だより|会議録|議事録|議会報|議会の動き|中継",t)
                              or re.search(r"令和"+str(NOW.year-2019)+"年",t) and NOW.month>3):continue
                 if archive.get("municipal") and t in {"議会","市議会","町議会","村議会",archive["name"]+"議会","議会事務局"}:
@@ -142,6 +154,8 @@ def collect(code):
                     rank=2
                 elif "委員会審査案件" in t:
                     continue
+                elif AUTO and re.search("議決の結果|議決状況|議案等の結果|議案審査|議案及び|本会議結果|議事事件|議案の賛否|議案名|審議の結果|提出された議案|議案・議決",t):
+                    rank=2
                 elif RELATED.search(t):
                     rank=3 if re.search("提出議案|議案の内容|議案一覧|議決結果|審議結果|議案賛否",t) else 4
                 else:continue
