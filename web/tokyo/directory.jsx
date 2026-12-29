@@ -1,6 +1,19 @@
 import { useState } from "react";
 import Link from "next/link";
 import Frame from "./frame";
+function Coverage({ item }) {
+  const years = item.coverage;
+  const indexed = years.filter(([,count])=>count);
+  const total = indexed.reduce((n,[,count])=>n+count,0);
+  return <div className="extent" data-council={item.code} data-count={total}>
+    <strong>{total ? "議案名 "+indexed.length+"/5年・"+total.toLocaleString("ja-JP")+"件" : "議案名 未収録"}</strong>
+    <div>資料 {years.filter(([, ,has])=>has).length}/5年</div>
+    <div className="periods">{years.map(([year,count,has])=>
+      <div key={year} className={count?"indexed":has?"linked":""}>
+        {year}{item.fiscal?"年度":""}<br/>{count ? count+"件" : has?"資料":"—"}
+      </div>)}</div>
+  </div>;
+}
 export default function Directory({ list, pref }) {
   const [q, set] = useState("");
   const [area, select] = useState(0);
@@ -12,6 +25,8 @@ export default function Directory({ list, pref }) {
   );
   return (
     <Frame pref={pref}>
+      <h2>直近5年の収録状況</h2>
+      <p className="notice">議案名はサイト内で検索できる候補を含む件数です。「資料」は資料のみ、「—」は未収録です。5年分の表示でも全議案の収録を保証するものではありません。{pref==="13" && "墨田区・荒川区は4月始まりの年度単位です。"}</p>
       {(!q.trim() || [assembly.name+"議会", assembly.code].some(s => s.includes(q.normalize("NFKC").trim()))) && <section>
         <h2>都道府県議会</h2>
         <div className="assembly">
@@ -20,6 +35,7 @@ export default function Directory({ list, pref }) {
             {assembly.name}議会
             <em>{assembly.label}</em>
             <span>→</span>
+            <Coverage item={assembly} />
           </Link>
         </div>
       </section>}
@@ -50,6 +66,7 @@ export default function Directory({ list, pref }) {
             {w.name}
             <em>{w.label}</em>
             <span>→</span>
+            <Coverage item={w} />
           </Link>
         ))}
       </div>

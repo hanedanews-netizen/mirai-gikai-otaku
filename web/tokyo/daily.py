@@ -537,6 +537,7 @@ def main(folder,portal,version,archive_only=False):
     if not state.exists() and (portal/"regions").exists():raise ValueError("missing previous snapshot")
     saved=copy.deepcopy(old.get("wards",{}))
     seed=json.loads((ROOT/"recovered.json").read_text())
+    additions=json.loads((ROOT/"discovered.json").read_text())
     initial = old.get("recoveryBatch") != seed["date"]
     counts=Counter()
     stats=Counter()
@@ -556,6 +557,14 @@ def main(folder,portal,version,archive_only=False):
             validate(w, code in ("13107","13118"))
             saved[code] = w
             path.write_text(json.dumps(w,ensure_ascii=False,indent=2)+"\n")
+        item=additions.get(code)
+        if item and hashlib.sha256(json.dumps(w,sort_keys=True).encode()).hexdigest()==item["before"]:
+            w=sort_ward(item["after"])
+            if w["code"]!=code:raise ValueError("wrong discovery code")
+            validate(w,code in ("13107","13118"))
+            saved[code]=w
+            path.write_text(json.dumps(w,ensure_ascii=False,indent=2)+"\n")
+            stats["discovered"]+=1
         if folder is None:
             if w.get("changes"):feed(w)
             counts["restored"]+=1
@@ -566,7 +575,10 @@ def main(folder,portal,version,archive_only=False):
         title_pass=False
         try:
             raw=json.loads((folder/(code+".json")).read_text())
-            if archive_only:
+            if raw.get("discovery"):
+                from discovery import apply_discovery
+                new, docs, records = apply_discovery(w,raw), [], []
+            elif archive_only:
                 new, docs, records = w, [], []
             else:
                 records=official_records(raw,code)
@@ -589,7 +601,7 @@ def main(folder,portal,version,archive_only=False):
                             pass
                     if not docs and not records:raise
                     print(code,"bill extraction held")
-            new, accepted = supplement(new, raw)
+            new, accepted = (new,0) if raw.get("discovery") else supplement(new, raw)
             stats["extraAccepted"] += accepted
             stats.update(raw.get("recovery",{}))
             validate(new, code in ("13107","13118"))
@@ -603,6 +615,8 @@ def main(folder,portal,version,archive_only=False):
             print(code,"held",str(e)[:50] if isinstance(e,ValueError) and str(e).isascii() and str(e).replace(" ","").isalpha() else type(e).__name__)
         pages=raw.get("pages",[])
         errors=raw.get("errors",[])
+        if raw.get("discovery"):
+            errors=[("",k) for k,n in errors.items() for _ in range(n)]
         metrics=dict(pages=len(pages),errors=len(errors),remaining=int(raw.get("remaining",False)),
                      merged=sum(bool(p.get("merged")) for p in pages),
                      grid=sum(bool(p.get("grids")) for p in pages),

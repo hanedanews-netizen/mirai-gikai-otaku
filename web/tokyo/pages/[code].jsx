@@ -249,10 +249,10 @@ function Council({ ward, entries, names, endYear, fiscal }) {
           <strong>{docs[0].title} ↗</strong>
         </a>
       )}
-      {!available.size && !active && ward.guides?.length > 0 && (
+      {!active && ward.guides?.length > 0 && (
         <section>
           <h2>公式サイトの資料案内</h2>
-          {ward.guides.map(g => <a key={g.url} className="record" href={g.url}>{g.title} ↗</a>)}
+          {ward.guides.map(g => <a key={g.url} className={available.size ? "notice guide" : "record"} href={g.url}>{g.title} ↗</a>)}
         </section>
       )}
       <div className="bar">

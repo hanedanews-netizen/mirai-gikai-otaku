@@ -38,7 +38,7 @@ def recent(label):
 LOCKS=defaultdict(threading.Lock)
 LAST={}
 
-def collect(code, archive_only=False):
+def collect(code, archive_only=False, explore=False):
     urls = SEEDS[code]
     hosts = {urlsplit(x).netloc for x in urls}
     session = requests.Session()
@@ -61,13 +61,14 @@ def collect(code, archive_only=False):
     def allowed(url):
         p=urlsplit(url)
         return p.scheme=="https" and p.netloc in hosts and not p.username
-    def read(url, redirects=0):
+    def read(url, redirects=0, chain=()):
+        if url in chain:raise ValueError("redirect loop")
         host=urlsplit(url).netloc
         with LOCKS[host]:
             response=download(url,host)
         if isinstance(response,str):
             if redirects>=3 or not allowed(response):raise ValueError("unapproved redirect")
-            return read(response,redirects+1)
+            return read(response,redirects+1,chain+(url,))
         return response,url
     def download(url,host):
         for attempt in range(2):
@@ -117,6 +118,14 @@ def collect(code, archive_only=False):
                 if len(data)>12582912:
                     raise ValueError("size limit")
             return bytes(data)
+    # Retain the standard status crawl for every council with recorded bills.
+    # Rotate discovery with the normal scanner for title-only archives.
+    if explore or (AUTO and not archive_only and missing and not archive["bills"]
+                   and (len(missing)==5 or (NOW.toordinal()+int(code))%4==0)):
+        from discovery import explore_links
+        result=explore_links(archive,urls,read,allowed,NOW,end)
+        result["discovery"]=True
+        return result
     while queue and len(seen)<(48 if AUTO else 18):
         queue.sort(key=lambda row:row[0])
         priority,url,label=queue.pop(0)

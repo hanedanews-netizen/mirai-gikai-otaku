@@ -15,6 +15,8 @@ def links(doc, selector):
     return {a["href"]: a.get_text(strip=True) for a in doc.select(selector)}
 
 def verify():
+    finder=json.loads(page("").select_one("#__NEXT_DATA__").string)["props"]["pageProps"]["councils"]
+    assert len(finder)==len(codes) and set(dict(finder))==set(codes)
     top = links(page(""), ".prefectures a")
     assert len(top) == len(regions) == 47
     index = json.loads((root/"out/titles.json").read_text())
@@ -52,6 +54,10 @@ def verify():
                 expected[year, code, b["number"], b["name"], b["source"],b.get("status","candidate")] += 1
             end = props["endYear"]
             years = list(range(end, end-5, -1))
+            card=doc.select_one(f'[data-council="{code}"]')
+            assert dict(finder)[code]==w["name"]
+            total=sum(w["sources"][refs[b["source"]]]["year"] in years for b in w["bills"]+w.get("titleIndex",[]))
+            assert int(card["data-count"])==total and len(card.select(".periods div"))==5,code
             buttons = detail.select(".years button")
             assert buttons[0].text == "直近5年分" and buttons[0]["aria-pressed"] == "true", code
             assert all(str(y) in {b.text[:4] for b in buttons} for y in years), code

@@ -23,6 +23,18 @@ export function directory(pref) {
     const region = code.endsWith("000") ? 0 : pref === "13" ? (code < "13200" ? 1 : code < "13300" ? 2 : code < "13361" ? 3 : 4)
       : name.endsWith("市") ? 1 : name.endsWith("町") ? 2 : 3;
     const label = pdfFocus ? "PDF中心" : bills.length ? "議案検索" : titleIndex?.length ? "議案名検索" : "外部検索";
-    return { name, code, aliases, region, label };
+    const date = new Date(Date.now()+9*3600000);
+    const fiscal = ["13107","13118"].includes(code);
+    const end = date.getUTCFullYear() - Number(fiscal && date.getUTCMonth()<3);
+    const refs = new Map(sources.map(s=>[s.url,s.year]));
+    const counts = new Map();
+    for (const b of [...bills,...(titleIndex || [])]) {
+      const y = refs.get(b.source);
+      counts.set(y,(counts.get(y)||0)+1);
+    }
+    const years = Array.from({length:5},(_,i)=>end-i);
+    const documents = new Set(sources.map(s=>s.year));
+    const coverage = years.map(y=>[y,counts.get(y)||0,documents.has(y)]);
+    return { name, code, aliases, region, label, coverage, fiscal };
   });
 }
