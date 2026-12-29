@@ -38,14 +38,14 @@ def recent(label):
 LOCKS=defaultdict(threading.Lock)
 LAST={}
 
-def collect(code, archive_only=False, explore=False):
+def collect(code, archive_only=False, explore=False, snapshot=None, alternatives=None):
     urls = SEEDS[code]
     hosts = {urlsplit(x).netloc for x in urls}
     session = requests.Session()
     session.headers.update({"User-Agent": UA})
     robots, seen, errors, pages = {}, set(), [], []
     queue = [(0,x,"入口") for x in urls]
-    archive=json.loads((ROOT/code/"ward.json").read_text())
+    archive=snapshot or json.loads((ROOT/code/"ward.json").read_text())
     queue.extend((0,urldefrag(s["url"]).url,s["title"]) for s in archive["sources"][:2] if not AUTO or recent(clean(s["title"])))
     if AUTO:
         queue.extend((0,b["source"],"未決") for b in archive["bills"] if b["status"] in ("preparing","introduced"))
@@ -118,12 +118,13 @@ def collect(code, archive_only=False, explore=False):
                 if len(data)>12582912:
                     raise ValueError("size limit")
             return bytes(data)
-    # Retain the standard status crawl for every council with recorded bills.
-    # Rotate discovery with the normal scanner for title-only archives.
-    if explore or (AUTO and not archive_only and missing and not archive["bills"]
+    # Keep active business on the status-aware path. Other incomplete archives
+    # get a discovery pass on a rotating quarter of the daily schedule.
+    pending=any(b["status"] in ("introduced","preparing") for b in archive["bills"])
+    if explore or (AUTO and not archive_only and missing and not pending
                    and (len(missing)==5 or (NOW.toordinal()+int(code))%4==0)):
         from discovery import explore_links
-        result=explore_links(archive,urls,read,allowed,NOW,end)
+        result=explore_links(archive,urls,read,allowed,NOW,end,alternatives)
         result["discovery"]=True
         return result
     while queue and len(seen)<(48 if AUTO else 18):

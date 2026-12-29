@@ -1,6 +1,7 @@
 """Follow official council navigation and collect five-year documents independently."""
 import re
 import json
+import time
 from collections import Counter
 from pathlib import Path
 from urllib.parse import urldefrag, urljoin, urlsplit
@@ -33,13 +34,13 @@ def rank(label, context, window):
         return None
     if re.fullmatch(r".{0,12}(?:市|町|村|区|県|府|道|都)?議会(?:トップ|ホームページ|事務局|のページ)?(?:\(外部リンク\))?",label):
         return 0
-    if re.search("会議の状況|議決結果|審議結果|議案一覧|議案等|採決結果|議案審議|会議結果|提出議案|会議の結果",label):
+    if re.search("会議の状況|議案の審議|議案処理|付議案件|議決の結果|議決結果|審議結果|議案一覧|議案等|採決結果|議案審議|会議結果|提出議案|会議の結果",label):
         return 1
     if PAPER.search(label) or re.search('会議録検索|会議録の検索',label):
         return 4
     if NAV.search(label):
         return 2 if not re.search('議事録|会議録|議会の概要|議会の日程',label) else 5
-    if context and re.fullmatch(r"(?:令和\d+|20\d\d)年度?(?:分|一覧|の会議|会議|の議会|の定例会|の議決結果)?",label):
+    if context and re.fullmatch(r"(?:令和\d+|20\d\d)年度?(?:分|一覧|の会議|会議|の議会|の定例会|の議決結果|の定例会・臨時会|開催分|会議結果|度の会議|分の会議結果)?",label):
         return 2
     if PAPER.search(context) and ISSUE.search(label):
         return 5
@@ -48,23 +49,43 @@ def rank(label, context, window):
     return None
 
 
-def explore_links(ward,seeds,read,allowed,now,end):
+def gateway(label, depth):
+    """Administrative gateways before a council index, never external search links."""
+    if depth>2 or NO.search(label) or len(label)>90:return False
+    if re.fullmatch(r"(?:サイトマップ|組織(?:一覧|から探す|で探す)|役場案内|市役所の組織|ホームページへ|行政情報|行政・まちづくり|行政サイト|総合メニュー.*|通常版(?:トップページ)?|公式ホームページへ)",label):
+        return True
+    if re.match(r"^(?:市|町|村|区|県|都|道|府)政(?:$|[・とや]|情報|案内|について|の情報|トップ)",label):return True
+    return depth==0 and bool(re.match(r"^(?:くらし|暮らし|行政|住民の皆|市民の皆|町民の皆|村民の皆|町民の方|市民の方|村民の方|町の情報|市の情報|村の情報)",label))
+
+
+def explore_links(ward,seeds,read,allowed,now,end,additional=None):
     window=set(range(end-4,end+1))
-    queue={u:(-2,"入口","",0) for u in seeds}
+    from recovery import gaps
+    missing=gaps(ward,end)
+    deadline=time.monotonic()+160
+    targets={}
+    queue={} if additional is not None else {u:(-2,"入口","",0) for u in seeds}
     pages=[]; guides={}; seen=set(); stats=Counter(); failures=Counter()
-    for s in ward["sources"]:
+    for s in (additional if additional is not None else ward["sources"]):
         if s["year"] in window:
-            queue.setdefault(urldefrag(s["url"]).url,(3,s["title"],"",0))
+            addr=urldefrag(s["url"]).url
+            if s["year"] in missing:
+                targets[addr]=s["year"]
+                queue.setdefault(addr,(1,s["title"],"",0))
     def priority(u):
         score,label,context,depth=queue[u]
-        yy=max(years(label)&window,default=0)
+        yy=targets.get(u) or max(years(label)&window,default=0)
+        if yy and yy not in missing:score+=6
+        # Rotate ties to keep long archive indexes from starving older documents.
         return score,stats[str(yy)],depth,-yy
-    while queue and len(seen)<48:
-        u=min(queue,key=priority)
+    while queue and len(seen)<(18 if additional is not None else 48) and time.monotonic()<deadline:
+        candidates=list(queue)
+        offset=((now.toordinal()//4)*13+int(ward["code"]))%len(candidates)
+        u=min(candidates[offset:]+candidates[:offset],key=priority)
         score,label,context,depth=queue.pop(u)
         if u in seen or not allowed(u):continue
         seen.add(u)
-        stats[str(max(years(label)&window,default=0))]+=1
+        stats[str(targets.get(u) or max(years(label)&window,default=0))]+=1
         try:
             data,base=read(u)
             page=dict(url=base,label=label,context=context)
@@ -85,7 +106,7 @@ def explore_links(ward,seeds,read,allowed,now,end):
             page.update(title=title,heading=headings)
             ctx=title if NAV.search(title) or PAPER.search(title) else context
             if PAPER.search(label) and not PAPER.search(ctx):ctx=label
-            if depth<6:
+            if depth<(8 if ward.get("municipal") else 6):
                 links=list(alternatives(soup,base))
                 for a in soup.select('a[href],option[value]'):
                     dest=a.get("href",a.get("value",""))
@@ -101,10 +122,9 @@ def explore_links(ward,seeds,read,allowed,now,end):
                     r=rank(t,ctx,window)
                     if r is None and depth<2 and re.search(r"/(?:shigikai|gikai|assembly|council)(?:/|\.)",urlsplit(dest).path,re.I) and not NO.search(t) and not years(t):
                         r=6
-                    if r is None and depth==0 and ward.get("municipal") and re.fullmatch(
-                            r"サイトマップ|(?:市|町|村|区|県|都|道|府)政(?:情報|案内)?|行政情報|行政・まちづくり|行政サイト|組織から探す|ホームページへ",t):
+                    if r is None and ward.get("municipal") and gateway(t,depth):
                         r=6
-                    if r is None or (depth>1 and r==0):continue
+                    if r is None or (depth>1 and r==0 and not ward.get("municipal")):continue
                     if dest not in queue or queue[dest][0]>r:
                         queue[dest]=(r,t,ctx,depth+1)
             if not NO.search(title) and not NO.search(label):
@@ -147,6 +167,7 @@ def apply_discovery(ward,result):
     fiscal=code in ("13107","13118")
     end=NOW.year-int(fiscal and NOW.month<4)
     window=set(range(end-4,end+1))
+    from archive_titles import valid_name, duplicate_alias
     updated=copy.deepcopy(ward)
     day=result['checked']
     seen=set()
@@ -158,15 +179,18 @@ def apply_discovery(ward,result):
         if NO.search(title) or NO.search(p["label"]) or p.get("more"):continue
         try:
             issue=bulletin(p,window) if not fiscal else None
-            if issue:
+            if issue and not result.get("archived"):
                 year,name=issue
                 src=dict(year=year,url=url,title=name,topics="",checked=day)
                 updated=add_records(copy.deepcopy(updated),[src])
             if not (p.get("pdf") or p.get("tables")):continue
-            if p.get("pdf") and not re.search("議案|議決|採決|付議",normalize(p.get("text","")[:250])):continue
+            if p.get("pdf") and not re.search("議案|議決|採決|付議|議事日程|本日の会議に付した事件",normalize(p.get("text","")[:9000])):continue
+            original=p
             if p.get("rawOrder"):
-                from discovery_pdf import agreement
-                p=agreement(p)
+                from discovery_pdf import agreement, grid_agreement, ordered_table
+                for parse in (grid_agreement,ordered_table,agreement):
+                    p=parse(p)
+                    if not p.get("pdf"):break
             if p.get("table_sessions") and len(p["tables"])==len(p["table_sessions"]):
                 # Agendas often share a page with a calendar or separate petition tables.
                 keep=[i for i,t in enumerate(p["tables"]) if t and not (
@@ -175,14 +199,25 @@ def apply_discovery(ward,result):
                 if not keep:continue
                 p=dict(p,tables=[p["tables"][i] for i in keep],
                        table_sessions=[p["table_sessions"][i] for i in keep])
-            docs=[document(x,code,titles_only=True) for x in split_sessions(p)]
+            try:
+                docs=[document(x,code,titles_only=True) for x in split_sessions(p)]
+            except ValueError:
+                docs=[]
+            if not fiscal and (not docs or not all(docs)):
+                from archive_titles import dated_table, filing, numbered_lines, minutes
+                fallback=(filing(original) or numbered_lines(original) or minutes(original)) if original.get("pdf") else dated_table(original)
+                docs=[fallback] if fallback else []
             if not docs or not all(docs) or any(d["year"] not in window for d in docs):continue
-            if any(not d["rows"] or any(r[2] for r in d["rows"]) for d in docs):continue
+            if any(not d["rows"] or any(r[2] or not valid_name(r[1]) for r in d["rows"]) for d in docs):continue
+            if duplicate_alias(updated,docs):continue
             candidate=merge(copy.deepcopy(updated),docs,day)
             validate(candidate,fiscal)
             updated=candidate
         except (KeyError,TypeError,ValueError,IndexError):
             continue
+    if result.get("archived"):
+        if updated!=ward:updated["checked"]=day
+        return updated
     # Show verified official entry points separately from material and bill counts.
     links={x["url"]:x for x in updated.get("guides",[])}
     for p in result["pages"]:

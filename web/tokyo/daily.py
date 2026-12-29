@@ -531,6 +531,24 @@ def supplement(ward, raw):
     return ward, accepted
 
 
+def backfill(w,patch):
+    """Append checked references and candidate titles without changing bill status."""
+    for field in ("sources","guides"):
+        if patch.get(field):
+            w.setdefault(field,[]).extend(patch[field])
+    for t in patch.get("titleIndex",[]):
+        entries=w.setdefault("titleIndex",[])
+        if t["number"]:
+            prior=dict(t,number="")
+            if prior in entries:entries.remove(prior)
+        if t in entries:raise ValueError("duplicate backfill")
+        entries.append(t)
+    if "changes" in patch:w["changes"]=patch["changes"]
+    w["checked"]=patch["checked"]
+    validate(w,w["code"] in ("13107","13118"))
+    return sort_ward(w)
+
+
 def main(folder,portal,version,archive_only=False):
     state=portal/"updates.json"
     old=json.loads(state.read_text()) if state.exists() else {}
@@ -538,6 +556,7 @@ def main(folder,portal,version,archive_only=False):
     saved=copy.deepcopy(old.get("wards",{}))
     seed=json.loads((ROOT/"recovered.json").read_text())
     additions=json.loads((ROOT/"discovered.json").read_text())
+    historical=json.loads((ROOT/"backfill.json").read_text())
     initial = old.get("recoveryBatch") != seed["date"]
     counts=Counter()
     stats=Counter()
@@ -565,6 +584,11 @@ def main(folder,portal,version,archive_only=False):
             saved[code]=w
             path.write_text(json.dumps(w,ensure_ascii=False,indent=2)+"\n")
             stats["discovered"]+=1
+        entry=historical.get(code)
+        if entry and hashlib.sha256(json.dumps(w,sort_keys=True).encode()).hexdigest()==entry["before"]:
+            saved[code]=w=backfill(w,entry["patch"])
+            path.write_text(json.dumps(w,ensure_ascii=False,indent=2)+"\n")
+            stats["backfilled"]+=1
         if folder is None:
             if w.get("changes"):feed(w)
             counts["restored"]+=1
