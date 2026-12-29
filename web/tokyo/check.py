@@ -12,14 +12,19 @@ with sync_playwright() as automation:
     page.on("pageerror", lambda error: errors.append(str(error)))
     page.on("response", lambda r: errors.append(r.url) if r.status >= 400 else None)
     page.goto(base, wait_until="networkidle")
-    page.fill("input", "大田区　補正予算")
+    page.fill("#find-place", "府中市")
+    assert set(page.locator(".place-results a").evaluate_all("links=>links.map(a=>a.href)"))=={base+"13206/",base+"34208/"}
+    page.fill("#find-place", "あま市")
+    assert page.locator(".place-results a").get_attribute("href")=="/gikai/23237/"
+    page.fill("#find-place", "")
+    page.fill("input[name=keyword]", "大田区　補正予算")
     page.get_by_role("button", name="検索", exact=True).click()
     page.wait_for_selector(".name-hit")
     assert all("大田区" in t and "補正予算" in t for t in page.locator(".name-hit").all_inner_texts())
     codes = json.loads((Path(__file__).parent / "councils.json").read_text())
     regions = json.loads((Path(__file__).parent / "regions.json").read_text())
     for area in ("北海道", "青森県", "岩手県", "宮城県", "秋田県", "山形県", "福島県"):
-        page.fill("input", area + " 補正予算")
+        page.fill("input[name=keyword]", area + " 補正予算")
         page.get_by_role("button", name="検索", exact=True).click()
         page.locator(".name-hit small").filter(has_text=area).first.wait_for(timeout=8000)
         hits = page.locator(".name-hit").all_inner_texts()
@@ -34,6 +39,7 @@ with sync_playwright() as automation:
         page.locator(".grid a").first.wait_for()
         links = page.locator(".grid a").evaluate_all("els=>els.map(el=>[el.href, el.textContent])")
         expected = {f"{base}{c}/":json.loads((Path(__file__).parent/c/"ward.json").read_text())["name"] for c in codes if c.startswith(pref) and not c.endswith("000")}
+        assert page.locator(".extent .periods div").count()==5*(len(expected)+1)
         assert len(links)==len(expected) and all(expected[url] in text for url,text in links)
         assert page.locator(".assembly a").get_attribute("href")==f"/gikai/{pref}000/"
         for district, district_code, city in {
