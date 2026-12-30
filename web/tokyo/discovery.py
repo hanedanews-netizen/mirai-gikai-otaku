@@ -104,6 +104,11 @@ def sitemap_entries(data,allowed):
     return entries
 
 
+def complete_html(data):
+    return bool(re.search(br"</html\s*>",data,re.I) or
+                re.search(br"</body\s*>\s*(?:<!--\s*/?body\s*-->\s*)?$",data,re.I))
+
+
 def pdf_target(data, base):
     """Read a literal same-site PDF reference without executing a redirect script."""
     if len(data)>2048 or b'viewbag-url' not in data:
@@ -176,7 +181,9 @@ def explore_links(ward,seeds,read,allowed,now,end,additional=None,previous=None)
                 page.update(office(data))
                 pages.append(page)
                 continue
-            if not re.search(br"</html\s*>",data,re.I):raise ValueError("incomplete HTML")
+            # HTML5 permits the closing html tag to be omitted. Still require
+            # an explicit end of body and no trailing content except comments.
+            if not complete_html(data):raise ValueError("incomplete HTML")
             soup=parse_html(data)
             if not soup.title:raise ValueError("no title")
             title=normalize(soup.title.text)[:170]

@@ -117,3 +117,10 @@ class SupplementalEvidence(TestCase):
         self.assertEqual(parse("R7.3.22")["rows"],[["議案第3号",self.title,""]])
         self.assertIsNone(parse("R6.3.22"))
         self.assertIsNone(parse("R7.2.30"))
+
+    def test_optional_html_end(self):
+        from discovery import complete_html
+        for end in (b"</body>",b"</body>\n<!-- /body -->",b"</body></html>"):
+            self.assertTrue(complete_html(b"<html><body>OK"+end))
+        for end in (b"",b"</bo",b"</body><div>",b"</body><!--"):
+            self.assertFalse(complete_html(b"<html><body>cut"+end))

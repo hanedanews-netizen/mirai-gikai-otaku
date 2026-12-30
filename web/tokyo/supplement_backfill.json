@@ -7473,6 +7473,545 @@
    ]
   }
  },
+ "15342": {
+  "before": "466366022465290234f5b7a9925ea061c076e1fd949e39d80690108cbbe40561",
+  "patch": {
+   "sources": [
+    {
+     "url": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20260619_165056.pdf",
+     "year": 2026,
+     "title": "2026年議会資料・議案",
+     "checked": "2026-12-30",
+     "topics": ""
+    },
+    {
+     "url": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20260120_155149.pdf",
+     "year": 2026,
+     "title": "2026年議会資料・議案",
+     "checked": "2026-12-30",
+     "topics": ""
+    },
+    {
+     "url": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250402_091633.pdf",
+     "year": 2025,
+     "title": "2025年議会資料・議案",
+     "checked": "2026-12-30",
+     "topics": ""
+    },
+    {
+     "url": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_111816.pdf",
+     "year": 2025,
+     "title": "2025年議会資料・議案",
+     "checked": "2026-12-30",
+     "topics": ""
+    },
+    {
+     "url": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_114055.pdf",
+     "year": 2024,
+     "title": "2024年議会資料・議案",
+     "checked": "2026-12-30",
+     "topics": ""
+    },
+    {
+     "url": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_114121.pdf",
+     "year": 2024,
+     "title": "2024年議会資料・議案",
+     "checked": "2026-12-30",
+     "topics": ""
+    },
+    {
+     "url": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf",
+     "year": 2023,
+     "title": "2023年議会資料・議案",
+     "checked": "2026-12-30",
+     "topics": ""
+    },
+    {
+     "url": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174416.pdf",
+     "year": 2022,
+     "title": "2022年議会資料・議案",
+     "checked": "2026-12-30",
+     "topics": ""
+    },
+    {
+     "url": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174404.pdf",
+     "year": 2022,
+     "title": "2022年議会資料・議案",
+     "checked": "2026-12-30",
+     "topics": ""
+    }
+   ],
+   "titleIndex": [
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20260619_165056.pdf",
+     "name": "弥彦村農業委員会委員の任命について",
+     "number": "議案第36号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20260619_165056.pdf",
+     "name": "弥彦村農業委員会委員の任命について",
+     "number": "議案第35号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20260619_165056.pdf",
+     "name": "弥彦村農業委員会委員の任命について",
+     "number": "議案第34号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20260619_165056.pdf",
+     "name": "弥彦村農業委員会委員の任命について",
+     "number": "議案第33号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20260619_165056.pdf",
+     "name": "弥彦村農業委員会委員の任命について",
+     "number": "議案第32号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20260619_165056.pdf",
+     "name": "弥彦村農業委員会委員の任命について",
+     "number": "議案第31号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20260619_165056.pdf",
+     "name": "弥彦村固定資産評価審査委員の選任について",
+     "number": "議案第30号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20260619_165056.pdf",
+     "name": "令和8年度弥彦村介護保険特別会計補正予算(第1号)",
+     "number": "議案第29号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20260619_165056.pdf",
+     "name": "令和8年度弥彦村一般会計補正予算(第2号)",
+     "number": "議案第28号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20260619_165056.pdf",
+     "name": "弥彦村行政手続条例の一部を改正する条例について",
+     "number": "議案第26号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20260120_155149.pdf",
+     "name": "令和7年度弥彦村一般会計補正予算(第7号)",
+     "number": "議案第1号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250402_091633.pdf",
+     "name": "弥彦体育館空調設備設置工事請負契約の締結について",
+     "number": "議案第23号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250402_091633.pdf",
+     "name": "令和7年度弥彦村下水道事業会計予算",
+     "number": "議案第22号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250402_091633.pdf",
+     "name": "令和7年度弥彦村温泉事業特別会計予算",
+     "number": "議案第21号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250402_091633.pdf",
+     "name": "令和7年度弥彦村競輪事業特別会計予算",
+     "number": "議案第20号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250402_091633.pdf",
+     "name": "令和7年度弥彦村介護保険特別会計予算",
+     "number": "議案第19号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250402_091633.pdf",
+     "name": "令和7年度弥彦村後期高齢者医療特別会計予算",
+     "number": "議案第18号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250402_091633.pdf",
+     "name": "令和7年度弥彦村国民健康保険特別会計予算",
+     "number": "議案第17号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250402_091633.pdf",
+     "name": "令和7年度弥彦村一般会計予算",
+     "number": "議案第16号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250402_091633.pdf",
+     "name": "弥彦村教育委員会委員の任命について",
+     "number": "議案第15号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250402_091633.pdf",
+     "name": "弥彦村教育委員会委員の任命について",
+     "number": "議案第14号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250402_091633.pdf",
+     "name": "弥彦村教育委員会委員の任命について",
+     "number": "議案第13号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250402_091633.pdf",
+     "name": "弥彦村道路占用料徴収条例の一部を改正する条例について",
+     "number": "議案第12号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250402_091633.pdf",
+     "name": "弥彦村職員の給与に関する条例の一部を改正する条例について",
+     "number": "議案第11号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250402_091633.pdf",
+     "name": "弥彦村職員の育児休業等に関する条例の一部を改正する条例について",
+     "number": "議案第10号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250402_091633.pdf",
+     "name": "弥彦村職員の勤務時間、休暇等に関する条例の一部を改正する条例について",
+     "number": "議案第9号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250402_091633.pdf",
+     "name": "令和6年度弥彦村下水道事業会計補正予算(第1号)",
+     "number": "議案第6号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250402_091633.pdf",
+     "name": "令和6年度弥彦村競輪事業特別会計補正予算(第5号)",
+     "number": "議案第5号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250402_091633.pdf",
+     "name": "令和6年度弥彦村一般会計補正予算(第14号)",
+     "number": "議案第4号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250402_091633.pdf",
+     "name": "令和6年度弥彦村一般会計補正予算(第13号)",
+     "number": "議案第3号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_111816.pdf",
+     "name": "令和6年度弥彦村競輪事業特別会計補正予算(第4号)",
+     "number": "議案第2号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250402_091633.pdf",
+     "name": "議会改革特別委員会の設置について",
+     "number": "発議第1号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_111816.pdf",
+     "name": "令和6年度弥彦村一般会計補正予算(第12号)",
+     "number": "議案第1号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_114121.pdf",
+     "name": "令和5年度弥彦村一般会計補正予算(第11号)",
+     "number": "議案第5号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_114055.pdf",
+     "name": "自動運転車両購入契約の締結について",
+     "number": "議案第4号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_114055.pdf",
+     "name": "弥彦総合文化会館サテライトオフィス家具備品購入契約の締結について",
+     "number": "議案第3号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_114055.pdf",
+     "name": "令和5年度弥彦村一般会計補正予算(第10号)",
+     "number": "議案第2号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_114055.pdf",
+     "name": "弥彦村手数料条例の一部を改正する条例について",
+     "number": "議案第1号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf",
+     "name": "弥彦村教育委員会教育長の任命について",
+     "number": "議案第29号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf",
+     "name": "令和4年度弥彦村一般会計補正予算(第14号)",
+     "number": "議案第28号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf",
+     "name": "弥彦村生活支援ハウスの指定管理者の指定について",
+     "number": "議案第26号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf",
+     "name": "燕・弥彦総合事務組合規約の一部を変更する規約について",
+     "number": "議案第25号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf",
+     "name": "令和5年度弥彦村下水道事業会計予算",
+     "number": "議案第24号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf",
+     "name": "令和5年度弥彦村温泉事業特別会計予算",
+     "number": "議案第23号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf",
+     "name": "令和5年度弥彦村競輪事業特別会計予算",
+     "number": "議案第22号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf",
+     "name": "令和5年度弥彦村介護保険特別会計予算",
+     "number": "議案第21号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf",
+     "name": "令和5年度弥彦村後期高齢者医療特別会計予算",
+     "number": "議案第20号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf",
+     "name": "令和5年度弥彦村国民健康保険特別会計予算",
+     "number": "議案第19号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf",
+     "name": "令和5年度弥彦村一般会計予算",
+     "number": "議案第18号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf",
+     "name": "弥彦村空家等の適切な管理に関する条例の制定について",
+     "number": "議案第17号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf",
+     "name": "弥彦村国民健康保険条例の一部を改正する条例について",
+     "number": "議案第16号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf",
+     "name": "弥彦村保育園条例の一部を改正する条例について",
+     "number": "議案第10号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf",
+     "name": "弥彦村子どもの医療費助成に関する条例の一部を改正する条例について",
+     "number": "議案第9号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf",
+     "name": "弥彦村情報公開・個人情報保護審査会条例の制定について",
+     "number": "議案第7号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf",
+     "name": "弥彦村個人情報保護法施行条例の制定について",
+     "number": "議案第6号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf",
+     "name": "令和4年度弥彦村下水道事業会計補正予算(第2号)",
+     "number": "議案第5号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf",
+     "name": "令和4年度弥彦村競輪事業特別会計補正予算(第5号)",
+     "number": "議案第4号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf",
+     "name": "令和4年度弥彦村後期高齢者医療特別会計補正予算(第2号)",
+     "number": "議案第3号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf",
+     "name": "令和4年度弥彦村国民健康保険特別会計補正予算(第3号)",
+     "number": "議案第2号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf",
+     "name": "令和4年度弥彦村一般会計補正予算(第13号)",
+     "number": "議案第1号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174416.pdf",
+     "name": "令和4年度弥彦村温泉事業特別会計補正予算(第1号)",
+     "number": "議案第22号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174416.pdf",
+     "name": "令和4年度弥彦村一般会計補正予算(第1号)",
+     "number": "議案第21号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174416.pdf",
+     "name": "弥彦村生活支援ハウスの指定管理者の指定について",
+     "number": "議案第20号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174416.pdf",
+     "name": "令和4年度弥彦村下水道事業会計予算",
+     "number": "議案第19号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174416.pdf",
+     "name": "令和4年度弥彦村温泉事業特別会計予算",
+     "number": "議案第18号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174416.pdf",
+     "name": "令和4年度弥彦村競輪事業特別会計予算",
+     "number": "議案第17号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174416.pdf",
+     "name": "令和4年度弥彦村介護保険特別会計予算",
+     "number": "議案第16号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174416.pdf",
+     "name": "令和4年度弥彦村後期高齢者医療特別会計予算",
+     "number": "議案第15号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174416.pdf",
+     "name": "令和4年度弥彦村国民健康保険特別会計予算",
+     "number": "議案第14号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174416.pdf",
+     "name": "令和4年度弥彦村一般会計予算",
+     "number": "議案第13号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174416.pdf",
+     "name": "弥彦村奨学金貸与条例の一部を改正する条例について",
+     "number": "議案第12号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174416.pdf",
+     "name": "弥彦村国民健康保険税条例の一部を改正する条例について",
+     "number": "議案第11号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174416.pdf",
+     "name": "弥彦村職員の育児休業等に関する条例の一部を改正する条例について",
+     "number": "議案第10号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174416.pdf",
+     "name": "弥彦村職員の給与に関する条例の一部を改正する条例について",
+     "number": "議案第9号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174416.pdf",
+     "name": "令和3年度弥彦村下水道事業会計補正予算(第1号)",
+     "number": "議案第6号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174416.pdf",
+     "name": "令和3年度弥彦村競輪事業特別会計補正予算(第4号)",
+     "number": "議案第5号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174416.pdf",
+     "name": "令和3年度弥彦村後期高齢者医療特別会計補正予算(第2号)",
+     "number": "議案第4号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174416.pdf",
+     "name": "令和3年度弥彦村国民健康保険特別会計補正予算(第2号)",
+     "number": "議案第3号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174416.pdf",
+     "name": "令和3年度弥彦村一般会計補正予算(第10号)",
+     "number": "議案第2号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174416.pdf",
+     "name": "ロシアによるウクライナ侵略を強く非難する決議",
+     "number": "発議第2号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174416.pdf",
+     "name": "拉致被害者全員の即時帰国を求める意見書",
+     "number": "発議第1号"
+    },
+    {
+     "source": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174404.pdf",
+     "name": "令和3年度弥彦村一般会計補正予算(第9号)",
+     "number": "議案第1号"
+    }
+   ],
+   "checked": "2026-12-30",
+   "changes": [
+    {
+     "date": "2026-12-30",
+     "type": "議案・結果追加",
+     "title": "2026年議会資料・議案",
+     "url": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20260120_155149.pdf"
+    },
+    {
+     "date": "2026-12-30",
+     "type": "過去年の補完",
+     "title": "2022年議会資料・議案",
+     "url": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174404.pdf"
+    },
+    {
+     "date": "2026-12-30",
+     "type": "過去年の補完",
+     "title": "2024年議会資料・議案",
+     "url": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_114121.pdf"
+    },
+    {
+     "date": "2026-12-30",
+     "type": "過去年の補完",
+     "title": "2025年議会資料・議案",
+     "url": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_111816.pdf"
+    },
+    {
+     "date": "2026-12-30",
+     "type": "過去年の補完",
+     "title": "2024年議会資料・議案",
+     "url": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_114055.pdf"
+    },
+    {
+     "date": "2026-12-30",
+     "type": "議案・結果追加",
+     "title": "2026年議会資料・議案",
+     "url": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20260619_165056.pdf"
+    },
+    {
+     "date": "2026-12-30",
+     "type": "過去年の補完",
+     "title": "2025年議会資料・議案",
+     "url": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250402_091633.pdf"
+    },
+    {
+     "date": "2026-12-30",
+     "type": "過去年の補完",
+     "title": "2022年議会資料・議案",
+     "url": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174416.pdf"
+    },
+    {
+     "date": "2026-12-30",
+     "type": "過去年の補完",
+     "title": "2023年議会資料・議案",
+     "url": "https://www.vill.yahiko.niigata.jp/assets/images/content/content_20250226_174128.pdf"
+    }
+   ]
+  }
+ },
  "15482": {
   "before": "0138c61d0371f4eea706f2eb972b10031c823b2cd8de620b247490f1af8793ab",
   "patch": {

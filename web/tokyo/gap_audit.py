@@ -40,6 +40,7 @@ def audit(previous,current,*,strict=False,supplement=False):
             raise ValueError("previous titles changed during backfill")
         changes=json.loads(Path(__file__).with_name("supplement_backfill.json" if supplement else "gap_backfill.json").read_bytes())
         expected=Counter()
+        retained=set()
         for code,entry in changes.items():
             patch=entry["patch"]
             ward=json.loads((Path(__file__).parent/code/"ward.json").read_bytes())
@@ -48,9 +49,16 @@ def audit(previous,current,*,strict=False,supplement=False):
                 if set(t)!={"source","number","name"}:
                     raise ValueError("unexpected decision field")
                 key=(years[t["source"]],code,t["number"],t["name"],t["source"],"candidate")
+                # A follow-up can extend the same recovery batch. A prior
+                # council must already have all its original candidate rows.
+                if supplement and key in before and key not in retained:
+                    retained.add(key)
+                    continue
                 if key in before or key in expected or key[0] in old[code]:
                     raise ValueError("duplicate or non-gap title")
                 expected[key]+=1
+        if {row[1] for row in retained} & {row[1] for row in expected}:
+            raise ValueError("partially applied council supplement")
         if after-before!=expected:raise ValueError("index change differs from reviewed additions")
         print("Original titles retained",before.total(),"candidate additions",expected.total())
     print("GAP_AUDIT",json.dumps(dict(total=after.total(),
