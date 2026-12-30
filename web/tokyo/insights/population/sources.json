@@ -1,0 +1,68 @@
+{
+  "older": {
+    "columns": [
+      "E",
+      "I",
+      "K"
+    ],
+    "edition": "日本の地域別将来推計人口（令和5年推計）",
+    "index": "https://www.ipss.go.jp/pp-shicyoson/j/shicyoson23/t-page.asp",
+    "label": "75歳以上人口",
+    "publisher": "国立社会保障・人口問題研究所",
+    "retrieved": "2026-12-30",
+    "sha256": "888e446586b968be662e99b4ad1f0693320486e2f26c50f101345c3807f65a5c",
+    "sheet": "Sheet1",
+    "table": "結果表2-4",
+    "unit": "人",
+    "url": "https://www.ipss.go.jp/pp-shicyoson/j/shicyoson23/2gaiyo_hyo/kekkahyo2_4.xlsx",
+    "years": [
+      2020,
+      2040,
+      2050
+    ]
+  },
+  "total": {
+    "columns": [
+      "E",
+      "I",
+      "K"
+    ],
+    "edition": "日本の地域別将来推計人口（令和5年推計）",
+    "index": "https://www.ipss.go.jp/pp-shicyoson/j/shicyoson23/t-page.asp",
+    "label": "総人口",
+    "publisher": "国立社会保障・人口問題研究所",
+    "retrieved": "2026-12-30",
+    "sha256": "0497212ecdb5d2e0310485e0fad722ab11a4c7d17dc40bf727d40cbb9e948050",
+    "sheet": "Sheet1",
+    "table": "結果表1",
+    "unit": "人",
+    "url": "https://www.ipss.go.jp/pp-shicyoson/j/shicyoson23/2gaiyo_hyo/kekkahyo1.xlsx",
+    "years": [
+      2020,
+      2040,
+      2050
+    ]
+  },
+  "young": {
+    "columns": [
+      "E",
+      "I",
+      "K"
+    ],
+    "edition": "日本の地域別将来推計人口（令和5年推計）",
+    "index": "https://www.ipss.go.jp/pp-shicyoson/j/shicyoson23/t-page.asp",
+    "label": "0～14歳人口",
+    "publisher": "国立社会保障・人口問題研究所",
+    "retrieved": "2026-12-30",
+    "sha256": "596f10796a30f3239d89c1ea3a45af63531b67add1ef2122aaf7c4bd0fe87bd9",
+    "sheet": "Sheet1",
+    "table": "結果表2-1",
+    "unit": "人",
+    "url": "https://www.ipss.go.jp/pp-shicyoson/j/shicyoson23/2gaiyo_hyo/kekkahyo2_1.xlsx",
+    "years": [
+      2020,
+      2040,
+      2050
+    ]
+  }
+}

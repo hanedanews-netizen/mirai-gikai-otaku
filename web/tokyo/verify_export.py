@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 from bs4 import BeautifulSoup
 from integrity import validate
+from insights.verify import snapshot,validate_display
 
 root = Path(__file__).resolve().parent
 regions = json.loads((root/"regions.json").read_text())
@@ -15,6 +16,8 @@ def links(doc, selector):
     return {a["href"]: a.get_text(strip=True) for a in doc.select(selector)}
 
 def verify():
+    figures=snapshot(codes)
+    assert page('').find(id='insights')
     finder=json.loads(page("").select_one("#__NEXT_DATA__").string)["props"]["pageProps"]["councils"]
     assert len(finder)==len(codes) and set(dict(finder))==set(codes)
     assert page("").select_one("details#topics")
@@ -31,6 +34,7 @@ def verify():
         url = f"/gikai/{pref}/"
         assert name in top[url]
         doc = page(pref)
+        assert doc.find(id="insights"),pref
         assert name in doc.h1.text
         resource=json.loads(doc.select_one("#__NEXT_DATA__").string)["props"]["pageProps"]["resource"]
         assert len(resource["amounts"])==sum(c.startswith(pref) for c in codes)
@@ -57,6 +61,7 @@ def verify():
             assert len(detail.select("#topics .budget-pair .budget-year"))==2 and len(props["resource"]["yearsData"])==2
             assert all(r["code"]==code for r in props["resource"]["records"])
             validate(w, props["fiscal"])
+            validate_display(figures,code,detail,props)
             assert props["ward"]["sources"] == w["sources"]
             assert len(props["entries"]) == len(w["bills"])
             assert "議案名検索" in [b.text for b in detail.select("button")]
@@ -79,7 +84,7 @@ def verify():
             docs = [s for s in w["sources"] if s["year"] in years]
             bills = [b for b in w["bills"] if b["year"] in years]
             if bills and bills[0]["year"] == docs[0]["year"]:
-                shown = detail.select("details:not(.coverage):not(.topic-sheet):not(.budget-history) summary")
+                shown = detail.select("details:not(.coverage):not(.topic-sheet):not(.budget-history):not(.stat-sheet) summary")
                 assert len(shown)==min(20,len(bills)), code
                 assert all(b["name"] in tag.text and str(b["year"]) in tag.small.text for b,tag in zip(bills,shown)),code
                 assert detail.select_one(".record")["href"] == docs[0]["url"],code

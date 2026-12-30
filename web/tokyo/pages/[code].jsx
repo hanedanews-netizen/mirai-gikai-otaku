@@ -1,8 +1,11 @@
+import {TypeSelect,TypeLabel,parseType,Coverage} from "../insights/Search";
+import {billType} from "../insights/classify/types.mjs";
+import {LocalFigures} from "../insights/Statistics";
 import { Actions, Tags, Theme, themeMatch, kindLabel, readLink } from "../tools";
 import { useEffect, useMemo, useState } from "react";
 import { CouncilTopics } from "../Topics";
 import Frame from "../frame";
-import { codes, loadWard, directory, nationalResources, councilResources } from "../data";
+import { codes, loadWard, directory, nationalResources, councilResources, councilInsights } from "../data";
 import regions from "../regions.json";
 import Directory from "../directory";
 import { searchBills } from "../../src/features/bills/shared/utils/search-bills";
@@ -40,7 +43,7 @@ export function getStaticProps({ params }) {
   const fiscal = ["13107", "13118"].includes(ward.code);
   const jst = new Date(Date.now() + 9 * 3600000);
   const endYear = jst.getUTCFullYear() - Number(fiscal && jst.getUTCMonth() < 3);
-  return { props: { ward, entries, names, endYear, fiscal, resource:councilResources(ward.code) } };
+  return { props: { ward, entries, names, endYear, fiscal, figures:councilInsights(ward.code), resource:councilResources(ward.code) } };
 }
 const labels = {
   ...BILL_STATUS_GROUP_LABELS,
@@ -50,7 +53,7 @@ const labels = {
 export default function Page(props) {
   return props.pref ? <Directory key={props.pref} {...props} /> : <Council key={props.ward.code} {...props} />;
 }
-function Council({ resource, ward, entries, names, endYear, fiscal }) {
+function Council({ figures, resource, ward, entries, names, endYear, fiscal }) {
   const records = useMemo(
     () =>
       entries.map(
@@ -88,12 +91,18 @@ function Council({ resource, ward, entries, names, endYear, fiscal }) {
   const latest = ward.sources.find(s => recentYears.includes(s.year));
   const defaultView = records.some(b => b.year === latest?.year) ? "bills" : "sources";
   const [view, show] = useState(defaultView);
+  const [type, setType]=useState("");
   const [theme, pick] = useState("");
   const [target, focus] = useState("");
   useEffect(()=>{
     function restore(){
       const x=readLink();
+      if(location.hash==="#coverage"){
+        const sheet=document.getElementById("coverage");
+        if(sheet){sheet.open=true;sheet.scrollIntoView();}
+      }
       if(!x.view)return;
+      setType(parseType(x.type));
       if(["names","sources","bills"].includes(x.view)) show(x.view);
       set(x.q||"");choose(years.includes(+x.year)?+x.year:0);
       select(BILL_STATUS_GROUPS.includes(x.group)?x.group:"all");
@@ -105,7 +114,7 @@ function Council({ resource, ward, entries, names, endYear, fiscal }) {
   const bills = view === "bills";
   const searching = view === "names";
   const words = q.normalize("NFKC").trim().split(/\s+/);
-  const matches = searching ? titles.filter(t => inYear(t) && themeMatch(t.name,theme) && (!target || target===JSON.stringify([t.url,t.number,t.name])) &&
+  const matches = searching ? titles.filter(t => inYear(t) && (!type || billType(t.name)===type) && themeMatch(t.name,theme) && (!target || target===JSON.stringify([t.url,t.number,t.name])) &&
     words.every(w => (t.number+t.name).normalize("NFKC").replace(/\s/g,"").includes(w))) : [];
   const query = ["site:"+new URL(ward.url).hostname, ward.name, "議案", year ? "令和"+(year-2018)+suffix : "", q].join(" ");
   const covered = new Set((bills ? records : searching ? titles : ward.sources).map(x => x.year));
@@ -121,7 +130,7 @@ function Council({ resource, ward, entries, names, endYear, fiscal }) {
     (s.title + s.topics).normalize("NFKC").includes(q.normalize("NFKC").trim()),
   );
   function reset() {
-    focus("");pick("");
+    focus("");pick("");setType("");
     select("all");
     expand(20);
     set("");
@@ -139,6 +148,7 @@ function Council({ resource, ward, entries, names, endYear, fiscal }) {
           reset(); choose(0); show("names"); pick(topic);
           requestAnimationFrame(()=>document.getElementById("record-search")?.scrollIntoView());
         }}/>
+      <LocalFigures code={ward.code} figures={figures}/>
       <div className="bar" id="record-search">
         <h2>{ward.name}議会</h2>
         <nav aria-label="表示内容">
@@ -179,16 +189,7 @@ function Council({ resource, ward, entries, names, endYear, fiscal }) {
         {records.some(r=>!["introduced","preparing"].includes(r.status)) && <small>議決結果あり</small>}
         {ward.sources.some(s=>/\.pdf(?:$|[?#])/i.test(s.url)) && <small>PDF資料あり</small>}
       </div>
-      <details className="coverage">
-        <summary>収録状況　議案名検索 {recentYears.filter(y => titles.some(t => t.year === y)).length} / 5{suffix}</summary>
-        <ul>{recentYears.map(y => {
-          const count = records.filter(b => b.year === y).length;
-          const total = titles.filter(t => t.year === y).length;
-          return <li key={y}>{y}{suffix}　{count ? "議案一覧 " + count + "件" : total ? "議案名候補のみ" : available.has(y) ? "資料のみ" : "未収録"}
-            {total > 0 && "（検索対象 " + total + "件）"}</li>;
-        })}</ul>
-        <p>件数は収録分です。未収録の年にも議案がある場合があります。候補の提出や採決は原資料でご確認ください。</p>
-      </details>
+      <Coverage ward={ward} titles={titles} recentYears={recentYears} suffix={suffix} extra={figures.extra}/>
       <nav aria-label="最新の状況" className="current">
         <button
           type="button"
@@ -283,8 +284,9 @@ function Council({ resource, ward, entries, names, endYear, fiscal }) {
           }}
         />
       </div>
-      <Actions params={{view,year,group,q,theme,target}} label={[ward.name,year||"直近5年",q,theme,labels[group]].filter(Boolean).join(" ")} />
+      <Actions params={{view,year,group,q,theme,target,type}} label={[ward.name,year||"直近5年",q,theme,type,labels[group]].filter(Boolean).join(" ")} />
       {searching && titles.length>0 && <div className="utilities">
+        <TypeSelect value={type} change={v=>{focus("");setType(v);expand(20);}}/>
         <Theme value={theme} onChange={v=>{focus("");pick(v);expand(20);}}/>
         {target && <button onClick={()=>focus("")}>共有した議案の絞り込みを解除</button>}
       </div>}
@@ -344,7 +346,7 @@ function Council({ resource, ward, entries, names, endYear, fiscal }) {
       {searching && (
         <>
           <p className="notice">
-            {titles.length ? "議案一覧と、公式資料本文から抽出した議案名の候補を検索します。年は資料の掲載年・会期に基づきます。提出・採決の有無は原資料でご確認ください。" : "サイト内の議案名は未収録です。キーワードを入力して外部検索をご利用ください。"}
+            {titles.length ? "種類は件名からの推定です。「その他」には種類を絞れない件名も含みます。公式資料本文から抽出した候補も検索します。審議状況は資料掲載時点の情報です。年は資料の掲載年・会期に基づきます。提出・採決の有無は原資料でご確認ください。" : "サイト内の議案名は未収録です。キーワードを入力して外部検索をご利用ください。"}
             <br />
             <a className="external" href={"https://www.google.com/search?q="+encodeURIComponent(query)} target="_blank" rel="noreferrer">
               {ward.name}公式サイトをGoogleで検索 ↗
@@ -352,7 +354,7 @@ function Council({ resource, ward, entries, names, endYear, fiscal }) {
           </p>
           {matches.slice(0,limit).map((t,i) => (
             <div key={i}><a className="record name-hit" href={t.url}>
-              <small>{t.year}{suffix}　{t.title}　{kindLabel[t.status]}</small>
+              <small><TypeLabel name={t.name}/> {t.year}{suffix}　{t.title}　{kindLabel[t.status]}</small>
               <strong>{t.number} {t.name} ↗</strong><Tags name={t.name}/>
             </a>
             <Actions label={ward.name+" "+t.number+" "+t.name} source={t.url} params={{view:"names",year:t.year,target:JSON.stringify([t.url,t.number,t.name])}}/></div>

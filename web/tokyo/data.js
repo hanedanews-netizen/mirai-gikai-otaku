@@ -1,3 +1,4 @@
+import { settled } from "./insights/coverage.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import districts from "./districts.json";
@@ -27,14 +28,15 @@ export function directory(pref) {
     const fiscal = ["13107","13118"].includes(code);
     const end = date.getUTCFullYear() - Number(fiscal && date.getUTCMonth()<3);
     const refs = new Map(sources.map(s=>[s.url,s.year]));
-    const counts = new Map();
+    const counts = new Map(), decisions=new Map();
     for (const b of [...bills,...(titleIndex || [])]) {
       const y = refs.get(b.source);
       counts.set(y,(counts.get(y)||0)+1);
+      if(settled(b.status)) decisions.set(y,(decisions.get(y)||0)+1);
     }
     const years = Array.from({length:5},(_,i)=>end-i);
     const documents = new Set(sources.map(s=>s.year));
-    const coverage = years.map(y=>[y,counts.get(y)||0,documents.has(y)]);
+    const coverage = years.map(y=>[y,counts.get(y)||0,documents.has(y),decisions.get(y)||0]);
     return { name, code, aliases, region, label, coverage, fiscal };
   });
 }
@@ -82,4 +84,30 @@ export function nationalResources(all) {
     amounts:all.map(code=>years.map(year=>finance[code][year].fee)),
     reviewed:cases.filter(row=>scope.has(row.code)).map(({code,kind,body,result,date,target})=>[code,kind,body,result,date,target])
   };
+}
+
+// Statistics are keyed by council code, never by locality name or array position.
+let statistics;
+export function councilInsights(code) {
+  if (!statistics) {
+    const read = (dir,name)=>JSON.parse(fs.readFileSync(
+      path.join(process.cwd(),dir,name+".json"),"utf8"));
+    const donated=read("insights/donation","sources");
+    const projections=read("insights/population","sources");
+    statistics={
+      donations:read("insights/donation","data"),
+      people:read("insights/population","data"),
+      district:read("insights/population","hamadori"),
+      extra:read("topics","extra"),
+      donationIndex:donated.index.url, receipt:donated.receipt.url, tax:donated.tax.url,
+      donationDate:donated.receipt.retrievedAt.slice(0,10),
+      taxDate:donated.tax.retrievedAt.slice(0,10),
+      projectionIndex:projections.total.index, projectionDate:projections.total.retrieved,
+      projectionLinks:["total","young","older"].map(key=>projections[key].url)
+    };
+  }
+  const {donations,people,district,extra,...refs}=statistics;
+  const joint=district.members.includes(code);
+  if (!donations[code]||joint!==(people[code]===null)||!(code in people)) throw Error("原典と議会の不一致 "+code);
+  return {gift:donations[code],population:joint?district:people[code],joint,refs,extra:extra[code]||[]};
 }

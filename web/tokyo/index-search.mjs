@@ -29,3 +29,13 @@ for(const pref of Object.keys(read("regions.json"))){
 const paths = ["", ...Object.keys(read("regions.json")), ...Object.keys(councils)];
 fs.writeFileSync("out/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   paths.map(code => "<url><loc>https://hanedanews.com/gikai/" + (code ? code + "/" : "") + "</loc></url>").join("\n") + "\n</urlset>");
+
+// Kept separate from the title index so ordinary searches do not fetch statistics.
+const donations=read("insights/donation/data.json");
+const projections=read("insights/population/data.json");
+const comparison=Object.fromEntries(Object.keys(councils).map(code=>{
+  const {received,cost,deduction,proxy}=donations[code];
+  const p=projections[code];
+  return [code,{received,cost,deduction,proxy,people:p?[p.total,p.young,p.older]:null}];
+}));
+fs.writeFileSync("out/insights.json",JSON.stringify({version:1,comparison}));

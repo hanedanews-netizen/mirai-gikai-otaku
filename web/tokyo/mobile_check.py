@@ -27,6 +27,7 @@ def main():
                 const coverage = document.querySelector('.coverage');
                 const initial = document.documentElement.scrollWidth;
                 if (coverage) coverage.open = true;
+                document.getElementById('insights').open = true;
                 document.getElementById('topics').open = true;
                 return Math.max(initial, document.documentElement.scrollWidth);
             }""", body)
