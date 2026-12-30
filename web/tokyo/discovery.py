@@ -49,6 +49,27 @@ def rank(label, context, window):
     return None
 
 
+def archive_rank(label, context, window):
+    """Navigation hints are never used to infer the year of a title."""
+    if not label or len(label)>165 or NO.search(label) or re.search("平成|昭和|令和元年",label):
+        return None
+    ys=years(label)
+    if ys and not window.intersection(ys):return None
+    if re.search(r"議案の?賛否|議会で決まった|議決の?状況|付議事項|議事の?結果|審議の?状況|議員提出案件|定例[月会]|本会議録|議会会議録|議案書|提出議題|採決の?状況|議案等?の?処理|議会の?動き|審議案件|議会の?あゆみ|議案等?の?概要|議事案件|議会の?審議",label):
+        return 2
+    if re.search("市議会|町議会|村議会|県議会|議会事務局|議会のページ|議会ホームページ|議会サイト",label) and len(label)<38:
+        return 3
+    if not (NAV.search(context) or PAPER.search(context) or "議会" in context):
+        return None
+    if re.search("過去の|バックナンバー|以前の|年別|開催状況|審議案件|会議の結果|議事一覧|議決一覧|会議資料|定例月|議会資料|開催結果|日程表|付議案件|審議状況|議題一覧|議決事項|採決表",label):
+        return 3
+    if re.match(r"^(?:令和[0-9]+年|20[0-9]{2}年|R[0-9]{1,2}[.年/]|第[0-9]+回|[0-9]+月|[0-9]+年[0-9]+月|[0-9]+月会議)",label,re.I):
+        return 3
+    if re.fullmatch(r"(?:次へ|次のページ|次ページ|もっと見る|一覧を見る|過去の一覧|[0-9]{1,2})",label):
+        return 6
+    return None
+
+
 def gateway(label, depth):
     """Administrative gateways before a council index, never external search links."""
     if depth>2 or NO.search(label) or len(label)>90:return False
@@ -87,7 +108,7 @@ def explore_links(ward,seeds,read,allowed,now,end,additional=None,previous=None)
     window=set(range(end-4,end+1))
     from recovery import gaps
     missing=gaps(ward,end)
-    deadline=time.monotonic()+(32 if previous is not None else 160)
+    deadline=time.monotonic()+(41 if previous is not None else 160)
     targets={}
     queue={} if additional is not None else {u:(-2,"入口","",0) for u in seeds}
     if additional is None and (previous is not None or ward.get("municipal")):
@@ -108,6 +129,8 @@ def explore_links(ward,seeds,read,allowed,now,end,additional=None,previous=None)
         yy=targets.get(u) or max(years(label)&window,default=0)
         if yy and yy not in missing:score+=6
         if previous and u in previous and depth and score>=0:score+=3
+        if yy in missing and re.search("議案|本会議|会議録|議事日程|採決|議決|定例|臨時",label+context):
+            score-=2
         # Rotate ties to keep long archive indexes from starving older documents.
         return score,stats[str(yy)],depth,-yy
     while queue and len(seen)<(18 if additional is not None else 48) and time.monotonic()<deadline:
@@ -126,6 +149,8 @@ def explore_links(ward,seeds,read,allowed,now,end,additional=None,previous=None)
                     if dest not in seen:queue.setdefault(dest,(priority_level,"公式サイトマップ","",1))
                 continue
             page=dict(url=base,label=label,context=context)
+            import hashlib
+            page["digest"]=hashlib.sha256(data).hexdigest()
             if data.startswith(b'%PDF'):
                 from discovery_pdf import inspect_pdf
                 page.update(inspect_pdf(data,label,context))
@@ -141,6 +166,14 @@ def explore_links(ward,seeds,read,allowed,now,end,additional=None,previous=None)
             title=normalize(soup.title.text)[:170]
             headings=[normalize(h.text)[:140] for h in soup.select("h1,h2")[:60]]
             page.update(title=title,heading=headings)
+            if re.search("議案|議決|審議結果|定例|臨時|採決|議事日程",title+label):
+                items=[]
+                for tag in soup.select("li,p,dt,dd,a,h3,h4,div"):
+                    if tag.name=="div" and tag.find(True,recursive=False):continue
+                    item=normalize(tag.get_text(" ",strip=True))
+                    if 10<=len(item)<=240 and re.match(r"^(?:日程第?\d+[:、.]?)?(?:議員提出議案|議案|市長提出議案|町長提出議案|村長提出議案|発議|議員提出第|第)(?:第)?\d+号",item):
+                        items.append(item)
+                if 0<len(items)<=1000:page["itemLines"]=list(dict.fromkeys(items))
             ctx=title if NAV.search(title) or PAPER.search(title) else context
             if PAPER.search(label) and not PAPER.search(ctx):ctx=label
             if depth<(8 if ward.get("municipal") else 6):
@@ -157,11 +190,12 @@ def explore_links(ward,seeds,read,allowed,now,end,additional=None,previous=None)
                             guides.setdefault(dest,dict(url=dest,title="会議録検索（議会が案内する外部サイト）",parent=base))
                         continue
                     r=rank(t,ctx,window)
+                    if r is None:r=archive_rank(t,ctx or label,window)
                     if r is None and ctx and NAV.search(ctx) and re.fullmatch(r"(?:会議|議会|定例会|臨時会|審議|採決|議決|議案)?(?:の)?(?:結果|提案内容|資料一覧|議事日程|結果一覧|議決一覧|会議資料|提出案件)(?:\(PDF.*\))?",t):
                         r=2
                     if r is None and depth<2 and re.search(r"/(?:shigikai|gikai|assembly|council)(?:/|\.)",urlsplit(dest).path,re.I) and not NO.search(t) and not years(t):
                         r=6
-                    if r is None and ward.get("municipal") and gateway(t,depth):
+                    if r is None and (ward.get("municipal") or not ward["sources"]) and gateway(t,depth):
                         r=6
                     if r is None or (depth>1 and r==0 and not ward.get("municipal")):continue
                     if dest not in queue or queue[dest][0]>r:
@@ -255,6 +289,8 @@ def apply_discovery(ward,result):
             updated=candidate
         except (KeyError,TypeError,ValueError,IndexError):
             continue
+    from gap_recovery import recover
+    updated=recover(updated,result,end)
     if result.get("archived"):
         if updated!=ward:updated["checked"]=day
         return updated

@@ -556,7 +556,7 @@ def main(folder,portal,version,archive_only=False):
     saved=copy.deepcopy(old.get("wards",{}))
     seed=json.loads((ROOT/"recovered.json").read_text())
     additions=json.loads((ROOT/"discovered.json").read_text())
-    historical=[json.loads((ROOT/path).read_text()) for path in ("backfill.json","agenda_backfill.json")]
+    historical=[json.loads((ROOT/path).read_text()) for path in ("backfill.json","agenda_backfill.json","gap_backfill.json")]
     initial = old.get("recoveryBatch") != seed["date"]
     counts=Counter()
     stats=Counter()
