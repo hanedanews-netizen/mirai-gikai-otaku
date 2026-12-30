@@ -8,7 +8,9 @@ def inspect_pdf(data,label,context):
         f=Path(tmp)/'agenda.pdf'
         f.write_bytes(data)
         pages=re.search(r'^Pages:\s+(\d+)',command(['pdfinfo',str(f)]),re.M)
-        if not pages or not 1<=int(pages[1])<=120:raise ValueError("page limit")
+        # Long plenary records still use the same subprocess, byte and completeness limits.
+        limit=240 if re.search("会議録|議事録",label) else 120
+        if not pages or not 1<=int(pages[1])<=limit:raise ValueError("page limit")
         text=command(['pdftotext','-layout',str(f),'-'])
         if text.count('\f')!=int(pages[1]) or len(text)>800000:raise ValueError("incomplete")
         if int(pages[1])<=4 and len(clean(text))<30 and re.search("議案|議決|採決|審議結果",label):

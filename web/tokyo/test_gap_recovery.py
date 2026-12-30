@@ -53,3 +53,67 @@ class EntryTest(TestCase):
         conflict=dict(self.page,url=self.host+"mirror",
                       itemLines=["議案第1号試験町水道条例","議案第2号試験町一般会計予算"])
         self.assertEqual(self.run_pages(self.page,conflict),self.ward)
+
+
+class SupplementalEvidence(TestCase):
+    ward = {"name":"青空町","code":"00000","url":"https://council.example/"}
+    title = "青空町手数料条例の一部を改正する条例"
+
+    def test_split_calendar(self):
+        from gap_html import extract
+        grid=[["","議案番号","件名","議決年月日","議決年月日","議決年月日","結果"],
+              ["1","議案第3号",self.title,"7","3","15","否決"]]
+        p=dict(title="青空町議会 本会議(2025年)",tables=[grid],url=self.ward["url"])
+        self.assertEqual(extract(p,self.ward)["rows"],[["議案第3号",self.title,""]])
+        for date in [["6","3","1"],["7","2","30"],["","1","2"]]:
+            grid[1][3:6]=date
+            self.assertIsNone(extract(p,self.ward))
+        p["tables"]=[[["番号","件名等","議決月日","結果"],["議案第3号",self.title,"3月8日","否決"]]]
+        self.assertEqual(extract(p,self.ward)["rows"],[["議案第3号",self.title,""]])
+        p["tables"][0][1][2]=""
+        self.assertIsNone(extract(p,self.ward))
+
+    def test_plain_pdf_field(self):
+        from discovery import pdf_target
+        def field(path):
+            return ('<input id="viewbag-url" type="hidden" value="'+path+'"/>').encode()
+        self.assertEqual(pdf_target(field('/a/1.pdf'),self.ward['url']),self.ward['url']+'a/1.pdf')
+        for bad in ['//other/a.pdf','javascript:foo','/a/../b.pdf','/a.pdf?t=x','/u.exe']:
+            self.assertIsNone(pdf_target(field(bad),self.ward['url']))
+        self.assertIsNone(pdf_target(field('/a.pdf')*2,self.ward['url']))
+
+    def test_separate_pages(self):
+        from gap_pdf import repeated_agenda
+        line="日程第2議案第3号"+self.title+"について(町長提出)"
+        head="令和7年第1回青空町議会定例会会議録 議事日程"
+        def decode(text):
+            return repeated_agenda(dict(pdf=True,method='text',text=text,url=self.ward['url'],
+                pageCount=text.count("\f"),label="定例会"),self.ward)
+        self.assertEqual(decode(head+line+"\f"+line+"\f")['rows'],[["議案第3号",self.title+"について",""]])
+        for text in [head+line*2+"\f末尾\f",head+line+"\f"+line.replace("手数料","保険料")+"\f",
+                     head.replace("青空町","他町")+line+"\f"+line+"\f",
+                     head+line+"\f議事日程令和6年9月"+line+"\f"]:
+            self.assertIsNone(decode(text))
+
+    def test_voting_matrix(self):
+        from gap_grid import extract
+        header="令和7年5月定例会議決結果一覧表【議案】青空町議会区分番号案件名議決結果"
+        line="第24号"+self.title+"R7.5.22"
+        p=dict(pdf=True,url=self.ward['url'],method='text',pageCount=1,
+               text=header+line+"○○○\f",rawOrder=header+line+"原案可決\f")
+        self.assertEqual(extract(p,self.ward)['rows'],[["第24号",self.title,""]])
+        p["rawOrder"]=p["rawOrder"].replace("手数料","保険料")
+        self.assertIsNone(extract(p,self.ward))
+
+    def test_date_column_before_name(self):
+        from agenda_evidence import evidence
+        def parse(stamp):
+            text=("令和7年青空町議会定例会 議案番号 議決年月日 議件名 結果\n"
+                  "議案第3号 "+stamp+" "+self.title+" 原案可決\f")
+            from archive_titles import numbered_lines
+            p=dict(pdf=True,method="text",pageCount=1,text=text,rawOrder=text,url=self.ward["url"])
+            self.assertIsNone(numbered_lines(p))
+            return evidence(p)
+        self.assertEqual(parse("R7.3.22")["rows"],[["議案第3号",self.title,""]])
+        self.assertIsNone(parse("R6.3.22"))
+        self.assertIsNone(parse("R7.2.30"))

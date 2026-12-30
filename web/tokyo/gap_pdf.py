@@ -154,3 +154,50 @@ def extract(page, ward):
     session = next(iter(meetings)) if len(meetings) == 1 else f"{year}年議会資料"
     return dict(url=page["url"], year=year, session=session,
                 rows=[[n, next(iter(titles)), ""] for n, titles in rows.items()])
+
+
+def repeated_agenda(page, ward):
+    """Cross-check individual agenda entries across distinct pages of a plenary record."""
+    if not page.get("pdf") or page.get("method")!="text" or page.get("more"):
+        return
+    text=page.get("text","")
+    count=page.get("pageCount")
+    if (type(count) is not int or not 2<=count<=240 or len(text)>800000
+            or text.count("\f")!=count or not text.rstrip(" \r\n").endswith("\f")
+            or "\ufffd" in text or "\x00" in text):
+        return
+    label=normalize(page.get("label",""))
+    local=normalize(ward["name"])
+    if not local or not page["url"].startswith("https://"):
+        return
+    lines=[normalize(t) for t in text.split("\f")[:-1]]
+    front="".join(lines)[:9000]
+    header,mark,_=front.partition("議事日程")
+    owner=re.compile(r"(?:^|[^一-龥ぁ-んァ-ヶ]|年|月|日|回|定例会|臨時会)"+re.escape(local)+"議会")
+    if not mark or not re.search("定例会|臨時会",header) or not owner.search(header):
+        return
+    if re.search(r"委員会(?:会議録|議事録)|模擬|子ども|こども|協議会|未定稿|速報|議会だより|訂正前|広域連合|組合議会",header[:220]+label):
+        return
+    years=explicit_year(header[:350])
+    if len(years)!=1 or explicit_year(label)-years:
+        return
+    year=next(iter(years))
+    agenda_years={int(n)+2018 for n in re.findall(r"議事日程(?:\(第\d+号\))?令和(\d+)年\d+月", "".join(lines))}
+    if agenda_years-years:
+        return
+    entries=defaultdict(lambda:defaultdict(set))
+    primary=set()
+    # Only complete items bounded by a proposer or the next agenda heading.
+    pattern=re.compile(r"日程第\d{1,3}(議案第\d{1,4}号)([^。○◎◇◆※…]{5,130}?について)(?=\((?:市長|町長|村長|区長|知事)提出\)|日程第\d)")
+    for i,line in enumerate(lines):
+        for m in pattern.finditer(line):
+            n,name=m.groups()
+            if "日程第" in name or "議案第" in name or not _safe(name,year):
+                continue
+            entries[n][name].add(i)
+            if "議事日程" in line[:m.start()] and "○議長" not in line[:m.start()]:
+                primary.add((n,name))
+    rows=[[n,t,""] for n,options in entries.items() if len(options)==1
+          for t,indices in options.items() if len(indices)>=2 and (n,t) in primary]
+    if rows:
+        return dict(url=page["url"],year=year,session=f"{year}年会議録・議事日程",rows=rows)

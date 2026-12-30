@@ -27,7 +27,7 @@ def report(registry,rows,now):
     return spans
 
 
-def audit(previous,current,*,strict=False):
+def audit(previous,current,*,strict=False,supplement=False):
     registry,before=load_index(previous)
     current_registry,after=load_index(current)
     if registry!=current_registry:
@@ -38,7 +38,7 @@ def audit(previous,current,*,strict=False):
     if strict:
         if before-after:
             raise ValueError("previous titles changed during backfill")
-        changes=json.loads(Path(__file__).with_name("gap_backfill.json").read_bytes())
+        changes=json.loads(Path(__file__).with_name("supplement_backfill.json" if supplement else "gap_backfill.json").read_bytes())
         expected=Counter()
         for code,entry in changes.items():
             patch=entry["patch"]
@@ -65,4 +65,4 @@ def audit(previous,current,*,strict=False):
 
 
 if __name__=="__main__":
-    audit(sys.argv[1],sys.argv[2],strict="--strict" in sys.argv)
+    audit(sys.argv[1],sys.argv[2],strict="--strict" in sys.argv,supplement="--supplement" in sys.argv)

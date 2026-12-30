@@ -104,6 +104,19 @@ def sitemap_entries(data,allowed):
     return entries
 
 
+def pdf_target(data, base):
+    """Read a literal same-site PDF reference without executing a redirect script."""
+    if len(data)>2048 or b'viewbag-url' not in data:
+        return
+    fields=parse_html(data).select('input#viewbag-url[type="hidden"]')
+    if len(fields)!=1:
+        return
+    path=fields[0].get("value","")
+    if not re.fullmatch(r"/(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-]+\.pdf",path,re.I):
+        return
+    return urljoin(base,path)
+
+
 def explore_links(ward,seeds,read,allowed,now,end,additional=None,previous=None):
     window=set(range(end-4,end+1))
     from recovery import gaps
@@ -147,6 +160,9 @@ def explore_links(ward,seeds,read,allowed,now,end,additional=None,previous=None)
             if label=="sitemap":
                 for priority_level,dest in sitemap_entries(data,allowed):
                     if dest not in seen:queue.setdefault(dest,(priority_level,"公式サイトマップ","",1))
+                continue
+            if depth<8 and (pdf:=pdf_target(data,base)) and allowed(pdf):
+                if pdf not in seen:queue.setdefault(pdf,(score,label,context,depth+1))
                 continue
             page=dict(url=base,label=label,context=context)
             import hashlib

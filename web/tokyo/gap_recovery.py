@@ -71,7 +71,7 @@ def recover(ward, result, end):
                 continue
             if p.get("pdf"):
                 doc=(gap_pdf.extract(p,ward) or gap_grid.extract(p,ward)
-                     or gap_bulletin.extract(p,ward))
+                     or gap_bulletin.extract(p,ward) or gap_pdf.repeated_agenda(p,ward))
             else:
                 doc=gap_html.extract(p,ward) or inline(p,ward)
             if not doc or doc["year"] not in missing or doc["url"]!=u:continue

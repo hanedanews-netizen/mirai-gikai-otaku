@@ -111,6 +111,9 @@ def numbered_lines(page):
         tail=VOTE.sub("",META.sub("",value))
         dated=DAY.sub("",tail)
         name=META.sub("",dated)
+        # A leading decision date belongs to a separate column. Defer to
+        # agenda_evidence, which checks both the header and the calendar.
+        if re.match(r"R\d{1,2}\.\d{1,2}\.\d{1,2}",name):return
         short=re.search(r"(?:R|令和)?(\d{1,2})\.\d{1,2}\.\d{1,2}$",tail)
         if short and 2018+int(short[1]) not in years:return
         if not valid_name(name) or not END.search(name) or n+name not in other:return

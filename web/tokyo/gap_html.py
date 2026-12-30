@@ -57,8 +57,30 @@ def _table(grid, year, dated_session, repeated):
     if not grid:
         return
     head=grid[0]
+    if dated_session and head == ["","議案番号","件名","議決年月日","議決年月日","議決年月日","結果"]:
+        # A single colspan heading covers three numeric cells. The session year
+        # must agree with every date. Never attach the outcome to a title.
+        for _,n,name,y,m,d,_ in grid[1:]:
+            if not re.fullmatch(r"議案第[0-9]{1,4}号",n):
+                continue
+            if not all(re.fullmatch("[0-9]{1,4}",v) for v in (y,m,d)):
+                raise ValueError("missing date")
+            if date(int(y)+(2018 if len(y)<=2 else 0),int(m),int(d)).year!=year:
+                raise ValueError("cross-year date")
+            yield n,name
+        return
     nums=[i for i,c in enumerate(head) if c in HEAD|{"議題番号","事件番号"}]
     names=[i for i,c in enumerate(head) if c in NAME|{"議案名等","案件","案件内容"}]
+    if not names and dated_session and head == ["番号","件名等","議決月日","結果"]:
+        # A broad "subject etc." header needs an explicit number and a dated vote column.
+        for n,name,stamp,_ in grid[1:]:
+            if not re.fullmatch(r"議案第[0-9]{1,4}号", n) or not stamp:
+                continue
+            if _calendar_year(stamp,year)!=year:
+                raise ValueError("conflicting result date")
+            if END.search(name) and not re.search("理由|概要|。",name):
+                yield n,name
+        return
     if not names and "議案番号" in head:
         names=[i for i,c in enumerate(head) if c in ("内容","議案")]
     if not nums and width in (2,3) and dated_session:

@@ -68,6 +68,24 @@ def _entries(raw, layout, heading):
     table = re.search("議決|採決|審議結果|議案の結果|会議の結果|会議結果|議決年月日", heading)
     if not (register or table):
         return
+    # In a signed vote matrix the header already identifies the entries as bills.
+    # Require a full number, title and calendar date together in both readings.
+    if ("議決結果一覧表【議案】" in heading and "番号案件名" in heading
+            and re.search(r"定例会|臨時会",heading)):
+        for m in re.finditer(r"(第\d{1,4}号)([^○×◎。]{5,160}?)(R\d{1,2}\.\d{1,2}\.\d{1,2})(?=(?:原案)?(?:可決|否決|同意|承認|認定)|[○〇×]{2})",raw):
+            number,name,stamp=m.groups()
+            if (raw.count(number)==layout.count(number)==1 and m[0] in layout
+                    and not re.search(r"第\d+号|賛成|反対|議長",name)):
+                yield number,name,stamp
+    # A report may repeat the same number and title in a committee referral
+    # appendix. Require the identical pair in the result and the appendix.
+    if "議案番号件名議決年月日議決結果" in layout[:800] and "議会結果報告書" in heading:
+        for m in re.finditer(r"(議案第\d{1,4}号)([^。○×]{5,170}?)(令和\d{1,2}年\d{1,2}月\d{1,2}日)(?=(?:原案)?(?:可決|否決|承認|同意|認定))",raw):
+            number,name,stamp=m.groups()
+            if (raw.count(number)==layout.count(number)==raw.count(number+name)==2
+                    and not NUMBER.search(name) and number+name in layout
+                    and number+stamp in layout and _year(stamp)):
+                yield number,name,stamp
     # Use raw PDF order for columns. Accept individual rows only if the
     # number and title are also together in the physical layout, or if the
     # number has landed inside a wrapped cell and removing it restores that
@@ -123,6 +141,14 @@ def _entries(raw, layout, heading):
                 yield n, name, stamp
             elif after.startswith(stamp):
                 # Number and vote are centred between two lines of a title.
+                # Some grids centre the identifier between two title lines,
+                # with the decision on the first line and the tally on the second.
+                match = re.match(r"(?:原案)?(?:可決|否決|承認|同意|認定)",tail[right.end():])
+                if match and _year(stamp) and "議案番号件名議決年月日議決結果" in layout[:800]:
+                    if any(before.endswith(name[:k]+match[0]) and
+                           after.startswith(stamp+name[k:]+"(") for k in range(1,len(name))):
+                        yield n,name,stamp
+                        continue
                 voting = re.match(rf"{re.escape(stamp)}(?:原案)?(?:可決|否決|同意|認定|承認)?(?:全員賛成|賛成多数|全会一致)?[○〇●×欠-]*", after)
                 rest = after[voting.end():]
                 if any(before.endswith(name[:i]) and rest.startswith(name[i:])

@@ -35,6 +35,18 @@ def evidence(page):
     raw=page.get("rawOrder","")
     found={}
     def accept(n,name):
+        # Some decision registers put the date between number and title.
+        stamp=re.match(r"R(\d{1,2})[.](\d{1,2})[.](\d{1,2})(?!\d)",name)
+        if stamp:
+            from datetime import date
+            if not re.search(r"議案番号議決年月日(?:議)?件名",header):
+                return
+            try:
+                if date(int(stamp[1])+2018,int(stamp[2]),int(stamp[3])).year!=year:
+                    return
+            except ValueError:
+                return
+            name=name[stamp.end():]
         if not clean_title(name):return
         if any(abs(2018+int(y)-year)>1 for y in re.findall(r"令和(\d+)年度",name)):return
         found.setdefault(n,set()).add(name)
