@@ -1,9 +1,44 @@
 {
+  "01100": [
+    {
+      "url": "https://sapporo.gijiroku.com/voices/",
+      "source": "https://www.city.sapporo.jp/gikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "01202": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/hakodate/SpTop.html",
+      "source": "https://www.city.hakodate.hokkaido.jp/category/bunya/gyoseimachizukuri/shigikai/",
+      "type": "会議録"
+    }
+  ],
   "01204": [
     {
       "url": "https://www.city.asahikawa.hokkaido.jp/council/6500/6550/index.html",
       "source": "https://www.city.asahikawa.hokkaido.jp/council/6400/6430/index.html",
       "type": "議会だより"
+    }
+  ],
+  "01205": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/muroran/MinuteSearch.html",
+      "source": "https://www.city.muroran.lg.jp/administration/?content=4794",
+      "type": "会議録"
+    }
+  ],
+  "01207": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/obihiro/SpMinuteBrowse.html",
+      "source": "https://www.city.obihiro.hokkaido.jp/shisei/shigikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "01208": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/kitami/pg/index.html",
+      "source": "https://www.city.kitami.lg.jp/administration/town/detail.php?content=8236",
+      "type": "会議録"
     }
   ],
   "01210": [
@@ -30,6 +65,20 @@
       "type": "議会だより"
     }
   ],
+  "01212": [
+    {
+      "url": "https://rumoi.gijiroku.com/index.asp",
+      "source": "https://www.e-rumoi.jp/gikai/page37_00013.html",
+      "type": "会議録"
+    }
+  ],
+  "01214": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/wakkanai/pg/index.html",
+      "source": "https://www.city.wakkanai.hokkaido.jp/gikai/annai/iinnkainittei.html",
+      "type": "会議録"
+    }
+  ],
   "01220": [
     {
       "url": "https://www.city.shibetsu.lg.jp/gyoseisaito/shiseijoho/gikai/1/kaigirokukennsaku/index.html",
@@ -42,6 +91,13 @@
       "type": "議会だより"
     }
   ],
+  "01224": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/chitose/SpTop.html",
+      "source": "https://www.city.chitose.lg.jp/c70/1002791/1002819/1002829/1004493.html",
+      "type": "会議録"
+    }
+  ],
   "01228": [
     {
       "url": "https://fukagawa.gijiroku.com/voices/",
@@ -52,6 +108,18 @@
       "url": "https://www.city.fukagawa.lg.jp/gikai/report/public/index.html",
       "source": "https://www.city.fukagawa.lg.jp/gikai/",
       "type": "議会だより"
+    }
+  ],
+  "01230": [
+    {
+      "url": "https://noboribetsu-city.gijiroku.com/",
+      "source": "https://www.noboribetsu-shigikai.org/",
+      "type": "会議録"
+    },
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/noboribetsu/MinuteSearch.html",
+      "source": "https://www.noboribetsu-shigikai.org/",
+      "type": "会議録"
     }
   ],
   "01231": [
@@ -71,6 +139,13 @@
       "type": "議会だより"
     }
   ],
+  "01233": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/date/SpTop.html",
+      "source": "https://www.city.date.hokkaido.jp/gikai/detail/00000541.html",
+      "type": "会議録"
+    }
+  ],
   "01234": [
     {
       "url": "https://ssp.kaigiroku.net/tenant/kitahiroshima/pg/index.html",
@@ -86,6 +161,13 @@
       "url": "https://www.city.kitahiroshima.hokkaido.jp/hotnews/category/1060.html",
       "source": "https://www.city.kitahiroshima.hokkaido.jp/hotnews/category/39.html",
       "type": "議会だより"
+    }
+  ],
+  "01235": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/ishikari/pg/index.html",
+      "source": "https://www.city.ishikari.hokkaido.jp/shisei/shiseiunei/1001908/index.html",
+      "type": "会議録"
     }
   ],
   "01236": [
@@ -203,6 +285,13 @@
       "type": "議会だより"
     }
   ],
+  "01581": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/atsuma/SpTop.html",
+      "source": "https://www.town.atsuma.lg.jp/site/gikai/list24-54.html",
+      "type": "会議録"
+    }
+  ],
   "01586": [
     {
       "url": "https://www.town.mukawa.lg.jp/1110.htm",
@@ -234,6 +323,25 @@
       "url": "https://www.pref.aomori.lg.jp/soshiki/gikai/kouhoushi.html",
       "source": "https://www.pref.aomori.lg.jp/soshiki/gikai/home.html",
       "type": "議会だより"
+    },
+    {
+      "url": "https://www.pref.aomori.dbsr.jp/index.php/",
+      "source": "https://www.pref.aomori.lg.jp/kensei/gikai/",
+      "type": "会議録"
+    }
+  ],
+  "02206": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/towada/SpTop.html",
+      "source": "https://www.city.towada.lg.jp/shisei/gikai/kaigiroku-kensaku.html",
+      "type": "会議録"
+    }
+  ],
+  "02208": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/mutsu/pg/index.html",
+      "source": "https://www.city.mutsu.lg.jp/gikai/",
+      "type": "会議録"
     }
   ],
   "02387": [
@@ -279,10 +387,45 @@
       "type": "議会だより"
     }
   ],
+  "03203": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/ofunato/SpTop.html",
+      "source": "https://www.city.ofunato.iwate.jp/genre/category/administration/shiseiunei/council",
+      "type": "会議録"
+    }
+  ],
   "03206": [
     {
       "url": "https://www.city.kitakami.iwate.jp/life/kitakamishigikai/kaigiroku/14853.html",
       "source": "https://www.city.kitakami.iwate.jp/life/kitakamishigikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "03210": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/rikuzentakata/pg/index.html",
+      "source": "https://www.city.rikuzentakata.iwate.jp/shisei_shinokeikaku/shigikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "03211": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/kamaishi/pg/index.html",
+      "source": "https://www.city.kamaishi.iwate.jp/shigikai/docs/2019120900051/",
+      "type": "会議録"
+    }
+  ],
+  "03216": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/takizawa/SpTop.html",
+      "source": "https://www.city.takizawa.iwate.jp/shigikai/gikai-other/kaigiroku",
+      "type": "会議録"
+    }
+  ],
+  "03303": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/iwate/SpTop.html",
+      "source": "https://town.iwate.iwate.jp/gikai/",
       "type": "会議録"
     }
   ],
@@ -319,6 +462,27 @@
       "type": "議会だより"
     }
   ],
+  "03524": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/ichinohe/SpTop.html",
+      "source": "https://www.town.ichinohe.iwate.jp/gyoseijoho/2/index.html",
+      "type": "会議録"
+    }
+  ],
+  "04100": [
+    {
+      "url": "https://www.city.sendai.miyagi.dbsr.jp/",
+      "source": "https://www.gikai.city.sendai.jp/",
+      "type": "会議録"
+    }
+  ],
+  "04202": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/ishinomaki/SpTop.html",
+      "source": "https://www.city.ishinomaki.lg.jp/cont/30101000/4123/20230428160103.html",
+      "type": "会議録"
+    }
+  ],
   "04205": [
     {
       "url": "https://www.city.kesennuma.miyagi.dbsr.jp/",
@@ -346,6 +510,74 @@
       "url": "https://www.city.natori.miyagi.jp/site/gikai/list16-52.html",
       "source": "https://www.city.natori.miyagi.jp/site/gikai/",
       "type": "議会だより"
+    }
+  ],
+  "04208": [
+    {
+      "url": "https://www.city.kakuda.miyagi.dbsr.jp/",
+      "source": "https://www.city.kakuda.lg.jp/soshiki/19/",
+      "type": "会議録"
+    }
+  ],
+  "04209": [
+    {
+      "url": "https://www.city.tagajo.miyagi.dbsr.jp/",
+      "source": "https://www.city.tagajo.miyagi.jp/gikai/shise/shigikai/terekai/kaigiroku/index.html",
+      "type": "会議録"
+    }
+  ],
+  "04213": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/kurihara/WebView/rd/council_1.html",
+      "source": "https://www.kuriharacity.jp/li/030/050/index.html",
+      "type": "録画目次"
+    },
+    {
+      "url": "https://www.city.kurihara.miyagi.dbsr.jp/index.php/",
+      "source": "https://www.kuriharacity.jp/li/030/050/index.html",
+      "type": "会議録"
+    }
+  ],
+  "04214": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/higashimatsushima/SpTop.html",
+      "source": "https://www.city.higashimatsushima.miyagi.jp/gikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "04216": [
+    {
+      "url": "https://www.city.tomiya.miyagi.dbsr.jp/index.php/",
+      "source": "https://www.tomiya-city.miyagi.jp/shisei/shigikai/gijiroku/",
+      "type": "会議録"
+    }
+  ],
+  "04321": [
+    {
+      "url": "https://www.town.ogawara.miyagi.dbsr.jp/",
+      "source": "https://www.town.ogawara.miyagi.jp/2224.htm",
+      "type": "会議録"
+    }
+  ],
+  "04323": [
+    {
+      "url": "https://www.town.shibata.miyagi.dbsr.jp/index.php/",
+      "source": "https://www.town.shibata.miyagi.jp/index.cfm/82,0,169,html",
+      "type": "会議録"
+    }
+  ],
+  "04361": [
+    {
+      "url": "https://www.town.watari.miyagi.dbsr.jp/index.php/",
+      "source": "https://www.town.watari.miyagi.jp/council/detail.php?content=1085",
+      "type": "会議録"
+    }
+  ],
+  "04362": [
+    {
+      "url": "https://www.town.yamamoto.miyagi.dbsr.jp/",
+      "source": "https://www.town.yamamoto.miyagi.jp/site/gikai/21087.html",
+      "type": "会議録"
     }
   ],
   "04406": [
@@ -379,6 +611,41 @@
       "url": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/gikaikoho/index.html",
       "source": "https://www.town.kami.miyagi.jp/choseijoho/kamimachigikai/index.html",
       "type": "議会だより"
+    }
+  ],
+  "04505": [
+    {
+      "url": "https://www.town.misato.miyagi.dbsr.jp/index.php/",
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/",
+      "type": "会議録"
+    }
+  ],
+  "04581": [
+    {
+      "url": "https://www.town.onagawa.miyagi.dbsr.jp/",
+      "source": "https://gikai-town-onagawa.jp/",
+      "type": "会議録"
+    }
+  ],
+  "04606": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/minamisanriku/WebView/rd/council.html",
+      "source": "https://www.town.minamisanriku.miyagi.jp/gikai/about/722.html",
+      "type": "録画目次"
+    }
+  ],
+  "05201": [
+    {
+      "url": "https://akitashigikai.gijiroku.com/",
+      "source": "https://www.city.akita.lg.jp/shigikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "05206": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/oga/SpTop.html",
+      "source": "https://www.city.oga.akita.jp/living_information/shiseijoho/ogashigikai/1847.html",
+      "type": "会議録"
     }
   ],
   "05210": [
@@ -415,6 +682,18 @@
       "url": "https://www.city.kitaakita.akita.jp/archive/p20260803131203",
       "source": "https://www.city.kitaakita.akita.jp/genre/shigikai/shigikai_dayori",
       "type": "議会だより"
+    },
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/kitaakita/WebView/rd/council_1.html",
+      "source": "https://www.city.kitaakita.akita.jp/archive/p20260803131203",
+      "type": "録画目次"
+    }
+  ],
+  "05348": [
+    {
+      "url": "https://www.town.mitane.akita.dbsr.jp/",
+      "source": "https://www.town.mitane.akita.jp/gyoseijoho/gikai/webarchive/3848.html",
+      "type": "会議録"
     }
   ],
   "05363": [
@@ -422,6 +701,13 @@
       "url": "https://www.town.hachirogata.akita.jp/gikai/1001561/1004536/index.html",
       "source": "https://www.town.hachirogata.akita.jp/gikai/1001561/index.html",
       "type": "議会だより"
+    }
+  ],
+  "06000": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/prefyamagata/SpTop.html",
+      "source": "https://www.pref.yamagata.jp/kensei/assembly/index.html",
+      "type": "会議録"
     }
   ],
   "06203": [
@@ -448,6 +734,11 @@
       "url": "https://www.city.sagae.yamagata.jp/shigikai/gikaikohou/shigikaidayori/gikaidayori.html",
       "source": "https://www.city.sagae.yamagata.jp/shigikai/index.html",
       "type": "議会だより"
+    },
+    {
+      "url": "https://www.kensakusystem.jp/sagae-vod2/",
+      "source": "https://www.city.sagae.yamagata.jp/shigikai/index.html",
+      "type": "録画目次"
     }
   ],
   "06211": [
@@ -469,11 +760,60 @@
       "type": "議会だより"
     }
   ],
+  "06321": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/kahoku/WebView/rd/council_1.html",
+      "source": "https://www.town.kahoku.yamagata.jp/gyouseizyouhou/kahokutyougikai/index.html",
+      "type": "録画目次"
+    }
+  ],
   "06323": [
     {
       "url": "https://www.town.asahi.yamagata.jp/portal/administration/asahimachigikai/gikaidayori/reiwa6nendo/9580.html",
       "source": "https://www.town.asahi.yamagata.jp/portal/administration/asahimachigikai/gikaidayori/index.html",
       "type": "議会だより"
+    }
+  ],
+  "06341": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/oishida/WebView/rd/council_1.html",
+      "source": "https://www.town.oishida.yamagata.jp/chousei/chousei/index.html",
+      "type": "録画目次"
+    }
+  ],
+  "06362": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/mogami/WebView/rd/council.html",
+      "source": "https://town.mogami.lg.jp/admin/03koukai-shiryou/16gikai-data.php",
+      "type": "録画目次"
+    }
+  ],
+  "06363": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/funagata/WebView/rd/council.html",
+      "source": "https://www.town.funagata.yamagata.jp/s027/gikai/050/20240226100040.html",
+      "type": "録画目次"
+    }
+  ],
+  "06364": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/mamurogawa/SpTop.html",
+      "source": "https://www.town.mamurogawa.yamagata.jp/chosei/gikai/2/4737.html",
+      "type": "会議録"
+    }
+  ],
+  "06367": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/tozawa/WebView/rd/council_1.html",
+      "source": "https://www.vill.tozawa.yamagata.jp/gikai/",
+      "type": "録画目次"
+    }
+  ],
+  "06381": [
+    {
+      "url": "https://www.town.takahata.yamagata.dbsr.jp/",
+      "source": "https://www.town.takahata.yamagata.jp/site/gikai/",
+      "type": "会議録"
     }
   ],
   "07201": [
@@ -488,6 +828,32 @@
       "type": "議会だより"
     }
   ],
+  "07202": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/aizuwakamatsu/SpTop.html",
+      "source": "https://www.city.aizuwakamatsu.fukushima.jp/category/bunya/shigikai/",
+      "type": "会議録"
+    }
+  ],
+  "07204": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/iwaki/WebView/rd/council_1.html",
+      "source": "https://www.city.iwaki.lg.jp/www/genre/1000100000384/index.html",
+      "type": "録画目次"
+    },
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/iwaki/SpTop.html",
+      "source": "https://www.city.iwaki.lg.jp/www/genre/1000100000384/index.html",
+      "type": "会議録"
+    }
+  ],
+  "07208": [
+    {
+      "url": "https://www.city.kitakata.fukushima.dbsr.jp/",
+      "source": "https://www.city.kitakata.fukushima.jp/site/gikai/list13-305.html",
+      "type": "会議録"
+    }
+  ],
   "07209": [
     {
       "url": "https://www.city.soma.fukushima.jp/kanrenn_soshiki/somashigikai/4306.html",
@@ -498,6 +864,20 @@
       "url": "https://www.city.soma.fukushima.jp/kanrenn_soshiki/somashigikai/gikaikatsudo/gikaidayori/index.html",
       "source": "https://www.city.soma.fukushima.jp/kanrenn_soshiki/somashigikai/gikaikatsudo/index.html",
       "type": "議会だより"
+    }
+  ],
+  "07210": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/nihonmatsu/SpTop.html",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "07212": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/minamisoma/WebView/rd/council.html",
+      "source": "https://www.city.minamisoma.lg.jp/portal/admin/shigikai/index.html",
+      "type": "録画目次"
     }
   ],
   "07213": [
@@ -519,11 +899,23 @@
       "type": "議会だより"
     }
   ],
+  "07301": [
+    {
+      "url": "https://www.town.koori.fukushima.dbsr.jp/",
+      "source": "https://www.town.koori.fukushima.jp/site/gikai/",
+      "type": "会議録"
+    }
+  ],
   "07342": [
     {
       "url": "https://www.town.kagamiishi.fukushima.jp/gikai/tayori/013556.html",
       "source": "https://www.town.kagamiishi.fukushima.jp/gikai/tayori/index.html",
       "type": "議会だより"
+    },
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/kagamiishi/WebView/rd/council_1.html",
+      "source": "https://www.town.kagamiishi.fukushima.jp/gikai/",
+      "type": "録画目次"
     }
   ],
   "07344": [
@@ -543,6 +935,11 @@
       "url": "https://www.vill.kitashiobara.fukushima.jp/site/gikai/list3-34.html",
       "source": "https://www.vill.kitashiobara.fukushima.jp/site/gikai/",
       "type": "議会だより"
+    },
+    {
+      "url": "https://www.kensakusystem.jp/kitashiobara-vod/index.html",
+      "source": "https://www.vill.kitashiobara.fukushima.jp/site/gikai/",
+      "type": "録画目次"
     }
   ],
   "07405": [
@@ -559,11 +956,37 @@
       "type": "議会だより"
     }
   ],
+  "07461": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/nishigo/pg/index.html",
+      "source": "https://www.vill.nishigo.fukushima.jp/sonseijoho/nishigomuragikai/5361.html",
+      "type": "会議録"
+    }
+  ],
+  "07465": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/nakajima/SpTop.html",
+      "source": "https://www.vill-nakajima.jp/page/page000726.html",
+      "type": "会議録"
+    }
+  ],
+  "07481": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/tanagura/pg/index.html",
+      "source": "https://www.town.tanagura.fukushima.jp/chosei/gikai/page000763.html",
+      "type": "会議録"
+    }
+  ],
   "07482": [
     {
       "url": "https://www.town.yamatsuri.fukushima.jp/page/page000184.html",
       "source": "https://www.town.yamatsuri.fukushima.jp/page/dir000080.html",
       "type": "会議録"
+    },
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/yamatsuri/WebView/rd/council.html",
+      "source": "https://www.town.yamatsuri.fukushima.jp/page/page000813.html",
+      "type": "録画目次"
     }
   ],
   "07483": [
@@ -571,6 +994,25 @@
       "url": "https://www.town.hanawa.fukushima.jp/page/page002464.html",
       "source": "https://www.town.hanawa.fukushima.jp/page/dir000337.html",
       "type": "議会だより"
+    },
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/hanawa/WebView/rd/council_1.html",
+      "source": "https://www.town.hanawa.fukushima.jp/page/page002464.html",
+      "type": "録画目次"
+    }
+  ],
+  "07505": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/furudono/pg/index.html",
+      "source": "https://www.town.furudono.fukushima.jp/gikai/kaigiroku/3318",
+      "type": "会議録"
+    }
+  ],
+  "08000": [
+    {
+      "url": "https://www.pref.ibaraki.dbsr.jp/",
+      "source": "https://www.pref.ibaraki.jp/gikai/",
+      "type": "会議録"
     }
   ],
   "08202": [
@@ -583,6 +1025,20 @@
       "url": "https://www.city.hitachi.lg.jp/gikai/koho_kocho/1003750/index.html",
       "source": "https://www.city.hitachi.lg.jp/gikai/kaigi_annai/1003722/index.html",
       "type": "議会だより"
+    }
+  ],
+  "08227": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/chikusei/WebView/rd/council_1.html",
+      "source": "https://www.city.chikusei.lg.jp/gyousei/gikai/",
+      "type": "録画目次"
+    }
+  ],
+  "08230": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/kasumigaura/WebView/rd/council.html",
+      "source": "https://www.city.kasumigaura.lg.jp/page/dir003423.html",
+      "type": "録画目次"
     }
   ],
   "08231": [
@@ -621,6 +1077,25 @@
       "type": "議会だより"
     }
   ],
+  "08236": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/omitama/WebView/rd/council.html",
+      "source": "https://gikai.city.omitama.ibaraki.jp/",
+      "type": "録画目次"
+    },
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/omitama/SpTop.html",
+      "source": "https://gikai.city.omitama.ibaraki.jp/",
+      "type": "会議録"
+    }
+  ],
+  "08341": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/tokai/SpTop.html",
+      "source": "https://www.vill.tokai.ibaraki.jp/tokaimuragikai/index.html",
+      "type": "会議録"
+    }
+  ],
   "08442": [
     {
       "url": "https://www.vill.miho.lg.jp/gyousei/mihomura-annai/gikai/gikaitayori/gikaitayori-2026/",
@@ -647,6 +1122,18 @@
       "url": "https://www.pref.tochigi.lg.jp/kengikai/kouhou/index.html",
       "source": "https://www.pref.tochigi.lg.jp/kengikai/index.html",
       "type": "議会だより"
+    },
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/pref_tochigi/WebView/rd/council.html",
+      "source": "https://www.pref.tochigi.lg.jp/kengikai/index.html",
+      "type": "録画目次"
+    }
+  ],
+  "09201": [
+    {
+      "url": "https://www.kensakusystem.jp/utsunomiya/index.html",
+      "source": "https://www.city.utsunomiya.lg.jp/gikai/index.html",
+      "type": "会議録"
     }
   ],
   "09202": [
@@ -666,6 +1153,27 @@
       "url": "https://www.city.tochigi.lg.jp/site/gikai/87250.html",
       "source": "https://www.city.tochigi.lg.jp/site/gikai/",
       "type": "議会だより"
+    }
+  ],
+  "09204": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/sano/pg/index.html",
+      "source": "https://www.city.sano.lg.jp/sp/shigikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "09206": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/nikko/pg/index.html",
+      "source": "https://www.city.nikko.lg.jp/gikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "09209": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/moka/pg/index.html",
+      "source": "https://www.city.moka.lg.jp/kakuka/gizi/gyomu/gikai/index.html",
+      "type": "会議録"
     }
   ],
   "09210": [
@@ -695,6 +1203,81 @@
       "url": "https://www.town.mashiko.lg.jp/page/page000706.html",
       "source": "https://www.town.mashiko.lg.jp/page/dir000076.html",
       "type": "議会だより"
+    }
+  ],
+  "09344": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/ichikai/SpTop.html",
+      "source": "https://www.town.ichikai.tochigi.jp/info/229",
+      "type": "会議録"
+    }
+  ],
+  "09361": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/mibu/SpTop.html",
+      "source": "https://www.town.mibu.tochigi.jp/category/bunya/gyoseimachizukuri/gikai/",
+      "type": "会議録"
+    }
+  ],
+  "09386": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/takanezawa/SpTop.html",
+      "source": "https://www.town.takanezawa.tochigi.jp/gyosei/gikai/2026-1221-1421-101.html",
+      "type": "会議録"
+    }
+  ],
+  "10203": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/kiryu/pg/index.html",
+      "source": "https://www.city.kiryu.lg.jp/shigikai/1007139/1003916.html",
+      "type": "会議録"
+    }
+  ],
+  "10206": [
+    {
+      "url": "https://www.city.numata.gunma.dbsr.jp/",
+      "source": "https://www.city.numata.gunma.jp/gikai/honkaigi/1004426.html",
+      "type": "会議録"
+    }
+  ],
+  "10207": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/tatebayashi/pg/index.html",
+      "source": "https://www.city.tatebayashi.gunma.jp/li/gikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "10208": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/shibukawa/pg/index.html",
+      "source": "https://www.city.shibukawa.lg.jp/gikai-site/index.html",
+      "type": "会議録"
+    }
+  ],
+  "10210": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/tomioka/pg/index.html",
+      "source": "https://www.city.tomioka.lg.jp/www/contents/1000000001668/index.html",
+      "type": "会議録"
+    }
+  ],
+  "10211": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/annaka/WebView/rd/council.html",
+      "source": "https://www.city.annaka.lg.jp/site/gikai/",
+      "type": "録画目次"
+    },
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/annaka/SpTop.html",
+      "source": "https://www.city.annaka.lg.jp/site/gikai/",
+      "type": "会議録"
+    }
+  ],
+  "10212": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/midori/pg/index.html",
+      "source": "https://www.city.midori.gunma.jp/shisei/1001670/1003210/1003250.html",
+      "type": "会議録"
     }
   ],
   "10344": [
@@ -740,6 +1323,58 @@
       "url": "https://www.town.oizumi.gunma.jp/g001/li/050/index.html",
       "source": "https://www.town.oizumi.gunma.jp/g001/index.html",
       "type": "議会だより"
+    },
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/oizumi/WebView/rd/council_1.html",
+      "source": "https://www.town.oizumi.gunma.jp/g001/index.html",
+      "type": "録画目次"
+    }
+  ],
+  "11000": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/prefsaitama/pg/index.html",
+      "source": "https://www.pref.saitama.lg.jp/s-gikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "11100": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/saitama/pg/index.html",
+      "source": "https://www.city.saitama.lg.jp/gikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "11201": [
+    {
+      "url": "https://www.city.kawagoe.saitama.dbsr.jp/",
+      "source": "https://www.city.kawagoe.saitama.jp/shigikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "11206": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/gyoda/SpTop.html",
+      "source": "https://www.city.gyoda.lg.jp/soshiki/gikai_jimukyoku/gikai/7380.html",
+      "type": "会議録"
+    }
+  ],
+  "11208": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/tokorozawa/WebView/rd/council_1.html",
+      "source": "https://www.city.tokorozawa.saitama.jp/shigikai/index.html",
+      "type": "録画目次"
+    },
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/tokorozawa/SpTop.html",
+      "source": "https://www.city.tokorozawa.saitama.jp/shigikai/oshirase/tyukei2.html",
+      "type": "会議録"
+    }
+  ],
+  "11209": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/hanno/pg/index.html",
+      "source": "https://www.city.hanno.lg.jp/shiseijoho/shigikai/index.html",
+      "type": "会議録"
     }
   ],
   "11210": [
@@ -778,6 +1413,105 @@
       "type": "議会だより"
     }
   ],
+  "11218": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/fukaya/pg/index.html",
+      "source": "https://www.city.fukaya.saitama.jp/gikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "11219": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/ageo/WebView/rd/council.html",
+      "source": "https://www.city.ageo.lg.jp/site/shigikai/",
+      "type": "録画目次"
+    }
+  ],
+  "11222": [
+    {
+      "url": "https://koshigaya.gijiroku.com/",
+      "source": "https://www.city.koshigaya.saitama.jp/gikai/index.html",
+      "type": "会議録"
+    },
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/koshigaya/pg/index.html",
+      "source": "https://www.city.koshigaya.saitama.jp/gikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "11229": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/wako/SpTop.html",
+      "source": "https://www.city.wako.lg.jp/shisei/1006222/index.html",
+      "type": "会議録"
+    }
+  ],
+  "11231": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/okegawa/WebView/rd/council.html",
+      "source": "https://www.city.okegawa.lg.jp/shisei/shigikai/index.html",
+      "type": "録画目次"
+    },
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/okegawa/SpTop.html",
+      "source": "https://www.city.okegawa.lg.jp/shisei/shigikai/kousaihi/4611.html",
+      "type": "会議録"
+    }
+  ],
+  "11232": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/kuki/pg/index.html",
+      "source": "https://www.city.kuki.lg.jp/shigikai/1006473.html",
+      "type": "会議録"
+    }
+  ],
+  "11233": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/kitamoto/pg/index.html",
+      "source": "https://www.city.kitamoto.lg.jp/shigikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "11234": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/yashio/WebView/rd/council.html",
+      "source": "https://www.city.yashio.lg.jp/gikai/index.html",
+      "type": "録画目次"
+    }
+  ],
+  "11240": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/satte/WebView/rd/council.html",
+      "source": "https://www.city.satte.lg.jp/parliament/index.html",
+      "type": "録画目次"
+    },
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/satte/SpTop.html",
+      "source": "https://www.city.satte.lg.jp/parliament/index.html",
+      "type": "会議録"
+    }
+  ],
+  "11241": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/tsurugashima/pg/index.html",
+      "source": "https://www.city.tsurugashima.lg.jp/gikai/",
+      "type": "会議録"
+    }
+  ],
+  "11245": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/fujimino/WebView/rd/council.html",
+      "source": "https://www.city.fujimino.saitama.jp/shinojoho/shigikai/5024.html",
+      "type": "録画目次"
+    }
+  ],
+  "11326": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/moroyama/pg/index.html",
+      "source": "https://www.town.moroyama.saitama.jp/gyoseisite/choseijoho/moroyamamachigikai/5/4847.html",
+      "type": "会議録"
+    }
+  ],
   "11343": [
     {
       "url": "https://ssp.kaigiroku.net/tenant/ogawa/pg/index.html",
@@ -800,6 +1534,16 @@
       "url": "https://www.town.yoshimi.saitama.jp/room_gikai/2994.html",
       "source": "https://www.town.yoshimi.saitama.jp/room_gikai/index.html",
       "type": "議会だより"
+    },
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/yoshimi/WebView/rd/council.html",
+      "source": "https://www.town.yoshimi.saitama.jp/gyosei/3370.html",
+      "type": "録画目次"
+    },
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/yoshimi/pg/index.html",
+      "source": "https://www.town.yoshimi.saitama.jp/room_gikai/3524.html",
+      "type": "会議録"
     }
   ],
   "11348": [
@@ -842,6 +1586,20 @@
       "type": "議会だより"
     }
   ],
+  "11442": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/miyashiro/WebView/rd/council.html",
+      "source": "https://www.town.miyashiro.lg.jp/category/6-0-0-0-0-0-0-0-0-0.html",
+      "type": "録画目次"
+    }
+  ],
+  "11464": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/sugito/pg/index.html",
+      "source": "https://www.town.sugito.lg.jp/site/gikai/6062.html",
+      "type": "会議録"
+    }
+  ],
   "11465": [
     {
       "url": "https://www.town.matsubushi.saitama.dbsr.jp/",
@@ -852,6 +1610,34 @@
       "url": "https://www.town.matsubushi.lg.jp/0000003130.html",
       "source": "https://www.town.matsubushi.lg.jp/category/6-14-3-0-0-0-0-0-0-0.html",
       "type": "議会だより"
+    }
+  ],
+  "12000": [
+    {
+      "url": "https://pref-chiba.gijiroku.com/kaigiroku/",
+      "source": "https://www.pref.chiba.lg.jp/gikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "12100": [
+    {
+      "url": "https://chiba-city.gijiroku.com/index.asp",
+      "source": "https://www.city.chiba.jp/shigikai/top.html",
+      "type": "会議録"
+    }
+  ],
+  "12202": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/choshi/SpTop.html",
+      "source": "https://www.city.choshi.chiba.jp/gikai/page190015.html",
+      "type": "会議録"
+    }
+  ],
+  "12203": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/ichikawa/SpTop.html",
+      "source": "https://www.city.ichikawa.lg.jp/site/gikai/5244.html",
+      "type": "会議録"
     }
   ],
   "12204": [
@@ -890,6 +1676,60 @@
       "type": "議会だより"
     }
   ],
+  "12208": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/noda/pg/index.html",
+      "source": "https://www.city.noda.chiba.jp/gikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "12210": [
+    {
+      "url": "https://www.city.mobara.chiba.dbsr.jp/",
+      "source": "https://www.city.mobara.chiba.jp/0000009802.html",
+      "type": "会議録"
+    }
+  ],
+  "12211": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/narita/WebView/rd/council.html",
+      "source": "https://www.city.narita.chiba.jp/gikai/page253700.html",
+      "type": "録画目次"
+    },
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/narita/pg/index.html",
+      "source": "https://www.city.narita.chiba.jp/gikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "12213": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/togane/WebView/rd/council.html",
+      "source": "https://www.city.togane.chiba.jp/category/8-0-0-0-0-0-0-0-0-0.html",
+      "type": "録画目次"
+    }
+  ],
+  "12216": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/narashino/SpTop.html",
+      "source": "https://www.city.narashino.lg.jp/joho/shigikai/kaigiroku.html",
+      "type": "会議録"
+    }
+  ],
+  "12217": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/kashiwa/pg/index.html",
+      "source": "https://www.city.kashiwa.lg.jp/assembly/minutes/index.html",
+      "type": "会議録"
+    }
+  ],
+  "12219": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/ichihara/SpTop.html",
+      "source": "https://www.city.ichihara.lg.jp/gikai/bocho/1010620.html",
+      "type": "会議録"
+    }
+  ],
   "12222": [
     {
       "url": "https://www.city.abiko.chiba.jp/shisei/shigikai/system.html",
@@ -912,6 +1752,37 @@
       "url": "https://www.city.sodegaura.lg.jp/site/shigikai/tayori.html",
       "source": "https://www.city.sodegaura.lg.jp/site/shigikai/",
       "type": "議会だより"
+    },
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/sodegaura/WebView/rd/council.html",
+      "source": "https://www.city.sodegaura.lg.jp/site/shigikai/tayori.html",
+      "type": "録画目次"
+    }
+  ],
+  "12230": [
+    {
+      "url": "https://www.kensakusystem.jp/yachimata-vod/index.html",
+      "source": "https://www.city.yachimata.lg.jp/site/yachimatasigikai/",
+      "type": "録画目次"
+    }
+  ],
+  "12231": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/inzai/WebView/rd/council_1.html",
+      "source": "https://www.city.inzai.lg.jp/category/6-0-0-0-0.html",
+      "type": "録画目次"
+    },
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/inzai/pg/index.html",
+      "source": "https://www.city.inzai.lg.jp/category/6-0-0-0-0.html",
+      "type": "会議録"
+    }
+  ],
+  "12234": [
+    {
+      "url": "https://www.city.minamiboso.chiba.dbsr.jp/index.php/",
+      "source": "https://www.city.minamiboso.chiba.jp/soshiki/12-0-0-0-0_11.html",
+      "type": "会議録"
     }
   ],
   "12235": [
@@ -933,11 +1804,39 @@
       "type": "議会だより"
     }
   ],
+  "12322": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/shisui/WebView/rd/council.html",
+      "source": "https://www.town.shisui.chiba.jp/docs/2015082400011/",
+      "type": "録画目次"
+    }
+  ],
+  "12347": [
+    {
+      "url": "https://www.town.tako.chiba.dbsr.jp/",
+      "source": "https://www.town.tako.chiba.jp/unit/council-secretariat/",
+      "type": "会議録"
+    }
+  ],
   "12349": [
     {
       "url": "https://www.town.tohnosho.chiba.jp/soshiki/gikaijimukyoku/gyomu/tonoshochogikai/888.html",
       "source": "https://www.town.tohnosho.chiba.jp/soshiki/gikaijimukyoku/gyomu/tonoshochogikai/index.html",
       "type": "議会だより"
+    }
+  ],
+  "12422": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/mutsuzawa/WebView/rd/council.html",
+      "source": "https://www.town.mutsuzawa.chiba.jp/kurashi/gikai/%e4%bb%a4%e5%92%8c%ef%bc%93%e5%b9%b4%ef%bc%99%e6%9c%88%e8%ad%b0%e4%bc%9a%e5%ae%9a%e4%be%8b%e4%bc%9a%e3%81%8b%e3%82%89%e3%82%a4%e3%83%b3%e3%82%bf%e3%83%bc%e3%83%8d%e3%83%83%e3%83%88%e6%98%a0%e5%83%8f.html",
+      "type": "録画目次"
+    }
+  ],
+  "12423": [
+    {
+      "url": "https://www.vill.chosei.chiba.dbsr.jp/index.php/",
+      "source": "https://www.vill.chosei.chiba.jp/gikai/index.html",
+      "type": "会議録"
     }
   ],
   "12424": [
@@ -952,6 +1851,13 @@
       "url": "https://www.town.otaki.chiba.jp/gyousei/gikai/1426.html",
       "source": "https://www.town.otaki.chiba.jp/gyousei/gikai/index.html",
       "type": "議会だより"
+    }
+  ],
+  "13104": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/shinjuku/pg/index.html",
+      "source": "https://www.city.shinjuku.lg.jp/kusei/index08_09.html",
+      "type": "会議録"
     }
   ],
   "13105": [
@@ -969,6 +1875,13 @@
       "url": "https://www.city.bunkyo.lg.jp/kugikai/p007426.html",
       "source": "https://www.city.bunkyo.lg.jp/kugikai/index.html",
       "type": "議会だより"
+    }
+  ],
+  "13106": [
+    {
+      "url": "https://www.kensakusystem.jp/taito-vod/index.html",
+      "source": "https://www.city.taito.lg.jp/kugikai/chuukei.html",
+      "type": "録画目次"
     }
   ],
   "13110": [
@@ -1007,6 +1920,46 @@
       "type": "議会だより"
     }
   ],
+  "13117": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/kita/WebView/rd/council.html",
+      "source": "https://www.city.kita.lg.jp/assembly/records/1015176.html",
+      "type": "録画目次"
+    }
+  ],
+  "13118": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/arakawa/pg/index.html",
+      "source": "https://www.city.arakawa.tokyo.jp/gikaisenkyo/kugikai/kugikai.html",
+      "type": "会議録"
+    }
+  ],
+  "13201": [
+    {
+      "url": "https://www.city.hachioji.tokyo.dbsr.jp/",
+      "source": "https://www.city.hachioji.tokyo.jp/contents/shigikai_1/index.html",
+      "type": "会議録"
+    }
+  ],
+  "13202": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/tachikawa/WebView/rd/council_1.html",
+      "source": "https://www.city.tachikawa.lg.jp/shigikai/index.html",
+      "type": "録画目次"
+    },
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/tachikawa/pg/index.html",
+      "source": "https://www.city.tachikawa.lg.jp/shigikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "13203": [
+    {
+      "url": "https://www.city.musashino.tokyo.dbsr.jp/",
+      "source": "https://www.city.musashino.lg.jp/shigikai/index.html",
+      "type": "会議録"
+    }
+  ],
   "13204": [
     {
       "url": "https://www.gikai.city.mitaka.tokyo.jp/reference/reference.html",
@@ -1034,6 +1987,11 @@
       "url": "https://www.city.ome.tokyo.jp/site/gikai/50386.html",
       "source": "https://www.city.ome.tokyo.jp/site/gikai/",
       "type": "議会だより"
+    },
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/ome/WebView/rd/council.html",
+      "source": "https://www.city.ome.tokyo.jp/site/gikai/",
+      "type": "録画目次"
     }
   ],
   "13206": [
@@ -1041,6 +1999,11 @@
       "url": "https://www.city.fuchu.tokyo.jp/gikai/dayori/index.html",
       "source": "https://www.city.fuchu.tokyo.jp/gikai/shingi/naiyo/index.html",
       "type": "議会だより"
+    },
+    {
+      "url": "https://www.city.fuchu.tokyo.dbsr.jp/index.php/",
+      "source": "https://www.city.fuchu.tokyo.jp/gikai/index.html",
+      "type": "会議録"
     }
   ],
   "13207": [
@@ -1055,6 +2018,62 @@
       "type": "議会だより"
     }
   ],
+  "13214": [
+    {
+      "url": "https://www.city.kokubunji.tokyo.dbsr.jp/",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "13215": [
+    {
+      "url": "https://www.city.kunitachi.tokyo.dbsr.jp/index.php/",
+      "source": "https://www.city.kunitachi.tokyo.jp/shisei/gikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "13218": [
+    {
+      "url": "https://www.city.fussa.tokyo.dbsr.jp/",
+      "source": "https://www.city.fussa.tokyo.jp/assembly/outline/1000433.html",
+      "type": "会議録"
+    }
+  ],
+  "13220": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/higashiyamato/WebView/rd/council.html",
+      "source": "https://www.city.higashiyamato.lg.jp/shisei/gikai/index.html",
+      "type": "録画目次"
+    }
+  ],
+  "13221": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/kiyose/SpTop.html",
+      "source": "https://www.city.kiyose.lg.jp/sigikai/1002348.html",
+      "type": "会議録"
+    }
+  ],
+  "13224": [
+    {
+      "url": "https://www.city.tama.tokyo.dbsr.jp/index.php/",
+      "source": "https://www.city.tama.lg.jp/shigikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "13225": [
+    {
+      "url": "https://www.city.inagi.tokyo.dbsr.jp/",
+      "source": "https://www.city.inagi.tokyo.jp/gikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "13228": [
+    {
+      "url": "https://www.city.akiruno.tokyo.dbsr.jp/index.php/",
+      "source": "https://www.city.akiruno.tokyo.jp/category/2-19-2-4-0-0-0-0-0-0.html",
+      "type": "会議録"
+    }
+  ],
   "13229": [
     {
       "url": "https://www.city.nishitokyo.lg.jp/sigikai/kaigiroku/index.html",
@@ -1065,6 +2084,32 @@
       "url": "https://www.city.nishitokyo.lg.jp/sigikai/johokoukai/tayori/gikaidayoriback.html",
       "source": "https://www.city.nishitokyo.lg.jp/sigikai/johokoukai/tayori/index.html",
       "type": "議会だより"
+    }
+  ],
+  "13303": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/mizuho/SpTop.html",
+      "source": "https://www.town.mizuho.tokyo.jp/gikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "13305": [
+    {
+      "url": "https://www.kensakusystem.jp/hinode-vod/index.html",
+      "source": "https://www.town.hinode.tokyo.jp/category/10-0-0-0-0-0-0-0-0-0.html",
+      "type": "録画目次"
+    },
+    {
+      "url": "https://www.town.hinode.tokyo.dbsr.jp/",
+      "source": "https://www.town.hinode.tokyo.jp/category/10-0-0-0-0-0-0-0-0-0.html",
+      "type": "会議録"
+    }
+  ],
+  "13308": [
+    {
+      "url": "https://www.town.okutama.tokyo.dbsr.jp/",
+      "source": "https://www.town.okutama.tokyo.jp/gyosei/8/okutamachogikai/kaigiroku/index.html",
+      "type": "会議録"
     }
   ],
   "13364": [
@@ -1081,6 +2126,13 @@
       "type": "議会だより"
     }
   ],
+  "13421": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/ogasawara/SpTop.html",
+      "source": "https://www.vill.ogasawara.tokyo.jp/gikai/",
+      "type": "会議録"
+    }
+  ],
   "14201": [
     {
       "url": "https://ssp.kaigiroku.net/tenant/yokosuka/SpTop.html",
@@ -1093,6 +2145,20 @@
       "type": "議会だより"
     }
   ],
+  "14203": [
+    {
+      "url": "https://www.city.hiratsuka.kanagawa.dbsr.jp/",
+      "source": "https://www.city.hiratsuka.kanagawa.jp/gikai/page-c_02286.html",
+      "type": "会議録"
+    }
+  ],
+  "14204": [
+    {
+      "url": "https://www.kensakusystem.jp/kamakura/index.html",
+      "source": "https://www.city.kamakura.kanagawa.jp/gikai/index.html",
+      "type": "会議録"
+    }
+  ],
   "14207": [
     {
       "url": "https://www.city.chigasaki.kanagawa.jp/gikai/1001093.html",
@@ -1103,6 +2169,20 @@
       "url": "https://www.city.chigasaki.kanagawa.jp/gikai/1001081.html",
       "source": "https://www.city.chigasaki.kanagawa.jp/gikai/index.html",
       "type": "議会だより"
+    }
+  ],
+  "14210": [
+    {
+      "url": "https://www.kensakusystem.jp/miura/index.html",
+      "source": "https://www.city.miura.kanagawa.jp/shiseijoho/miura_shigikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "14211": [
+    {
+      "url": "https://www.city.hadano.kanagawa.dbsr.jp/index.php/",
+      "source": "https://www.city.hadano.kanagawa.jp/gikai/index.html",
+      "type": "会議録"
     }
   ],
   "14341": [
@@ -1124,11 +2204,39 @@
       "type": "議会だより"
     }
   ],
+  "14362": [
+    {
+      "url": "https://www.kensakusystem.jp/oi/index.html",
+      "source": "https://www.town.oi.kanagawa.jp/site/gikai/",
+      "type": "会議録"
+    }
+  ],
   "14363": [
     {
       "url": "https://town.matsuda.kanagawa.jp/site/gikai/gikaidayori.html",
       "source": "https://town.matsuda.kanagawa.jp/site/gikai/teireikai.html",
       "type": "議会だより"
+    }
+  ],
+  "14384": [
+    {
+      "url": "https://www.town.yugawara.kanagawa.dbsr.jp/",
+      "source": "https://www.town.yugawara.kanagawa.jp/site/yugawara-gikai/",
+      "type": "会議録"
+    }
+  ],
+  "14401": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/aikawa/SpTop.html",
+      "source": "https://www.town.aikawa.kanagawa.jp/assembly/index.html",
+      "type": "会議録"
+    }
+  ],
+  "14402": [
+    {
+      "url": "https://www.kensakusystem.jp/kiyokawa/index.html",
+      "source": "https://www.town.kiyokawa.kanagawa.jp/gikai/index.html",
+      "type": "会議録"
     }
   ],
   "15000": [
@@ -1146,6 +2254,20 @@
       "url": "https://www.pref.niigata.lg.jp/site/gikai/gikaikouhou.html",
       "source": "https://www.pref.niigata.lg.jp/site/gikai/r0812-koumokuitirann.html",
       "type": "議会だより"
+    }
+  ],
+  "15204": [
+    {
+      "url": "https://www.kensakusystem.jp/sanjo/index.html",
+      "source": "https://www.city.sanjo.niigata.jp/shisei/shigikai/9384.html",
+      "type": "会議録"
+    }
+  ],
+  "15210": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/tokamachi/SpTop.html",
+      "source": "https://www.city.tokamachi.lg.jp/shisei_machizukuri/tokamachishigikai/index.html",
+      "type": "会議録"
     }
   ],
   "15212": [
@@ -1170,6 +2292,20 @@
       "url": "https://www.city.itoigawa.lg.jp/site/gikai/2807.html",
       "source": "https://www.city.itoigawa.lg.jp/site/gikai/",
       "type": "議会だより"
+    }
+  ],
+  "15222": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/joetsu/SpTop.html",
+      "source": "https://www.city.joetsu.niigata.jp/site/gikai/",
+      "type": "会議録"
+    }
+  ],
+  "15224": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/sado/SpTop.html",
+      "source": "https://www.city.sado.niigata.jp/site/gikai/",
+      "type": "会議録"
     }
   ],
   "15225": [
@@ -1208,6 +2344,13 @@
       "type": "議会だより"
     }
   ],
+  "16000": [
+    {
+      "url": "https://www.pref.toyama.dbsr.jp/index.php",
+      "source": "https://www.pref.toyama.jp/0100/gikai/outline/gian/index.html",
+      "type": "会議録"
+    }
+  ],
   "16202": [
     {
       "url": "https://www.city.takaoka.toyama.jp/gyosei/gyoseijoho/takaokashigikai/10204.html",
@@ -1223,6 +2366,55 @@
       "url": "https://www.city.takaoka.toyama.jp/gyosei/gyoseijoho/takaokashigikai/3/index.html",
       "source": "https://www.city.takaoka.toyama.jp/gyosei/gyoseijoho/takaokashigikai/index.html",
       "type": "議会だより"
+    }
+  ],
+  "16206": [
+    {
+      "url": "https://www.kensakusystem.jp/namerikawa/",
+      "source": "https://www.city.namerikawa.toyama.jp/gikai/4/1947.html",
+      "type": "会議録"
+    }
+  ],
+  "16342": [
+    {
+      "url": "https://www.town.nyuzen.toyama.dbsr.jp/",
+      "source": "https://www.town.nyuzen.toyama.jp/gyosei/chosei/gikai/4261.html",
+      "type": "会議録"
+    }
+  ],
+  "17202": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/nanao/SpTop.html",
+      "source": "https://www.city.nanao.lg.jp/gikaijimu/shise/shigikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "17205": [
+    {
+      "url": "https://www.city.suzu.ishikawa.dbsr.jp/index.php/",
+      "source": "https://www.city.suzu.lg.jp/site/gikai/",
+      "type": "会議録"
+    }
+  ],
+  "17206": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/kaga/pg/index.html",
+      "source": "https://www.city.kaga.ishikawa.jp/gikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "17209": [
+    {
+      "url": "https://www.city.kahoku.ishikawa.dbsr.jp/",
+      "source": "https://www.city.kahoku.lg.jp/006/635/index.html",
+      "type": "会議録"
+    }
+  ],
+  "17212": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/nonoichi/SpTop.html",
+      "source": "https://www.city.nonoichi.lg.jp/site/sub-gikai/35132.html",
+      "type": "会議録"
     }
   ],
   "17324": [
@@ -1253,6 +2445,27 @@
       "type": "議会だより"
     }
   ],
+  "18000": [
+    {
+      "url": "https://www.pref.fukui.dbsr.jp/",
+      "source": "https://www.pref.fukui.lg.jp/gikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "18202": [
+    {
+      "url": "https://www.city.tsuruga.fukui.dbsr.jp/index.php/",
+      "source": "https://www.city.tsuruga.lg.jp/site/gikai/3037.html",
+      "type": "会議録"
+    }
+  ],
+  "18204": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/obama/SpTop.html",
+      "source": "https://www1.city.obama.fukui.jp/gikai/index.html",
+      "type": "会議録"
+    }
+  ],
   "18206": [
     {
       "url": "https://www.city.katsuyama.fukui.jp/site/sigikai/list100-144.html",
@@ -1263,6 +2476,13 @@
       "url": "https://www.city.katsuyama.fukui.jp/site/sigikai/list33.html",
       "source": "https://www.city.katsuyama.fukui.jp/site/sigikai/list100-140.html",
       "type": "議会だより"
+    }
+  ],
+  "18207": [
+    {
+      "url": "https://www.city.sabae.fukui.dbsr.jp/",
+      "source": "https://www.city.sabae.fukui.jp/about_city/shigikai/hongikai-kaigiroku.html",
+      "type": "会議録"
     }
   ],
   "18483": [
@@ -1313,6 +2533,13 @@
       "type": "議会だより"
     }
   ],
+  "19207": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/nirasaki/SpTop.html",
+      "source": "https://www.city.nirasaki.lg.jp/nirasakishigikai/kaigirokukensaku/4815.html",
+      "type": "会議録"
+    }
+  ],
   "19346": [
     {
       "url": "https://ssp.kaigiroku.net/tenant/ichikawamisato/pg/index.html",
@@ -1323,6 +2550,13 @@
       "url": "https://www.town.ichikawamisato.yamanashi.jp/40administration/01assembly/index.html",
       "source": "https://www.town.ichikawamisato.yamanashi.jp/",
       "type": "議会だより"
+    }
+  ],
+  "19384": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/showa/pg/index.html",
+      "source": "https://www.town.showa.yamanashi.jp/site/gikai/",
+      "type": "会議録"
     }
   ],
   "19425": [
@@ -1344,6 +2578,27 @@
       "type": "委員会審査"
     }
   ],
+  "20202": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/matsumoto/SpTop.html",
+      "source": "https://www.city.matsumoto.nagano.jp/site/gikai/6158.html",
+      "type": "会議録"
+    }
+  ],
+  "20203": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/ueda/SpTop.html",
+      "source": "https://www.city.ueda.nagano.jp/site/gikai/2300.html",
+      "type": "会議録"
+    }
+  ],
+  "20204": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/okaya/SpTop.html",
+      "source": "https://www.city.okaya.lg.jp/okayashigikai/index.html",
+      "type": "会議録"
+    }
+  ],
   "20205": [
     {
       "url": "https://www.city.iida.lg.jp/site/assembly/list197-595.html",
@@ -1358,6 +2613,18 @@
       "type": "議会だより"
     }
   ],
+  "20212": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/omachi/WebView/rd/council_1.html",
+      "source": "https://www.city.omachi.nagano.jp/city-council",
+      "type": "録画目次"
+    },
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/omachi/SpTop.html",
+      "source": "https://www.city.omachi.nagano.jp/city-council",
+      "type": "会議録"
+    }
+  ],
   "20217": [
     {
       "url": "https://ssp.kaigiroku.net/tenant/saku/SpTop.html",
@@ -1370,11 +2637,32 @@
       "type": "議会だより"
     }
   ],
+  "20218": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/chikuma/SpTop.html",
+      "source": "https://www.city.chikuma.lg.jp/soshiki/gikai_jimukyoku/chikumashigikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "20220": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/azumino/WebView/rd/council.html",
+      "source": "https://www.city.azumino.nagano.jp/site/gikai/",
+      "type": "録画目次"
+    }
+  ],
   "20382": [
     {
       "url": "https://www.town.tatsuno.lg.jp/gyosei/choseijoho/tatsunochogikai/gikaidayori/index.html",
       "source": "https://www.town.tatsuno.lg.jp/gyosei/choseijoho/tatsunochogikai/gikaidayori/2999.html",
       "type": "議会だより"
+    }
+  ],
+  "20383": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/minowa/SpTop.html",
+      "source": "https://www.town.minowa.lg.jp/gyoseijoho/gikai/gijiroku/5840.html",
+      "type": "会議録"
     }
   ],
   "20386": [
@@ -1438,6 +2726,39 @@
       "type": "議会だより"
     }
   ],
+  "20563": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/nozawaonsen/WebView/rd/council.html",
+      "source": "https://www.vill.nozawaonsen.nagano.jp/www/contents/1749543936934/index.html",
+      "type": "録画目次"
+    }
+  ],
+  "21000": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/pref_gifu/WebView/rd/council_1.html",
+      "source": "https://www.pref.gifu.lg.jp/site/gikai/",
+      "type": "録画目次"
+    },
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/prefgifu/pg/index.html",
+      "source": "https://www.pref.gifu.lg.jp/site/gikai/4531.html",
+      "type": "会議録"
+    }
+  ],
+  "21202": [
+    {
+      "url": "https://www.city.ogaki.gifu.dbsr.jp/",
+      "source": "https://www.city.ogaki.lg.jp/gikai/",
+      "type": "会議録"
+    }
+  ],
+  "21203": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/takayama/pg/index.html",
+      "source": "https://www.city.takayama.lg.jp/gikai/1002453/1002454.html",
+      "type": "会議録"
+    }
+  ],
   "21204": [
     {
       "url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/010/473/226_p4-p5_iinkaisinsagaiyou.pdf",
@@ -1448,6 +2769,13 @@
       "url": "https://www.city.tajimi.lg.jp/shisei/gikai/1008183/1008185/index.html",
       "source": "https://www.city.tajimi.lg.jp/shisei/gikai/index.html",
       "type": "議会だより"
+    }
+  ],
+  "21206": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/nakatsugawa/pg/index.html",
+      "source": "https://www.city.nakatsugawa.lg.jp/shisei/citycouncil/index.html",
+      "type": "会議録"
     }
   ],
   "21207": [
@@ -1469,6 +2797,32 @@
       "type": "議会だより"
     }
   ],
+  "21209": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/hashima/SpTop.html",
+      "source": "https://www.city.hashima.lg.jp/2638.html",
+      "type": "会議録"
+    }
+  ],
+  "21210": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/ena/WebView/rd/council_1.html",
+      "source": "https://www.city.ena.lg.jp/gikai/index.html",
+      "type": "録画目次"
+    },
+    {
+      "url": "https://www.kensakusystem.jp/ena/index.html",
+      "source": "https://www.city.ena.lg.jp/gikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "21213": [
+    {
+      "url": "https://www.kensakusystem.jp/kakamigahara-vod/index.html",
+      "source": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/index.html",
+      "type": "録画目次"
+    }
+  ],
   "21302": [
     {
       "url": "https://www.town.ginan.lg.jp/2031.htm",
@@ -1481,6 +2835,32 @@
       "url": "https://www.town.yoro.gifu.jp/government/assembly/1002340/1002350/index.html",
       "source": "https://www.town.yoro.gifu.jp/government/assembly/index.html",
       "type": "議会だより"
+    }
+  ],
+  "21401": [
+    {
+      "url": "https://www.town.ibigawa.gifu.dbsr.jp/",
+      "source": "https://www.town.ibigawa.lg.jp/site/gikai/",
+      "type": "会議録"
+    }
+  ],
+  "21502": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/tomika/WebView/rd/council.html",
+      "source": "https://www.town.tomika.gifu.jp/docs/221.html",
+      "type": "録画目次"
+    }
+  ],
+  "22130": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/hamamatsu/WebView/rd/council_1.html",
+      "source": "https://www.city.hamamatsu.shizuoka.jp/gikai/index.html",
+      "type": "録画目次"
+    },
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/hamamatsu/pg/index.html",
+      "source": "https://www.city.hamamatsu.shizuoka.jp/gikai/index.html",
+      "type": "会議録"
     }
   ],
   "22203": [
@@ -1500,6 +2880,18 @@
       "url": "https://www.city.mishima.shizuoka.jp/site/gikai/list220-525.html",
       "source": "https://www.city.mishima.shizuoka.jp/site/gikai/39716.html",
       "type": "議会だより"
+    },
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/mishima/WebView/rd/council_1.html",
+      "source": "https://www.city.mishima.shizuoka.jp/site/gikai/list220-525.html",
+      "type": "録画目次"
+    }
+  ],
+  "22207": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/fujinomiya/SpTop.html",
+      "source": "https://www.city.fujinomiya.lg.jp/4010100000/p003486.html",
+      "type": "会議録"
     }
   ],
   "22208": [
@@ -1507,6 +2899,13 @@
       "url": "https://www.city.ito.shizuoka.jp/gyosei/soshikikarasagasu/gikaijimukyoku/shiseijoho/1/12753.html",
       "source": "https://www.city.ito.shizuoka.jp/gyosei/soshikikarasagasu/gikaijimukyoku/shiseijoho/1/index.html",
       "type": "議会だより"
+    }
+  ],
+  "22211": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/iwata/pg/index.html",
+      "source": "https://www.city.iwata.shizuoka.jp/shigikai/index.html",
+      "type": "会議録"
     }
   ],
   "22215": [
@@ -1538,6 +2937,32 @@
       "url": "https://www.city.izu.shizuoka.jp/shiseijoho/4/7/index.html",
       "source": "https://www.city.izu.shizuoka.jp/shiseijoho/4/index.html",
       "type": "議会だより"
+    },
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/izu/WebView/rd/council_1.html",
+      "source": "https://www.city.izu.shizuoka.jp/shiseijoho/4/index.html",
+      "type": "録画目次"
+    }
+  ],
+  "22224": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/kikugawa/pg/index.html",
+      "source": "https://www.city.kikugawa.shizuoka.jp/gikaijimu/kaigiroku.html",
+      "type": "会議録"
+    }
+  ],
+  "22225": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/izunokuni/pg/index.html",
+      "source": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "22325": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/kannami/SpTop.html",
+      "source": "https://www.town.kannami.shizuoka.jp/gikai/815.html",
+      "type": "会議録"
     }
   ],
   "22424": [
@@ -1545,6 +2970,161 @@
       "url": "https://www.town.yoshida.shizuoka.jp/2520.htm",
       "source": "https://www.town.yoshida.shizuoka.jp/2497.htm",
       "type": "議会だより"
+    }
+  ],
+  "23000": [
+    {
+      "url": "https://www.pref.aichi.dbsr.jp/index.php/",
+      "source": "https://www.pref.aichi.jp/site/gikai/",
+      "type": "会議録"
+    }
+  ],
+  "23100": [
+    {
+      "url": "https://nagoya.gijiroku.com/index.asp",
+      "source": "https://www.city.nagoya.jp/shikai/index.html",
+      "type": "会議録"
+    },
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/nagoya/SpTop.html",
+      "source": "https://www.city.nagoya.jp/shikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "23201": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/toyohashi/SpTop.html",
+      "source": "https://www.city.toyohashi.lg.jp/26449.htm",
+      "type": "会議録"
+    }
+  ],
+  "23202": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/okazaki/SpTop.html",
+      "source": "https://www.city.okazaki.lg.jp/shigikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "23203": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/ichinomiya/SpTop.html",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "23207": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/toyokawa/WebView/rd/council_1.html",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/19041.html",
+      "type": "録画目次"
+    },
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/toyokawa/SpTop.html",
+      "source": "https://www.city.toyokawa.lg.jp/shisei/shigikai/19043.html",
+      "type": "会議録"
+    }
+  ],
+  "23208": [
+    {
+      "url": "https://www.city.tsushima.aichi.dbsr.jp/",
+      "source": "https://www.city.tsushima.lg.jp/shigikai/shigikaikaigiroku.html",
+      "type": "会議録"
+    }
+  ],
+  "23212": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/anjo/WebView/rd/council.html",
+      "source": "https://anjo-shigikai.jp/",
+      "type": "録画目次"
+    },
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/anjo/pg/index.html",
+      "source": "https://anjo-shigikai.jp/",
+      "type": "会議録"
+    }
+  ],
+  "23213": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/nishio/WebView/rd/council.html",
+      "source": "https://www.city.nishio.aichi.jp/gikai/index.html",
+      "type": "録画目次"
+    }
+  ],
+  "23217": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/konan/WebView/rd/council_1.html",
+      "source": "https://www.city.konan.lg.jp/gikai/index.html",
+      "type": "録画目次"
+    }
+  ],
+  "23221": [
+    {
+      "url": "https://www.city.shinshiro.aichi.dbsr.jp/",
+      "source": "https://www.city.shinshiro.lg.jp/shigikai/etsuran/kensaku.html",
+      "type": "会議録"
+    }
+  ],
+  "23222": [
+    {
+      "url": "https://www.kensakusystem.jp/tokai/index.html",
+      "source": "https://www.city.tokai.aichi.jp/council/index.html",
+      "type": "会議録"
+    }
+  ],
+  "23223": [
+    {
+      "url": "https://obu.gijiroku.com/",
+      "source": "https://www.city.obu.aichi.jp/gikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "23226": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/owariasahi/SpTop.html",
+      "source": "https://www.city.owariasahi.lg.jp/site/gikai/",
+      "type": "会議録"
+    }
+  ],
+  "23229": [
+    {
+      "url": "https://www.city.toyoake.aichi.dbsr.jp/",
+      "source": "https://www.city.toyoake.lg.jp/3172.htm",
+      "type": "会議録"
+    }
+  ],
+  "23231": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/tahara/pg/index.html",
+      "source": "https://www2.city.tahara.aichi.jp/gikai/",
+      "type": "会議録"
+    }
+  ],
+  "23233": [
+    {
+      "url": "https://kiyosu.gijiroku.com/",
+      "source": "https://www.city.kiyosu.aichi.jp/gikai/honkaigi_iinkai/rokugahaisin.html",
+      "type": "会議録"
+    }
+  ],
+  "23237": [
+    {
+      "url": "https://www.city.ama.aichi.dbsr.jp/",
+      "source": "https://www.city.ama.aichi.jp/gikai/1004064.html",
+      "type": "会議録"
+    }
+  ],
+  "24203": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/ise/SpTop.html",
+      "source": "https://www.city.ise.mie.jp/gikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "24204": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/matsusaka/SpTop.html",
+      "source": "https://www.city.matsusaka.mie.jp/site/gikai/tyuukei.html",
+      "type": "会議録"
     }
   ],
   "24208": [
@@ -1578,6 +3158,13 @@
       "type": "議会だより"
     }
   ],
+  "24344": [
+    {
+      "url": "https://www.kensakusystem.jp/kawagoe-vod/index.html",
+      "source": "https://www.town.kawagoe.mie.jp/gyousei/gikai/index.html",
+      "type": "録画目次"
+    }
+  ],
   "25000": [
     {
       "url": "https://www.shigaken-gikai.jp/voices/g07v_search.asp",
@@ -1588,6 +3175,13 @@
       "url": "https://www.shigaken-gikai.jp/g07_Koho.asp",
       "source": "https://www.shigaken-gikai.jp/g07_giketsu.asp",
       "type": "議会だより"
+    }
+  ],
+  "25203": [
+    {
+      "url": "https://nagahama.gijiroku.com/",
+      "source": "https://www.city.nagahama.lg.jp/category/2-0-0-0-0-0-0-0-0-0.html",
+      "type": "会議録"
     }
   ],
   "25206": [
@@ -1607,11 +3201,32 @@
       "type": "議会だより"
     }
   ],
+  "25425": [
+    {
+      "url": "https://www.town.aisho.shiga.dbsr.jp/index.php/",
+      "source": "https://www.town.aisho.shiga.jp/gikai/kaigiroku/9187.html",
+      "type": "会議録"
+    }
+  ],
+  "26201": [
+    {
+      "url": "https://fukuchiyama-gikai.gijiroku.com/",
+      "source": "https://www.city.fukuchiyama.lg.jp/site/shigikai/",
+      "type": "会議録"
+    }
+  ],
   "26207": [
     {
       "url": "https://www.city.joyo.kyoto.jp/gikai/gikaihou/gikaihou.htm",
       "source": "https://www.city.joyo.kyoto.jp/gikai/index.htm",
       "type": "議会だより"
+    }
+  ],
+  "26210": [
+    {
+      "url": "https://www.city.yawata.kyoto.dbsr.jp/",
+      "source": "https://www.city.yawata.kyoto.jp/0000000208.html",
+      "type": "会議録"
     }
   ],
   "26211": [
@@ -1624,6 +3239,11 @@
       "url": "https://www.city.kyotanabe.lg.jp/category/2-13-7-0-0-0-0-0-0-0.html",
       "source": "https://www.city.kyotanabe.lg.jp/category/2-13-0-0-0-0-0-0-0-0.html",
       "type": "議会だより"
+    },
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/kyotanabe/WebView/rd/council.html",
+      "source": "https://www.city.kyotanabe.lg.jp/category/2-13-7-0-0-0-0-0-0-0.html",
+      "type": "録画目次"
     }
   ],
   "26213": [
@@ -1636,6 +3256,13 @@
       "url": "https://www.city.nantan.kyoto.jp/www/gove/144/009/index.html",
       "source": "https://www.city.nantan.kyoto.jp/www/gove/144/index.html",
       "type": "議会だより"
+    }
+  ],
+  "26214": [
+    {
+      "url": "https://www.city.kizugawa.kyoto.dbsr.jp/index.php/",
+      "source": "https://www.city.kizugawa.lg.jp/category/6-12-0-0-0-0-0-0-0-0.html",
+      "type": "会議録"
     }
   ],
   "26366": [
@@ -1655,6 +3282,13 @@
       "type": "議会だより"
     }
   ],
+  "27140": [
+    {
+      "url": "https://www.kensakusystem.jp/sakai-vod/index.html",
+      "source": "https://www.city.sakai.lg.jp/shigikai/index.html",
+      "type": "録画目次"
+    }
+  ],
   "27202": [
     {
       "url": "https://www.city.kishiwada.osaka.dbsr.jp/",
@@ -1665,6 +3299,13 @@
       "url": "https://www.city.kishiwada.lg.jp/site/gikai/dayori.html",
       "source": "https://www.city.kishiwada.lg.jp/site/gikai/",
       "type": "議会だより"
+    }
+  ],
+  "27203": [
+    {
+      "url": "https://www.kensakusystem.jp/toyonaka/index.html",
+      "source": "https://www.city.toyonaka.osaka.jp/shigikai/index.html",
+      "type": "会議録"
     }
   ],
   "27205": [
@@ -1682,6 +3323,11 @@
       "url": "https://www.city.suita.osaka.jp/shigikai/1017073/index.html",
       "source": "https://www.city.suita.osaka.jp/shigikai/index.html",
       "type": "議会だより"
+    },
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/suita/WebView/rd/council_1.html",
+      "source": "https://www.city.suita.osaka.jp/shigikai/1017073/index.html",
+      "type": "録画目次"
     }
   ],
   "27208": [
@@ -1694,6 +3340,27 @@
       "url": "https://www.city.kaizuka.lg.jp/kakuka/gikaijimu/gikai/menu/jouhou_koukai/shigikai_dayori/sigikaidayori_backnumber/reiwa8/index.html",
       "source": "https://www.city.kaizuka.lg.jp/kakuka/gikaijimu/gikai/menu/jouhou_koukai/shigikai_dayori/index.html",
       "type": "議会だより"
+    }
+  ],
+  "27210": [
+    {
+      "url": "https://www.city.hirakata.osaka.dbsr.jp/",
+      "source": "https://www.city.hirakata.osaka.jp/0000011280.html",
+      "type": "会議録"
+    }
+  ],
+  "27212": [
+    {
+      "url": "https://yao.gijiroku.com/voices/",
+      "source": "https://www.city.yao.osaka.jp/shisei/yaoshigikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "27213": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/izumisano/MinuteSearch.html",
+      "source": "https://www.city.izumisano.lg.jp/shigikai/index.html",
+      "type": "会議録"
     }
   ],
   "27216": [
@@ -1734,11 +3401,39 @@
       "type": "議会だより"
     }
   ],
+  "27228": [
+    {
+      "url": "https://www.city.sennan.osaka.dbsr.jp/",
+      "source": "https://gikai.city.sennan.osaka.jp/",
+      "type": "会議録"
+    }
+  ],
+  "27232": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/hannan/SpTop.html",
+      "source": "https://www.city.hannan.lg.jp/shigikai/kaigiroku/kaigiroku_etsuran/index.html",
+      "type": "会議録"
+    }
+  ],
   "28202": [
     {
       "url": "https://www.city.amagasaki.hyogo.jp/gikai/1001230/1009812.html",
       "source": "https://www.city.amagasaki.hyogo.jp/gikai/index.html",
       "type": "議会だより"
+    }
+  ],
+  "28203": [
+    {
+      "url": "https://akashi.gijiroku.com/index.asp",
+      "source": "https://www.city.akashi.lg.jp/gikai/chuukei.html",
+      "type": "会議録"
+    }
+  ],
+  "28207": [
+    {
+      "url": "https://www.kensakusystem.jp/itami/index.html",
+      "source": "https://www.city.itami.lg.jp/SOSIKI/SHIGIKAI/index.html",
+      "type": "会議録"
     }
   ],
   "28208": [
@@ -1782,11 +3477,32 @@
       "type": "議会だより"
     }
   ],
+  "28220": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/kasai/SpTop.html",
+      "source": "https://www.city.kasai.hyogo.jp/site/gikai/56588.html",
+      "type": "会議録"
+    }
+  ],
+  "28223": [
+    {
+      "url": "https://www.kensakusystem.jp/tamba-vod/index.html",
+      "source": "https://www.city.tamba.lg.jp/soshiki/gijisomuka/gyomuannai/2/index.html",
+      "type": "録画目次"
+    }
+  ],
   "28301": [
     {
       "url": "https://www.town.inagawa.lg.jp/soshiki/1028/gyomu/2/2/index.html",
       "source": "https://www.town.inagawa.lg.jp/soshiki/1028/gyomu/2/index.html",
       "type": "議会だより"
+    }
+  ],
+  "29201": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/nara/WebView/rd/council_1.html",
+      "source": "https://www.city.nara.lg.jp/site/narasigikai/",
+      "type": "録画目次"
     }
   ],
   "29202": [
@@ -1800,6 +3516,20 @@
     {
       "url": "https://ssp.kaigiroku.net/tenant/yamatokoriyama/pg/index.html",
       "source": "https://www.city.yamatokoriyama.lg.jp/soshiki/gikaijimukyoku/shigikai/gijiroku/1135.html",
+      "type": "会議録"
+    }
+  ],
+  "29204": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/tenri/SpTop.html",
+      "source": "https://www.city.tenri.nara.jp/kakuka/gikaijimukyoku/shigikai/index.html",
+      "type": "会議録"
+    }
+  ],
+  "29205": [
+    {
+      "url": "https://www.city.kashihara.nara.dbsr.jp/index.php/",
+      "source": "https://www.city.kashihara.nara.jp/shiseijoho/gikai/index.html",
       "type": "会議録"
     }
   ],
@@ -1822,6 +3552,13 @@
       "type": "議会だより"
     }
   ],
+  "29210": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/kashiba/pg/index.html",
+      "source": "https://www.city.kashiba.lg.jp/site/shigikai/",
+      "type": "会議録"
+    }
+  ],
   "29402": [
     {
       "url": "https://www.asukamura.jp/gyosei_gikai_gikaidayori.html",
@@ -1829,11 +3566,39 @@
       "type": "議会だより"
     }
   ],
+  "29425": [
+    {
+      "url": "https://smart.discussvision.net/smart/tenant/oji/WebView/rd/council_1.html",
+      "source": "https://www.town.oji.nara.jp/gyoseijoho/1313.html",
+      "type": "録画目次"
+    }
+  ],
+  "29426": [
+    {
+      "url": "https://www.kensakusystem.jp/koryo/index.html",
+      "source": "https://www.town.koryo.nara.jp/category/20-10-0-0-0-0-0-0-0-0.html",
+      "type": "会議録"
+    }
+  ],
+  "30201": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/wakayama/SpTop.html",
+      "source": "https://www.city.wakayama.wakayama.jp/gikai/index.html",
+      "type": "会議録"
+    }
+  ],
   "30204": [
     {
       "url": "https://www.city.arida.lg.jp/shigikai/1001787.html",
       "source": "https://www.city.arida.lg.jp/shigikai/index.html",
       "type": "議会だより"
+    }
+  ],
+  "30206": [
+    {
+      "url": "https://www.kensakusystem.jp/tanabe-vod/index.html",
+      "source": "https://www.city.tanabe.lg.jp/soshiki/gikai/index.html",
+      "type": "録画目次"
     }
   ],
   "30208": [

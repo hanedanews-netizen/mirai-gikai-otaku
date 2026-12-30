@@ -7,6 +7,8 @@ import re
 import tempfile
 from collections import Counter
 from datetime import datetime
+from dataclasses import replace
+import time
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -101,6 +103,26 @@ def lead_id(code, item):
     return hashlib.sha256(json.dumps(fields, ensure_ascii=False).encode()).hexdigest()
 
 
+def daily_documents(row, cfg):
+    """Check newly linked portals only with verified anchors and remaining allowance."""
+    from collect.network import Client
+    from official_links import audit
+    client = Client(cfg.cache_dir, cfg.delay, cfg.timeout, cfg.max_bytes)
+    deadline = time.monotonic()+cfg.max_seconds
+    docs = list(collect_one(row, cfg, client=client))
+    remaining = cfg.limit-client.sent
+    if remaining >= 3 and any(doc["status"]=="out_of_scope" for doc in docs):
+        code=row["code"]
+        registry={code:dict(name=row["name"],prefecture=row["pref"])}
+        links,_,_=audit(docs,cfg.cache_dir,load(ROOT/"councils.json"),load(ROOT/"topics"/"extra.json"),registry)
+        urls=[item["url"] for item in links.get(code,[])]
+        seconds=deadline-time.monotonic()
+        if urls and seconds>=4:
+            follow=replace(cfg,limit=remaining,max_seconds=seconds)
+            docs.extend(collect_one(dict(row,urls=urls),follow,client=client))
+    yield from docs
+
+
 def run(output, scan=None, daily=False, state=None):
     if daily and scan is None:
         raise ValueError("追加取得には当日の巡回記録が必要")
@@ -169,7 +191,7 @@ def run(output, scan=None, daily=False, state=None):
                 cfg = Config(cache_dir=output/"cache",limit=budget,max_seconds=55,
                              timeout=10,ocr_pages=4,max_pages=60)
                 retry.pop(code,None)
-                for doc in collect_one(row,cfg):
+                for doc in daily_documents(row,cfg):
                     if doc["status"] in {"network_error","timeout","tls_error","time_limit"}:
                         retry[code]=day+3
                     if doc["status"] in {"ok","partial"}:
