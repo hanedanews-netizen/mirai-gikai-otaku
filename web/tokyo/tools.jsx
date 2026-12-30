@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 
+import { themes, topicMatch } from "./topic-labels.mjs";
 export const topics = {
   子育て: /子育て|児童|保育|こども|子ども|育児/,
   福祉: /福祉|介護|高齢|障害|障がい/,
@@ -10,13 +11,14 @@ export const topics = {
 };
 export function themeMatch(name, theme) {
   if (!theme) return true;
-  if (theme === "未分類") return !Object.values(topics).some(re=>re.test(name));
+  if (themes.includes(theme)) return topicMatch(name,theme);
+  if (theme === "未分類") return !themes.some(t=>topicMatch(name,t)) && !Object.values(topics).some(re=>re.test(name));
   return Object.hasOwn(topics,theme) && topics[theme].test(name);
 }
 export function Theme({value,onChange}) {
   return <select aria-label="暮らしのテーマ" value={value} onChange={e=>onChange(e.target.value)}>
     <option value="">暮らしのテーマ</option>
-    {[...Object.keys(topics),"未分類"].map(k=><option key={k}>{k}</option>)}
+    {[...themes,...Object.keys(topics),"未分類"].map(k=><option key={k}>{k}</option>)}
   </select>;
 }
 export function Tags({name}) {

@@ -17,6 +17,7 @@ def links(doc, selector):
 def verify():
     finder=json.loads(page("").select_one("#__NEXT_DATA__").string)["props"]["pageProps"]["councils"]
     assert len(finder)==len(codes) and set(dict(finder))==set(codes)
+    assert page("").select_one("details#topics")
     top = links(page(""), ".prefectures a")
     assert len(top) == len(regions) == 47
     index = json.loads((root/"out/titles.json").read_text())
@@ -24,11 +25,21 @@ def verify():
     from collections import Counter
     expected = Counter()
     seen = set()
+    sites=json.loads((root/"other-sites.json").read_text())
+    assert all(x["code"] in codes for x in sites)
     for pref, name in regions.items():
         url = f"/gikai/{pref}/"
         assert name in top[url]
         doc = page(pref)
         assert name in doc.h1.text
+        resource=json.loads(doc.select_one("#__NEXT_DATA__").string)["props"]["pageProps"]["resource"]
+        assert len(resource["amounts"])==sum(c.startswith(pref) for c in codes)
+        assert all(r[0].startswith(pref) for r in resource["reviewed"])
+        assert doc.select_one("#topics") and all(a["href"].startswith("../"+pref) for a in doc.select("#topics .topic-row a"))
+        section=doc.select_one(".other-sites")
+        assert section and not section.select("[hidden], button, details"),pref
+        actual=Counter((a.parent["data-place"],a["href"],a.strong.text.removesuffix(" ↗")) for a in section.select("nav a"))
+        assert actual==Counter((s["code"],s["url"],s["name"]) for s in sites if s["code"].startswith(pref)),pref
         items = links(doc, ".assembly a, .grid a")
         assert len(items)==len(doc.select(".assembly a, .grid a"))==sum(c.startswith(pref) for c in codes)
         for code in codes:
@@ -43,10 +54,14 @@ def verify():
             assert url in links(detail,"header a")
             assert w["url"] in links(detail,".hero a")
             props = json.loads(detail.select_one("#__NEXT_DATA__").string)["props"]["pageProps"]
+            assert len(detail.select("#topics .budget-pair .budget-year"))==2 and len(props["resource"]["yearsData"])==2
+            assert all(r["code"]==code for r in props["resource"]["records"])
             validate(w, props["fiscal"])
             assert props["ward"]["sources"] == w["sources"]
             assert len(props["entries"]) == len(w["bills"])
             assert "議案名検索" in [b.text for b in detail.select("button")]
+            assert detail.select_one("#topics .budget-pair") and len(detail.select("#topics .budget-pair .budget-year"))==2,code
+            assert len(detail.select("#topics .decision"))==len(props["resource"]["records"]),code
             refs = {s["url"]:i for i,s in enumerate(w["sources"])}
             assert props["names"] == [[refs[t["source"]], t["number"], t["name"]] for t in w.get("titleIndex",[])]
             for b in w["bills"] + w.get("titleIndex",[]):
@@ -64,7 +79,7 @@ def verify():
             docs = [s for s in w["sources"] if s["year"] in years]
             bills = [b for b in w["bills"] if b["year"] in years]
             if bills and bills[0]["year"] == docs[0]["year"]:
-                shown = detail.select("details:not(.coverage) summary")
+                shown = detail.select("details:not(.coverage):not(.topic-sheet):not(.budget-history) summary")
                 assert len(shown)==min(20,len(bills)), code
                 assert all(b["name"] in tag.text and str(b["year"]) in tag.small.text for b,tag in zip(bills,shown)),code
                 assert detail.select_one(".record")["href"] == docs[0]["url"],code

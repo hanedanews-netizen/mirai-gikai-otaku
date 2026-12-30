@@ -5,8 +5,9 @@ import { useRouter } from "next/router";
 import Link from "next/link";
 import Frame from "../frame";
 import regions from "../regions.json";
+import { NationalTopics } from "../Topics";
 import Finder from "../Finder";
-import { codes, loadWard } from "../data";
+import { codes, loadWard, nationalResources } from "../data";
 
 export function getStaticProps() {
   const all = codes();
@@ -23,10 +24,10 @@ export function getStaticProps() {
     { name: "九州・沖縄", items: prefs.filter(p => p.id >= "40") },
   ];
   const end = new Date(Date.now()+9*3600000).getUTCFullYear();
-  return { props: { councils: all.map(c=>[c,loadWard(c).name]), areas, total: all.length, end, early:new Date(Date.now()+9*3600000).getUTCMonth()<3 } };
+  return { props: { resource:nationalResources(all), councils: all.map(c=>[c,loadWard(c).name]), areas, total: all.length, end, early:new Date(Date.now()+9*3600000).getUTCMonth()<3 } };
 }
 
-export default function Home({ councils, areas, total, end, early }) {
+export default function Home({ resource, councils, areas, total, end, early }) {
   const {basePath} = useRouter();
   const [data, loaded] = useState(null);
   const [query, search] = useState("");
@@ -69,6 +70,7 @@ export default function Home({ councils, areas, total, end, early }) {
   return (
     <Frame>
       <Finder councils={councils} />
+      <NationalTopics councils={councils} resource={resource} />
       <div className="bar">
         <h2>都道府県を選ぶ <small>{Object.keys(regions).length}都道府県・{total - Object.keys(regions).length}市区町村（全{total}議会）</small></h2>
       </div>

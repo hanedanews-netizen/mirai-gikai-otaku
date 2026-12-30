@@ -415,3 +415,59 @@ main .grid { grid-template-columns:repeat(auto-fit,minmax(min(100%,295px),1fr)) 
 .periods .indexed { background:#daf4ee; color:#075847 }
 .periods .linked { background:#e0ebff; color:#224985 }
 .guide { display:block; padding-block:6px }
+
+/* Additional national and local records. */
+.topic-sheet {
+  border: 1px solid #cbd9ee;
+  border-left: 4px solid #2467ab;
+  margin: 16px 0 23px;
+  padding: 14px 20px;
+  overflow-wrap: anywhere;
+  scroll-margin-top: 15px;
+}
+.topic-sheet summary {font-size: 17px; line-height: 1.6; color: #173d86}
+.topic-sheet h3 {margin: 22px 0 8px; font-size: 19px}
+.topic-sheet h4, .topic-sheet p {margin: 6px 0}
+.topic-sheet p {line-height: 1.7}
+.topic-preview {display:inline-block; margin-left: 16px; color: #06635d; font-size: 14px}
+.topic-note {font-size: 14px; color: #485e79}
+.budget-diff {font-size: 16px}
+.budget-pair {display:grid; grid-template-columns:repeat(2,minmax(0,1fr));gap:14px; margin:12px 0}
+.budget-year {background:#f1f5fc; padding:16px; border-radius:10px; font-size:15px; font-variant-numeric:tabular-nums}
+.budget-year+.budget-year {background:#eff8f6}
+.budget-year h4 {font-size:15px}
+.budget-year b {display:block; font-size:26px; line-height:1.35}
+.budget-year b span {font-size:15px}
+.budget-sources {display:flex;flex-wrap:wrap;gap:8px 16px; font-size:14px; border-top:1px solid #c9d7e8;margin-top:12px;padding-top:12px}
+.topic-filters, .topic-controls, .decision-top {display:flex; gap:10px; flex-wrap:wrap}
+.topic-filters {margin:10px 0}
+.topic-controls {margin:18px 0;align-items:end}
+.topic-controls label {font-size:14px; min-width:0;font-weight:bold; flex:1}
+.topic-controls input, .topic-controls select, .topic-sheet .topic-more, .topic-filters a {border-radius:9px; font-size:16px; border:1px solid #bbcde5; color:#194789; padding:9px 13px; min-height:44px; background:#fff}
+.topic-controls input, .topic-controls select {display:block; margin-top:5px; width:100%; font-weight:400}
+.topic-more {cursor:pointer;margin:12px 0}
+.topic-filters a, .topic-sheet .topic-more {background:#eff5ff; font-weight:bold}
+.topic-row, .decision {border-top:1px solid #d5dfed; padding:14px 0; margin-top:11px}
+.topic-row {display:grid;grid-template-columns:minmax(175px,1fr) 3fr;align-items:center;gap:8px;font-size:15px}
+.topic-row a {font-weight:bold}
+.topic-row p {grid-column:1/-1; margin:0; font-size:14px}
+.topic-amounts {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;font-size:14px;color:#485e79}
+.topic-amounts b {display:inline-block;color:#173763;font-size:16px;font-variant-numeric:tabular-nums}
+.decision-top {align-items: center; font-size:14px}
+.decision-top strong {background:#dff4ed;color:#06564e;padding:2px 8px;border-radius:6px}
+.decision-top .denied {background:#fff1e2;color:#823e18}
+.decision a {display:inline-block; margin:4px 18px 4px 0;font-size:14px}
+@media(max-width:760px){
+  .topic-sheet {padding:14px}
+  .topic-sheet summary {font-size:16px}
+  .topic-preview {display:block; margin:4px 0 0 0}
+  .topic-controls {display:grid;grid-template-columns:minmax(0,1fr)}
+  .topic-controls label,.topic-filters a {width:100%}
+  .topic-row,.budget-pair {grid-template-columns:minmax(0,1fr)}
+  .topic-amounts {display:flex;flex-wrap:wrap; gap:6px 16px}
+  .topic-amounts span {min-width:88px}
+  .topic-amounts b {display:block;font-size:15px}
+}
+
+.other-sites .local-sites { display:grid; align-self:stretch; gap:4px; min-width:0; }
+.other-sites .local-sites a { display:block; min-height:44px; }

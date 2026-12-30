@@ -1,7 +1,8 @@
 import { Actions, Tags, Theme, themeMatch, kindLabel, readLink } from "../tools";
 import { useEffect, useMemo, useState } from "react";
+import { CouncilTopics } from "../Topics";
 import Frame from "../frame";
-import { codes, loadWard, directory } from "../data";
+import { codes, loadWard, directory, nationalResources, councilResources } from "../data";
 import regions from "../regions.json";
 import Directory from "../directory";
 import { searchBills } from "../../src/features/bills/shared/utils/search-bills";
@@ -19,7 +20,10 @@ export function getStaticPaths() {
   };
 }
 export function getStaticProps({ params }) {
-  if (regions[params.code]) return { props: { pref: params.code, list: directory(params.code) } };
+  if (regions[params.code]) {
+    const list = directory(params.code);
+    return {props: {pref: params.code, list, resource: nationalResources(list.map(w => w.code))}};
+  }
   const { bills, titleIndex = [], ...ward } = loadWard(params.code);
   const refs = new Map(ward.sources.map((s, i) => [s.url, i]));
   const names = titleIndex.map(b => [refs.get(b.source), b.number, b.name]);
@@ -36,7 +40,7 @@ export function getStaticProps({ params }) {
   const fiscal = ["13107", "13118"].includes(ward.code);
   const jst = new Date(Date.now() + 9 * 3600000);
   const endYear = jst.getUTCFullYear() - Number(fiscal && jst.getUTCMonth() < 3);
-  return { props: { ward, entries, names, endYear, fiscal } };
+  return { props: { ward, entries, names, endYear, fiscal, resource:councilResources(ward.code) } };
 }
 const labels = {
   ...BILL_STATUS_GROUP_LABELS,
@@ -46,7 +50,7 @@ const labels = {
 export default function Page(props) {
   return props.pref ? <Directory key={props.pref} {...props} /> : <Council key={props.ward.code} {...props} />;
 }
-function Council({ ward, entries, names, endYear, fiscal }) {
+function Council({ resource, ward, entries, names, endYear, fiscal }) {
   const records = useMemo(
     () =>
       entries.map(
@@ -129,7 +133,13 @@ function Council({ ward, entries, names, endYear, fiscal }) {
   }
   return (
     <Frame ward={ward}>
-      <div className="bar">
+      <CouncilTopics resource={resource} titles={titles}
+        inPeriod={t => recentYears.includes(t.year)}
+        openNames={topic=>{
+          reset(); choose(0); show("names"); pick(topic);
+          requestAnimationFrame(()=>document.getElementById("record-search")?.scrollIntoView());
+        }}/>
+      <div className="bar" id="record-search">
         <h2>{ward.name}議会</h2>
         <nav aria-label="表示内容">
           {records.length > 0 && (

@@ -38,3 +38,48 @@ export function directory(pref) {
     return { name, code, aliases, region, label, coverage, fiscal };
   });
 }
+
+// These files stay on the build host. Only the selected public fields flow
+// through getStaticProps. Never read from the crawler's review directory.
+let registry;
+function resources() {
+  if (!registry) {
+    const read = (name) => JSON.parse(fs.readFileSync(
+      path.join(process.cwd(), "topics", name === "cases" ? "evidence" : "finance", name + ".json"), "utf8"));
+    const finance = read("finance");
+    const sources = read("sources");
+    const annual = read("annual");
+    for (const code of Object.keys(finance)) Object.assign(finance[code],annual.finance[code]);
+    Object.assign(sources,annual.sources);
+    const cases = read("cases");
+    const years = Object.keys(finance["01000"]).filter(k=>/^\d{4}$/.test(k)).sort().slice(-2);
+    if (years.length !== 2) throw Error("Missing comparison years");
+    registry = {finance, sources, cases, years};
+  }
+  return registry;
+}
+
+export function councilResources(code) {
+  const {finance, sources, cases, years} = resources();
+  const toYear = year => {
+    const f = finance[code][year];
+    const fee = sources[f.feeSource], total = sources[f.totalSource];
+    return {
+      year, fee:f.fee, total:f.total, population:f.population, index:fee.index,
+      feeURL:fee.url, feeCell:f.feeCell, totalURL:total.url, totalCell:f.totalCell,
+      populationURL:sources[f.populationSource || f.totalSource].url, populationCell:f.populationCell, retrieved:fee.retrievedAt.slice(0,10)
+    };
+  };
+  const history = Object.keys(finance[code]).filter(y=>/^\d{4}$/.test(y)&&!years.includes(y)).sort().reverse().map(toYear);
+  return {yearsData:years.map(toYear), history, records:cases.filter(item=>item.code===code)};
+}
+
+export function nationalResources(all) {
+  const {finance, cases, years} = resources();
+  const scope = new Set(all);
+  return {
+    years,
+    amounts:all.map(code=>years.map(year=>finance[code][year].fee)),
+    reviewed:cases.filter(row=>scope.has(row.code)).map(({code,kind,body,result,date,target})=>[code,kind,body,result,date,target])
+  };
+}

@@ -1,6 +1,6 @@
 {
   "name": "haneda-tokyo23",
   "private": true,
-  "scripts": { "build": "next build && node index-search.mjs" },
+  "scripts": { "prebuild": "python3 topics/check.py && python3 topics/finance/annual.py", "build": "next build && node index-search.mjs" },
   "dependencies": { "next": "15.5.29", "react": "19.3.1", "react-dom": "19.3.1" }
 }

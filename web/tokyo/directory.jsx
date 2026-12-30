@@ -1,3 +1,5 @@
+import { NationalTopics } from "./Topics";
+import OtherSites from "./OtherSites";
 import { useState } from "react";
 import Link from "next/link";
 import Frame from "./frame";
@@ -14,7 +16,7 @@ function Coverage({ item }) {
       </div>)}</div>
   </div>;
 }
-export default function Directory({ list, pref }) {
+export default function Directory({ list, pref, resource }) {
   const [q, set] = useState("");
   const [area, select] = useState(0);
   const areas = pref === "13" ? ["すべて","23区","多摩の市","多摩の町村","島しょ"] : ["すべて","市","町","村"];
@@ -25,6 +27,7 @@ export default function Directory({ list, pref }) {
   );
   return (
     <Frame pref={pref}>
+      <NationalTopics fixedPref={pref} resource={resource} councils={list.map(w=>[w.code,w.name])} />
       <h2>直近5年の収録状況</h2>
       <p className="notice">議案名はサイト内で検索できる候補を含む件数です。「資料」は資料のみ、「—」は未収録です。5年分の表示でも全議案の収録を保証するものではありません。{pref==="13" && "墨田区・荒川区は4月始まりの年度単位です。"}</p>
       {(!q.trim() || [assembly.name+"議会", assembly.code].some(s => s.includes(q.normalize("NFKC").trim()))) && <section>
@@ -73,6 +76,7 @@ export default function Directory({ list, pref }) {
       </section> : null;
       })}
       {!filtered.length && <p>該当する市区町村がありません。</p>}
+      <OtherSites pref={pref} />
     </Frame>
   );
 }

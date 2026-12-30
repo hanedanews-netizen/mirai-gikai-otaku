@@ -8,8 +8,38 @@ for (const site of sites) {
   (groups[id] ??= []).push(site);
 }
 
-export default function OtherSites({ areas }) {
+function RegionalLinks({ id }) {
+  const local = groups[id] || [];
+  const byCode = new Map();
+  for (const site of local) {
+    if (!byCode.has(site.code)) byCode.set(site.code, []);
+    byCode.get(site.code).push(site);
+  }
+  return (
+    <section className="other-sites" aria-labelledby="other-title">
+      <h2 id="other-title">各地の方が運営する「みらい議会」</h2>
+      {local.length ? <>
+        <p>{regions[id]}の外部サイト {local.length}件です。類似の議会情報サイトも含みます。羽田ゆきまさ版の検索対象には含まれません。</p>
+        <nav aria-label={regions[id] + "の外部サイト"}>
+          {[...byCode].map(([code, entries]) => (
+            <div className="local-sites" key={code} data-place={code}>
+              {entries.map(({ name, url }) => (
+                <a key={url} href={url} target="_blank" rel="noopener noreferrer">
+                  <strong>{name} ↗</strong>
+                  <span>{new URL(url).hostname}</span>
+                </a>
+              ))}
+            </div>
+          ))}
+        </nav>
+      </> : <p>現在、{regions[id]}の外部サイトは登録されていません。</p>}
+    </section>
+  );
+}
+
+export default function OtherSites({ areas, pref }) {
   const [selected, select] = useState("");
+  if (pref) return <RegionalLinks id={pref} />;
   return (
     <section className="other-sites" aria-labelledby="other-title">
       <h2 id="other-title">各地の方が運営する「みらい議会」</h2>

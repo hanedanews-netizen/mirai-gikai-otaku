@@ -100,3 +100,53 @@ class Backfill(unittest.TestCase):
         d=dict(year=2025,rows=[["第5号議案","物品の購入について",""]])
         self.assertTrue(duplicate_alias(w,[d]))
         self.assertFalse(duplicate_alias(w,[dict(d,year=2026)]))
+
+
+class AgendaEvidence(unittest.TestCase):
+    def page(self, row):
+        t="令和6年第1回定例会 議決結果\n"+row+"\f"
+        return dict(pdf=True,text=t,rawOrder=t,method="text",label="議決結果",pageCount=1,url="https://example.org/list.pdf")
+
+    def test_proven_row(self):
+        from agenda_evidence import evidence
+        p=self.page("議案第11号 道路の認定の件 令和6年3月4日 可決")
+        self.assertEqual(evidence(p)["rows"],[["議案第11号","道路の認定の件",""]])
+        self.assertIsNone(evidence(dict(p,text=p["text"].replace("道路","路線"))))
+        self.assertIsNone(evidence(dict(p,label="令和4年3月会議")))
+        self.assertIsNone(evidence(dict(p,pageCount=2)))
+        self.assertIsNone(evidence(self.page("議案第11号 道路の認定の件 R5.3.4 可決")))
+        self.assertIsNone(evidence(self.page("議案第11号 道路の認定の件")))
+
+    def test_schedule(self):
+        from agenda_evidence import evidence
+        p=self.page("議事日程\n日程第2 議案第1号 道路の認定の件\n日程第3 報告")
+        self.assertEqual(evidence(p)["year"],2024)
+        self.assertIsNone(evidence(dict(p,rawOrder=p["rawOrder"].replace("第3","第5"))))
+
+    def test_sitemap(self):
+        from discovery import sitemap_entries
+        xml=b'<urlset xmlns="https://example.org/schema"><url><loc>https://example.org/gikai/gian.html</loc></url><url><loc>https://others.invalid/gikai/a</loc></url><url><loc>https://example.org/home</loc></url></urlset>'
+        allow=lambda u:u.startswith("https://example.org/")
+        self.assertEqual(sitemap_entries(xml,allow),[(1,"https://example.org/gikai/gian.html")])
+        self.assertFalse(sitemap_entries(b'<!DOCTYPE html>'+xml,allow))
+
+    def test_table_submission_date(self):
+        from agenda_evidence import recorded_tables
+        p=dict(title="提出議案",url="https://example.org/bill/",tables=[
+            [["提出年月日","議案番号","件名"],["令和5年6月1日","議案第3号","財産の取得について"]]])
+        self.assertEqual(recorded_tables(p)["year"],2023)
+        self.assertIsNone(recorded_tables(dict(p,title="令和6年提出議案")))
+        p["tables"][0].append(["令和5年6月1日","議案第4号"])
+        self.assertIsNone(recorded_tables(p))
+
+    def test_archive_links(self):
+        from discovery import archive_links
+        import json
+        from urllib.parse import urlsplit
+        from pathlib import Path
+        councils=json.loads(Path(__file__).with_name("councils.json").read_text())
+        data=json.loads(Path(__file__).with_name("minutes_links.json").read_text())
+        for c,links in data.items():
+            hosts={urlsplit(u).netloc for u in councils[c]}
+            self.assertEqual(archive_links(c,lambda u:urlsplit(u).scheme=="https" and urlsplit(u).netloc in hosts),links)
+            self.assertFalse(archive_links(c,lambda u:False))

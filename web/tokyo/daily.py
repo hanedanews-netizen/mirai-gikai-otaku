@@ -556,7 +556,7 @@ def main(folder,portal,version,archive_only=False):
     saved=copy.deepcopy(old.get("wards",{}))
     seed=json.loads((ROOT/"recovered.json").read_text())
     additions=json.loads((ROOT/"discovered.json").read_text())
-    historical=json.loads((ROOT/"backfill.json").read_text())
+    historical=[json.loads((ROOT/path).read_text()) for path in ("backfill.json","agenda_backfill.json")]
     initial = old.get("recoveryBatch") != seed["date"]
     counts=Counter()
     stats=Counter()
@@ -584,11 +584,12 @@ def main(folder,portal,version,archive_only=False):
             saved[code]=w
             path.write_text(json.dumps(w,ensure_ascii=False,indent=2)+"\n")
             stats["discovered"]+=1
-        entry=historical.get(code)
-        if entry and hashlib.sha256(json.dumps(w,sort_keys=True).encode()).hexdigest()==entry["before"]:
-            saved[code]=w=backfill(w,entry["patch"])
-            path.write_text(json.dumps(w,ensure_ascii=False,indent=2)+"\n")
-            stats["backfilled"]+=1
+        for batch_data in historical:
+            entry=batch_data.get(code)
+            if entry and hashlib.sha256(json.dumps(w,sort_keys=True).encode()).hexdigest()==entry["before"]:
+                saved[code]=w=backfill(w,entry["patch"])
+                path.write_text(json.dumps(w,ensure_ascii=False,indent=2)+"\n")
+                stats["backfilled"]+=1
         if folder is None:
             if w.get("changes"):feed(w)
             counts["restored"]+=1

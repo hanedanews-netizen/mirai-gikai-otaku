@@ -58,13 +58,44 @@ def gateway(label, depth):
     return depth==0 and bool(re.match(r"^(?:くらし|暮らし|行政|住民の皆|市民の皆|町民の皆|村民の皆|町民の方|市民の方|村民の方|町の情報|市の情報|村の情報)",label))
 
 
-def explore_links(ward,seeds,read,allowed,now,end,additional=None):
+def archive_links(code, allowed):
+    path=Path(__file__).with_name("minutes_links.json")
+    links=json.loads(path.read_text()).get(code,[])
+    return [u for u in links if allowed(u)][:3]
+
+
+def sitemap_entries(data,allowed):
+    """Read literal council links only from same-origin, bounded sitemap documents."""
+    from xml.etree import ElementTree
+    if len(data)>5000000 or b"<!" in data or b"\x00" in data:return []
+    root=ElementTree.fromstring(data)
+    if root.tag.split("}")[-1]!="urlset":return []
+    entries=[]
+    for loc in root.iterfind("./{*}url/{*}loc"):
+        url=(loc.text or "").strip()
+        if not url or len(url)>1000 or not allowed(url):continue
+        path=urlsplit(url).path.lower()
+        if not re.search(r"/(?:[a-z]*gikai|assembly|council|gian|giketsu|teireikai)(?:[/_.-]|$)",path):continue
+        if re.search("giin|meibo|iin[kc]ai|kousai|shisatsu|bouchou|ippan|senkyo",path):continue
+        score=1 if re.search("gian|giketsu|saiketsu|kekka|teirei|shingi",path) else 5
+        entries.append((score,url))
+        if len(entries)>=500:break
+    return entries
+
+
+def explore_links(ward,seeds,read,allowed,now,end,additional=None,previous=None):
     window=set(range(end-4,end+1))
     from recovery import gaps
     missing=gaps(ward,end)
-    deadline=time.monotonic()+160
+    deadline=time.monotonic()+(32 if previous is not None else 160)
     targets={}
     queue={} if additional is not None else {u:(-2,"入口","",0) for u in seeds}
+    if additional is None and (previous is not None or ward.get("municipal")):
+        for u in seeds[:1]:
+            queue.setdefault(urljoin(u,"/sitemap.xml"),(-1,"sitemap","",0))
+    if additional is None and missing and seeds:
+        for u in archive_links(ward["code"],allowed):
+            queue.setdefault(u,(1,"会議録","",0))
     pages=[]; guides={}; seen=set(); stats=Counter(); failures=Counter()
     for s in (additional if additional is not None else ward["sources"]):
         if s["year"] in window:
@@ -76,6 +107,7 @@ def explore_links(ward,seeds,read,allowed,now,end,additional=None):
         score,label,context,depth=queue[u]
         yy=targets.get(u) or max(years(label)&window,default=0)
         if yy and yy not in missing:score+=6
+        if previous and u in previous and depth and score>=0:score+=3
         # Rotate ties to keep long archive indexes from starving older documents.
         return score,stats[str(yy)],depth,-yy
     while queue and len(seen)<(18 if additional is not None else 48) and time.monotonic()<deadline:
@@ -84,10 +116,15 @@ def explore_links(ward,seeds,read,allowed,now,end,additional=None):
         u=min(candidates[offset:]+candidates[:offset],key=priority)
         score,label,context,depth=queue.pop(u)
         if u in seen or not allowed(u):continue
+        if previous and u in previous and re.search(r"\.(?:pdf|xlsx|docx)$",urlsplit(u).path,re.I):continue
         seen.add(u)
         stats[str(targets.get(u) or max(years(label)&window,default=0))]+=1
         try:
             data,base=read(u)
+            if label=="sitemap":
+                for priority_level,dest in sitemap_entries(data,allowed):
+                    if dest not in seen:queue.setdefault(dest,(priority_level,"公式サイトマップ","",1))
+                continue
             page=dict(url=base,label=label,context=context)
             if data.startswith(b'%PDF'):
                 from discovery_pdf import inspect_pdf
@@ -120,6 +157,8 @@ def explore_links(ward,seeds,read,allowed,now,end,additional=None):
                             guides.setdefault(dest,dict(url=dest,title="会議録検索（議会が案内する外部サイト）",parent=base))
                         continue
                     r=rank(t,ctx,window)
+                    if r is None and ctx and NAV.search(ctx) and re.fullmatch(r"(?:会議|議会|定例会|臨時会|審議|採決|議決|議案)?(?:の)?(?:結果|提案内容|資料一覧|議事日程|結果一覧|議決一覧|会議資料|提出案件)(?:\(PDF.*\))?",t):
+                        r=2
                     if r is None and depth<2 and re.search(r"/(?:shigikai|gikai|assembly|council)(?:/|\.)",urlsplit(dest).path,re.I) and not NO.search(t) and not years(t):
                         r=6
                     if r is None and ward.get("municipal") and gateway(t,depth):
@@ -205,7 +244,8 @@ def apply_discovery(ward,result):
                 docs=[]
             if not fiscal and (not docs or not all(docs)):
                 from archive_titles import dated_table, filing, numbered_lines, minutes
-                fallback=(filing(original) or numbered_lines(original) or minutes(original)) if original.get("pdf") else dated_table(original)
+                from agenda_evidence import evidence, recorded_tables
+                fallback=(filing(original) or numbered_lines(original) or minutes(original) or evidence(original)) if original.get("pdf") else (dated_table(original) or recorded_tables(original))
                 docs=[fallback] if fallback else []
             if not docs or not all(docs) or any(d["year"] not in window for d in docs):continue
             if any(not d["rows"] or any(r[2] or not valid_name(r[1]) for r in d["rows"]) for d in docs):continue

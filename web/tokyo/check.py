@@ -55,17 +55,17 @@ with sync_playwright() as automation:
             "34": [("広島市安佐南区", "３４１０５", "34100")],
         }.get(pref, []):
             for query in (district, district_code):
-                page.fill("input", query)
+                page.fill("input:visible", query)
                 page.wait_for_function("document.querySelectorAll('.grid a').length === 1")
                 assert page.locator(".grid a").evaluate("a => a.href") == base + city + "/"
         if pref in ("01","04"):
             for query in (("札幌市中央区", "０１１０１") if pref=="01" else ("仙台市青葉区", "０４１０１")):
-                page.fill("input",query)
+                page.fill("input:visible",query)
                 page.wait_for_function("document.querySelectorAll('.grid a').length === 1")
                 assert page.locator(".grid a").evaluate("a => a.href") == base+pref+"100/"
         if pref=="14":
             for query in ("横浜市中区","１４１０４"):
-                page.fill("input", query)
+                page.fill("input:visible", query)
                 assert page.locator(".grid a").evaluate("a => a.href") == base+"14100/"
         page.get_by_text("← 都道府県一覧").click()
         page.wait_for_url(base)
@@ -74,15 +74,15 @@ with sync_playwright() as automation:
     for label,count in [("島しょ",9),("多摩の町村",4),("多摩の市",26),("23区",23),("すべて",62)]:
         page.get_by_role("button",name=label).click()
         assert page.locator(".grid a").count() == count
-    page.fill("input", "１３１１１")
+    page.fill("input:visible", "１３１１１")
     page.locator(".grid a").click()
     page.wait_for_url(base + "13111/")
     page.wait_for_selector(".years")
     assert page.get_by_role("button",name="直近5年分").get_attribute("aria-pressed")=="true"
-    page.fill("input", "補正予算")
-    page.locator("details:not(.coverage) summary").first.click()
+    page.fill("input:visible", "補正予算")
+    page.locator("details:not(.coverage):not(.topic-sheet):not(.budget-history) summary").first.click()
     assert page.locator("details[open] a").count() > 0
-    page.fill("input","存在しない検索語0000")
+    page.fill("input:visible","存在しない検索語0000")
     page.get_by_role("button", name="否決").click()
     page.get_by_text("該当する議案はありません。").wait_for(timeout=3000)
     page.set_viewport_size({"width": 360, "height": 780})
@@ -99,12 +99,12 @@ with sync_playwright() as automation:
         end = page.evaluate("window.__NEXT_DATA__.props.pageProps.endYear")
         window = range(end-4,end+1)
         page.get_by_role("button", name="議案名検索").click()
-        page.fill("input","補正予算")
+        page.fill("input:visible","補正予算")
         assert "補正予算" in page.locator(".external").evaluate("a=>new URL(a.href).searchParams.get('q')")
         sources = {s["url"]:s["year"] for s in ward["sources"]}
         sample = next((b for b in ward.get("titleIndex",[])+ward["bills"] if sources[b["source"]] in window),None)
         if sample:
-            page.fill("input",sample["name"])
+            page.fill("input:visible",sample["name"])
             assert page.locator(".name-hit").first.get_attribute("href") in sources
         page.get_by_role("button", name="最新順").click()
         if not ward["sources"]:
@@ -113,16 +113,16 @@ with sync_playwright() as automation:
         latest = next((s["year"] for s in ward["sources"] if s["year"] in window),None)
         current = [b for b in ward["bills"] if b["year"] == latest]
         if current:
-            page.wait_for_selector("details:not(.coverage) summary")
-            assert current[0]["name"] in page.locator("details:not(.coverage) summary").first.inner_text()
+            page.wait_for_selector("details:not(.coverage):not(.topic-sheet):not(.budget-history) summary")
+            assert current[0]["name"] in page.locator("details:not(.coverage):not(.topic-sheet):not(.budget-history) summary").first.inner_text()
         else:
-            assert page.locator("details:not(.coverage)").count() == 0
+            assert page.locator("details:not(.coverage):not(.topic-sheet):not(.budget-history)").count() == 0
         for label,status in [("審議中","introduced"),("提出予定","preparing")]:
             if not any(x["status"]==status for x in ward["bills"]):
                 assert not page.get_by_role("button", name=label).count()
                 continue
             page.get_by_role("button", name=label).click()
-            assert page.locator("details:not(.coverage)").count()==min(20,sum(x["status"]==status for x in ward["bills"]))
+            assert page.locator("details:not(.coverage):not(.topic-sheet):not(.budget-history)").count()==min(20,sum(x["status"]==status for x in ward["bills"]))
         page.get_by_role("button", name="最新順").click()
         assert page.locator(".years button").first.get_attribute("aria-pressed")=="true"
         page.get_by_role("button", name="議会資料").click()
@@ -136,9 +136,9 @@ with sync_playwright() as automation:
         if sum(b["year"] in window for b in ward["bills"])>40:
             page.get_by_role("button", name="議案一覧").click()
             page.get_by_role("button", name="年分").click()
-            assert page.locator("details:not(.coverage)").count() == 20
+            assert page.locator("details:not(.coverage):not(.topic-sheet):not(.budget-history)").count() == 20
             page.get_by_role("button",name="さらに表示").click()
-            assert page.locator("details:not(.coverage)").count() == 40
+            assert page.locator("details:not(.coverage):not(.topic-sheet):not(.budget-history)").count() == 40
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
     page.locator("header a").last.click()
     page.wait_for_url(base+code[:2]+"/")

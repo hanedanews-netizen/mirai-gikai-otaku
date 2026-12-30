@@ -38,7 +38,7 @@ def recent(label):
 LOCKS=defaultdict(threading.Lock)
 LAST={}
 
-def collect(code, archive_only=False, explore=False, snapshot=None, alternatives=None):
+def collect(code, archive_only=False, explore=False, snapshot=None, alternatives=None, previous=None):
     urls = SEEDS[code]
     hosts = {urlsplit(x).netloc for x in urls}
     session = requests.Session()
@@ -85,7 +85,16 @@ def collect(code, archive_only=False, explore=False, snapshot=None, alternatives
         if host not in robots:
             robots[host]=None
             r=session.get("https://"+host+"/robots.txt",timeout=12,allow_redirects=False)
+            # Follow only local HTTPS robots redirects and use the actual final status.
+            for _ in range(3):
+                if r.status_code not in (301,302,303,307,308) or not r.is_redirect:break
+                dest=urljoin(r.url,r.headers["Location"])
+                if not allowed(dest) or urlsplit(dest).netloc!=host:break
+                time.sleep(1)
+                r=session.get(dest,timeout=12,allow_redirects=False)
             bot=RobotFileParser()
+            if r.status_code==200 and re.search(r"<(?:!doctype|html|head)\b",r.text[:512],re.I):
+                raise ValueError("robots unavailable")
             if r.status_code not in (200,404,410):
                 raise ValueError("robots unavailable")
             bot.parse(r.text.splitlines() if r.ok else [])
@@ -124,7 +133,7 @@ def collect(code, archive_only=False, explore=False, snapshot=None, alternatives
     if explore or (AUTO and not archive_only and missing and not pending
                    and (len(missing)==5 or (NOW.toordinal()+int(code))%4==0)):
         from discovery import explore_links
-        result=explore_links(archive,urls,read,allowed,NOW,end,alternatives)
+        result=explore_links(archive,urls,read,allowed,NOW,end,alternatives,previous)
         result["discovery"]=True
         return result
     while queue and len(seen)<(48 if AUTO else 18):
@@ -279,7 +288,7 @@ def collect(code, archive_only=False, explore=False, snapshot=None, alternatives
                     todo[:0] = [(u,t) for u,t in links if allowed(u) and u not in seen]
             except Exception:
                 stats["deferred"]+=1
-    return dict(code=code,replacements=replacements,supplements=supplements,recovery=dict(stats),remaining=any(u not in seen and allowed(u) for _,u,_ in queue),checked=NOW.isoformat(timespec="seconds"),pages=pages,errors=errors)
+    return dict(code=code,attempts=len(seen),replacements=replacements,supplements=supplements,recovery=dict(stats),remaining=any(u not in seen and allowed(u) for _,u,_ in queue),checked=NOW.isoformat(timespec="seconds"),pages=pages,errors=errors)
 
 if __name__=="__main__":
     out=Path(sys.argv[1])

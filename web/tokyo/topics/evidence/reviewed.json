@@ -1,0 +1,182 @@
+{
+  "03210": {
+    "name": "陸前高田市",
+    "prefixes": [
+      "https://www.city.rikuzentakata.iwate.jp/"
+    ],
+    "records": {
+      "2026-03-17/付帯決議/本会議/発議第1号": "38658e63c901674a061aa8c04c21979ad3fb73b86f4224f1411f3bcd4817abbc"
+    }
+  },
+  "06206": {
+    "name": "寒河江市",
+    "prefixes": [
+      "https://www.kensakusystem.jp/sagae-vod2/",
+      "https://www.city.sagae.yamagata.jp/"
+    ],
+    "records": {
+      "2026-12-17/付帯決議/本会議/議会案第1号": "e08747a8ab6df2e4f59b57251274fbc254c7c67309e32d23d8988bcea93edee5"
+    }
+  },
+  "08227": {
+    "name": "筑西市",
+    "prefixes": [
+      "https://www.city.chikusei.lg.jp/"
+    ],
+    "records": {
+      "2026-03-23/付帯決議/本会議/議員提出議案第4号": "871287727674c669a27cd510e9d2b3b1a89da6a71d0b0feaa25d2b1905f04ec0"
+    }
+  },
+  "08235": {
+    "name": "つくばみらい市",
+    "prefixes": [
+      "https://tsukubamirai.gijiroku.com/"
+    ],
+    "records": {
+      "2024-09-17/付帯決議/委員会/認定第1号": "8d0a8721721f7e1919466af0c27a8c7592855201c3a73b2db32657cd11811830"
+    }
+  },
+  "09210": {
+    "name": "大田原市",
+    "prefixes": [
+      "https://www.city.ohtawara.tochigi.jp/"
+    ],
+    "records": {
+      "2025-03/付帯決議/本会議/議員案第1号": "58189fc6c264429c287a264a8a5ccc8921c9aa784870fdf6f479b13bbc4d9f29",
+      "2024-03/付帯決議/本会議/議員案第1号": "2c6fd9dac1612999109d88ebf6904f388ecdf10dfe80001f7685742389fe8b89"
+    }
+  },
+  "11212": {
+    "name": "東松山市",
+    "prefixes": [
+      "https://www.city.higashimatsuyama.lg.jp/"
+    ],
+    "records": {
+      "2025-06-26/付帯決議/本会議/委員会提出議案第1号": "50cde1fc2579f8ae30cfdd4144a697775e1c928ead3801ca660e57160bfeac53"
+    }
+  },
+  "11230": {
+    "name": "新座市",
+    "prefixes": [
+      "https://www.city.niiza.lg.jp/"
+    ],
+    "records": {
+      "2025-03-26/付帯決議/本会議/議第11号": "12ecba98902ff881892b3c835734aca3031c16e107261486060b224027b00db9",
+      "2024-03-26/付帯決議/本会議/議第9号": "e5fc812ecd0cee97cea4e1053dae0096dd20e08730555ff796333e335ae330ef",
+      "2023-03-23/付帯決議/本会議/議第5号": "0f21b7ec493d3fcff30687e2e5914bff54bbd9c12963b1157c0e6d512063d044"
+    }
+  },
+  "13107": {
+    "name": "墨田区",
+    "prefixes": [
+      "https://www.city.sumida.lg.jp/"
+    ],
+    "records": {
+      "2026-11/公共施設/本会議/第43号": "616efffc8d8de019f72a9b1e563edbd7b93d2eb351475ee9769161e5511a12e2"
+    }
+  },
+  "13111": {
+    "name": "大田区",
+    "prefixes": [
+      "https://www.city.ota.tokyo.jp/"
+    ],
+    "records": {
+      "2026-12-07/公共施設/本会議/第106号": "db468d67789a9649e0489b6a75abd9e730d1a82cc35591ef0182cbb96dfe1175",
+      "2026-12-07/公共施設/本会議/第113号": "597db0e9c26242fcf43030963863a5622995d9f13dbef8fd0fe9927005afee52",
+      "2026-12-07/公共施設/本会議/第114号": "f042c3056e124ce6d852c54e2a3a217c032e93463d71aaa32d7b60aaa7e9b931",
+      "2026-12-07/公共施設/本会議/第117号": "a4f05a96241c22e1243c1099f83377038198606e1f2932234148d1e365381862",
+      "2026-12-07/公共施設/本会議/第123号": "80bf6f07e52eb1abe7a47afdaf774c781b91cfe9452330008cda862349ee476b"
+    }
+  },
+  "13118": {
+    "name": "荒川区",
+    "prefixes": [
+      "https://www.city.arakawa.tokyo.jp/"
+    ],
+    "records": {
+      "2023-09/付帯決議/本会議/議員提出議案第6号": "e8d60e17ce2b55100f884f9454b53dbe6d4578ebb570b32a2e43a22a0188a135",
+      "2023-09/公共施設/本会議/議案第26号": "7cd1032b65bc821287205b62e669390ec1e0f93a12b3fc6e4ff7ce540bcd0e8d",
+      "2023-09/付帯決議/本会議/議員提出議案第7号": "a589fba27dd2816051e6cf594ec0ff3e1acb14d4afb751bb4d7e733e573bb25d",
+      "2023-09/公共施設/本会議/議案第27号": "b6177c24d5cf04de6415574512725b49c0116051613455da40ba3755991f9efe"
+    }
+  },
+  "13203": {
+    "name": "武蔵野市",
+    "prefixes": [
+      "https://www.city.musashino.lg.jp/"
+    ],
+    "records": {
+      "2026-03-27/付帯決議/本会議/議員提出議案第3号": "25879dbe618deb9c4c2225d7a66db8fbd7d3bfd579280b20ea16bdbc18d11851"
+    }
+  },
+  "13205": {
+    "name": "青梅市",
+    "prefixes": [
+      "https://www.city.ome.tokyo.jp/"
+    ],
+    "records": {
+      "2026-09-29/付帯決議/本会議/議員提出議案第1号": "16b746d8751fa32932d27f250210fed7672beb6a8188cf060233c90894a5f391",
+      "2026-09-29/公共施設/本会議/議案第50号": "3787c1b986287756ce6b1c9fe134fd6b832f6beee50a90007a1cae5175597e64",
+      "2026-09-29/公共施設/本会議/議案第51号": "29665a0d6c8ef6ed810ae9b92d3ff3a918cc275bb3a3f519fbf0887523388ba6"
+    }
+  },
+  "14130": {
+    "name": "川崎市",
+    "prefixes": [
+      "https://www.city.kawasaki.jp/"
+    ],
+    "records": {
+      "2026-10-13/付帯決議/本会議/議案第120号": "ec02da02166053d502ee995c247659f66424435cd07328c57ccc66fc6a269893",
+      "2026-03-18/付帯決議/本会議/議案第23号": "26f1554a85bdc9bebbd70b5fee32b53dbec611bed64b0f81656923ed209d525b",
+      "2024-10-11/付帯決議/本会議/議案第124号": "b5b1930ba86f1b0f0707c3d2f4c2882b27d5ac649377c85f4d4f080a8622cc88",
+      "2024-03-18/付帯決議/本会議/議案第33号": "3e3ded84f28521d9e39d4f016c4668e5cbfa809a993f583f2098d1fa75bb5488"
+    }
+  },
+  "20481": {
+    "name": "池田町",
+    "prefixes": [
+      "https://www.ikedamachi.net/"
+    ],
+    "records": {
+      "2025-03-17/付帯決議/本会議/発議第1号": "f3e94ffec3ecff4ce134e9e30bdb713c6ca1809170b377f5770d4ebe1667045f"
+    }
+  },
+  "21216": {
+    "name": "瑞穂市",
+    "prefixes": [
+      "https://www.city.mizuho.lg.jp/"
+    ],
+    "records": {
+      "2025-12-19/付帯決議/本会議/発議第9号": "b5b63c6aebc7b857f9fcb7702a8205b07c1b693d17f3430ad50256e2654aed67"
+    }
+  },
+  "24204": {
+    "name": "松阪市",
+    "prefixes": [
+      "https://www.city.matsusaka.mie.jp/"
+    ],
+    "records": {
+      "2026-09/付帯決議/本会議/発議第9号": "335aa800c6d91706f3f7708a81fae7b2e50c43ba06958ffebf6d84e1f570fde1",
+      "2026-09/付帯決議/本会議/発議第14号": "c3a6ce713cff4b4ef4e8cb5760b172cbb6cbca6b6d107132106f6514362f922c",
+      "2025-05/付帯決議/本会議/発議第6号": "bb74215c06af07f2dd65df84ac6665edbae6163612f09a630b09849ba71d5abe"
+    }
+  },
+  "29211": {
+    "name": "葛城市",
+    "prefixes": [
+      "https://www.city.katsuragi.nara.jp/"
+    ],
+    "records": {
+      "2026-09-18/付帯決議/本会議/発議第4号": "f32f3a09bbe6fe6f5d412a42b36084501d3ba581b38b001de51d39043ccd6fb1"
+    }
+  },
+  "46532": {
+    "name": "伊仙町",
+    "prefixes": [
+      "https://www.town.isen.kagoshima.jp/"
+    ],
+    "records": {
+      "2022-12-08/付帯決議/本会議/決議第1号": "9e3a9bdfd9147f31d424987b5a8067487001478a8ff24e780641a3404bf59cca"
+    }
+  }
+}

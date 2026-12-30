@@ -19,14 +19,15 @@ def main():
         assert css
         for sheet in dict.fromkeys(css):
             page.add_style_tag(content=(OUT / sheet).read_text())
-        for code in codes:
+        for code in ["", *sorted({c[:2] for c in codes}), *codes]:
             html = (OUT / code / "index.html").read_text()
             body = html.split("<body>", 1)[1].split('<script id="__NEXT_DATA__"', 1)[0]
             width = page.evaluate("""html => {
                 document.body.innerHTML = html;
                 const coverage = document.querySelector('.coverage');
                 const initial = document.documentElement.scrollWidth;
-                coverage.open = true;
+                if (coverage) coverage.open = true;
+                document.getElementById('topics').open = true;
                 return Math.max(initial, document.documentElement.scrollWidth);
             }""", body)
             if width > 360:
