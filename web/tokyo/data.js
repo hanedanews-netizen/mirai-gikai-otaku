@@ -123,5 +123,6 @@ export function petitionPreview(code) {
     }
   }
   const rows = petitionGroups.get(code) || [];
-  return {count:rows.length, latest:rows.slice(0,5)};
+  const years=[...new Set(rows.map(r=>r[2]))].sort();
+  return {count:rows.length,latest:rows.slice(0,5),years,kinds:["請願","陳情","要望書"].map(k=>rows.filter(r=>r[3]===k).length)};
 }

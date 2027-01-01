@@ -45,12 +45,48 @@ def safe(s):
  require(p.scheme=='https' and p.hostname and p.hostname.endswith(('.jp','.gijiroku.com')) and not p.username and not p.password and not p.port and not re.search(r'[\\\x00-\x1f]',s))
  return s
 
+# Reviewed public titles (officials, infrastructure, generic phrases), never applicant fields.
+REVIEWED={
+ "13c0ffe73daccf536084cd37e323484641e2e439c0fd436c8296cfe703f02fae",
+ "2d855aade036d6089faad3acb4b4597f2cc978be3ce3856f0fc853f364126208",
+ "3291a4e443d1b0f840d5eff6df0da038cc6205b28d6067ae74c8266d4968bb37",
+ "3cba107d519d665c69ee8acc91aa6a58f947336160c7d07a7e5049514d21e01a",
+ "3cebc22830daea47ee604580103bb21007aec7c5835dcb3cb02b2b5cf2685f45",
+ "420dce8b14bdd1881d403ef28b9d90f9358727b37200f44c61b0d7134d2e5b9c",
+ "4db163ee68ecf9b84ed165c07bd317de16ce5c212cef2970c94e26599394943e",
+ "50f4c6bcce36ef3d7e26e94e26f56346afe0405e987005eec8a07d878875ff32",
+ "5224cfd670a8bca3e2ee0d57e4ac938e8d4692915fa0f9b10148541452a1d31e",
+ "542bdac8e6b05c3d60f5d1d2f63b7bf3b07bc650b019571e5fe009eca52f0662",
+ "54cc33415796560bfcea7b7d83c9135b2467584f17fbda26bbe946239a64260a",
+ "550c5456c1ec2bb263ba8bc8a102905f51130047bb790c7a3578e19f85d3c10b",
+ "5547bfc21449a5086d449d8f18d10c98b63b21125cb537615a0a6953772b188e",
+ "61af252ba1cda0b074f573c78f76db1a1acb2054cd8134fbc70f148a52d23698",
+ "69777a43974f491380ed37a629fc0386d5d677f86f99f74afe8433605aad530c",
+ "75eb5f369ac9903d20b9e0b53308d4a0f246743130d4fbb37feaa7fb3f21f82d",
+ "8c60b9ebc2ceda9d40b95712eb84962d7fbb6c30977336a56ef5768b9f04bb59",
+ "8cc9e0a6c46b40796306dd3f71e8623da9f4ab5d9bf3668f880a47052b4b440c",
+ "95b14d8895f90bebbd441bb03efa582f1a1f1372ca1f3020ea314e5e78b4b651",
+ "9f5e4b68d2bc8017f8c63a46f54653284b30acac0d1539a0d869c6749571677f",
+ "a31391145d634fada46f1296e2024da8b068a6595d973aff0bd7aced9b78a329",
+ "a7fe9d84146c3f60eda897cdd2b4b3feeb7fdce0867369ae40985f2ee5ea8386",
+ "ac3d529ce437a52d20c5898e18c905ca879aa537245a8307f53c1858c6cea602",
+ "ae5a420805b53c8f08a67d94ddb25cbe9dbe366f6471267ec99debe8e6215074",
+ "b05d9f98cb5feb414483c3e908f0867cd35a72ce1108b93c798a9850da37f3a8",
+ "b62a057441bc2308d500a8efa9e00fb7ad5735a3e8cdb96bf1eb060bde032dd9",
+ "c0307a1ac0ca080521bfab36107489d5d2e2e7f1272687746a1b9b027b170bf3",
+ "c297b0974be7acab044fc2734b8619256ae6eac5224b71b26b4ac46b3e4f719b",
+ "c87b4b1e129493d4901a5fda8b41f054a9c7c8204bc87646afc11ffd8bf62719",
+ "cb1aeed43ea64caeaafe545fded607d9a6153a0c1efeb0bc31199af696934feb",
+ "e0d2f38db4940af80438800ca0dffa8a0cfd4106290f6edf599391ce70cae701",
+ "f3c2d01b12584f08dde00dc2ec938b8e1dfa6a95edafea53d11144bda1148303",
+ "f89e8e513132557dd60ed958e432c8a85a3e5cdda248628d223d1cf1ae2eb276",
+}
 def project(x):
  v=row(x)
  v[4]=x.get('official_number') or x['number']
  v[14:16]=[safe(x['source']),safe(x.get('original'))]
  require(v[14] and v[5] and x['id'])
- if re.search(r'氏|様|さん|個人名|番地|@|\d{2,4}[-ー]\d{2,4}[-ー]\d{3,4}|[年月日]生まれ|申立人|請願者|陳情者',unicodedata.normalize('NFKC',v[5])):
+ if digest(v[5].encode()) not in REVIEWED and re.search(r'氏|様|さん|個人名|番地|@|\d{2,4}[-ー]\d{2,4}[-ー]\d{3,4}|[年月日]生まれ|申立人|請願者|陳情者',unicodedata.normalize('NFKC',v[5])):
   v[5]='件名は請願DBでご確認ください（個人情報への配慮）'
   v[11:13]=[['その他'],'']
  if v[12].startswith('件名の要点') or re.search('ない|撤回|反対|中止|除く|取り消',v[5]):v[12]=''
@@ -74,11 +110,11 @@ def validate(data):
  require(rows and len(rows)==len(set(r[13] for r in rows)))
  require(digest(encode(rows))==data['hash'])
  for r in rows:
-  require(len(r)==16 and r[13].startswith(base+'#case?id=') and safe(r[14]) and r[5])
+  require(len(r) in (16,17) and r[13].startswith(base+'#case?id=') and safe(r[14]) and r[5])
   safe(r[15])
  return data
 
-def build(old):
+def build(old,full=False):
  idx=json.loads(fetch('data/index.json'))
  require(idx['schema_version']==1)
  def get(path):
@@ -97,24 +133,36 @@ def build(old):
   require(re.fullmatch('[0-9]{5}',code) and Path(code,'ward.json').is_file())
   token=idx['files'][path]['sha256']+code
   ids=groups.get(path,set())
-  if old.get('version')==version and old['files'].get(path)==token and ids<=previous.keys():
-   rows=[previous[i] for i in ids]
-  else:rows=[project(dict(x,code=code)) for x in get(path)['cases']]
+  if not full and old.get('version')==version and old['files'].get(path)==token and ids<=previous.keys():
+   rows=[previous[i][:16] for i in ids]
+  else:
+   cases=get(path)['cases']
+   require(all(x['year']==s['year'] for x in cases))
+   rows=[project(dict(x,code=code)) for x in cases]
   require(len(rows)==s['count']==len(ids) and {r[13] for r in rows}==ids)
   return path,token,rows
  with concurrent.futures.ThreadPoolExecutor(5) as pool:parts=list(pool.map(one,idx['shards']))
  rows=sorted([r for _,_,rs in parts for r in rs],key=lambda r:(order(r),r[13]),reverse=True)
  require(len(rows)==idx['cases']==len(lookup))
+ from petition_records import refresh
+ from urllib.parse import unquote
+ statuses=refresh(idx,lookup,fetch,full)
+ for r in rows:
+  r.append(statuses[unquote(r[13].split('id=',1)[1])])
  return validate(dict(rows=rows,files={p:t for p,t,_ in parts},version=version,hash=digest(encode(rows))))
 
 if __name__=='__main__':
  p=Path(sys.argv[1])
  old=validate(json.loads(p.read_bytes())) if p.is_file() else {}
- try:data=build(old)
+ today=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date()
+ full='--full' in sys.argv or today.weekday()==6 or today.day==1
+ try:data=build(old,full)
  except Exception as e:
-  if not old:raise
+  if not old or len(old["rows"][0])!=17:raise
   print('::warning::SeiganDB refresh failed, retaining verified snapshot',type(e).__name__)
   data=old
  print(datetime.datetime.now(datetime.timezone.utc),len(data['rows']),data['hash'])
+ from petition_html import generate
+ generate(data['rows'])
  out.with_suffix('.tmp').write_bytes(encode(data))
  out.with_suffix('.tmp').replace(out)

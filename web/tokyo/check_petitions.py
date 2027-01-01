@@ -20,6 +20,7 @@ if len(sys.argv)>1:
    for code in ['']+[c+'/' for c in ('13111','13109','13104') if c in counts]:
     p.goto(sys.argv[1]+code+'#petitions',wait_until='domcontentloaded')
     v=p.locator('#petitions')
+    if code:p.wait_for_function('window.next?.router?.isReady');v.locator('button[aria-expanded=false]').first.click()
     v.locator('article').first.wait_for()
     expected=counts[code[:5]] if code else len(rows)
     assert str(expected) in v.locator('[role=status]').inner_text()
