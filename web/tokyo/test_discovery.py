@@ -64,15 +64,31 @@ class Backfill(unittest.TestCase):
         from discovery import explore_links
         from datetime import datetime
         w=dict(code="99999",sources=[dict(url=self.url+str(y),year=y,title=str(y)+"年議決結果") for y in range(2022,2027)],
-               bills=[],titleIndex=[dict(source=self.url+"2026")])
+               bills=[],titleIndex=[dict(source=self.url+"2025")])
         events=[]
         def read(u):
             events.append(u)
             raise ValueError("HTTP 404")
         result=explore_links(w,[],read,lambda u:True,datetime(2026,6,1),2026)
         self.assertEqual(len(events),4)
-        self.assertNotIn(self.url+"2026",events)
-        self.assertEqual(result["errors"]["HTTP 404"],4)
+        self.assertNotIn(self.url+"2025",events)
+        events.clear()
+        day=datetime.fromordinal(28*26000-99999%28)
+        result=explore_links(w,[],read,lambda u:True,day,2026)
+        self.assertEqual(len(events),5)
+        self.assertEqual(events[-1],self.url+"2025")
+        self.assertEqual(result["errors"]["HTTP 404"],5)
+
+    def test_image_map_navigation(self):
+        from discovery import explore_links
+        from datetime import datetime
+        base="https://example.org/"
+        def read(url):
+            content='<area href="admin/" alt="試験町 行政情報">' if url==base else ""
+            return ('<html><head><meta charset="utf-8"><title>試験町</title></head><body><map>'+content+'</map></body></html>').encode(),url
+        result=explore_links(dict(code="99999",sources=[],bills=[]),[base],read,
+            lambda u:u.startswith(base),datetime(2027,1,1),2027)
+        self.assertIn(base+"admin/",[p["url"] for p in result["pages"]])
 
     def test_gateways(self):
         from discovery import gateway

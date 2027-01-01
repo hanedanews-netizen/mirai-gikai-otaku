@@ -83,6 +83,10 @@ def recover(ward, result, end):
     # Check same year, issuer and number across the whole batch, including
     # declarations that differ from another reading of the same document.
     identities=defaultdict(set)
+    sources={s["url"]:s["year"] for s in ward["sources"]}
+    for b in ward["bills"]+ward.get("titleIndex",[]):
+        if b["number"]:
+            identities[sources[b["source"]],normalize(b["number"])].add(normalize(b["name"]))
     for doc in candidates.values():
         for n,t,_ in doc["rows"]:
             identities[doc["year"],n].add(t)

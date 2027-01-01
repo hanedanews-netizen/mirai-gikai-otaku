@@ -7,6 +7,7 @@ from pathlib import Path
 from urllib.parse import urldefrag, urljoin, urlsplit
 from integrity import parse_html, normalize, table_session
 from documents_scan import expand_table
+from gap_html import NUMBER
 from recovery import alternatives, office
 
 NAV = re.compile(r"(?:会議|本会議|定例会|議会|議案|審議|議決|採決|議事)(?:等)?の?(?:状況|内容|記録|経過|概要|報告|情報|結果|資料|開催|一覧|審議|議案|日程|案件)|会議録|議事録|定例会|臨時会|付議事件|提出議案|議案|議決|採決|議事日程|本会議|議会活動|議会広報|審議案件")
@@ -27,6 +28,9 @@ def vendor(url):
 
 
 def rank(label, context, window):
+    # Mixed indexes can lead to separate plenary pages. Keep NO on extraction.
+    if label and "議案" in label and re.search("請願|陳情",label):
+        label=re.sub("請願|陳情","",label)
     if not label or len(label)>165 or NO.search(label) or re.search("平成|昭和|令和元年",label):
         return None
     y=years(label)
@@ -73,6 +77,7 @@ def archive_rank(label, context, window):
 def gateway(label, depth):
     """Administrative gateways before a council index, never external search links."""
     if depth>2 or NO.search(label) or len(label)>90:return False
+    if re.fullmatch(r".{1,12}[市区町村都道府県]行政情報",label):return True
     if re.fullmatch(r"(?:サイトマップ|組織(?:一覧|から探す|で探す)|役場案内|市役所の組織|ホームページへ|行政情報|行政・まちづくり|行政サイト|総合メニュー.*|通常版(?:トップページ)?|公式ホームページへ)",label):
         return True
     if re.match(r"^(?:市|町|村|区|県|都|道|府)政(?:$|[・とや]|情報|案内|について|の情報|トップ)",label):return True
@@ -124,8 +129,9 @@ def pdf_target(data, base):
 
 def explore_links(ward,seeds,read,allowed,now,end,additional=None,previous=None):
     window=set(range(end-5,end+1))
-    from recovery import gaps
-    missing=gaps(ward,end)
+    from recovery import targets as scheduled_targets, coverage
+    counts=coverage(ward,end)
+    missing=scheduled_targets(ward,end,now.toordinal())
     deadline=time.monotonic()+(41 if previous is not None else 160)
     targets={}
     queue={} if additional is not None else {u:(-2,"入口","",0) for u in seeds}
@@ -146,6 +152,7 @@ def explore_links(ward,seeds,read,allowed,now,end,additional=None,previous=None)
         score,label,context,depth=queue[u]
         yy=targets.get(u) or max(years(label)&window,default=0)
         if yy and yy not in missing:score+=6
+        elif counts.get(yy):score+=1  # empty years first at equal rank
         if previous and u in previous and depth and score>=0:score+=3
         if yy in missing and re.search("議案|本会議|会議録|議事日程|採決|議決|定例|臨時",label+context):
             score-=2
@@ -194,17 +201,17 @@ def explore_links(ward,seeds,read,allowed,now,end,additional=None,previous=None)
                 for tag in soup.select("li,p,dt,dd,a,h3,h4,div"):
                     if tag.name=="div" and tag.find(True,recursive=False):continue
                     item=normalize(tag.get_text(" ",strip=True))
-                    if 10<=len(item)<=240 and re.match(r"^(?:日程第?\d+[:、.]?)?(?:議員提出議案|議案|市長提出議案|町長提出議案|村長提出議案|発議|議員提出第|第)(?:第)?\d+号",item):
+                    if 10<=len(item)<=240 and (NUMBER.match(item) or re.match(r"^(?:日程第?\d+[:、.]?)?(?:議員提出議案|議案|市長提出議案|町長提出議案|村長提出議案|発議|議員提出第|第)(?:第)?\d+号",item)):
                         items.append(item)
                 if 0<len(items)<=1000:page["itemLines"]=list(dict.fromkeys(items))
             ctx=title if NAV.search(title) or PAPER.search(title) else context
             if PAPER.search(label) and not PAPER.search(ctx):ctx=label
             if depth<(8 if ward.get("municipal") else 6):
                 links=list(alternatives(soup,base))
-                for a in soup.select('a[href],option[value]'):
+                for a in soup.select('a[href],area[href],option[value]'):
                     dest=a.get("href",a.get("value",""))
                     if not dest or dest.startswith(("#","javascript:")):continue
-                    text=normalize(a.get_text(strip=True) or a.get('title','') or ''.join(i.get('alt','') for i in a.select("img")))
+                    text=normalize(a.get_text(strip=True) or a.get('title','') or a.get('alt','') or ''.join(i.get('alt','') for i in a.select("img")))
                     links.append((urldefrag(urljoin(base,dest)).url,text))
                 for dest,t in links:
                     if len(dest)>1200 or dest in seen:continue

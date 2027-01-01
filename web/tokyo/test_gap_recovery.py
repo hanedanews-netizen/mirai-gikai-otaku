@@ -34,6 +34,16 @@ class EntryTest(TestCase):
         ctx.start()
         self.addCleanup(ctx.stop)
 
+    def test_temporary_robots_failure(self):
+        with patch("crawl.requests.Session") as session, patch("crawl.time.sleep") as sleep:
+            session.return_value.get.side_effect=[
+                SimpleNamespace(status_code=503,headers={}),
+                SimpleNamespace(status_code=200,text="User-agent: *\nDisallow: /",ok=True)]
+            result=crawl.collect("01000",explore=True,snapshot=self.ward,previous=set())
+            self.assertIn("robots excluded",result["errors"])
+            sleep.assert_any_call(15)
+            self.assertEqual(session.return_value.get.call_count,2)
+
     def test_titles_only(self):
         result=self.run_pages(self.page)
         self.assertEqual(result["bills"],[])
@@ -41,6 +51,25 @@ class EntryTest(TestCase):
         self.assertEqual(len(result["titleIndex"]),2)
         self.assertTrue(all(set(t)=={"source","number","name"} for t in result["titleIndex"]))
         self.assertEqual(recover(result,dict(code="01000",checked="2026-12-30",pages=[self.page]),2026),result)
+
+    def test_sparse_year(self):
+        from recovery import gaps
+        from discovery import rank
+        self.assertIsNotNone(rank("議案・請願・陳情一覧","",{2025}))
+        self.assertIsNone(rank("請願・陳情一覧","",{2025}))
+        from gap_html import NUMBER
+        for kind in ("請願","陳情"):
+            self.assertIsNone(NUMBER.match(kind+"第1号試験町手数料条例"))
+        ward=self.run_pages(self.page)
+        self.assertIn(2025,gaps(ward,2026))
+        other=dict(self.page,url=self.host+"more",itemLines=[
+            "議案第3号試験町公園条例","議案第4号試験町道路条例"])
+        added=recover(ward,dict(code="01000",checked="2026-12-30",pages=[other]),2026)
+        self.assertEqual(len(added["titleIndex"]),4)
+        other["itemLines"][0]="議案第1号試験町公園条例"
+        self.assertEqual(recover(ward,dict(code="01000",checked="2026-12-30",pages=[other]),2026),ward)
+        full=dict(ward,titleIndex=[dict(ward["titleIndex"][0],number=str(i)) for i in range(10)])
+        self.assertNotIn(2025,gaps(full,2026))
 
     def test_reserved(self):
         for other in (dict(url="https://foreign.example/"),dict(label="令和6年臨時会"),

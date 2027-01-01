@@ -13,10 +13,26 @@ ARCHIVE = re.compile("会議録|議事録|議会だより|議会報|議会の記
 UNSAFE = re.compile("委員会|一般質問|請願|陳情|速報|審査報告|結果予定|録画|中継")
 
 
-def gaps(ward, end):
+def coverage(ward, end):
     years = {s["url"]:s["year"] for s in ward["sources"]}
-    present = {years[b["source"]] for b in ward["bills"] + ward.get("titleIndex", [])}
-    return set(range(end-5, end+1)) - present
+    counts = dict.fromkeys(range(end-5, end+1), 0)
+    for b in ward["bills"] + ward.get("titleIndex", []):
+        year = years[b["source"]]
+        if year in counts:
+            counts[year] += 1
+    return counts
+
+
+def gaps(ward, end):
+    # A low count is a reason to look again, never evidence of missing bills.
+    return {year for year, count in coverage(ward, end).items() if count < 10}
+
+
+def targets(ward, end, ordinal):
+    """Check sparse prior years once per 28 days, staggered across councils."""
+    counts = coverage(ward,end)
+    rotate = (ordinal + int(ward["code"])) % 28 == 0
+    return {y for y,n in counts.items() if not n or (rotate and y < end and n < 10)}
 
 
 def alternatives(soup, base):

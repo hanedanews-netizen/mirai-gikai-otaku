@@ -50,7 +50,7 @@ def collect(code, archive_only=False, explore=False, snapshot=None, alternatives
     if AUTO:
         queue.extend((0,b["source"],"未決") for b in archive["bills"] if b["status"] in ("preparing","introduced"))
     end = NOW.year - int(code in ("13107","13118") and NOW.month < 4)
-    missing = recovery.gaps(archive, end) if AUTO else set()
+    missing = recovery.targets(archive, end, NOW.toordinal()) if AUTO else set()
     extra = {}
     stale = {}
     replacements = {}
@@ -92,6 +92,9 @@ def collect(code, archive_only=False, explore=False, snapshot=None, alternatives
                 if not allowed(dest) or urlsplit(dest).netloc!=host:break
                 time.sleep(1)
                 r=session.get(dest,timeout=12,allow_redirects=False)
+            if r.status_code==503 and not attempt and "Retry-After" not in r.headers:
+                del robots[host]
+                raise TemporaryFailure()
             bot=RobotFileParser()
             if r.status_code==200 and re.search(r"<(?:!doctype|html|head)\b",r.text[:512],re.I):
                 raise ValueError("robots unavailable")
@@ -131,7 +134,7 @@ def collect(code, archive_only=False, explore=False, snapshot=None, alternatives
     # get a discovery pass on a rotating quarter of the daily schedule.
     pending=any(b["status"] in ("introduced","preparing") for b in archive["bills"])
     if explore or (AUTO and not archive_only and missing and not pending
-                   and (len(missing)==6 or (NOW.toordinal()+int(code))%4==0)):
+                   and (not any(recovery.coverage(archive,end).values()) or (NOW.toordinal()+int(code))%4==0)):
         from discovery import explore_links
         result=explore_links(archive,urls,read,allowed,NOW,end,alternatives,previous)
         result["discovery"]=True
