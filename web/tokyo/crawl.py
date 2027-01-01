@@ -131,7 +131,7 @@ def collect(code, archive_only=False, explore=False, snapshot=None, alternatives
     # get a discovery pass on a rotating quarter of the daily schedule.
     pending=any(b["status"] in ("introduced","preparing") for b in archive["bills"])
     if explore or (AUTO and not archive_only and missing and not pending
-                   and (len(missing)==5 or (NOW.toordinal()+int(code))%4==0)):
+                   and (len(missing)==6 or (NOW.toordinal()+int(code))%4==0)):
         from discovery import explore_links
         result=explore_links(archive,urls,read,allowed,NOW,end,alternatives,previous)
         result["discovery"]=True

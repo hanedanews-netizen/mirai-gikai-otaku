@@ -1,4 +1,4 @@
-import { settled } from "./insights/coverage.mjs";
+import { settled, recentPeriod } from "./insights/coverage.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import districts from "./districts.json";
@@ -34,7 +34,7 @@ export function directory(pref) {
       counts.set(y,(counts.get(y)||0)+1);
       if(settled(b.status)) decisions.set(y,(decisions.get(y)||0)+1);
     }
-    const years = Array.from({length:5},(_,i)=>end-i);
+    const years = recentPeriod(end);
     const documents = new Set(sources.map(s=>s.year));
     const coverage = years.map(y=>[y,counts.get(y)||0,documents.has(y),decisions.get(y)||0]);
     return { name, code, aliases, region, label, coverage, fiscal };

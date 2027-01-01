@@ -23,7 +23,7 @@ def report(registry,rows,now):
     spans={c:set() for c in registry}
     for year,code,*_ in rows:
         end=now.year-int(code in ("13107","13118") and now.month<4)
-        if end-4<=year<=end:spans[code].add(year)
+        if end-5<=year<=end:spans[code].add(year)
     return spans
 
 
@@ -62,13 +62,13 @@ def audit(previous,current,*,strict=False,supplement=False):
         if after-before!=expected:raise ValueError("index change differs from reviewed additions")
         print("Original titles retained",before.total(),"candidate additions",expected.total())
     print("GAP_AUDIT",json.dumps(dict(total=after.total(),
-        complete=sum(len(s)==5 for s in new.values()),
-        partial=sum(0<len(s)<5 for s in new.values()),
+        complete=sum(len(s)==6 for s in new.values()),
+        partial=sum(0<len(s)<6 for s in new.values()),
         empty=sum(not s for s in new.values()),
         improved=sum(bool(new[c]-old[c]) for c in registry),
-        newlyComplete=sum(len(v)==5 and len(old[c])<5 for c,v in new.items()),
+        newlyComplete=sum(len(v)==6 and len(old[c])<6 for c,v in new.items()),
         addedYears=sum(len(new[c]-old[c]) for c in registry),
-        missingYears=sum(5-len(v) for v in new.values()),
+        missingYears=sum(6-len(v) for v in new.values()),
         lostYears=sum(len(old[c]-new[c]) for c in registry))))
 
 

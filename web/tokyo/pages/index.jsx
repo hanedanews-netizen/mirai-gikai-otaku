@@ -1,7 +1,7 @@
 import Petitions from "../Petitions";
 import {TypeSelect,TypeLabel,parseType,Scope} from "../insights/Search";
 import {billType} from "../insights/classify/types.mjs";
-import {nationalScope,rowYears} from "../insights/coverage.mjs";
+import {nationalScope,rowYears,recentPeriod} from "../insights/coverage.mjs";
 import {Comparison} from "../insights/Statistics";
 import OtherSites from "../OtherSites";
 import { Actions, Theme, Tags, themeMatch, readLink, kindLabel } from "../tools";
@@ -106,12 +106,12 @@ export default function Home({ resource, councils, areas, total, end, early }) {
       ))}
       <p className="notice">各都道府県のページから都道府県議会と市区町村議会を選べます。東京都の特別区は区ごとに、政令指定都市の行政区は市ごとに掲載しています。</p>
       <h2 id="national">全地域の議案名をまとめて検索</h2>
-      <p className="notice">都道府県名・自治体名・議案名を空白で区切って検索できます。直近5年の収録分が対象です。議案名の候補も含みます。年は資料の掲載年・会期に基づき、提出年と異なる場合があります。未収録の自治体は各ページの「議案名検索」から公式サイトを外部検索できます。</p>
+      <p className="notice">都道府県名・自治体名・議案名を空白で区切って検索できます。直近6年の収録分が対象です。議案名の候補も含みます。年は資料の掲載年・会期に基づき、提出年と異なる場合があります。未収録の自治体は各ページの「議案名検索」から公式サイトを外部検索できます。</p>
       <p className="type-help">議案の種類は件名からの推定です。「その他」には種類を絞れない件名も含みます。審議状況は資料掲載時点の情報です。</p>
       <form onSubmit={e=>{e.preventDefault();submit(filters);}}>
         <div className="utilities">
           <select aria-label="地域" value={filters.pref} onChange={e=>edit("pref",e.target.value)}><option value="">全国</option>{Object.keys(regions).sort().map(c=><option key={c} value={c}>{regions[c]}</option>)}</select>
-          <select aria-label="年・年度" value={filters.year} onChange={e=>edit("year",e.target.value)}><option value="">直近5年</option>{Array.from({length:early?6:5},(_,i)=><option key={i} value={end-i}>{end-i}年・年度</option>)}</select>
+          <select aria-label="年・年度" value={filters.year} onChange={e=>edit("year",e.target.value)}><option value="">直近6年</option>{recentPeriod(end,early).map(y=><option key={y} value={y}>{y}年・年度</option>)}</select>
           <TypeSelect value={filters.type} change={v=>edit("type",v)}/>
           <select aria-label="種別" value={filters.kind} onChange={e=>edit("kind",e.target.value)}><option value="">審議状況（すべて）</option>{Object.entries(kindLabel).map(([k,v])=><option value={k} key={k}>{v}</option>)}</select>
           <Theme value={filters.theme} onChange={v=>edit("theme",v)}/>

@@ -65,7 +65,7 @@ def check(live):
         fits()
         visit("13111/#coverage")
         page.locator("#coverage[open]").wait_for()
-        assert page.locator("#coverage li").count() == 5
+        assert page.locator("#coverage li").count() == 6
         fits()
         visit("#search=1&q=給食&type=予算")
         page.locator(".name-hit .bill-type").first.wait_for()

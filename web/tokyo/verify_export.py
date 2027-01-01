@@ -54,7 +54,7 @@ def verify():
             assert w["name"] in detail.h1.text
             assert detail.title and w["name"] in detail.title.get_text()
             assert detail.select_one("link[rel=canonical]")["href"] == f"https://hanedanews.com/gikai/{code}/"
-            assert len(detail.select(".coverage li")) == 5
+            assert len(detail.select(".coverage li")) == 6
             assert url in links(detail,"header a")
             assert w["url"] in links(detail,".hero a")
             props = json.loads(detail.select_one("#__NEXT_DATA__").string)["props"]["pageProps"]
@@ -73,13 +73,13 @@ def verify():
                 year = w["sources"][refs[b["source"]]]["year"]
                 expected[year, code, b["number"], b["name"], b["source"],b.get("status","candidate")] += 1
             end = props["endYear"]
-            years = list(range(end, end-5, -1))
+            years = list(range(end, end-6, -1))
             card=doc.select_one(f'[data-council="{code}"]')
             assert dict(finder)[code]==w["name"]
             total=sum(w["sources"][refs[b["source"]]]["year"] in years for b in w["bills"]+w.get("titleIndex",[]))
-            assert int(card["data-count"])==total and len(card.select(".periods div"))==5,code
+            assert int(card["data-count"])==total and len(card.select(".periods div"))==6,code
             buttons = detail.select(".years button")
-            assert buttons[0].text == "直近5年分" and buttons[0]["aria-pressed"] == "true", code
+            assert buttons[0].text == "直近6年分" and buttons[0]["aria-pressed"] == "true", code
             assert all(str(y) in {b.text[:4] for b in buttons} for y in years), code
             docs = [s for s in w["sources"] if s["year"] in years]
             bills = [b for b in w["bills"] if b["year"] in years]

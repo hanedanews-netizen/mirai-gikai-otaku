@@ -39,7 +39,7 @@ with sync_playwright() as automation:
         page.locator(".grid a").first.wait_for()
         links = page.locator(".grid a").evaluate_all("els=>els.map(el=>[el.href, el.textContent])")
         expected = {f"{base}{c}/":json.loads((Path(__file__).parent/c/"ward.json").read_text())["name"] for c in codes if c.startswith(pref) and not c.endswith("000")}
-        assert page.locator(".extent .periods div").count()==5*(len(expected)+1)
+        assert page.locator(".extent .periods div").count()==6*(len(expected)+1)
         assert len(links)==len(expected) and all(expected[url] in text for url,text in links)
         assert page.locator(".assembly a").get_attribute("href")==f"/gikai/{pref}000/"
         for district, district_code, city in {
@@ -78,7 +78,7 @@ with sync_playwright() as automation:
     page.locator(".grid a").click()
     page.wait_for_url(base + "13111/")
     page.wait_for_selector(".years")
-    assert page.get_by_role("button",name="直近5年分").get_attribute("aria-pressed")=="true"
+    assert page.get_by_role("button",name="直近6年分").get_attribute("aria-pressed")=="true"
     page.fill("input:visible", "補正予算")
     page.locator("details:not(.coverage):not(.topic-sheet):not(.budget-history) summary").first.click()
     assert page.locator("details[open] a").count() > 0
@@ -94,10 +94,10 @@ with sync_playwright() as automation:
         print(code, flush=True)
         assert page.locator("header a").last.evaluate("a=>a.href") == base+code[:2]+"/"
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"),code
-        assert page.locator(".years button").first.inner_text()=="直近5年分"
+        assert page.locator(".years button").first.inner_text()=="直近6年分"
         assert page.locator(".years button").first.get_attribute("aria-pressed")=="true"
         end = page.evaluate("window.__NEXT_DATA__.props.pageProps.endYear")
-        window = range(end-4,end+1)
+        window = range(end-5,end+1)
         page.get_by_role("button", name="議案名検索").click()
         page.fill("input:visible","補正予算")
         assert "補正予算" in page.locator(".external").evaluate("a=>new URL(a.href).searchParams.get('q')")

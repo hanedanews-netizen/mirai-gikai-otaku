@@ -1,4 +1,4 @@
-"""Follow official council navigation and collect five-year documents independently."""
+"""Follow official council navigation and collect six-year documents independently."""
 import re
 import json
 import time
@@ -123,7 +123,7 @@ def pdf_target(data, base):
 
 
 def explore_links(ward,seeds,read,allowed,now,end,additional=None,previous=None):
-    window=set(range(end-4,end+1))
+    window=set(range(end-5,end+1))
     from recovery import gaps
     missing=gaps(ward,end)
     deadline=time.monotonic()+(41 if previous is not None else 160)
@@ -262,7 +262,7 @@ def apply_discovery(ward,result):
         return p.scheme=="https" and p.netloc in hosts and not p.username
     fiscal=code in ("13107","13118")
     end=NOW.year-int(fiscal and NOW.month<4)
-    window=set(range(end-4,end+1))
+    window=set(range(end-5,end+1))
     from archive_titles import valid_name, duplicate_alias
     updated=copy.deepcopy(ward)
     day=result['checked']

@@ -16,7 +16,7 @@ UNSAFE = re.compile("委員会|一般質問|請願|陳情|速報|審査報告|�
 def gaps(ward, end):
     years = {s["url"]:s["year"] for s in ward["sources"]}
     present = {years[b["source"]] for b in ward["bills"] + ward.get("titleIndex", [])}
-    return set(range(end-4, end+1)) - present
+    return set(range(end-5, end+1)) - present
 
 
 def alternatives(soup, base):

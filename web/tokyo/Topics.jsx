@@ -70,7 +70,7 @@ export function CouncilTopics({resource, titles, inPeriod, openNames}) {
           onClick={()=>openNames(topic)}>{topic}の議案名　{fmt(count)} 件</a>;
       })}
     </div>
-    <p className="topic-note">直近5年の収録名に含まれる語で絞り込みます。件名には未確認の候補も含みます。0件でも、非公表や議案がないことを意味しません。</p>
+    <p className="topic-note">直近6年の収録名に含まれる語で絞り込みます。件名には未確認の候補も含みます。0件でも、非公表や議案がないことを意味しません。</p>
     <h3>原典で確認した事例</h3>
     <p className="topic-note">付帯決議は、予算や条例などに対して議会が意見や要望を示すものです。本案と付帯決議の採決、委員会と本会議を分けています。可決後の実施状況は別途確認が必要です。</p>
     {records.length===0 && <p>この議会の確認済み事例はまだ掲載していません。</p>}

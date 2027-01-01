@@ -56,7 +56,7 @@ def validate_display(data,code,detail,props):
     names=Counter(docs[x[0]]["year"] for x in entries+props["names"])
     results=Counter(docs[x[0]]["year"] for x in entries if x[5] not in ("introduced","preparing","candidate"))
     periods=detail.find(id="coverage").find_all("li")
-    assert [int(n["data-year"]) for n in periods]==list(range(props["endYear"],props["endYear"]-5,-1))
+    assert [int(n["data-year"]) for n in periods]==list(range(props["endYear"],props["endYear"]-6,-1))
     for row in periods:
         year=int(row["data-year"])
         dates=[s["checked"] for s in docs if s["year"]==year]

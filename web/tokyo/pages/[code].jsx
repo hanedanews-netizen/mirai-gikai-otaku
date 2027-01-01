@@ -1,6 +1,7 @@
 import Petitions from "../Petitions";
 import {petitionPreview} from "../data";
 import {TypeSelect,TypeLabel,parseType,Coverage} from "../insights/Search";
+import {recentPeriod} from "../insights/coverage.mjs";
 import {billType} from "../insights/classify/types.mjs";
 import {LocalFigures} from "../insights/Statistics";
 import { Actions, Tags, Theme, themeMatch, kindLabel, readLink } from "../tools";
@@ -82,7 +83,7 @@ function Council({ preview, figures, resource, ward, entries, names, endYear, fi
     .map(([id, number, name,, ,status]) => ({...ward.sources[id], number, name,status:status||"candidate"})), [entries, names, ward]);
   const [q, set] = useState("");
   const [group, select] = useState("all");
-  const recentYears = Array.from({ length: 5 }, (_, i) => endYear - i);
+  const recentYears = recentPeriod(endYear);
   const available = new Set(ward.sources.map(s => s.year));
   const years = [...new Set([...recentYears, ...available])].sort((a,b) => b-a);
   const suffix = fiscal ? "年度" : "年";
@@ -231,7 +232,7 @@ function Council({ preview, figures, resource, ward, entries, names, endYear, fi
                 reset();
               }}
             >
-              {y ? y + suffix : "直近5年分"}
+              {y ? y + suffix : "直近6年分"}
             </button>
           ))}
         </nav>
@@ -239,7 +240,7 @@ function Council({ preview, figures, resource, ward, entries, names, endYear, fi
       <p className="notice">
         {!active && !year && (
           <>
-            <strong>{endYear - 4}〜{endYear}{suffix}の収録分を新しい順に表示</strong>
+            <strong>{recentYears.at(-1)}〜{endYear}{suffix}の収録分を新しい順に表示</strong>
             <br />
             {available.size > 0 && gaps.length > 0 && (
               <>{searching ? "議案名未収録" : bills ? "議案単位で未収録" : "資料未収録"}　{gaps.join("・")}{suffix}。{bills && "「議会資料」もご確認ください。"}<br /></>
@@ -287,7 +288,7 @@ function Council({ preview, figures, resource, ward, entries, names, endYear, fi
           }}
         />
       </div>
-      <Actions params={{view,year,group,q,theme,target,type}} label={[ward.name,year||"直近5年",q,theme,type,labels[group]].filter(Boolean).join(" ")} />
+      <Actions params={{view,year,group,q,theme,target,type}} label={[ward.name,year||"直近6年",q,theme,type,labels[group]].filter(Boolean).join(" ")} />
       {searching && titles.length>0 && <div className="utilities">
         <TypeSelect value={type} change={v=>{focus("");setType(v);expand(20);}}/>
         <Theme value={theme} onChange={v=>{focus("");pick(v);expand(20);}}/>
