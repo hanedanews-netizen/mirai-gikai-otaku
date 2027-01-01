@@ -1,3 +1,5 @@
+import Petitions from "../Petitions";
+import {petitionPreview} from "../data";
 import {TypeSelect,TypeLabel,parseType,Coverage} from "../insights/Search";
 import {billType} from "../insights/classify/types.mjs";
 import {LocalFigures} from "../insights/Statistics";
@@ -43,7 +45,7 @@ export function getStaticProps({ params }) {
   const fiscal = ["13107", "13118"].includes(ward.code);
   const jst = new Date(Date.now() + 9 * 3600000);
   const endYear = jst.getUTCFullYear() - Number(fiscal && jst.getUTCMonth() < 3);
-  return { props: { ward, entries, names, endYear, fiscal, figures:councilInsights(ward.code), resource:councilResources(ward.code) } };
+  return { props: { preview:petitionPreview(ward.code), ward, entries, names, endYear, fiscal, figures:councilInsights(ward.code), resource:councilResources(ward.code) } };
 }
 const labels = {
   ...BILL_STATUS_GROUP_LABELS,
@@ -53,7 +55,7 @@ const labels = {
 export default function Page(props) {
   return props.pref ? <Directory key={props.pref} {...props} /> : <Council key={props.ward.code} {...props} />;
 }
-function Council({ figures, resource, ward, entries, names, endYear, fiscal }) {
+function Council({ preview, figures, resource, ward, entries, names, endYear, fiscal }) {
   const records = useMemo(
     () =>
       entries.map(
@@ -149,6 +151,7 @@ function Council({ figures, resource, ward, entries, names, endYear, fiscal }) {
           requestAnimationFrame(()=>document.getElementById("record-search")?.scrollIntoView());
         }}/>
       <LocalFigures code={ward.code} figures={figures}/>
+      <Petitions code={ward.code} preview={preview} theme={theme}/>
       <div className="bar" id="record-search">
         <h2>{ward.name}議会</h2>
         <nav aria-label="表示内容">
@@ -288,6 +291,7 @@ function Council({ figures, resource, ward, entries, names, endYear, fiscal }) {
       {searching && titles.length>0 && <div className="utilities">
         <TypeSelect value={type} change={v=>{focus("");setType(v);expand(20);}}/>
         <Theme value={theme} onChange={v=>{focus("");pick(v);expand(20);}}/>
+          <a href="#petitions">住民の声・請願と陳情へ</a>
         {target && <button onClick={()=>focus("")}>共有した議案の絞り込みを解除</button>}
       </div>}
       {ward.changes?.length>0 && <section><h3>更新履歴</h3>

@@ -111,3 +111,17 @@ export function councilInsights(code) {
   if (!donations[code]||joint!==(people[code]===null)||!(code in people)) throw Error("原典と議会の不一致 "+code);
   return {gift:donations[code],population:joint?district:people[code],joint,refs,extra:extra[code]||[]};
 }
+
+let petitionGroups;
+export function petitionPreview(code) {
+  if (!petitionGroups) {
+    const file = path.join(process.cwd(),"public/petitions.json");
+    petitionGroups = new Map();
+    if (fs.existsSync(file)) for (const r of JSON.parse(fs.readFileSync(file)).rows) {
+      if (!petitionGroups.has(r[0])) petitionGroups.set(r[0],[]);
+      petitionGroups.get(r[0]).push(r);
+    }
+  }
+  const rows = petitionGroups.get(code) || [];
+  return {count:rows.length, latest:rows.slice(0,5)};
+}

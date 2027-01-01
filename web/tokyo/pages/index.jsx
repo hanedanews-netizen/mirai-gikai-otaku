@@ -1,3 +1,4 @@
+import Petitions from "../Petitions";
 import {TypeSelect,TypeLabel,parseType,Scope} from "../insights/Search";
 import {billType} from "../insights/classify/types.mjs";
 import {nationalScope,rowYears} from "../insights/coverage.mjs";
@@ -83,6 +84,7 @@ export default function Home({ resource, councils, areas, total, end, early }) {
       <Finder councils={councils} />
       <div className="jump"><a href="#national">全国の議案を種類別に探す ↓</a></div>
       <NationalTopics councils={councils} resource={resource} />
+      <Petitions theme={filters.theme}/>
       <Comparison councils={councils} />
       <div className="bar">
         <h2>都道府県を選ぶ <small>{Object.keys(regions).length}都道府県・{total - Object.keys(regions).length}市区町村（全{total}議会）</small></h2>
@@ -113,6 +115,7 @@ export default function Home({ resource, councils, areas, total, end, early }) {
           <TypeSelect value={filters.type} change={v=>edit("type",v)}/>
           <select aria-label="種別" value={filters.kind} onChange={e=>edit("kind",e.target.value)}><option value="">審議状況（すべて）</option>{Object.entries(kindLabel).map(([k,v])=><option value={k} key={k}>{v}</option>)}</select>
           <Theme value={filters.theme} onChange={v=>edit("theme",v)}/>
+          <a href="#petitions">住民の声・請願と陳情へ</a>
         </div>
         <div className="bar">
         <input value={filters.q} onChange={e=>edit("q",e.target.value)} name="keyword" type="search" aria-label="全地域の議案名検索" placeholder="例　大田区 補正予算" />
