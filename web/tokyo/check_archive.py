@@ -17,6 +17,7 @@ for (code,year),rows in by.items():
  assert doc.select_one('meta[name=revision]')['content']==hashlib.sha256(b).hexdigest()
  assert len(doc.select('.case'))==len(rows)
  for item,r in zip(doc.select('.case'),rows):
+  assert r[17] in item.summary.text
   assert item.b.text==r[5] and item.a['href']==r[13] and item['data-record']==r[16]
   assert ('一括審査' in item.a.text)==(r[16]=='一括審査')
  assert '/gikai/petitions/'+code+'/' in (out/code/'index.html').read_text()

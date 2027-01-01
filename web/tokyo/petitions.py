@@ -110,7 +110,7 @@ def validate(data):
  require(rows and len(rows)==len(set(r[13] for r in rows)))
  require(digest(encode(rows))==data['hash'])
  for r in rows:
-  require(len(r) in (16,17) and r[13].startswith(base+'#case?id=') and safe(r[14]) and r[5])
+  require(len(r) in (16,17,18) and r[13].startswith(base+'#case?id=') and safe(r[14]) and r[5])
   safe(r[15])
  return data
 
@@ -146,9 +146,11 @@ def build(old,full=False):
  require(len(rows)==idx['cases']==len(lookup))
  from petition_records import refresh
  from urllib.parse import unquote
- statuses=refresh(idx,lookup,fetch,full)
+ coverage=get('data/record_coverage.json')
+ require(isinstance(coverage,dict))
+ statuses=refresh(idx,lookup,fetch,full,coverage)
  for r in rows:
-  r.append(statuses[unquote(r[13].split('id=',1)[1])])
+  r.extend(statuses[unquote(r[13].split('id=',1)[1])])
  return validate(dict(rows=rows,files={p:t for p,t,_ in parts},version=version,hash=digest(encode(rows))))
 
 if __name__=='__main__':
@@ -158,7 +160,7 @@ if __name__=='__main__':
  full='--full' in sys.argv or today.weekday()==6 or today.day==1
  try:data=build(old,full)
  except Exception as e:
-  if not old or len(old["rows"][0])!=17:raise
+  if not old or len(old["rows"][0])!=18:raise
   print('::warning::SeiganDB refresh failed, retaining verified snapshot',type(e).__name__)
   data=old
  print(datetime.datetime.now(datetime.timezone.utc),len(data['rows']),data['hash'])

@@ -26,7 +26,27 @@ def resolve(raw,lookup):
   result[id]=[sha,len(ok),*(ok[0]if ok else ['','']),shared,invalid]
  return result
 
-def refresh(idx,lookup,fetch,full):
+BASIC = "請願DBは基本情報のみ"
+FAILED = "みらい議会で取得失敗・再確認予定"
+CONFLICT = "請願DBの索引を照合中"
+JOINT = "一括審査の参照を確認中"
+EMPTY = "発言データを確認中"
+
+def diagnose(path, coverage, sha, value):
+ if not path:
+  if (coverage.get("level")=="basic" and coverage.get("sessions")==0
+      and coverage.get("speeches")==0 and not coverage.get("events")
+      and not coverage.get("draft") and not coverage.get("joint")):
+   return BASIC
+  return CONFLICT
+ if not sha or coverage.get("revision")!=sha or coverage.get("level")!="minutes":
+  return CONFLICT
+ if not value:return FAILED
+ if value[5]:return JOINT
+ if not value[1]:return EMPTY
+ return "一括審査" if value[4] else "発言確認"
+
+def refresh(idx,lookup,fetch,full,coverage):
  from pathlib import Path
  from concurrent.futures import ThreadPoolExecutor
  import re
@@ -52,4 +72,15 @@ def refresh(idx,lookup,fetch,full):
   raise ValueError('no verified details')
  meta=resolve(facts,lookup)
  cache.write_text(json.dumps(facts,ensure_ascii=False))
- return {k:('未確認' if not v or not v[1] or v[5] else '一括審査' if v[4] else '発言確認') for k,v in meta.items()}
+ labels={}
+ for k,v in meta.items():
+  path=lookup[k].get("detail")
+  sha=idx["files"].get(path,{}).get("sha256")
+  reason=diagnose(path,coverage.get(k,{}),sha,v)
+  labels[k]=(reason if reason in ("発言確認","一括審査") else "未確認",reason)
+ from collections import Counter
+ counts=Counter(reason for _,reason in labels.values())
+ print("請願DB 発言照合",dict(counts))
+ if counts[FAILED]+counts[CONFLICT]+counts[JOINT]+counts[EMPTY]:
+  print("::warning::Petition speech records require recheck")
+ return labels
