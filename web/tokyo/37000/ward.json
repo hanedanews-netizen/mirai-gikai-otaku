@@ -67,6 +67,13 @@
       "topics": ""
     },
     {
+      "url": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1023128.html",
+      "year": 2026,
+      "title": "2026年議決資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "令和7年12月県議会臨時会提出議案知事説明要旨|香川県公式ホームページ",
       "url": "https://www.pref.kagawa.lg.jp/kensei/zaisei-kansa/1016297/1016332/1016333/1016334/1016336.html",
@@ -81,6 +88,20 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 110
+    },
+    {
+      "url": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022557/1019670.html",
+      "year": 2025,
+      "title": "2025年議決資料・議案",
+      "checked": "2026-12-29",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022557/1019674.html",
+      "year": 2025,
+      "title": "2025年議決資料・議案",
+      "checked": "2026-12-29",
+      "topics": ""
     },
     {
       "year": 2024,
@@ -131,8 +152,14 @@
     }
   ],
   "bills": [],
-  "guides": [],
-  "checked": "2026-12-27",
+  "guides": [
+    {
+      "url": "https://www.pref.kagawa.dbsr.jp/",
+      "title": "会議録検索（議会が案内する外部サイト）",
+      "parent": "https://www.pref.kagawa.lg.jp/gikai/index.html"
+    }
+  ],
+  "checked": "2027-01-02",
   "titleIndex": [
     {
       "name": "香川県監査委員の選任同意について",
@@ -245,6 +272,41 @@
       "source": "https://www.pref.kagawa.lg.jp/_res/projects/default_project/_page_/001/024/370/r8_4gian_gaiyou.pdf"
     },
     {
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1023128.html",
+      "name": "専決処分事項の承認について(香川県税条例の一部を改正する条例)",
+      "number": "第1号"
+    },
+    {
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022557/1019670.html",
+      "name": "専決処分事項の承認について(へき地手当等に関する条例の一部を改正する条例)",
+      "number": "第3号"
+    },
+    {
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022557/1019674.html",
+      "name": "香川県監査委員の選任同意について",
+      "number": "第3号"
+    },
+    {
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022557/1019670.html",
+      "name": "令和7年度香川県流域下水道事業会計補正予算議案",
+      "number": "第2号"
+    },
+    {
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022557/1019674.html",
+      "name": "香川県監査委員の選任同意について",
+      "number": "第2号"
+    },
+    {
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022557/1019670.html",
+      "name": "令和7年度香川県一般会計補正予算議案",
+      "number": "第1号"
+    },
+    {
+      "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022557/1019674.html",
+      "name": "専決処分事項の承認について(訴訟の提起について)",
+      "number": "第1号"
+    },
+    {
       "name": "香川県監査委員の選任同意について",
       "number": "第19号",
       "source": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022558/1019676.html"
@@ -288,6 +350,26 @@
       "name": "専決処分事項の承認について",
       "number": "第1号",
       "source": "https://www.pref.kagawa.lg.jp/_res/projects/default_project/_page_/001/016/441/r4-4yosangaigiangaiyou.pdf"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2026年議決資料・議案",
+      "url": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022556/1023128.html"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "過去年の補完",
+      "title": "2025年議決資料・議案",
+      "url": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022557/1019674.html"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "過去年の補完",
+      "title": "2025年議決資料・議案",
+      "url": "https://www.pref.kagawa.lg.jp/gikai/ugoki/1019643/1019669/1022557/1019670.html"
     }
   ]
 }

@@ -60,6 +60,27 @@
       "sequence": 20
     },
     {
+      "year": 2026,
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/2605_giketsu.html",
+      "title": "令和8年5月臨時会・議案等議決結果",
+      "topics": "",
+      "checked": "2026-12-28"
+    },
+    {
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/gian.html",
+      "year": 2026,
+      "title": "令和8年9月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/gian.html",
+      "year": 2026,
+      "title": "令和8年6月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "京都府議会/令和7年12月定例会",
       "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/index.html",
@@ -116,6 +137,13 @@
       "sequence": 60
     },
     {
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0705-rin/2505_giketsu.html",
+      "year": 2025,
+      "title": "令和7年5月臨時会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
       "year": 2024,
       "title": "京都府議会/令和6年12月定例会",
       "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/index.html",
@@ -154,6 +182,13 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 60
+    },
+    {
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0605-rin/2405_giketsu.html",
+      "year": 2024,
+      "title": "令和6年5月臨時会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
     },
     {
       "year": 2023,
@@ -196,6 +231,20 @@
       "sequence": 60
     },
     {
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0502-te/r0504.html",
+      "year": 2023,
+      "title": "令和5年4月臨時会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0505-rin1/2305_giketsu.html",
+      "year": 2023,
+      "title": "令和5年5月臨時会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "京都府議会/令和4年12月定例会",
       "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0412-te/index.html",
@@ -218,12 +267,64 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
+    },
+    {
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206-an.html",
+      "year": 2022,
+      "title": "2022年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0405-rin/2205-an.html",
+      "year": 2022,
+      "title": "令和4年5月臨時会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "year": 2022,
+      "title": "2022年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "year": 2022,
+      "title": "令和4年9月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206_giketsu.html",
+      "year": 2022,
+      "title": "令和4年6月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-giketsu.html",
+      "year": 2022,
+      "title": "令和4年2月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
     }
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27",
+  "checked": "2027-01-02",
   "titleIndex": [
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/gian.html",
+      "name": "教育委員会委員の任命について同意を求める件",
+      "number": "第27号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/gian.html",
+      "name": "職員の給与等に関する条例等一部改正の件",
+      "number": "第26号"
+    },
     {
       "name": "令和8年度京都府流域下水道事業会計補正予算(第1号)",
       "number": "第25号",
@@ -268,6 +369,26 @@
       "name": "令和8年度京都府一般会計補正予算(第5号)",
       "number": "第17号",
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/gian.html"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/gian.html",
+      "name": "令和8年度京都府一般会計補正予算の専決処分について承認を求める件",
+      "number": "第16号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/gian.html",
+      "name": "当せん金付証票発売の件",
+      "number": "第15号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/gian.html",
+      "name": "「京都府総合計画」地域振興計画を定める件",
+      "number": "第14号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/gian.html",
+      "name": "「京都府総合計画」基本計画を定める件",
+      "number": "第13号"
     },
     {
       "name": "賃上げが確実に実行できるよう直接支援策の実施を求める意見書",
@@ -360,6 +481,211 @@
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/gian.html"
     },
     {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/gian.html",
+      "name": "人事委員会委員の選任について同意を求める件",
+      "number": "第19号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/gian.html",
+      "name": "令和7年度京都府流域下水道事業会計決算を認定に付する件",
+      "number": "第18号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/gian.html",
+      "name": "公安委員会委員の任命について同意を求める件",
+      "number": "第18号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/gian.html",
+      "name": "令和7年度京都府工業用水道事業会計決算を認定に付する件",
+      "number": "第17号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/gian.html",
+      "name": "監査委員の任命について同意を求める件",
+      "number": "第17号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/gian.html",
+      "name": "令和7年度京都府病院事業会計決算を認定に付する件",
+      "number": "第16号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/gian.html",
+      "name": "教育委員会委員の任命について同意を求める件",
+      "number": "第16号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/gian.html",
+      "name": "令和7年度京都府水道事業会計決算を認定に付する件",
+      "number": "第15号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/gian.html",
+      "name": "京都地方税機構規約変更に関する協議の件",
+      "number": "第15号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/gian.html",
+      "name": "令和7年度京都府電気事業会計決算を認定に付する件",
+      "number": "第14号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/gian.html",
+      "name": "財産取得の件(情報通信機器)",
+      "number": "第14号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/gian.html",
+      "name": "令和7年度京都府一般会計及び特別会計歳入歳出決算を認定に付する件",
+      "number": "第13号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/gian.html",
+      "name": "財産取得の件(電子黒板)",
+      "number": "第13号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/gian.html",
+      "name": "財産取得の件",
+      "number": "第12号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/gian.html",
+      "name": "財産取得の件(京都府立看護学校学生寮)",
+      "number": "第12号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/gian.html",
+      "name": "京都府立丹後郷土資料館整備工事請負契約変更の件(機械設備工事)",
+      "number": "第11号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/gian.html",
+      "name": "舞鶴港第2ふ頭多目的クレーン建設工事請負契約変更の件",
+      "number": "第11号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/gian.html",
+      "name": "京都府立丹後郷土資料館整備工事請負契約変更の件(主体工事)",
+      "number": "第10号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/gian.html",
+      "name": "向日町競輪場建設工事請負契約締結の件",
+      "number": "第10号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/gian.html",
+      "name": "京都府立向日が丘支援学校校舎改築工事請負契約変更の件(機械設備工事)",
+      "number": "第9号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/gian.html",
+      "name": "京都府警察手数料徴収条例一部改正の件",
+      "number": "第9号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/gian.html",
+      "name": "京都府立向日が丘支援学校校舎改築工事請負契約変更の件(電気設備工事)",
+      "number": "第8号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/gian.html",
+      "name": "京都府立学校授業料等徴収条例及び行政手続における特定の個人を識別するための番号の利用等に関する法律施行条例一部改正の件",
+      "number": "第8号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/gian.html",
+      "name": "京都府立向日が丘支援学校校舎改築工事請負契約変更の件(主体工事)",
+      "number": "第7号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/gian.html",
+      "name": "京都府雇用の安定・創出と地域経済の活性化を図るための企業等の立地促進に関する条例一部改正の件",
+      "number": "第7号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/gian.html",
+      "name": "府道綾部宮島線道路新設改良工事請負契約変更の件",
+      "number": "第6号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/gian.html",
+      "name": "京都府立学校授業料等徴収条例等一部改正の件",
+      "number": "第6号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/gian.html",
+      "name": "京都府港湾施設の管理及び使用に関する条例一部改正の件",
+      "number": "第5号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/gian.html",
+      "name": "京都府認定こども園の認定等の要件等に関する条例等一部改正の件",
+      "number": "第5号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/gian.html",
+      "name": "京都府景観条例一部改正の件",
+      "number": "第4号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/gian.html",
+      "name": "個人府民税の控除対象となる特定非営利活動法人への寄附金を定める条例一部改正の件",
+      "number": "第4号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/gian.html",
+      "name": "京都府認定こども園の認定等の要件等に関する条例等一部改正の件",
+      "number": "第3号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/gian.html",
+      "name": "京都府府税条例一部改正の件",
+      "number": "第3号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/gian.html",
+      "name": "京都府環境影響評価条例一部改正の件",
+      "number": "第2号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/gian.html",
+      "name": "令和8年度京都府国民健康保険事業特別会計補正予算(第1号)",
+      "number": "第2号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/2605_giketsu.html",
+      "name": "京都府府税条例等の一部改正の専決処分について承認を求める件",
+      "number": "第1号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/gian.html",
+      "name": "京都府議会の議員の定数並びに選挙区及び各選挙区の議員の定数に関する条例一部改正の件",
+      "number": "議第1号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/gian.html",
+      "name": "令和8年度京都府一般会計補正予算(第2号)",
+      "number": "第1号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/gian.html",
+      "name": "令和8年度京都府一般会計補正予算(第1号)",
+      "number": "第1号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/gian.html",
+      "name": "土地利用審査会委員の任命について同意を求める件",
+      "number": "第34号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/gian.html",
+      "name": "収用委員会委員の任命について同意を求める件",
+      "number": "第33号"
+    },
+    {
       "name": "令和7年度京都府流域下水道事業会計補正予算(第2号)",
       "number": "第32号",
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/gian.html"
@@ -373,6 +699,16 @@
       "name": "令和7年度京都府一般会計補正予算(第7号)",
       "number": "第30号",
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/gian.html"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/gian.html",
+      "name": "京都府知事及び副知事の給与及び旅費に関する条例等一部改正の件",
+      "number": "第29号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/gian.html",
+      "name": "職員の給与等に関する条例等一部改正の件",
+      "number": "第28号"
     },
     {
       "name": "令和7年度京都府流域下水道事業会計補正予算(第1号)",
@@ -420,6 +756,21 @@
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/gian.html"
     },
     {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/gian.html",
+      "name": "当せん金付証票発売の件",
+      "number": "第18号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/gian.html",
+      "name": "京都府公立大学法人の中期目標を定める件",
+      "number": "第17号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/gian.html",
+      "name": "京都府環境基本計画を定める件",
+      "number": "第16号"
+    },
+    {
       "name": "消費税緊急減税とインボイス制度の廃止を求める意見書",
       "number": "第15号",
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/gian.html"
@@ -438,6 +789,11 @@
       "name": "教育予算の抜本的拡充を求める意見書",
       "number": "第12号",
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/gian.html"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/gian.html",
+      "name": "京都府立丹後郷土資料館整備工事請負契約変更の件(主体工事)",
+      "number": "第11号"
     },
     {
       "name": "介護保険制度の改悪に反対する意見書",
@@ -490,6 +846,21 @@
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/gian.html"
     },
     {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/gian.html",
+      "name": "収用委員会予備委員の任命について同意を求める件",
+      "number": "第20号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/gian.html",
+      "name": "収用委員会委員の任命について同意を求める件",
+      "number": "第19号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/gian.html",
+      "name": "公安委員会委員の任命について同意を求める件",
+      "number": "第18号"
+    },
+    {
       "name": "令和6年度京都府流域下水道事業会計決算を認定に付する件",
       "number": "第17号",
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/gian.html"
@@ -518,6 +889,26 @@
       "name": "令和6年度京都府一般会計及び特別会計歳入歳出決算を認定に付する件",
       "number": "第12号",
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/gian.html"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/gian.html",
+      "name": "財産取得の件",
+      "number": "第11号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/gian.html",
+      "name": "1級河川防賀川及び田辺排水機場改修工事委託契約変更の件",
+      "number": "第10号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/gian.html",
+      "name": "府道山城総合運動公園城陽線橋りょう新設改良工事請負契約変更の件",
+      "number": "第9号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/gian.html",
+      "name": "一般国道429号道路新設改良工事請負契約変更の件",
+      "number": "第8号"
     },
     {
       "name": "食料自給率の引上げ及び米の減産から増産への抜本的な政策転換を求める意見書",
@@ -555,6 +946,21 @@
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/gian.html"
     },
     {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/gian.html",
+      "name": "収用委員会委員の任命について同意を求める件",
+      "number": "第18号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/gian.html",
+      "name": "人事委員会委員の選任について同意を求める件",
+      "number": "第17号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/gian.html",
+      "name": "教育委員会委員の任命について同意を求める件",
+      "number": "第16号"
+    },
+    {
       "name": "選挙長等の報酬および費用弁償条例及び京都府議会議員及び京都府知事の選挙における選挙運動用自動車の使用等の公営に関する条例一部改正の件",
       "number": "第15号",
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/gian.html"
@@ -568,6 +974,16 @@
       "name": "令和7年度京都府一般会計補正予算(第1号)",
       "number": "第13号",
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/gian.html"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/gian.html",
+      "name": "損害賠償請求事件に係る和解の件",
+      "number": "第12号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/gian.html",
+      "name": "損害賠償の額を定める件",
+      "number": "第10号"
     },
     {
       "name": "北陸新幹線延伸計画の中止を求める意見書",
@@ -615,6 +1031,36 @@
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/gian.html"
     },
     {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0705-rin/2505_giketsu.html",
+      "name": "監査委員の選任について同意を求める件",
+      "number": "第2号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0705-rin/2505_giketsu.html",
+      "name": "京都府府税条例等の一部改正の専決処分について承認を求める件",
+      "number": "第1号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/gian.html",
+      "name": "土地利用審査会委員の任命について同意を求める件",
+      "number": "第70号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/gian.html",
+      "name": "収用委員会委員の任命について同意を求める件",
+      "number": "第69号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/gian.html",
+      "name": "監査委員の選任について同意を求める件",
+      "number": "第68号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/gian.html",
+      "name": "職員の給与等に関する条例等一部改正の件",
+      "number": "第67号"
+    },
+    {
       "name": "令和6年度京都府流域下水道事業会計補正予算(第1号)",
       "number": "第66号",
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/gian.html"
@@ -658,6 +1104,46 @@
       "name": "令和6年度京都府一般会計補正予算(第5号)",
       "number": "第58号",
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/gian.html"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/gian.html",
+      "name": "市町の境界変更の件",
+      "number": "第57号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/gian.html",
+      "name": "京都府道路公社が行う有料道路事業の実施許可事項の変更に係る同意の件",
+      "number": "第56号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/gian.html",
+      "name": "当せん金付証票発売の件",
+      "number": "第55号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/gian.html",
+      "name": "京都府公立大学法人が徴収する料金の上限の変更の認可の件",
+      "number": "第54号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/gian.html",
+      "name": "京都府食の安心・安全行動計画を定める件",
+      "number": "第53号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/gian.html",
+      "name": "京都府立丹後郷土資料館整備工事請負契約締結の件(機械設備工事)",
+      "number": "第52号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/gian.html",
+      "name": "京都府立丹後郷土資料館整備工事請負契約締結の件(主体工事)",
+      "number": "第51号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/gian.html",
+      "name": "衛星通信系防災情報システム整備工事請負契約締結の件",
+      "number": "第50号"
     },
     {
       "name": "京都府警察手数料徴収条例一部改正の件",
@@ -920,6 +1406,11 @@
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/gian.html"
     },
     {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/gian.html",
+      "name": "教育委員会委員の任命について同意を求める件",
+      "number": "第16号"
+    },
+    {
       "name": "令和5年度京都府流域下水道事業会計決算を認定に付する件",
       "number": "第15号",
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/gian.html"
@@ -995,6 +1486,31 @@
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/gian.html"
     },
     {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/gian.html",
+      "name": "収用委員会予備委員の任命について同意を求める件",
+      "number": "第17号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/gian.html",
+      "name": "公安委員会委員の任命について同意を求める件",
+      "number": "第16号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/gian.html",
+      "name": "人事委員会委員の選任について同意を求める件",
+      "number": "第15号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/gian.html",
+      "name": "教育委員会委員の任命について同意を求める件",
+      "number": "第14号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/gian.html",
+      "name": "教育委員会教育長の任命について同意を求める件",
+      "number": "第13号"
+    },
+    {
       "name": "消費税減税とインボイス制度廃止を求める意見書",
       "number": "第12号",
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/gian.html"
@@ -1013,6 +1529,11 @@
       "name": "ケア労働者の処遇改善、訪問介護サービスの基本報酬引下げ撤回、介護報酬引上げ等を求める意見書",
       "number": "第9号",
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/gian.html"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/gian.html",
+      "name": "行政手続における特定の個人を識別するための番号の利用等に関する法律施行条例一部改正の件",
+      "number": "第8号"
     },
     {
       "name": "京都府認定こども園の認定等の要件等に関する条例一部改正の件",
@@ -1050,6 +1571,16 @@
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/gian.html"
     },
     {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0605-rin/2405_giketsu.html",
+      "name": "京都府府税条例及び合衆国軍隊及び合衆国軍隊の構成員等の所有する自動車に対する自動車税の種別割の賦課徴収の特例に関する条例の一部改正の専決処分について承認を求める件",
+      "number": "第2号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0605-rin/2405_giketsu.html",
+      "name": "令和5年度京都府一般会計補正予算の専決処分について承認を求める件",
+      "number": "第1号"
+    },
+    {
       "name": "令和5年度京都府流域下水道事業会計補正予算(第2号)",
       "number": "第25号",
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0512-te/gian.html"
@@ -1058,6 +1589,11 @@
       "name": "令和5年度京都府一般会計補正予算(第7号)",
       "number": "第24号",
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0512-te/gian.html"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0512-te/gian.html",
+      "name": "職員の給与等に関する条例等一部改正の件",
+      "number": "第23号"
     },
     {
       "name": "令和5年度京都府流域下水道事業会計補正予算(第1号)",
@@ -1240,6 +1776,11 @@
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/gian.html"
     },
     {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/gian.html",
+      "name": "損害賠償の額を定める件",
+      "number": "第11号"
+    },
+    {
       "name": "原発再稼働と稼働延長の中止を求める意見書",
       "number": "第10号",
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/gian.html"
@@ -1290,6 +1831,41 @@
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/gian.html"
     },
     {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0502-te/r0504.html",
+      "name": "京都府府税条例等の一部改正の専決処分について承認を求める件",
+      "number": "第3号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0502-te/r0504.html",
+      "name": "令和4年度京都府一般会計補正予算の専決処分について承認を求める件",
+      "number": "第2号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0502-te/r0504.html",
+      "name": "令和5年度京都府一般会計補正予算(第1号)",
+      "number": "第1号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0505-rin1/2305_giketsu.html",
+      "name": "京都府議会委員会条例一部改正の件",
+      "number": "議第1号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0412-te/gian.html",
+      "name": "土地利用審査会委員の任命について同意を求める件",
+      "number": "第31号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0412-te/gian.html",
+      "name": "収用委員会委員の任命について同意を求める件",
+      "number": "第30号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0412-te/gian.html",
+      "name": "教育委員会委員の任命について同意を求める件",
+      "number": "第29号"
+    },
+    {
       "name": "令和4年度京都府流域下水道事業会計補正予算(第2号)",
       "number": "第28号",
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0412-te/gian.html"
@@ -1298,6 +1874,11 @@
       "name": "令和4年度京都府一般会計補正予算(第11号)",
       "number": "第27号",
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0412-te/gian.html"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0412-te/gian.html",
+      "name": "職員の給与等に関する条例等一部改正の件",
+      "number": "第26号"
     },
     {
       "name": "令和4年度京都府流域下水道事業会計補正予算(第1号)",
@@ -1343,6 +1924,11 @@
       "name": "令和4年度京都府一般会計補正予算(第10号)",
       "number": "第17号",
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0412-te/gian.html"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0412-te/gian.html",
+      "name": "京都府道路公社定款変更に係る申請の件",
+      "number": "第16号"
     },
     {
       "name": "消費税引下げとインボイス制度の中止を求める意見書",
@@ -1418,6 +2004,897 @@
       "name": "旧統一教会による被害者への救済措置の早急な実施等を求める意見書",
       "number": "第1号",
       "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0412-te/gian.html"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和3年度京都府一般会計補正予算(第28号)",
+      "number": "第95号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和4年度京都府一般会計補正予算(第1号)",
+      "number": "第94号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和3年度京都府一般会計補正予算(第27号)",
+      "number": "第93号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和3年度京都府一般会計補正予算(第24号)",
+      "number": "第92号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "府道郷ノ口余部線大規模更新工事請負契約変更の件",
+      "number": "第91号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "港湾修築事業に関する市町村負担金を定める件",
+      "number": "第90号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "流域下水道事業に関する市町村負担金を定める件",
+      "number": "第89号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "急傾斜地崩壊対策事業等に関する市町村負担金を定める件",
+      "number": "第88号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "都市計画事業に関する市町村負担金を定める件",
+      "number": "第87号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "水産物供給基盤機能保全事業に関する市町村負担金を定める件",
+      "number": "第86号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "府営土地改良事業に関する市町村負担金を定める件",
+      "number": "第85号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "府営農地中間管理機構関連農地整備事業等に関する市町村負担金を定める件",
+      "number": "第84号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "京都府介護福祉士等修学資金の貸与に関する条例等一部改正の件",
+      "number": "第83号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "職員の育児休業等に関する条例一部改正の件",
+      "number": "第82号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和3年度京都府流域下水道事業会計補正予算(第2号)",
+      "number": "第81号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和3年度京都府工業用水道事業会計補正予算(第1号)",
+      "number": "第80号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和3年度京都府病院事業会計補正予算(第1号)",
+      "number": "第79号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和3年度京都府水道事業会計補正予算(第1号)",
+      "number": "第78号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和3年度京都府電気事業会計補正予算(第1号)",
+      "number": "第77号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和3年度京都府国民健康保険事業特別会計補正予算(第1号)",
+      "number": "第76号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和3年度京都府公債費特別会計補正予算(第1号)",
+      "number": "第75号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和3年度京都府港湾事業特別会計補正予算(第2号)",
+      "number": "第74号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和3年度京都府地域開発事業特別会計補正予算(第1号)",
+      "number": "第73号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和3年度京都府収益事業特別会計補正予算(第1号)",
+      "number": "第72号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和3年度京都府中小企業経営基盤強化資金助成事業特別会計補正予算(第1号)",
+      "number": "第71号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和3年度京都府農業改良資金助成事業等特別会計補正予算(第1号)",
+      "number": "第70号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和3年度京都府母子及び父子並びに寡婦福祉資金貸付事業特別会計補正予算(第1号)",
+      "number": "第69号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和3年度京都府営林事業特別会計補正予算(第1号)",
+      "number": "第68号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和3年度京都府一般会計補正予算(第26号)",
+      "number": "第67号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和3年度京都府一般会計補正予算(第22号)",
+      "number": "第66号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和3年度京都府流域下水道事業会計補正予算(第1号)",
+      "number": "第65号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和3年度京都府一般会計補正予算(第25号)",
+      "number": "第64号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和3年度京都府一般会計補正予算(第23号)",
+      "number": "第63号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和3年度京都府一般会計補正予算(第21号)",
+      "number": "第62号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "指定管理者指定の件(るり渓少年自然の家)",
+      "number": "第61号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "指定管理者指定の件(公営住宅つつじが丘団地等)",
+      "number": "第60号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "指定管理者指定の件(洛西浄化センター公園)",
+      "number": "第59号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "指定管理者指定の件(府民スポーツ広場)",
+      "number": "第58号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "指定管理者指定の件(丹波自然運動公園)",
+      "number": "第57号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "指定管理者指定の件(関西文化学術研究都市記念公園)",
+      "number": "第56号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "指定管理者指定の件(木津川運動公園)",
+      "number": "第55号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "指定管理者指定の件(山城総合運動公園)",
+      "number": "第54号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "指定管理者指定の件(伏見港公園)",
+      "number": "第53号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "指定管理者指定の件(府民の森)",
+      "number": "第52号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "指定管理者指定の件(丹後勤労者福祉会館)",
+      "number": "第51号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "指定管理者指定の件(中丹勤労者福祉会館)",
+      "number": "第50号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "指定管理者指定の件(口丹波勤労者福祉会館)",
+      "number": "第49号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "指定管理者指定の件(山城勤労者福祉会館)",
+      "number": "第48号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "指定管理者指定の件(城南勤労者福祉会館)",
+      "number": "第47号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "指定管理者指定の件(けいはんなホール)",
+      "number": "第46号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "指定管理者指定の件(総合社会福祉会館)",
+      "number": "第45号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "指定管理者指定の件(陶板名画の庭)",
+      "number": "第44号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "財産無償貸付けの件(丹後王国「食のみやこ」)",
+      "number": "第43号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "財産無償貸付けの件(京都府民総合交流プラザ)",
+      "number": "第42号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "財産無償貸付けの件(けいはんなプラザ)",
+      "number": "第41号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "財産無償貸付けの件(国際高等研究所用地)",
+      "number": "第40号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "財産無償貸付けの件(京都経済センター)",
+      "number": "第39号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "財産無償貸付けの件(地球環境産業技術研究機構用地)",
+      "number": "第38号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "財産無償貸付けの件(総合見本市館)",
+      "number": "第37号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-giketsu.html",
+      "name": "財産無償貸付けの件(総合見本市会館)",
+      "number": "第37号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "財産無償貸付けの件(ぶらり嵐山)",
+      "number": "第36号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "財産無償貸付けの件(桂川舟運歴史体験・展示施設)",
+      "number": "第35号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "財産無償貸付けの件(丹後文化会館)",
+      "number": "第34号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "財産無償貸付けの件(中丹文化会館)",
+      "number": "第33号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "財産無償貸付けの件(長岡京記念文化会館)",
+      "number": "第32号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "財産無償貸付けの件(京都文化博物館)",
+      "number": "第31号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "包括外部監査契約締結の件",
+      "number": "第30号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "京都府証紙条例廃止等の件",
+      "number": "第29号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "京都府雇用の安定・創出と地域経済の活性化を図るための企業等の立地促進に関する条例一部改正の件",
+      "number": "第28号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "京都府中小企業応援条例一部改正の件",
+      "number": "第27号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "児童福祉法に基づく児童福祉施設の設備等の基準に関する条例一部改正の件",
+      "number": "第26号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "令和4年度京都府一般会計補正予算(第7号)",
+      "number": "第26号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "京都府こども未来基金条例一部改正の件",
+      "number": "第25号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "収用委員会予備委員の任命について同意を求める件",
+      "number": "第25号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "京都府公営企業の設置等に関する条例一部改正の件",
+      "number": "第24号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "収用委員会委員の任命について同意を求める件",
+      "number": "第24号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "京都府手数料徴収条例一部改正の件",
+      "number": "第23号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "公安委員会委員の任命について同意を求める件",
+      "number": "第23号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "京都府個人情報保護条例一部改正の件",
+      "number": "第22号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "人事委員会委員の選任について同意を求める件",
+      "number": "第22号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "管理職員等の給与の特例に関する条例一部改正の件",
+      "number": "第21号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "令和3年度京都府流域下水道事業会計決算を認定に付する件",
+      "number": "第21号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "京都府知事及び副知事の給与の額の特例に関する条例一部改正の件",
+      "number": "第20号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "令和3年度京都府工業用水道事業会計決算を認定に付する件",
+      "number": "第20号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "京都府旅費条例一部改正の件",
+      "number": "第19号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "令和3年度京都府病院事業会計決算を認定に付する件",
+      "number": "第19号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "京都府子どもを虐待から守る条例制定の件",
+      "number": "第18号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "令和3年度京都府水道事業会計決算を認定に付する件",
+      "number": "第18号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "民法の一部を改正する法律の施行に伴う関係条例の整備及び経過措置に関する条例制定の件",
+      "number": "第17号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "令和3年度京都府電気事業会計決算を認定に付する件",
+      "number": "第17号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206-an.html",
+      "name": "収用委員会委員の任命について同意を求める件",
+      "number": "第16号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和4年度京都府流域下水道事業会計予算",
+      "number": "第16号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "令和3年度京都府一般会計及び特別会計歳入歳出決算を認定に付する件",
+      "number": "第16号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206-an.html",
+      "name": "監査委員の選任について同意を求める件",
+      "number": "第15号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和4年度京都府工業用水道事業会計予算",
+      "number": "第15号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "令和3年度京都府病院事業会計資本金の額の減少及び資本剰余金の処分の件",
+      "number": "第15号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206-an.html",
+      "name": "教育委員会委員の任命について同意を求める件",
+      "number": "第14号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和4年度京都府病院事業会計予算",
+      "number": "第14号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "損害賠償の額を定める件",
+      "number": "第14号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206-an.html",
+      "name": "令和4年度京都府一般会計補正予算(第4号)",
+      "number": "第13号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和4年度京都府水道事業会計予算",
+      "number": "第13号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "貸金返還請求事件に係る和解の件",
+      "number": "第13号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206-an.html",
+      "name": "京都府公立大学法人定款変更の件",
+      "number": "第12号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和4年度京都府電気事業会計予算",
+      "number": "第12号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "貸金返還請求事件に係る和解の件",
+      "number": "第12号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206-an.html",
+      "name": "国家賠償等請求控訴事件に係る和解の件",
+      "number": "第11号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和4年度京都府国民健康保険事業特別会計予算",
+      "number": "第11号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "貸金返還請求事件に係る和解の件",
+      "number": "第11号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206-an.html",
+      "name": "財産取得の件",
+      "number": "第10号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和4年度京都府公債費特別会計予算",
+      "number": "第10号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206_giketsu.html",
+      "name": "財産取得の件※議案撤回",
+      "number": "第10号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206-an.html",
+      "name": "1級河川法川改修工事委託契約締結の件",
+      "number": "第9号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和4年度京都府港湾事業特別会計予算",
+      "number": "第9号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "新行政棟・文化庁移転施設整備工事請負契約変更の件(機械設備工事)",
+      "number": "第9号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206-an.html",
+      "name": "建築基準法施行条例一部改正の件",
+      "number": "第8号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和4年度京都府公共用地先行取得事業特別会計予算",
+      "number": "第8号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "新行政棟・文化庁移転施設整備工事請負契約変更の件(電気設備工事)",
+      "number": "第8号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206_giketsu.html",
+      "name": "築基準法施行条例一部改正の件",
+      "number": "第8号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206-an.html",
+      "name": "京都府雇用の安定・創出と地域経済の活性化を図るための企業等の立地促進に関する条例一部改正の件",
+      "number": "第7号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和4年度京都府地域開発事業特別会計予算",
+      "number": "第7号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "京都府宇治警察署庁舎新築工事請負契約締結の件",
+      "number": "第7号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206-an.html",
+      "name": "京都府立京都スタジアム条例一部改正の件",
+      "number": "第6号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0405-rin/2205-an.html",
+      "name": "教育委員会教育長の任命について同意を求める件",
+      "number": "第6号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和4年度京都府収益事業特別会計予算",
+      "number": "第6号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "京都府府営住宅条例一部改正の件",
+      "number": "第6号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206-an.html",
+      "name": "個人府民税の控除対象となる特定非営利活動法人への寄附金を定める条例一部改正の件",
+      "number": "第5号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0405-rin/2205-an.html",
+      "name": "令和4年度京都府一般会計補正予算(第2号)",
+      "number": "第5号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和4年度京都府中小企業経営基盤強化資金助成事業特別会計予算",
+      "number": "第5号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "個人府民税の控除対象となる特定非営利活動法人への寄附金を定める条例一部改正",
+      "number": "第5号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206-an.html",
+      "name": "京都府議会議員及び京都府知事の選挙における選挙運動用自動車の使用等の公営に関する条例一部改正の件",
+      "number": "第4号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0405-rin/2205-an.html",
+      "name": "損害賠償の額の専決処分について承認を求める件",
+      "number": "第4号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和4年度京都府農業改良資金助成事業等特別会計予算",
+      "number": "第4号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "職員の育児休業等に関する条例一部改正の件",
+      "number": "第4号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206-an.html",
+      "name": "京都府府税条例一部改正の件",
+      "number": "第3号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0405-rin/2205-an.html",
+      "name": "損害賠償請求控訴事件に係る上告の専決処分について承認を求める件",
+      "number": "第3号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和4年度京都府母子及び父子並びに寡婦福祉資金貸付事業特別会計予算",
+      "number": "第3号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "職員の定年の引上げ等に伴う関係条例の整備等及び経過措置に関する条例制定の件",
+      "number": "第3号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206-an.html",
+      "name": "京都府議会会議規則の一部を改正する規則",
+      "number": "議第2号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206-an.html",
+      "name": "令和4年度京都府一般会計補正予算(第5号)",
+      "number": "第2号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0405-rin/2205-an.html",
+      "name": "京都府府税条例等の一部改正の専決処分について承認を求める件",
+      "number": "第2号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和4年度京都府営林事業特別会計予算",
+      "number": "第2号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "令和4年度京都府港湾事業特別会計補正予算(第1号)",
+      "number": "第2号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206-an.html",
+      "name": "京都府議会運営委員会条例の一部を改正する条例",
+      "number": "議第1号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206-an.html",
+      "name": "令和4年度京都府一般会計補正予算(第3号)",
+      "number": "第1号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0405-rin/2205-an.html",
+      "name": "令和3年度京都府一般会計補正予算の専決処分について承認を求める件",
+      "number": "第1号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0405-rin/2205-an.html",
+      "name": "京都府議会委員会条例の一部を改正する条例",
+      "number": "議第1号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "令和4年度京都府一般会計予算",
+      "number": "第1号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html",
+      "name": "京都府府内産木材の利用等の促進に関する条例制定の件",
+      "number": "議第1号"
+    },
+    {
+      "source": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html",
+      "name": "令和4年度京都府一般会計補正予算(第6号)",
+      "number": "第1号"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和4年2月定例会・議案",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-giketsu.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和4年6月定例会・議案",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206_giketsu.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和4年9月定例会・議案",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0409-te/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "京都府議会/令和4年12月定例会議案等",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0412-te/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和5年5月臨時会・議案",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0505-rin1/2305_giketsu.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "京都府議会/令和5年6月定例会議案等",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0506-te/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "京都府議会/令和5年12月定例会議案等",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0512-te/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "京都府議会/令和6年6月定例会議案等",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0606-te/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "京都府議会/令和6年9月定例会議案等",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0609-te/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "京都府議会/令和6年12月定例会議案等",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0612-te/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "京都府議会/令和7年6月定例会議案等",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0706-te/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "京都府議会/令和7年9月定例会議案等",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0709-te/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "京都府議会/令和7年12月定例会議案等",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0712-te/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和8年6月定例会・議案",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0806-te/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和8年9月定例会・議案",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0809-te/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "京都府議会/令和8年12月定例会提出議案等",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0812-te/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2022年議会資料・議案",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0402-te/2202-an.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和4年5月臨時会・議案",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0405-rin/2205-an.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2022年議会資料・議案",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0406-te/2206-an.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和5年4月臨時会・議案",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0502-te/r0504.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和6年5月臨時会・議案",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0605-rin/2405_giketsu.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和7年5月臨時会・議案",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/r0705-rin/2505_giketsu.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和8年5月臨時会・議案等議決結果",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/2605_giketsu.html"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "公式資料追加",
+      "title": "令和8年5月臨時会・議案等議決結果",
+      "url": "https://www.pref.kyoto.jp/gikai/katsudo/tere/2605_giketsu.html"
     }
   ]
 }

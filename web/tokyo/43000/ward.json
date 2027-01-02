@@ -60,6 +60,13 @@
       "sequence": 10
     },
     {
+      "url": "https://www.pref.kumamoto.jp/site/gikai/284769.html",
+      "year": 2026,
+      "title": "令和8年11月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "令和7年11月定例会知事提出議案等-熊本県ホームページ",
       "url": "https://www.pref.kumamoto.jp/site/gikai/252760.html",
@@ -108,6 +115,13 @@
       "sequence": 120
     },
     {
+      "url": "https://www.pref.kumamoto.jp/site/gikai/170782.html",
+      "year": 2023,
+      "title": "令和5年5月臨時会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "令和4年12月定例会資料(本会議)-熊本県ホームページ",
       "url": "https://www.pref.kumamoto.jp/site/gikai/156081.html",
@@ -126,7 +140,7 @@
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27",
+  "checked": "2027-01-02",
   "titleIndex": [
     {
       "name": "教育委員会委員の任命について",
@@ -932,6 +946,36 @@
       "name": "令和7年度熊本県一般会計補正予算(第12号)",
       "number": "第1号",
       "source": "https://www.pref.kumamoto.jp/site/gikai/257839.html"
+    },
+    {
+      "source": "https://www.pref.kumamoto.jp/site/gikai/284769.html",
+      "name": "熊本県知事等の給与及び旅費に関する条例等の一部を改正する条例の制定について",
+      "number": "第53号"
+    },
+    {
+      "source": "https://www.pref.kumamoto.jp/site/gikai/284769.html",
+      "name": "指定管理者の指定について​",
+      "number": "第34号"
+    },
+    {
+      "source": "https://www.pref.kumamoto.jp/site/gikai/284769.html",
+      "name": "​工事請負契約の締結について",
+      "number": "第23号"
+    },
+    {
+      "source": "https://www.pref.kumamoto.jp/site/gikai/284769.html",
+      "name": "専決処分の報告及び承認について​",
+      "number": "第9号"
+    },
+    {
+      "source": "https://www.pref.kumamoto.jp/site/gikai/284769.html",
+      "name": "令和8年度熊本県臨海工業用地造成事業特別会計補正予算(第1号)",
+      "number": "第3号"
+    },
+    {
+      "source": "https://www.pref.kumamoto.jp/site/gikai/284769.html",
+      "name": "熊本県議会の保有する個人情報の保護に関する条例の一部を改正する条例の制定について",
+      "number": "第2号"
     },
     {
       "name": "令和7年度熊本県一般会計補正予算(第9号)",
@@ -2554,6 +2598,56 @@
       "source": "https://www.pref.kumamoto.jp/site/gikai/190294.html"
     },
     {
+      "source": "https://www.pref.kumamoto.jp/site/gikai/170782.html",
+      "name": "専決処分の報告及び承認について",
+      "number": "第10号"
+    },
+    {
+      "source": "https://www.pref.kumamoto.jp/site/gikai/170782.html",
+      "name": "専決処分の報告及び承認について",
+      "number": "第9号"
+    },
+    {
+      "source": "https://www.pref.kumamoto.jp/site/gikai/170782.html",
+      "name": "専決処分の報告及び承認について",
+      "number": "第8号"
+    },
+    {
+      "source": "https://www.pref.kumamoto.jp/site/gikai/170782.html",
+      "name": "​​専決処分の報告及び承認について",
+      "number": "第7号"
+    },
+    {
+      "source": "https://www.pref.kumamoto.jp/site/gikai/170782.html",
+      "name": "​​専決処分の報告及び承認について",
+      "number": "第6号"
+    },
+    {
+      "source": "https://www.pref.kumamoto.jp/site/gikai/170782.html",
+      "name": "専決処分の報告及び承認について",
+      "number": "第5号"
+    },
+    {
+      "source": "https://www.pref.kumamoto.jp/site/gikai/170782.html",
+      "name": "​​専決処分の報告及び承認について",
+      "number": "第4号"
+    },
+    {
+      "source": "https://www.pref.kumamoto.jp/site/gikai/170782.html",
+      "name": "専決処分の報告及び承認について",
+      "number": "第3号"
+    },
+    {
+      "source": "https://www.pref.kumamoto.jp/site/gikai/170782.html",
+      "name": "監査委員の選任について",
+      "number": "第2号"
+    },
+    {
+      "source": "https://www.pref.kumamoto.jp/site/gikai/170782.html",
+      "name": "監査委員の選任について",
+      "number": "第1号"
+    },
+    {
       "name": "専決処分の報告及び承認について",
       "number": "第43号",
       "source": "https://www.pref.kumamoto.jp/uploaded/attachment/201446.pdf"
@@ -2752,6 +2846,20 @@
       "name": "専決処分の報告について",
       "number": "第1号",
       "source": "https://www.pref.kumamoto.jp/uploaded/attachment/201446.pdf"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和8年11月定例会・議案",
+      "url": "https://www.pref.kumamoto.jp/site/gikai/284769.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和5年5月臨時会・議案",
+      "url": "https://www.pref.kumamoto.jp/site/gikai/170782.html"
     }
   ]
 }

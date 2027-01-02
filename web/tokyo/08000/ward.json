@@ -142,6 +142,13 @@
       "topics": ""
     },
     {
+      "url": "https://www.pref.ibaraki.jp/somu/zaisei/kanri/documents/r05_4tei_gian6.pdf",
+      "year": 2023,
+      "title": "令和5年第4回茨城県議会定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
       "year": 2023,
       "title": "2023年 議案等に対する各会派等の採決態度",
       "url": "https://www.pref.ibaraki.jp/gikai/outline/r5/saiketutaido4.pdf",
@@ -158,7 +165,7 @@
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27",
+  "checked": "2027-01-02",
   "titleIndex": [
     {
       "name": "収用委員会予備委員の任命について",
@@ -731,6 +738,21 @@
       "source": "https://www.pref.ibaraki.jp/gikai/outline/r6/saiketutaido2.pdf"
     },
     {
+      "source": "https://www.pref.ibaraki.jp/somu/zaisei/kanri/documents/r05_4tei_gian6.pdf",
+      "name": "令和5年度茨城県流域下水道事業会計補正予算(第1号)",
+      "number": "第158号議案"
+    },
+    {
+      "source": "https://www.pref.ibaraki.jp/somu/zaisei/kanri/documents/r05_4tei_gian6.pdf",
+      "name": "令和5年度茨城県鹿島臨海都市計画下水道事業会計補正予算(第1号)",
+      "number": "第157号議案"
+    },
+    {
+      "source": "https://www.pref.ibaraki.jp/somu/zaisei/kanri/documents/r05_4tei_gian6.pdf",
+      "name": "令和5年度茨城県一般会計補正予算(第6号)",
+      "number": "第156号議案"
+    },
+    {
       "name": "当せん金付証票の発売について",
       "number": "第129号議案",
       "source": "https://www.pref.ibaraki.jp/gikai/outline/r5/saiketutaido4.pdf"
@@ -984,6 +1006,14 @@
       "name": "令和4年度茨城県一般会計予算",
       "number": "第4号議案",
       "source": "https://www.pref.ibaraki.jp/somu/zaisei/kanri/documents/r04_1tei_gian1.pdf"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和5年第4回茨城県議会定例会・議案",
+      "url": "https://www.pref.ibaraki.jp/somu/zaisei/kanri/documents/r05_4tei_gian6.pdf"
     }
   ]
 }

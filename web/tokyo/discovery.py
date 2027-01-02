@@ -2,6 +2,7 @@
 import re
 import json
 import time
+import frontier
 from collections import Counter
 from pathlib import Path
 from urllib.parse import urldefrag, urljoin, urlsplit
@@ -37,6 +38,11 @@ def rank(label, context, window):
     y=years(label)
     if y and not window.intersection(y):
         return None
+    if re.search(r"提出議案件名|提出案件一覧|議決の内容|表決態度|議案等の議決|議案ごと|知事提出|議案と議決|採決の結果|審議の結果|定例県議会|定例議会|臨時議会",label):
+        return -2
+    if re.search(r"議案|採決|議決|審議結果|本会議|定例|臨時",context):
+        if re.fullmatch(r"(?:令和\d+|20\d{2})年(?:度|分)?(?:\(.{1,20}\))?|(?:次へ|次のページ|次ページ|過去の一覧)|第\d+号(?:議案)?(?:\(PDF.*\))?",label):
+            return 1
     if re.fullmatch(r"(?:提出(?:案件|議案)(?:等)?一覧|議案処理簿)(?:\(PDF.*\))?",label):
         return -3
     if re.fullmatch(r"(?:第\d+期\()?本会議\)?",label):
@@ -134,11 +140,16 @@ def pdf_target(data, base):
     return urljoin(base,path)
 
 
-def explore_links(ward,seeds,read,allowed,now,end,additional=None,previous=None):
+def explore_links(ward,seeds,read,allowed,now,end,additional=None,previous=None,focus=None):
     window=set(range(end-5,end+1))
     from recovery import targets as scheduled_targets, coverage
     counts=coverage(ward,end)
     missing=scheduled_targets(ward,end,now.toordinal())
+    if focus is None and previous is None and ward["code"].endswith("000") and additional is None and frontier.enabled():
+        # Leave the current session to the normal status-aware pass.
+        prior=sorted(y for y in missing if y<end)
+        if prior:focus=prior[(now.toordinal()//4+int(ward["code"][:2]))%len(prior)]
+    if focus is not None:missing={focus}
     deadline=time.monotonic()+(41 if previous is not None else 160)
     targets={}
     queue={} if additional is not None else {u:(-2,"入口","",0) for u in seeds}
@@ -155,9 +166,18 @@ def explore_links(ward,seeds,read,allowed,now,end,additional=None,previous=None)
             if s["year"] in missing:
                 targets[addr]=s["year"]
                 queue.setdefault(addr,(1,s["title"],"",0))
+    state=frontier.Frontier(ward["code"] if additional is None else "",allowed,now.toordinal(),queue)
     def priority(u):
         score,label,context,depth=queue[u]
         yy=targets.get(u) or max(years(label)&window,default=0)
+        if not yy:
+            candidates=years(context)&window
+            if len(candidates)==1:yy=next(iter(candidates))
+        if focus and yy==focus:score-=5
+        if label=="入口":score=-9
+        elif frontier.digest(u) in state.recent:score+=12
+        if re.search("情報セキュリティ|例規集|政務活動費|議会のしくみ|議会の仕組み|だより|日程表|一般質問|議員名簿|議会の概要",label):score+=6
+        if re.search("議決結果|審議結果|知事提出|提出議案|採決結果|議案一覧|議案等の議決|議案件名|表決結果|議決の内容",label):score-=3
         if yy and yy not in missing:score+=6
         elif counts.get(yy):score+=1  # empty years first at equal rank
         if previous and u in previous and depth and score>=0:score+=3
@@ -203,6 +223,8 @@ def explore_links(ward,seeds,read,allowed,now,end,additional=None,previous=None)
             soup=parse_html(data)
             if not soup.title:raise ValueError("no title")
             title=normalize(soup.title.text)[:170]
+            if re.search("メンテナンス中|一時休止中|サービス停止中|ただいま工事中",title):
+                raise ValueError("maintenance")
             headings=[normalize(h.text)[:140] for h in soup.select("h1,h2")[:60]]
             page.update(title=title,heading=headings)
             if re.search("議案|議決|審議結果|定例|臨時|採決|議事日程",title+label):
@@ -221,7 +243,7 @@ def explore_links(ward,seeds,read,allowed,now,end,additional=None,previous=None)
                     dest=a.get("href",a.get("value",""))
                     if not dest or dest.startswith(("#","javascript:")):continue
                     text=normalize(a.get_text(strip=True) or a.get('title','') or a.get('alt','') or ''.join(i.get('alt','') for i in a.select("img")))
-                    if not text and urlsplit(dest).path.lower().endswith(".pdf"):
+                    if (not text or re.fullmatch(r"(?:PDF|資料|詳細|こちら)(?:\(.*\))?",text,re.I)) and urlsplit(dest).path.lower().endswith(".pdf"):
                         tr=a.find_parent("tr")
                         hint=normalize(tr.get_text()) if tr else ""
                         meeting=re.findall(r"第\d+回(?:定例会|臨時会)",hint)
@@ -257,7 +279,8 @@ def explore_links(ward,seeds,read,allowed,now,end,additional=None,previous=None)
                 pages.append(page)
         except Exception as exc:
             error=str(exc)
-            failures[error if error in ("host deferred","robots unavailable","robots excluded","redirect loop","HTTP 404","HTTP 410","unapproved redirect","incomplete HTML","size limit") else type(exc).__name__]+=1
+            failures[error if re.fullmatch(r"robots unavailable HTTP [0-9]{3}",error) or error in ("maintenance","host deferred","robots unavailable","robots excluded","redirect loop","HTTP 404","HTTP 410","unapproved redirect","incomplete HTML","size limit") else type(exc).__name__]+=1
+    state.save(queue,pages,priority)
     return dict(code=ward['code'],checked=now.date().isoformat(),attempts=len(seen),remaining=len(queue),
                 errors=failures,pages=pages,external=list(guides.values()))
 
@@ -345,6 +368,9 @@ def apply_discovery(ward,result):
             continue
     from gap_recovery import recover
     updated=recover(updated,result,end)
+    if not fiscal:
+        from annual_register import supplement
+        updated=supplement(updated,result["pages"],hosts,window,day)
     if result.get("archived"):
         if updated!=ward:updated["checked"]=day
         return updated

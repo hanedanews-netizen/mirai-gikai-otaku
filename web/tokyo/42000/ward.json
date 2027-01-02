@@ -2,8 +2,1322 @@
   "code": "42000",
   "name": "長崎県",
   "url": "https://www.pref.nagasaki.jp/gikai/",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "year": 2026,
+      "title": "令和8年11月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.nagasakikengikai.jp/0809teirei/gian.html",
+      "year": 2026,
+      "title": "令和8年9月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.nagasakikengikai.jp/0806teirei/gian.html",
+      "year": 2026,
+      "title": "令和8年6月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "year": 2026,
+      "title": "令和8年3月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "year": 2025,
+      "title": "令和7年11月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.nagasakikengikai.jp/0606teirei/gian.html",
+      "year": 2024,
+      "title": "令和6年6月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.nagasakikengikai.jp/0506teirei/gian.html",
+      "year": 2023,
+      "title": "令和5年6月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "year": 2023,
+      "title": "令和5年11月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    }
+  ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2027-01-02",
+  "titleIndex": [
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "長崎県議会の保有する個人情報の保護に関する条例の一部を改正する条例",
+      "number": "発議第221号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "長崎県議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "number": "発議第220号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県議会の保有する個人情報の保護に関する条例の一部を改正する条例",
+      "number": "発議第219号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県議会会議規則の一部を改正する規則",
+      "number": "発議第218号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "長崎県新型コロナウイルス感染症対応資金繰り支援基金条例の一部を改正する条例",
+      "number": "第136号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "令和8年度長崎県一般会計補正予算(第10号)",
+      "number": "第135号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "長崎県教育委員会の委員の任命について議会の同意を求めることについて",
+      "number": "第134号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第133号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第132号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第131号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "契約の締結の一部変更について",
+      "number": "第130号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第129号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第128号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第127号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "契約の締結の一部変更について",
+      "number": "第126号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "契約の締結の一部変更について",
+      "number": "第125号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "契約の締結について",
+      "number": "第124号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "契約の締結について",
+      "number": "第123号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第122号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第121号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "権利の放棄について",
+      "number": "第120号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "市の境界変更について",
+      "number": "第119号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "当せん金付証票の発売について",
+      "number": "第118号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "長崎県美しい景観形成推進条例の一部を改正する条例",
+      "number": "第117号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "警察本部の組織に関する条例の一部を改正する条例",
+      "number": "第115号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "長崎県住民基本台帳法施行条例の一部を改正する条例",
+      "number": "第114号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "長崎県行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例",
+      "number": "第113号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "ながさき森林環境税条例の一部を改正する条例",
+      "number": "第112号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "長崎県税条例の一部を改正する条例",
+      "number": "第111号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "長崎県振興局設置条例等の一部を改正する条例",
+      "number": "第110号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "職員の給与に関する条例等の一部を改正する条例",
+      "number": "第109号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "令和8年度長崎県流域下水道事業会計補正予算(第2号)",
+      "number": "第108号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "令和8年度長崎県港湾施設整備特別会計補正予算(第3号)",
+      "number": "第107号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "令和8年度長崎県一般会計補正予算(第9号)",
+      "number": "第106号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "令和8年度長崎県流域下水道事業会計補正予算(第1号)",
+      "number": "第105号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "令和8年度長崎県港湾施設整備特別会計補正予算(第2号)",
+      "number": "第104号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "令和8年度長崎県一般会計補正予算(第8号)",
+      "number": "第103号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0811teirei/gian.html",
+      "name": "令和8年度長崎県一般会計補正予算(第7号)",
+      "number": "第102号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0809teirei/gian.html",
+      "name": "令和8年度長崎県一般会計補正予算(第6号)",
+      "number": "第101号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0809teirei/gian.html",
+      "name": "令和8年度長崎県一般会計補正予算(第5号)",
+      "number": "第100号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0809teirei/gian.html",
+      "name": "長崎県収用委員会の委員及び予備委員の任命について議会の同意を求めることについて",
+      "number": "第99号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0809teirei/gian.html",
+      "name": "財産の取得について",
+      "number": "第98号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0809teirei/gian.html",
+      "name": "財産の取得について",
+      "number": "第97号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0809teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第96号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0809teirei/gian.html",
+      "name": "和解及び損害賠償の額の決定について",
+      "number": "第95号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0809teirei/gian.html",
+      "name": "権利の放棄について",
+      "number": "第94号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0809teirei/gian.html",
+      "name": "長崎県公立大学法人への出資等に係る不要財産の納付の認可について",
+      "number": "第93号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0809teirei/gian.html",
+      "name": "長崎県公立大学法人定款の一部変更について",
+      "number": "第92号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0809teirei/gian.html",
+      "name": "契約の締結の一部変更について",
+      "number": "第91号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0809teirei/gian.html",
+      "name": "契約の締結の一部変更について",
+      "number": "第90号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0809teirei/gian.html",
+      "name": "長崎県一時保護委託者の登録等に関する基準に関する条例",
+      "number": "第89号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0809teirei/gian.html",
+      "name": "長崎県情報公開条例の一部を改正する条例",
+      "number": "第88号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0809teirei/gian.html",
+      "name": "令和8年度長崎県港湾施設整備特別会計補正予算(第1号)",
+      "number": "第87号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0809teirei/gian.html",
+      "name": "令和8年度長崎県一般会計補正予算(第4号)",
+      "number": "第86号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0806teirei/gian.html",
+      "name": "長崎県副知事の選任について議会の同意を求めることについて",
+      "number": "第85号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0806teirei/gian.html",
+      "name": "令和8年度長崎県一般会計補正予算(第3号)",
+      "number": "第84号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0806teirei/gian.html",
+      "name": "長崎県人事委員会の委員の選任について議会の同意を求めることについて",
+      "number": "第83号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0806teirei/gian.html",
+      "name": "長崎県教育委員会の委員の任命について議会の同意を求めることについて",
+      "number": "第82号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0806teirei/gian.html",
+      "name": "直轄特定漁港漁場整備事業に対する県の負担について",
+      "number": "第81号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0806teirei/gian.html",
+      "name": "財産の取得について",
+      "number": "第80号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0806teirei/gian.html",
+      "name": "長崎県土地開発公社の解散について",
+      "number": "第79号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0806teirei/gian.html",
+      "name": "契約の締結について",
+      "number": "第78号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0806teirei/gian.html",
+      "name": "契約の締結について",
+      "number": "第77号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0806teirei/gian.html",
+      "name": "長崎県産業人材育成基金条例の一部を改正する条例",
+      "number": "第76号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0806teirei/gian.html",
+      "name": "長崎県認定こども園の認定要件に関する条例等の一部を改正する条例",
+      "number": "第75号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0806teirei/gian.html",
+      "name": "ながさき未来人材育成基金条例",
+      "number": "第74号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0806teirei/gian.html",
+      "name": "職員の勤務時間、休暇等に関する条例及び市町村立学校県費負担教職員の勤務時間、休暇等に関する条例の一部を改正する条例",
+      "number": "第73号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0806teirei/gian.html",
+      "name": "一般職員の特殊勤務手当に関する条例及び警察職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "number": "第72号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0806teirei/gian.html",
+      "name": "令和8年度長崎県庁用管理特別会計補正予算(第1号)",
+      "number": "第71号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0806teirei/gian.html",
+      "name": "令和8年度長崎県一般会計補正予算(第2号)",
+      "number": "第70号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県副知事の選任について議会の同意を求めることについて",
+      "number": "第69号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県監査委員の選任について議会の同意を求めることについて",
+      "number": "第68号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県監査委員の選任について議会の同意を求めることについて",
+      "number": "第67号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和7年度長崎県港湾施設整備特別会計補正予算(第5号)",
+      "number": "第66号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和7年度長崎県一般会計補正予算(第10号)",
+      "number": "第65号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和7年度長崎県流域下水道事業会計補正予算(第4号)",
+      "number": "第64号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和7年度長崎県交通事業会計補正予算(第1号)",
+      "number": "第63号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和7年度長崎県国民健康保険特別会計補正予算(第1号)",
+      "number": "第62号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和7年度長崎県公債管理特別会計補正予算(第1号)",
+      "number": "第61号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和7年度長崎県港湾施設整備特別会計補正予算(第4号)",
+      "number": "第60号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和7年度長崎県長崎魚市場特別会計補正予算(第1号)",
+      "number": "第59号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和7年度長崎県庁用管理特別会計補正予算(第1号)",
+      "number": "第58号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和7年度長崎県小規模企業者等設備導入資金特別会計補正予算(第1号)",
+      "number": "第57号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和7年度長崎県沿岸漁業改善資金特別会計補正予算(第1号)",
+      "number": "第56号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和7年度長崎県県営林特別会計補正予算(第2号)",
+      "number": "第55号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和7年度長崎県林業改善資金特別会計補正予算(第1号)",
+      "number": "第54号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和7年度長崎県農業改良資金特別会計補正予算(第1号)",
+      "number": "第53号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和7年度長崎県一般会計補正予算(第9号)",
+      "number": "第52号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県水産業振興基本計画について",
+      "number": "第51号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "ながさき産業振興プラン2030について",
+      "number": "第50号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "第5次長崎県男女共同参画基本計画について",
+      "number": "第49号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "第5次長崎県環境基本計画について",
+      "number": "第48号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県観光振興基本計画について",
+      "number": "第47号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "第四期長崎県教育振興基本計画の変更について",
+      "number": "第46号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県子育て条例行動計画の変更について",
+      "number": "第45号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "第6期長崎県福祉保健総合計画について",
+      "number": "第44号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "直轄特定漁港漁場整備事業に対する県の負担について",
+      "number": "第43号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第42号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "財産の処分について",
+      "number": "第41号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "財産の取得について",
+      "number": "第40号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "契約の締結の一部変更について",
+      "number": "第39号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "契約の締結について",
+      "number": "第38号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "契約の締結について",
+      "number": "第37号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "契約の締結について",
+      "number": "第36号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "包括外部監査契約の締結について",
+      "number": "第35号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県県民の森条例の一部を改正する条例",
+      "number": "第34号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県園芸農産物規格条例を廃止する条例",
+      "number": "第33号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県営住宅条例の一部を改正する条例",
+      "number": "第32号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県建築関係手数料条例の一部を改正する条例",
+      "number": "第31号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県災害危険住宅の移転促進等の助成に関する条例の一部を改正する条例",
+      "number": "第30号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県の事務処理の特例に関する条例の一部を改正する条例",
+      "number": "第29号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "自然公園内県営公園施設条例の一部を改正する条例",
+      "number": "第28号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県食品衛生に関する条例の一部を改正する条例",
+      "number": "第27号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県食肉衛生検査所設置条例の一部を改正する条例",
+      "number": "第26号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "市町村立学校県費負担教職員定数条例及び県立学校職員定数条例の一部を改正する条例",
+      "number": "第25号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県高等学校等教育改革促進基金条例",
+      "number": "第24号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県児童福祉施設の設備及び運営の基準に関する条例及び長崎県一時保護施設の設備及び運営の基準に関する条例の一部を改正する条例",
+      "number": "第23号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県国民健康保険条例の一部を改正する条例",
+      "number": "第22号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県薬務関係手数料条例の一部を改正する条例",
+      "number": "第21号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県こども・女性・障害者支援センター設置条例の一部を改正する条例",
+      "number": "第20号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県住民基本台帳法施行条例の一部を改正する条例",
+      "number": "第19号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例",
+      "number": "第18号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "長崎県個人情報の保護に関する法律施行条例の一部を改正する条例",
+      "number": "第17号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "職員の旅費に関する条例等の一部を改正する条例",
+      "number": "第16号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和8年度長崎県流域下水道事業会計予算",
+      "number": "第14号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和8年度長崎県交通事業会計予算",
+      "number": "第13号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和8年度長崎県国民健康保険特別会計予算",
+      "number": "第12号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和8年度長崎県公債管理特別会計予算",
+      "number": "第11号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和8年度長崎県港湾施設整備特別会計予算",
+      "number": "第10号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和8年度長崎県長崎魚市場特別会計予算",
+      "number": "第9号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和8年度長崎県庁用管理特別会計予算",
+      "number": "第8号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和8年度長崎県小規模企業者等設備導入資金特別会計予算",
+      "number": "第7号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和8年度長崎県沿岸漁業改善資金特別会計予算",
+      "number": "第6号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和8年度長崎県県営林特別会計予算",
+      "number": "第5号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和8年度長崎県林業改善資金特別会計予算",
+      "number": "第4号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和8年度長崎県農業改良資金特別会計予算",
+      "number": "第3号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和8年度長崎県母子父子寡婦福祉資金特別会計予算",
+      "number": "第2号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0803teirei/gian.html",
+      "name": "令和8年度長崎県一般会計予算",
+      "number": "第1号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "長崎県政務活動費の交付に関する条例の一部を改正する条例案",
+      "number": "発議第217号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "長崎県議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例案",
+      "number": "発議第216号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "令和7年度長崎県流域下水道事業会計補正予算(第3号)",
+      "number": "第138号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "令和7年度長崎県県営林特別会計補正予算(第1号)",
+      "number": "第137号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "令和7年度長崎県一般会計補正予算(第7号)",
+      "number": "第136号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "第4期ながさき農林業・農山村活性化計画について",
+      "number": "第135号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "長崎県総合計画みんなの未来図2030について",
+      "number": "第134号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第133号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "契約の締結について",
+      "number": "第132号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "契約の締結について",
+      "number": "第131号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第130号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第129号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第128号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "和解及び損害賠償の額の決定について",
+      "number": "第127号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "財産の処分について",
+      "number": "第126号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "契約の締結の一部変更について",
+      "number": "第125号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "契約の締結について",
+      "number": "第124号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第123号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第121号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第120号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "和解及び損害賠償の額の決定について",
+      "number": "第119号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "契約の締結の一部変更について",
+      "number": "第118号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "契約の締結の一部変更について",
+      "number": "第117号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "当せん金付証票の発売について",
+      "number": "第116号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "長崎県営バス運賃等条例の一部を改正する条例",
+      "number": "第115号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "長崎県建築関係手数料条例の一部を改正する条例",
+      "number": "第114号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "長崎県海域管理条例の一部を改正する条例",
+      "number": "第113号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "長崎県伊王島リゾート公園条例を廃止する条例",
+      "number": "第112号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "長崎県指定通所支援の事業等の人員、設備及び運営の基準に関する条例等の一部を改正する条例",
+      "number": "第111号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "情報通信技術の効果的な活用のための規制の見直しに伴う関係条例の整備に関する条例",
+      "number": "第110号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "職員の給与に関する条例等の一部を改正する条例",
+      "number": "第109号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "令和7年度長崎県流域下水道事業会計補正予算(第2号)",
+      "number": "第108号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "令和7年度長崎県港湾施設整備特別会計補正予算(第3号)",
+      "number": "第107号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "令和7年度長崎県一般会計補正予算(第6号)",
+      "number": "第106号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "令和7年度長崎県流域下水道事業会計補正予算(第1号)",
+      "number": "第105号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "令和7年度長崎県港湾施設整備特別会計補正予算(第2号)",
+      "number": "第104号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0711teirei/gian.html",
+      "name": "令和7年度長崎県一般会計補正予算(第5号)",
+      "number": "第103号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0606teirei/gian.html",
+      "name": "和解及び損害賠償の額の決定について",
+      "number": "第81号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0606teirei/gian.html",
+      "name": "和解及び損害賠償の額の決定について",
+      "number": "第80号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0606teirei/gian.html",
+      "name": "県が行なう建設事業に対する市町及び一部事務組合の負担金について",
+      "number": "第79号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0606teirei/gian.html",
+      "name": "和解及び損害賠償の額の決定について",
+      "number": "第78号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0606teirei/gian.html",
+      "name": "長崎県の事務処理の特例に関する条例及び長崎県海域管理条例の一部を改正する条例",
+      "number": "第77号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0606teirei/gian.html",
+      "name": "長崎県認定こども園の認定要件に関する条例等の一部を改正する条例",
+      "number": "第76号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0606teirei/gian.html",
+      "name": "長崎県国民健康保険条例の一部を改正する条例",
+      "number": "第75号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0606teirei/gian.html",
+      "name": "長崎県薬務関係手数料条例の一部を改正する条例",
+      "number": "第74号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0606teirei/gian.html",
+      "name": "令和6年度長崎県一般会計補正予算(第1号)",
+      "number": "第73号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "長崎県議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "number": "発議第209号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0506teirei/gian.html",
+      "name": "長崎県議会議員の請負の状況の公表に関する条例",
+      "number": "発議第208号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "長崎県教育委員会教育長の任命について議会の同意を求めることについて",
+      "number": "第113号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "令和5年度長崎県流域下水道事業会計補正予算(第3号)",
+      "number": "第112号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "令和5年度長崎県県営林特別会計補正予算(第1号)",
+      "number": "第111号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "令和5年度長崎県一般会計補正予算(第8号)",
+      "number": "第110号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "長崎県教育委員会の委員の任命について議会の同意を求めることについて",
+      "number": "第109号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "長崎県総合計画チェンジ&チャレンジ2025の変更について",
+      "number": "第108号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第107号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第106号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第105号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第104号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第103号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第102号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第101号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "契約の締結の一部変更について",
+      "number": "第100号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "契約の締結の一部変更について",
+      "number": "第99号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "契約の締結の一部変更について",
+      "number": "第98号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "契約の締結について",
+      "number": "第97号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第96号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第95号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第94号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "和解及び損害賠償の額の決定について",
+      "number": "第93号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "訴えの提起について",
+      "number": "第92号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "権利の放棄について",
+      "number": "第91号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "権利の放棄について",
+      "number": "第90号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "当せん金付証票の発売について",
+      "number": "第89号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "長崎県営バス運賃等条例の一部を改正する条例",
+      "number": "第88号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "長崎県営住宅条例の一部を改正する条例",
+      "number": "第87号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "長崎県港湾管理条例の一部を改正する条例",
+      "number": "第86号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "県民ボランティア活動支援センター条例の一部を改正する条例",
+      "number": "第85号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "東日本大震災からの復興及び長崎県が実施する防災のための県税の臨時特例に関する条例を廃止する等の条例",
+      "number": "第84号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "長崎県税条例の一部を改正する条例",
+      "number": "第83号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "職員の給与に関する条例等の一部を改正する条例",
+      "number": "第82号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "令和5年度長崎県流域下水道事業会計補正予算(第2号)",
+      "number": "第81号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "令和5年度長崎県港湾施設整備特別会計補正予算(第2号)",
+      "number": "第80号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "令和5年度長崎県一般会計補正予算(第7号)",
+      "number": "第79号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "令和5年度長崎県流域下水道事業会計補正予算(第1号)",
+      "number": "第78号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "令和5年度長崎県港湾施設整備特別会計補正予算(第1号)",
+      "number": "第77号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0511teirei/gian.html",
+      "name": "令和5年度長崎県一般会計補正予算(第6号)",
+      "number": "第76号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0506teirei/gian.html",
+      "name": "長崎県副知事の選任について議会の同意を求めることについて",
+      "number": "第67号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0506teirei/gian.html",
+      "name": "長崎県人事委員会の委員の選任について議会の同意を求めることについて",
+      "number": "第66号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0506teirei/gian.html",
+      "name": "契約の締結について",
+      "number": "第65号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0506teirei/gian.html",
+      "name": "公の施設の指定管理者の指定について",
+      "number": "第64号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0506teirei/gian.html",
+      "name": "契約の締結について",
+      "number": "第63号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0506teirei/gian.html",
+      "name": "権利の放棄について",
+      "number": "第62号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0506teirei/gian.html",
+      "name": "権利の放棄について",
+      "number": "第61号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0506teirei/gian.html",
+      "name": "長崎県畜産関係手数料条例の一部を改正する条例",
+      "number": "第60号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0506teirei/gian.html",
+      "name": "長崎県地方卸売市場長崎魚市場条例の一部を改正する条例",
+      "number": "第59号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0506teirei/gian.html",
+      "name": "長崎県建築関係手数料条例の一部を改正する条例",
+      "number": "第58号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0506teirei/gian.html",
+      "name": "長崎県港湾管理条例の一部を改正する条例",
+      "number": "第57号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0506teirei/gian.html",
+      "name": "長崎県児童福祉施設の設備及び運営の基準に関する条例等の一部を改正する条例",
+      "number": "第56号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0506teirei/gian.html",
+      "name": "長崎県高齢者、障害者等の移動等の円滑化の促進に係る信号機等に関する基準を定める条例の一部を改正する条例",
+      "number": "第55号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0506teirei/gian.html",
+      "name": "長崎県警察関係手数料条例の一部を改正する条例",
+      "number": "第54号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0506teirei/gian.html",
+      "name": "一般職員の特殊勤務手当に関する条例等の一部を改正する条例",
+      "number": "第53号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0506teirei/gian.html",
+      "name": "令和5年度長崎県一般会計補正予算(第3号)",
+      "number": "第52号"
+    },
+    {
+      "source": "https://www.nagasakikengikai.jp/0506teirei/gian.html",
+      "name": "令和5年度長崎県一般会計補正予算(第2号)",
+      "number": "第51号"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和5年11月定例会・議案",
+      "url": "https://www.nagasakikengikai.jp/0511teirei/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和5年6月定例会・議案",
+      "url": "https://www.nagasakikengikai.jp/0506teirei/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和6年6月定例会・議案",
+      "url": "https://www.nagasakikengikai.jp/0606teirei/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和7年11月定例会・議案",
+      "url": "https://www.nagasakikengikai.jp/0711teirei/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和8年3月定例会・議案",
+      "url": "https://www.nagasakikengikai.jp/0803teirei/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和8年6月定例会・議案",
+      "url": "https://www.nagasakikengikai.jp/0806teirei/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和8年9月定例会・議案",
+      "url": "https://www.nagasakikengikai.jp/0809teirei/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和8年11月定例会・議案",
+      "url": "https://www.nagasakikengikai.jp/0811teirei/gian.html"
+    }
+  ]
 }

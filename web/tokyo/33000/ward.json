@@ -68,6 +68,13 @@
       "sequence": 20
     },
     {
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/427895.pdf",
+      "year": 2026,
+      "title": "2026年議会資料・議案",
+      "checked": "2026-12-29",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "岡山県議会-令和7年11月定例会日程・概要等-岡山県ホームページ(議会事務局)",
       "url": "https://www.pref.okayama.lg.jp/site/gikai/1007469.html",
@@ -146,11 +153,66 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 90
+    },
+    {
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/341516.pdf",
+      "year": 2023,
+      "title": "2023年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/359834.pdf",
+      "year": 2023,
+      "title": "令和5年6月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/337503.pdf",
+      "year": 2022,
+      "title": "2022年議会資料・議案",
+      "checked": "2026-12-30",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/337493.pdf",
+      "year": 2022,
+      "title": "令和4年9月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/316354.pdf",
+      "year": 2022,
+      "title": "令和4年5月臨時会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/318427.pdf",
+      "year": 2022,
+      "title": "令和4年6月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "url": "https://www.pref.okayama.lg.jp/page/793517.html",
+      "title": "音声読み上げ用岡山県議会広報紙おかやま県議会だより第30号(令和4年2月定例会で可決された主な議員提出議案、県議会トピックス、みんなで県政に参加しよう!)-岡山県ホームページ(議会事務局)",
+      "topics": "",
+      "checked": "2026-12-29"
     }
   ],
   "bills": [],
-  "guides": [],
-  "checked": "2026-12-27",
+  "guides": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/prefokayama/MinuteSearch.html",
+      "title": "会議録検索（議会が案内する外部サイト）",
+      "parent": "https://www.pref.okayama.lg.jp/site/gikai/"
+    }
+  ],
+  "checked": "2027-01-02",
   "titleIndex": [
     {
       "name": "海区漁業調整委員会委員の任命同意について",
@@ -698,6 +760,11 @@
       "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
     },
     {
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/427895.pdf",
+      "name": "岡山県美作ラグビー・サッカー場の指定管理者の指定について",
+      "number": "議第136号"
+    },
+    {
       "name": "教育委員会委員の任命同意について",
       "number": "議第173号",
       "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
@@ -1023,6 +1090,11 @@
       "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
     },
     {
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf",
+      "name": "海区漁業調整委員会委員の任命同意について",
+      "number": "議第113号"
+    },
+    {
       "name": "教育委員会委員の任命同意について",
       "number": "議第112号",
       "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
@@ -1206,6 +1278,11 @@
       "name": "岡山県子ども・福祉関係手数料徴収条例の一部を改正する条例",
       "number": "議第71号",
       "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf",
+      "name": "児童福祉法に基づく指定通所支援の事業等の人員、設備及び運営の基準等を定める条例の一部を改正する条例",
+      "number": "議第57号"
     },
     {
       "name": "岡山県ふぐ処理等規制条例の一部を改正する条例",
@@ -2421,6 +2498,134 @@
       "name": "令和5年度岡山県一般会計補正予算(第3号)",
       "number": "議第67号",
       "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/354290.pdf"
+    },
+    {
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/354290.pdf",
+      "name": "防災・減災、国土強靱化のさらなる推進を求める意見書案",
+      "number": "発議第4号"
+    },
+    {
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/341516.pdf",
+      "name": "控訴の提起について",
+      "number": "議第135号"
+    },
+    {
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/341516.pdf",
+      "name": "令和4年度岡山県国民健康保険事業特別会計補正予算(第2号)",
+      "number": "議第117号"
+    },
+    {
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/341516.pdf",
+      "name": "児童福祉法に基づく指定障害児入所施設等の人員、設備及び運営の基準等を定める条例の一部を改正する条例",
+      "number": "議第36号"
+    },
+    {
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/341516.pdf",
+      "name": "令和5年度岡山県流域下水道事業会計予算",
+      "number": "議第18号"
+    },
+    {
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/359834.pdf",
+      "name": "森林環境譲与税の譲与基準の見直しを求める意見書案",
+      "number": "発議第2号"
+    },
+    {
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/337503.pdf",
+      "name": "岡山武道館条例の一部を改正する条例",
+      "number": "議第102号"
+    },
+    {
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/337503.pdf",
+      "name": "岡山県議会の保有する個人情報の保護に関する条例案",
+      "number": "発議第8号"
+    },
+    {
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/337493.pdf",
+      "name": "台湾の世界保健機関(WHO)へのオブザーバー参加を求める意見書案",
+      "number": "発議第6号"
+    },
+    {
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/337493.pdf",
+      "name": "私学助成制度の堅持及び充実強化に関する意見書案",
+      "number": "発議第3号"
+    },
+    {
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/318427.pdf",
+      "name": "JRローカル線の維持・存続を求める意見書案",
+      "number": "発議第2号"
+    },
+    {
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/316354.pdf",
+      "name": "監査委員の選任同意について",
+      "number": "急議第1号"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和5年6月定例会・議案",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/359834.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "岡山県議会-令和5年9月定例会日程・概要等-岡山県ホームページ(議会事務局) 提出議案及び議決結果[PDFファイル/79KB]",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/354290.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和4年6月定例会・議案",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/318427.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和4年5月臨時会・議案",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/316354.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2022年議会資料・議案",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/337503.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和4年9月定例会・議案",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/337493.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2023年議会資料・議案",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/341516.pdf"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "過去年の補完",
+      "title": "2022年議会資料・議案",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/337503.pdf"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "過去年の補完",
+      "title": "令和7年2月定例会 提出議案及び議決結果[PDFファイル/213KB]",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "議案・結果追加",
+      "title": "2026年議会資料・議案",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/427895.pdf"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "公式資料追加",
+      "title": "音声読み上げ用岡山県議会広報紙おかやま県議会だより第30号(令和4年2月定例会で可決された主な議員提出議案、県議会トピックス、みんなで県政に参加しよう!)-岡山県ホームページ(議会事務局)",
+      "url": "https://www.pref.okayama.lg.jp/page/793517.html"
     }
   ]
 }

@@ -66,6 +66,13 @@
       "topics": ""
     },
     {
+      "url": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0806.html",
+      "year": 2026,
+      "title": "2026年本会議資料・議案",
+      "checked": "2026-12-30",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "令和7年(採決結果)-本会議の情報-福岡県議会公式ホームページ",
       "url": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/list49-208.html",
@@ -77,6 +84,20 @@
       "title": "令和7年(提出議案件名)-本会議の情報-福岡県議会公式ホームページ",
       "url": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/list43-205.html",
       "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "url": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0704.html",
+      "year": 2025,
+      "title": "令和7年4月臨時会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0706.html",
+      "year": 2025,
+      "title": "令和7年6月定例会・議案",
+      "checked": "2027-01-02",
       "topics": ""
     },
     {
@@ -94,6 +115,13 @@
       "topics": ""
     },
     {
+      "url": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0602.html",
+      "year": 2024,
+      "title": "令和6年2月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
       "year": 2023,
       "title": "令和5年(採決結果)-本会議の情報-福岡県議会公式ホームページ",
       "url": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/list49-132.html",
@@ -106,9 +134,187 @@
       "url": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/list49-133.html",
       "checked": "2026-12-27",
       "topics": ""
+    },
+    {
+      "url": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0402.html",
+      "year": 2022,
+      "title": "2022年本会議資料・議案",
+      "checked": "2026-12-30",
+      "topics": ""
+    },
+    {
+      "url": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/saiketsu-0409.html",
+      "year": 2022,
+      "title": "2022年本会議資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0412.html",
+      "year": 2022,
+      "title": "令和4年12月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/saiketsu-0406.html",
+      "year": 2022,
+      "title": "令和4年6月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
     }
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27"
+  "checked": "2027-01-02",
+  "titleIndex": [
+    {
+      "source": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0812.html",
+      "name": "福岡県議会議員の期末手当の特例に関する条例の制定について",
+      "number": "議員提出第7号議案"
+    },
+    {
+      "source": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0809.html",
+      "name": "福岡県職員に対する不当な要求等を防止することにより県民の利益を守るための条例の制定について第180号議案知事の給料の特例に関する条例の制定について",
+      "number": "第179号議案"
+    },
+    {
+      "source": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0809.html",
+      "name": "議会役職の選任に係る金銭授受及び海外活動に係る目的及び費用に関する地方自治法第100条第1項の規定に基づく調査特別委員会の設置について第5号議案福岡県議会議員の政治倫理に関する条例の制定について第6号議案福岡県議会議員の定数並びに選挙区及び各選挙区において選挙すべき議員の数に関する条例の一部を改正する条例の制定について",
+      "number": "議員提出第4号議案"
+    },
+    {
+      "source": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0809.html",
+      "name": "地方自治法第100条の2の規定に基づく専門的知見の活用についての議決内容の一部変更について",
+      "number": "議員提出第3号議案"
+    },
+    {
+      "source": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0808.html",
+      "name": "地方自治法第100条の2の規定に基づく専門的知見の活用について",
+      "number": "議員提出第2号議案"
+    },
+    {
+      "source": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0806.html",
+      "name": "監査委員の選任について",
+      "number": "第121号議案"
+    },
+    {
+      "source": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0806.html",
+      "name": "令和8年度福岡県一般会計補正予算(第1号)",
+      "number": "第120号議案"
+    },
+    {
+      "source": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0706.html",
+      "name": "令和7年度福岡県一般会計補正予算(第1号)について",
+      "number": "第126号議案"
+    },
+    {
+      "source": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0704.html",
+      "name": "副知事の選任について",
+      "number": "第80号議案"
+    },
+    {
+      "source": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0602.html",
+      "name": "福岡県における性暴力を根絶し、性被害から県民等を守るための条例の一部を改正する条例の制定について",
+      "number": "議員提出第1号議案"
+    },
+    {
+      "source": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0402.html",
+      "name": "令和3年度福岡県一般会計補正予算(第23号)",
+      "number": "第87号議案"
+    },
+    {
+      "source": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0402.html",
+      "name": "令和3年度福岡県一般会計補正予算(第22号)",
+      "number": "第86号議案"
+    },
+    {
+      "source": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0412.html",
+      "name": "福岡県議会の保有する個人情報の保護に関する条例の制定について",
+      "number": "議員提出第8号議案"
+    },
+    {
+      "source": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/saiketsu-0409.html",
+      "name": "環境と人と動物のより良い関係づくり等福岡県におけるワンヘルスの実践促進に関する条例の制定について",
+      "number": "第7号議案"
+    },
+    {
+      "source": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/saiketsu-0409.html",
+      "name": "福岡県議会議員の定数並びに選挙区及び各選挙区において選挙すべき議員の数に関する条例の一部を改正する条例の制定について",
+      "number": "議員提出第6号議案"
+    },
+    {
+      "source": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/saiketsu-0406.html",
+      "name": "福岡県における議会関係ハラスメントを根絶するための条例の制定について",
+      "number": "議員提出第5号議案"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和4年6月定例会・議案",
+      "url": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/saiketsu-0406.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和6年2月定例会・議案",
+      "url": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0602.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和4年12月定例会・議案",
+      "url": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0412.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和7年6月定例会・議案",
+      "url": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0706.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和7年4月臨時会・議案",
+      "url": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0704.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和8年8月臨時会の提出議案件名-福岡県議会公式ホームページ",
+      "url": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0808.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和8年9月定例会の提出議案件名-福岡県議会公式ホームページ",
+      "url": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0809.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和8年12月定例会の提出議案件名-福岡県議会公式ホームページ",
+      "url": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0812.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2022年本会議資料・議案",
+      "url": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/saiketsu-0409.html"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "議案・結果追加",
+      "title": "2026年本会議資料・議案",
+      "url": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0806.html"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "過去年の補完",
+      "title": "2022年本会議資料・議案",
+      "url": "https://www.gikai.pref.fukuoka.lg.jp/site/honkaigi/gian-0402.html"
+    }
+  ]
 }

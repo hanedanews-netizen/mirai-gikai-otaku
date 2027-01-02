@@ -116,6 +116,20 @@
       "sequence": 90
     },
     {
+      "url": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "year": 2023,
+      "title": "令和5年6月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "year": 2023,
+      "title": "令和5年2月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "提出議案等第386回県議会(令和4年11月定例会)-宮城県議会",
       "url": "https://www.pref.miyagi.jp/site/kengikai/gian386.html",
@@ -158,7 +172,7 @@
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27",
+  "checked": "2027-01-02",
   "titleIndex": [
     {
       "name": "義務教育諸学校等の教育職員の給与等の特別措置に関する条例の一部を改正する条例",
@@ -189,6 +203,26 @@
       "name": "令和8年度宮城県一般会計補正予算",
       "number": "179",
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian402.html"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian402.html",
+      "name": "工事請負変更契約の締結について(都市計画道路小池石生線末広町道路改築工事)",
+      "number": "178"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian402.html",
+      "name": "工事請負変更契約の締結について(川内沢ダム管理用制御処理設備等工事)",
+      "number": "177"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian402.html",
+      "name": "工事請負契約の締結について(宮城県立聴覚支援学校校舎等改築電気工事)",
+      "number": "176"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian402.html",
+      "name": "工事請負契約の締結について(宮城県立聴覚支援学校校舎等改築工事)",
+      "number": "175"
     },
     {
       "name": "地方独立行政法人宮城県立病院機構が達成すべき業務運営に関する目標を定めることについて",
@@ -316,6 +350,31 @@
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian401.html"
     },
     {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian401.html",
+      "name": "工事請負変更契約の締結について(漆沢ダム法面災害復旧工事)",
+      "number": "131"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian401.html",
+      "name": "工事請負契約の締結について(宮城県築館高等学校第一グラウンド整備工事)",
+      "number": "130"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian401.html",
+      "name": "工事請負契約の締結について(一般国道286号支倉2号トンネル(仮称)工事)",
+      "number": "129"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian401.html",
+      "name": "工事請負契約の締結について(気仙沼漁港岸壁整備工事(その2))",
+      "number": "128"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian401.html",
+      "name": "工事請負契約の締結について((仮称)高等技術専門校7号館新築工事)",
+      "number": "127"
+    },
+    {
       "name": "流域下水道の構造及び終末処理場の維持管理の基準を定める条例の一部を改正する条例",
       "number": "126",
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian401.html"
@@ -391,6 +450,551 @@
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian401.html"
     },
     {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian400.html",
+      "name": "収用委員会委員の任命につき同意を求めることについて",
+      "number": "118"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian400.html",
+      "name": "公安委員会委員の任命につき同意を求めることについて",
+      "number": "117"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian400.html",
+      "name": "人事委員会委員の選任につき同意を求めることについて",
+      "number": "116"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian400.html",
+      "name": "専決処分の承認を求めることについて(令和7年度宮城県一般会計補正予算)",
+      "number": "115"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian400.html",
+      "name": "専決処分の承認を求めることについて(宮城県県税条例等の一部を改正する条例)",
+      "number": "114"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian400.html",
+      "name": "工事請負変更契約の締結について(宮城県築館高等学校新第二グラウンド整備工事)",
+      "number": "113"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian400.html",
+      "name": "工事請負変更契約の締結について(主要地方道女川牡鹿線大谷川浜小積浜トンネル(仮称)工事)",
+      "number": "112"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian400.html",
+      "name": "工事請負変更契約の締結について((仮称)高等技術専門校1・2号館新築工事)",
+      "number": "111"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian400.html",
+      "name": "和解について",
+      "number": "109"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian400.html",
+      "name": "訴えの提起について",
+      "number": "108"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian400.html",
+      "name": "就学前の子どもに関する教育、保育等の総合的な提供の推進に関する法律施行条例等の一部を改正する条例",
+      "number": "107"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian400.html",
+      "name": "行政手続における特定の個人を識別するための番号の利用等に関する法律施行条例の一部を改正する条例",
+      "number": "106"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian400.html",
+      "name": "地方活力向上地域における県税の課税免除等に関する条例の一部を改正する条例",
+      "number": "105"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian400.html",
+      "name": "特定復興産業集積区域における県税の課税免除に関する条例の一部を改正する条例",
+      "number": "104"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian400.html",
+      "name": "県税減免条例の一部を改正する条例",
+      "number": "103"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian400.html",
+      "name": "宮城県県税条例の一部を改正する条例",
+      "number": "102"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian400.html",
+      "name": "知事等の損害賠償責任の一部免責に関する条例の一部を改正する条例",
+      "number": "101"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian400.html",
+      "name": "令和8年度宮城県一般会計補正予算",
+      "number": "100"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "教育委員会教育長の任命につき同意を求めることについて",
+      "number": "99"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和7年度宮城県一般会計補正予算",
+      "number": "98"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和7年度市町村受益負担金について",
+      "number": "97"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "工事請負変更契約の締結について(大崎地区(東部ブロック)職業教育拠点校(仮称)校舎等新築工事)",
+      "number": "92"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "工事請負変更契約の締結について(宮城県築館高等学校新第二グラウンド整備工事)",
+      "number": "91"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "工事請負変更契約の締結について(都市計画道路小池石生線末広町道路改築工事)",
+      "number": "90"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "工事請負変更契約の締結について(川内沢ダム管理用制御処理設備等工事)",
+      "number": "89"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "工事請負変更契約の締結について(旧笊川排水機場機械設備工事)",
+      "number": "88"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "工事請負変更契約の締結について(渋井川排水機場建設工事)",
+      "number": "87"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "工事請負変更契約の締結について(漆沢ダム法面災害復旧工事)",
+      "number": "86"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "工事請負変更契約の締結について(川内沢ダム本体築造工事)",
+      "number": "85"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "工事請負変更契約の締結について(仙台高等技術専門校本館等解体工事)",
+      "number": "84"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "工事請負変更契約の締結について((仮称)高等技術専門校1・2号館新築工事)",
+      "number": "83"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "工事請負契約の締結について((仮称)高等技術専門校4号館新築工事)",
+      "number": "82"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "工事請負契約の締結について((仮称)高等技術専門校本館・3号館新築工事)",
+      "number": "81"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "あっせんの申立てについて",
+      "number": "80"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "和解及び損害賠償の額の決定について",
+      "number": "79"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "和解及び損害賠償の額の決定について",
+      "number": "78"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "緊急雇用創出事業臨時特例基金条例の一部を改正する条例",
+      "number": "77"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "一時保護施設の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "76"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "事務処理の特例に関する条例の一部を改正する条例の一部を改正する条例",
+      "number": "75"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "高等学校等教育改革推進基金条例",
+      "number": "74"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和7年度宮城県流域下水道事業会計補正予算",
+      "number": "73"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和7年度宮城県地域整備事業会計補正予算",
+      "number": "72"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和7年度宮城県工業用水道事業会計補正予算",
+      "number": "71"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和7年度宮城県水道用水供給事業会計補正予算",
+      "number": "70"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和7年度宮城県港湾整備事業特別会計補正予算",
+      "number": "69"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和7年度宮城県土地取得特別会計補正予算",
+      "number": "68"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和7年度宮城県県有林特別会計補正予算",
+      "number": "67"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和7年度宮城県林業・木材産業改善資金特別会計補正予算",
+      "number": "66"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和7年度宮城県沿岸漁業改善資金特別会計補正予算",
+      "number": "65"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和7年度宮城県農業改良資金特別会計補正予算",
+      "number": "64"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和7年度宮城県中小企業高度化資金特別会計補正予算",
+      "number": "63"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和7年度宮城県国民健康保険特別会計補正予算",
+      "number": "62"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和7年度宮城県母子父子寡婦福祉資金特別会計補正予算",
+      "number": "61"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和7年度宮城県公債費特別会計補正予算",
+      "number": "60"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和7年度宮城県一般会計補正予算",
+      "number": "59"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "専決処分の承認を求めることについて(令和7年度宮城県一般会計補正予算)",
+      "number": "58"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "専決処分の承認を求めることについて(選挙長等の報酬及び費用弁償条例の一部を改正する条例)",
+      "number": "57"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和8年度市町村受益負担金について",
+      "number": "56"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "地方独立行政法人宮城県立こども病院が作成した業務運営に関する目標を達成するための計画の認可について",
+      "number": "55"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "包括外部監査契約の締結について",
+      "number": "54"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "水産業の振興に関する基本的な計画の変更について",
+      "number": "53"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "おおむね10年を期間とする食、農業及び農村の振興に関する基本的な計画の変更について",
+      "number": "52"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "青少年の健全な育成に関する基本計画の策定について",
+      "number": "51"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "安全・安心まちづくりに関する基本計画の策定について",
+      "number": "50"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "民間非営利活動の促進に関する基本的な計画の策定について",
+      "number": "49"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "男女共同参画の推進に関する基本的な計画の策定について",
+      "number": "48"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "文化芸術振興ビジョンの策定について",
+      "number": "47"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "食の安全安心の確保に関する基本的な計画の策定について",
+      "number": "45"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "歴史博物館条例の一部を改正する条例",
+      "number": "43"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "美術館条例の一部を改正する条例",
+      "number": "42"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "県立学校条例の一部を改正する条例",
+      "number": "41"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "学校職員の勤務時間、休暇等に関する条例の一部を改正する条例",
+      "number": "40"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "宮城県建築審査会条例の一部を改正する条例",
+      "number": "39"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "道路占用料等条例の一部を改正する条例",
+      "number": "38"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "国民健康保険法に基づく国民健康保険事業費納付金の徴収に関する条例の一部を改正する条例",
+      "number": "37"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行条例の一部を改正する条例",
+      "number": "36"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "福祉型障害児入所施設条例の一部を改正する条例",
+      "number": "35"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "障害者体育施設条例の一部を改正する条例",
+      "number": "34"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "化製場等に関する法律施行条例の一部を改正する条例",
+      "number": "33"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "食品衛生法施行条例の一部を改正する条例",
+      "number": "32"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "みやぎ食の安全安心推進条例の一部を改正する条例",
+      "number": "31"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "手数料条例の一部を改正する条例",
+      "number": "30"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "各種使用料及び手数料並びに各種利用料金の基準額等の改定等に関する条例",
+      "number": "29"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "公益認定等委員会条例の一部を改正する条例",
+      "number": "28"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "情報公開条例の一部を改正する条例",
+      "number": "27"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "行政手続条例の一部を改正する条例",
+      "number": "26"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "宮城県公告式条例の一部を改正する条例",
+      "number": "25"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "公文書館条例の一部を改正する条例",
+      "number": "24"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "number": "23"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "職員の勤務時間、休暇等に関する条例の一部を改正する条例",
+      "number": "22"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "職員の育児休業等に関する条例の一部を改正する条例",
+      "number": "21"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "県議会等に出頭した関係人等に対する実費弁償に関する条例の一部を改正する条例",
+      "number": "20"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "number": "19"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "職員定数条例の一部を改正する条例",
+      "number": "18"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "宮城県立劇場条例",
+      "number": "17"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "地域未来基金条例",
+      "number": "16"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和8年度宮城県流域下水道事業会計予算",
+      "number": "15"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和8年度宮城県地域整備事業会計予算",
+      "number": "14"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和8年度宮城県工業用水道事業会計予算",
+      "number": "13"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和8年度宮城県水道用水供給事業会計予算",
+      "number": "12"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和8年度宮城県港湾整備事業特別会計予算",
+      "number": "11"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和8年度宮城県土地取得特別会計予算",
+      "number": "10"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和8年度宮城県県有林特別会計予算",
+      "number": "9"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和8年度宮城県林業・木材産業改善資金特別会計予算",
+      "number": "8"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和8年度宮城県沿岸漁業改善資金特別会計予算",
+      "number": "7"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和8年度宮城県農業改良資金特別会計予算",
+      "number": "6"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和8年度宮城県中小企業高度化資金特別会計予算",
+      "number": "5"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和8年度宮城県国民健康保険特別会計予算",
+      "number": "4"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian399.html",
+      "name": "令和8年度宮城県公債費特別会計予算",
+      "number": "2"
+    },
+    {
       "name": "義務教育諸学校等の教育職員の給与等の特別措置に関する条例の一部を改正する条例",
       "number": "175",
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian398.html"
@@ -424,6 +1028,61 @@
       "name": "令和7年度宮城県一般会計補正予算",
       "number": "169",
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian398.html"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian398.html",
+      "name": "工事請負変更契約の締結について(宮城県岩沼警察署庁舎改築工事)",
+      "number": "168"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian398.html",
+      "name": "工事請負変更契約の締結について(宮城県美術館改修空調工事)",
+      "number": "167"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian398.html",
+      "name": "工事請負変更契約の締結について(宮城県美術館改修工事)",
+      "number": "166"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian398.html",
+      "name": "工事請負変更契約の締結について(名蓋川護岸等災害復旧工事(その3))",
+      "number": "165"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian398.html",
+      "name": "工事請負変更契約の締結について(名蓋川護岸等災害復旧工事(その2))",
+      "number": "164"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian398.html",
+      "name": "工事請負変更契約の締結について(名蓋川護岸等災害復旧工事(その1))",
+      "number": "163"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian398.html",
+      "name": "工事請負変更契約の締結について(主要地方道女川牡鹿線大谷川浜小積浜トンネル(仮称)工事)",
+      "number": "162"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian398.html",
+      "name": "工事請負変更契約の締結について(主要地方道気仙沼唐桑線本町道路改築工事(その2))",
+      "number": "161"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian398.html",
+      "name": "工事請負変更契約の締結について((仮称)高等技術専門校5号館改修工事)",
+      "number": "160"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian398.html",
+      "name": "工事請負契約の締結について(宮城県松島高等学校校舎等改築工事)",
+      "number": "159"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian398.html",
+      "name": "工事請負契約の締結について(気仙沼漁港岸壁整備工事)",
+      "number": "158"
     },
     {
       "name": "地方独立行政法人宮城県立こども病院が達成すべき業務運営に関する目標を定めることについて",
@@ -551,6 +1210,46 @@
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian397.html"
     },
     {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian397.html",
+      "name": "工事請負変更契約の締結について(宮城県立視覚支援学校校舎等改築工事)",
+      "number": "122"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian397.html",
+      "name": "工事請負変更契約の締結について(宮城県迫桜高等学校校舎等改修工事)",
+      "number": "121"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian397.html",
+      "name": "工事請負変更契約の締結について(宮城県佐沼高等学校校舎等改築工事(その1))",
+      "number": "120"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian397.html",
+      "name": "工事請負変更契約の締結について(旧笊川排水機場機械設備工事)",
+      "number": "119"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian397.html",
+      "name": "工事請負変更契約の締結について(旧笊川排水機場建設工事)",
+      "number": "118"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian397.html",
+      "name": "工事請負契約の締結について(県民会館・NPOプラザ複合施設(仮称)新築空調工事)",
+      "number": "117"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian397.html",
+      "name": "工事請負契約の締結について(県民会館・NPOプラザ複合施設(仮称)新築衛生工事)",
+      "number": "116"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian397.html",
+      "name": "工事請負契約の締結について(県民会館・NPOプラザ複合施設(仮称)新築電気工事)",
+      "number": "115"
+    },
+    {
       "name": "公立大学法人宮城大学の定款変更について",
       "number": "113",
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian397.html"
@@ -624,6 +1323,26 @@
       "name": "令和7年度宮城県一般会計補正予算",
       "number": "101",
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian396.html"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian396.html",
+      "name": "専決処分の承認を求めることについて(令和6年度宮城県一般会計補正予算)",
+      "number": "100"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian396.html",
+      "name": "専決処分の承認を求めることについて(宮城県県税条例等の一部を改正する条例)",
+      "number": "99"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian396.html",
+      "name": "工事請負契約の締結について(県民会館・NPOプラザ複合施設(仮称)新築舞台機構等工事)",
+      "number": "98"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian396.html",
+      "name": "工事請負契約の締結について(県民会館・NPOプラザ複合施設(仮称)新築工事)",
+      "number": "97"
     },
     {
       "name": "公安委員会関係手数料条例の一部を改正する条例",
@@ -754,6 +1473,41 @@
       "name": "令和6年度市町村受益負担金について",
       "number": "73",
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian395.html"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian395.html",
+      "name": "工事請負変更契約の締結について(宮城県美術館改修工事)",
+      "number": "72"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian395.html",
+      "name": "工事請負変更契約の締結について(渋井川排水機場建設工事)",
+      "number": "71"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian395.html",
+      "name": "工事請負変更契約の締結について(川内沢ダム本体築造工事)",
+      "number": "70"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian395.html",
+      "name": "工事請負変更契約の締結について(宮城県仙台家畜保健衛生所改築工事)",
+      "number": "69"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian395.html",
+      "name": "工事請負契約の締結について(七北田ダム小水力発電設備工事)",
+      "number": "68"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian395.html",
+      "name": "工事請負契約の締結について(主要地方道石巻鮎川線万石橋橋梁耐震補強(下部工)工事)",
+      "number": "67"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian395.html",
+      "name": "工事請負契約の締結について(宮城県地域衛星通信ネットワーク改修工事)",
+      "number": "66"
     },
     {
       "name": "学校職員の勤務時間、休暇等に関する条例の一部を改正する条例",
@@ -1186,6 +1940,46 @@
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian394.html"
     },
     {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian394.html",
+      "name": "工事請負変更契約の締結について(主要地方道気仙沼唐桑線本町道路改築工事(その2))",
+      "number": "170"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian394.html",
+      "name": "工事請負変更契約の締結について(漆沢ダム法面災害復旧工事)",
+      "number": "169"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian394.html",
+      "name": "工事請負契約の締結について(大崎地区(東部ブロック)職業教育拠点校(仮称)校舎新築空調工事)",
+      "number": "168"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian394.html",
+      "name": "工事請負契約の締結について(大崎地区(東部ブロック)職業教育拠点校(仮称)校舎新築電気工事)",
+      "number": "167"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian394.html",
+      "name": "工事請負契約の締結について(大崎地区(東部ブロック)職業教育拠点校(仮称)校舎等新築工事)",
+      "number": "166"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian394.html",
+      "name": "工事請負契約の締結について(宮城県築館高等学校新第二グラウンド整備工事)",
+      "number": "165"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian394.html",
+      "name": "工事請負契約の締結について((仮称)高等技術専門校1・2号館新築工事)",
+      "number": "164"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian394.html",
+      "name": "工事委託契約の締結について(一般国道349号小坂地区道路改築工事)",
+      "number": "163"
+    },
+    {
       "name": "宮城県道路公社による有料道路事業の実施の変更に関し同意することについて",
       "number": "162",
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian394.html"
@@ -1301,6 +2095,26 @@
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian393.html"
     },
     {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian393.html",
+      "name": "工事請負変更契約の締結について(渋井川水門新築工事)",
+      "number": "133"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian393.html",
+      "name": "工事請負変更契約の締結について(女川町道女川出島線出島大橋(仮称)新設工事)",
+      "number": "132"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian393.html",
+      "name": "工事請負契約の締結について(都市計画道路小池石生線末広町道路改築工事)",
+      "number": "131"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian393.html",
+      "name": "工事請負契約の締結について(川内沢ダム管理用制御処理設備等工事)",
+      "number": "130"
+    },
+    {
       "name": "警察署の名称、位置及び管轄区域に関する条例及び警察署協議会条例の一部を改正する条例",
       "number": "127",
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian393.html"
@@ -1341,6 +2155,11 @@
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian393.html"
     },
     {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian393.html",
+      "name": "宿泊税条例",
+      "number": "119"
+    },
+    {
       "name": "令和6年度宮城県一般会計補正予算",
       "number": "118",
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian393.html"
@@ -1379,6 +2198,26 @@
       "name": "副知事の選任につき同意を求めることについて",
       "number": "115",
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian392.html"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian392.html",
+      "name": "専決処分の承認を求めることについて(令和5年度宮城県一般会計補正予算)",
+      "number": "114"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian392.html",
+      "name": "専決処分の承認を求めることについて(宮城県県税条例の一部を改正する条例)",
+      "number": "113"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian392.html",
+      "name": "工事請負変更契約の締結について(宮城県総合運動公園スタジアム災害復旧工事)",
+      "number": "112"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian392.html",
+      "name": "工事委託変更契約の締結について(主要地方道築館登米線萩沢道路改築工事)",
+      "number": "111"
     },
     {
       "name": "訴えの提起について",
@@ -1494,6 +2333,71 @@
       "name": "令和5年度市町村受益負担金について",
       "number": "90",
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian391.html"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian391.html",
+      "name": "工事請負変更契約の締結について(川内沢ダム本体築造工事)",
+      "number": "87"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian391.html",
+      "name": "工事請負変更契約の締結について(渋井川水門新築工事)",
+      "number": "86"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian391.html",
+      "name": "工事請負変更契約の締結について(荒川護岸等改良工事)",
+      "number": "85"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian391.html",
+      "name": "工事請負変更契約の締結について(宮城県船形の郷管理棟等改築等工事)",
+      "number": "84"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian391.html",
+      "name": "工事請負変更契約の締結について(宮城県総合運動公園スタジアム災害復旧工事)",
+      "number": "83"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian391.html",
+      "name": "工事請負契約の締結について(宮城県立視覚支援学校校舎等改築工事)",
+      "number": "82"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian391.html",
+      "name": "工事請負契約の締結について(宮城県迫桜高等学校校舎等改修工事)",
+      "number": "81"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian391.html",
+      "name": "工事請負契約の締結について(旧笊川排水機場機械設備工事)",
+      "number": "80"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian391.html",
+      "name": "工事請負契約の締結について(名蓋川護岸等災害復旧工事(その3))",
+      "number": "79"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian391.html",
+      "name": "工事請負契約の締結について(名蓋川護岸等災害復旧工事(その2))",
+      "number": "78"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian391.html",
+      "name": "工事請負契約の締結について(名蓋川護岸等災害復旧工事(その1))",
+      "number": "77"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian391.html",
+      "name": "工事請負契約の締結について(渋井川排水機場機械設備工事)",
+      "number": "76"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian391.html",
+      "name": "工事請負契約の締結について(一般国道286号支倉3号橋(仮称)新設(上部工)工事)",
+      "number": "75"
     },
     {
       "name": "指定介護療養型医療施設の人員、設備及び運営に関する基準を定める条例を廃止する条例",
@@ -1896,6 +2800,221 @@
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian391.html"
     },
     {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "特別職の職員の給与並びに旅費及び費用弁償に関する条例の一部を改正する条例",
+      "number": "議案181"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "職員の給与に関する条例等の一部を改正する条例",
+      "number": "議案180"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "職員の育児休業等に関する条例の一部を改正する条例",
+      "number": "議案179"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "number": "議案178"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "監査委員の選任につき同意を求めることについて",
+      "number": "議案177"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "令和5年度宮城県一般会計補正予算",
+      "number": "議案176"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "工事請負変更契約の締結について(仙台南部地区特別支援学校(仮称)校舎等新築工事)",
+      "number": "議案175"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "工事請負変更契約の締結について(宮城県宮城第一高等学校校舎等改築工事(その3))",
+      "number": "議案174"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "工事請負変更契約の締結について(吉田川護岸等改良工事)",
+      "number": "議案173"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "工事請負契約の締結について(宮城県岩沼警察署庁舎改築工事)",
+      "number": "議案172"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "工事請負契約の締結について(宮城県佐沼高等学校校舎等改築工事(その2))",
+      "number": "議案171"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "工事請負契約の締結について(宮城県佐沼高等学校校舎等改築工事(その1))",
+      "number": "議案170"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "工事請負契約の締結について(旧笊川排水機場建設工事)",
+      "number": "議案169"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "工事請負契約の締結について(渋井川排水機場建設工事)",
+      "number": "議案168"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "工事請負契約の締結について(主要地方道女川牡鹿線大谷川浜小積浜トンネル(仮称)工事)",
+      "number": "議案167"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "工事請負契約の締結について(宮城県仙台家畜保健衛生所改築工事)",
+      "number": "議案166"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "指定管理者の指定について(北上川下流流域下水道、北上川下流東部流域下水道及び迫川流域下水道)",
+      "number": "議案165"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "指定管理者の指定について(矢本海浜緑地)",
+      "number": "議案164"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "指定管理者の指定について(宮城県岩出山牧場)",
+      "number": "議案163"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "指定管理者の指定について(みやぎ産業交流センター)",
+      "number": "議案162"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "指定管理者の指定について(宮城県視覚障害者情報センター)",
+      "number": "議案161"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "指定管理者の指定について(宮城県障害者総合体育センター)",
+      "number": "議案160"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "指定管理者の指定について(宮城県障害者福祉センター)",
+      "number": "議案159"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "指定管理者の指定について(宮城県介護研修センター及び宮城県船形の郷)",
+      "number": "議案158"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "指定管理者の指定について(みやぎハートフルセンター)",
+      "number": "議案157"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "指定管理者の指定について(宮城県慶長使節船ミュージアム)",
+      "number": "議案156"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "指定管理者の指定について(宮城県民会館)",
+      "number": "議案155"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "指定管理者の指定について(宮城県伊豆沼・内沼サンクチュアリセンター)",
+      "number": "議案154"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "指定管理者の指定について(宮城県ライフル射撃場)",
+      "number": "議案153"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "当せん金付証票の発売限度額について",
+      "number": "議案152"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "病院及び診療所の人員及び施設に関する基準等を定める条例の一部を改正する条例",
+      "number": "議案151"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "慶長使節船ミュージアム条例の一部を改正する条例",
+      "number": "議案150"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "宮城県地域と共生する再生可能エネルギー等・省エネルギー促進条例の一部を改正する条例",
+      "number": "議案149"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "住民基本台帳法施行条例の一部を改正する条例",
+      "number": "議案148"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "事務処理の特例に関する条例の一部を改正する条例",
+      "number": "議案147"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "宮城県県税条例の一部を改正する条例",
+      "number": "議案146"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "手数料条例の一部を改正する条例",
+      "number": "議案145"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+      "number": "議案144"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "令和5年度宮城県流域下水道事業会計補正予算",
+      "number": "議案143"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "令和5年度宮城県一般会計補正予算",
+      "number": "議案142"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "医療・介護・障害福祉分野における処遇改善等を求める意見書",
+      "number": "議案16"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "教員の奨学金返還減免を求める意見書",
+      "number": "議案15"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian390.html",
+      "name": "県議会議員の議員報酬等に関する条例の一部を改正する条例",
+      "number": "議案9"
+    },
+    {
       "name": "令和4年度宮城県流域下水道事業会計未処分利益剰余金の処分について",
       "number": "141",
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian389.html"
@@ -1939,6 +3058,56 @@
       "name": "教育委員会委員の任命につき同意を求めることについて",
       "number": "133",
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian389.html"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian389.html",
+      "name": "工事請負変更契約の締結について(仙台南部地区特別支援学校(仮称)校舎等新築工事)",
+      "number": "132"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian389.html",
+      "name": "工事請負変更契約の締結について(宮城県宮城第一高等学校校舎等改築工事(その2))",
+      "number": "131"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian389.html",
+      "name": "工事請負変更契約の締結について(宮城県宮城第一高等学校校舎等改築工事(その1))",
+      "number": "130"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian389.html",
+      "name": "工事請負変更契約の締結について(女川町道女川出島線出島大橋(仮称)新設工事)",
+      "number": "129"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian389.html",
+      "name": "工事請負契約の締結について(宮城県美術館改修空調工事)",
+      "number": "128"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian389.html",
+      "name": "工事請負契約の締結について(宮城県美術館改修電気工事)",
+      "number": "127"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian389.html",
+      "name": "工事請負契約の締結について(宮城県美術館改修工事)",
+      "number": "126"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian389.html",
+      "name": "工事請負契約の締結について(川内沢ダム放流設備等工事)",
+      "number": "125"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian389.html",
+      "name": "工事請負契約の締結について(主要地方道気仙沼唐桑線本町道路改築工事(その2))",
+      "number": "124"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian389.html",
+      "name": "工事請負契約の締結について(志田谷地排水機場機械設備補修工事)",
+      "number": "123"
     },
     {
       "name": "県立学校条例の一部を改正する条例",
@@ -2021,6 +3190,536 @@
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian389.html"
     },
     {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "和解について",
+      "number": "議案109"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "収用委員会委員の任命につき同意を求めることについて",
+      "number": "議案108"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "公安委員会委員の任命につき同意を求めることについて",
+      "number": "議案107"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "人事委員会委員の選任につき同意を求めることについて",
+      "number": "議案106"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "専決処分の承認を求めることについて(令和4年度宮城県一般会計補正予算)",
+      "number": "議案105"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "専決処分の承認を求めることについて(宮城県県税条例の一部を改正する条例)",
+      "number": "議案104"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "工事請負変更契約の締結について(仙台塩釜港塩釜港区防潮堤改良工事)",
+      "number": "議案103"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "和解について",
+      "number": "議案102"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "高齢者、障害者等の移動等の円滑化の促進に関する法律に基づく信号機等に関する基準を定める条例の一部を改正する条例",
+      "number": "議案101"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "公安委員会関係手数料条例の一部を改正する条例",
+      "number": "議案100"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "指定通所支援の事業等の人員、設備及び運営に関する基準等を定める条例の一部を改正する条例",
+      "number": "議案99"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "児童福祉施設の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議案98"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "看護学生修学資金貸付条例の一部を改正する条例",
+      "number": "議案97"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "行政手続における特定の個人を識別するための番号の利用等に関する法律施行条例の一部を改正する条例",
+      "number": "議案96"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "原子力発電施設等立地地域における県税の特例に関する条例の一部を改正する条例",
+      "number": "議案95"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "離島振興対策実施地域における県税の課税免除に関する条例の一部を改正する条例",
+      "number": "議案94"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "宮城県県税条例の一部を改正する条例",
+      "number": "議案93"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "number": "議案92"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "みやぎハートフルセンター条例",
+      "number": "議案91"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "再生可能エネルギー地域共生促進税条例",
+      "number": "議案90"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "令和5年度宮城県一般会計補正予算",
+      "number": "議案89"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "監査委員の選任につき同意を求めることについて",
+      "number": "88"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "教育委員会教育長の任命につき同意を求めることについて",
+      "number": "87"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "副知事の選任につき同意を求めることについて",
+      "number": "86"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和4年度市町村受益負担金の変更について",
+      "number": "85"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和4年度市町村受益負担金について",
+      "number": "84"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "工事請負変更契約の締結について(仙台南部地区特別支援学校(仮称)校舎等新築工事)",
+      "number": "83"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "工事請負変更契約の締結について(南部地区職業教育拠点校(仮称)校舎等新築工事)",
+      "number": "82"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "工事請負変更契約の締結について(迫川等水門改良工事)",
+      "number": "81"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "工事請負変更契約の締結について(名取市道笠島川内線愛島笠島道路改築工事)",
+      "number": "80"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "工事請負変更契約の締結について(渋井川水門新築工事)",
+      "number": "79"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "工事請負変更契約の締結について(荒川護岸等改良工事)",
+      "number": "78"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "工事請負変更契約の締結について(吉田川堰等改良工事)",
+      "number": "77"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "工事請負変更契約の締結について(旧砂押川護岸等改良工事(その2))",
+      "number": "76"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "工事請負変更契約の締結について(旧砂押川護岸等改良工事(その1))",
+      "number": "75"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "工事請負変更契約の締結について(吉田川堤防等改良工事(その2))",
+      "number": "74"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "工事請負変更契約の締結について(気仙沼漁港防潮堤等災害復旧工事(その2))",
+      "number": "73"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "工事請負変更契約の締結について(気仙沼漁港防潮堤等新築工事)",
+      "number": "72"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "工事請負変更契約の締結について(気仙沼漁港防潮堤等災害復旧及び新築工事)",
+      "number": "71"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "工事請負契約の締結について(漆沢ダム法面災害復旧工事)",
+      "number": "70"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "工事請負契約の締結について(宮城県船形の郷管理棟等改築等工事)",
+      "number": "69"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "工事委託変更契約の締結について(主要地方道仙台村田線菅生道路等改築工事)",
+      "number": "68"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "公平委員会の事務の受託の廃止について",
+      "number": "65"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "行政不服審査法第81条第1項に規定する機関の事務の受託の廃止について",
+      "number": "64"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "家畜伝染病予防法施行条例の一部を改正する条例",
+      "number": "63"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "緊急雇用創出事業臨時特例基金条例の一部を改正する条例",
+      "number": "62"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "就学前の子どもに関する教育、保育等の総合的な提供の推進に関する法律施行条例の一部を改正する条例の一部を改正する条例",
+      "number": "61"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "手数料条例の一部を改正する条例",
+      "number": "60"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "単純労務職員の用語の整理のための関係条例の一部を改正する条例",
+      "number": "59"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "企業版ふるさと納税基金条例",
+      "number": "58"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和4年度宮城県流域下水道事業会計補正予算",
+      "number": "57"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和4年度宮城県地域整備事業会計補正予算",
+      "number": "56"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和4年度宮城県工業用水道事業会計補正予算",
+      "number": "55"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和4年度宮城県水道用水供給事業会計補正予算",
+      "number": "54"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和4年度宮城県港湾整備事業特別会計補正予算",
+      "number": "53"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和4年度宮城県土地取得特別会計補正予算",
+      "number": "52"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和4年度宮城県県有林特別会計補正予算",
+      "number": "51"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和4年度宮城県林業・木材産業改善資金特別会計補正予算",
+      "number": "50"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和4年度宮城県沿岸漁業改善資金特別会計補正予算",
+      "number": "49"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和4年度宮城県農業改良資金特別会計補正予算",
+      "number": "48"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和4年度宮城県中小企業高度化資金特別会計補正予算",
+      "number": "47"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和4年度宮城県国民健康保険特別会計補正予算",
+      "number": "46"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和4年度宮城県母子父子寡婦福祉資金特別会計補正予算",
+      "number": "45"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和4年度宮城県公債費特別会計補正予算",
+      "number": "44"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和4年度宮城県一般会計補正予算",
+      "number": "43"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和5年度市町村受益負担金について",
+      "number": "42"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "地方独立行政法人宮城県立病院機構が作成した業務運営に関する目標を達成するための計画の認可について",
+      "number": "41"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "包括外部監査契約の締結について",
+      "number": "40"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "再生可能エネルギー等の導入促進及び省エネルギーの促進に関する基本的な計画の変更について",
+      "number": "38"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "暴力団排除条例の一部を改正する条例",
+      "number": "35"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "公安委員会関係手数料条例の一部を改正する条例",
+      "number": "34"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "建築基準条例の一部を改正する条例",
+      "number": "33"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "道路占用料等条例の一部を改正する条例",
+      "number": "32"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "森林法施行条例の一部を改正する条例",
+      "number": "31"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "木材等試験手数料条例の一部を改正する条例",
+      "number": "30"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "農業大学校条例の一部を改正する条例",
+      "number": "29"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "指定障害児入所施設等の人員、設備及び運営に関する基準等を定める条例の一部を改正する条例",
+      "number": "28"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "指定通所支援の事業等の人員、設備及び運営に関する基準等を定める条例の一部を改正する条例",
+      "number": "27"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "児童福祉施設の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "26"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "就学前の子どもに関する教育、保育等の総合的な提供の推進に関する法律施行条例の一部を改正する条例",
+      "number": "25"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "子ども・子育て会議条例の一部を改正する条例",
+      "number": "24"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "博物館法の一部を改正する法律の施行に伴う関係条例の整理に関する条例",
+      "number": "23"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "住民基本台帳法施行条例の一部を改正する条例",
+      "number": "22"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "事務処理の特例に関する条例の一部を改正する条例",
+      "number": "21"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "手数料条例の一部を改正する条例",
+      "number": "20"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "number": "19"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "職員定数条例の一部を改正する条例",
+      "number": "18"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "退職手当基金条例",
+      "number": "17"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和4年度宮城県一般会計補正予算",
+      "number": "16"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和5年度宮城県流域下水道事業会計予算",
+      "number": "15"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和5年度宮城県地域整備事業会計予算",
+      "number": "14"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和5年度宮城県工業用水道事業会計予算",
+      "number": "13"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "特定商取引に関する法律の改正を求める意見書",
+      "number": "議案12"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和5年度宮城県水道用水供給事業会計予算",
+      "number": "12"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "ALPS処理水について風評被害等を生じさせない対応の早期実施を求める意見書",
+      "number": "議案11"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和5年度宮城県港湾整備事業特別会計予算",
+      "number": "11"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "特別支援学校・学級等への教員等の適切な配置を求める意見書",
+      "number": "議案10"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和5年度宮城県土地取得特別会計予算",
+      "number": "10"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "介護保険制度の見直しに関する意見書",
+      "number": "議案9"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和5年度宮城県県有林特別会計予算",
+      "number": "9"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "エネルギー価格・物価高騰対策の継続を求める意見書",
+      "number": "議案8"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和5年度宮城県林業・木材産業改善資金特別会計予算",
+      "number": "8"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian388.html",
+      "name": "森林環境譲与税の譲与基準の見直しを求める意見書",
+      "number": "議案7"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和5年度宮城県沿岸漁業改善資金特別会計予算",
+      "number": "7"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和5年度宮城県農業改良資金特別会計予算",
+      "number": "6"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian387.html",
+      "name": "令和5年度宮城県公債費特別会計予算",
+      "number": "2"
+    },
+    {
       "name": "土地利用審査会委員の任命につき同意を求めることについて",
       "number": "207",
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian386.html"
@@ -2034,6 +3733,41 @@
       "name": "職員の給与に関する条例等の一部を改正する条例",
       "number": "204",
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian386.html"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian386.html",
+      "name": "製造請負契約の締結について(宮城県慶長使節船ミュージアム展示改修)",
+      "number": "203"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian386.html",
+      "name": "工事請負変更契約の締結について(南部地区職業教育拠点校(仮称)校舎等新築工事)",
+      "number": "202"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian386.html",
+      "name": "工事請負変更契約の締結について(主要地方道気仙沼唐桑線本町道路改築工事)",
+      "number": "201"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian386.html",
+      "name": "工事請負変更契約の締結について(主要地方道石巻鮎川線大原浜道路改築工事)",
+      "number": "200"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian386.html",
+      "name": "工事請負変更契約の締結について(主要地方道女川牡鹿線飯子浜道路改築工事)",
+      "number": "199"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian386.html",
+      "name": "工事請負契約の締結について(宮城県栗原警察署(仮称)庁舎新築工事)",
+      "number": "198"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian386.html",
+      "name": "工事請負契約の締結について(一般国道113号福岡蔵本2号橋(仮称)新設(上部工)工事)",
+      "number": "197"
     },
     {
       "name": "宮城県道路公社による有料道路の料金変更の同意について",
@@ -2171,6 +3905,21 @@
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian385.html"
     },
     {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian385.html",
+      "name": "工事請負変更契約の締結について(主要地方道奥松島松島公園線宮戸道路改築工事(その2))",
+      "number": "167"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian385.html",
+      "name": "工事請負変更契約の締結について(気仙沼漁港防潮堤災害復旧工事(その4))",
+      "number": "166"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian385.html",
+      "name": "工事請負契約の締結について(川内沢ダム本体築造工事)",
+      "number": "165"
+    },
+    {
       "name": "和解及び損害賠償の額の決定について",
       "number": "162",
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian385.html"
@@ -2204,6 +3953,11 @@
       "name": "富県宮城推進基金条例の一部を改正する条例",
       "number": "156",
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian385.html"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian385.html",
+      "name": "行政手続における特定の個人を識別するための番号の利用等に関する法律施行条例の一部を改正する条例",
+      "number": "155"
     },
     {
       "name": "企業立地促進のための県税の課税免除等に関する条例の一部を改正する条例",
@@ -2341,6 +4095,26 @@
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian384.html"
     },
     {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian384.html",
+      "name": "工事請負変更契約の締結について(南部地区職業教育拠点校(仮称)校舎等新築工事)",
+      "number": "131"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian384.html",
+      "name": "工事請負変更契約の締結について(宮城県船形の郷居住棟改築工事)",
+      "number": "130"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian384.html",
+      "name": "工事請負契約の締結について(仙台塩釜港塩釜港区防潮堤改良工事)",
+      "number": "129"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian384.html",
+      "name": "工事請負契約の締結について(高砂3号ふ頭3号荷役機械設備工事)",
+      "number": "128"
+    },
+    {
       "name": "公立大学法人宮城大学の定款変更について",
       "number": "125",
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian384.html"
@@ -2421,6 +4195,31 @@
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian384.html"
     },
     {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian383.html",
+      "name": "専決処分の承認を求めることについて(令和4年度宮城県一般会計補正予算)",
+      "number": "112"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian383.html",
+      "name": "専決処分の承認を求めることについて(令和3年度宮城県流域下水道事業会計補正予算)",
+      "number": "111"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian383.html",
+      "name": "専決処分の承認を求めることについて(令和3年度宮城県一般会計補正予算)",
+      "number": "110"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian383.html",
+      "name": "専決処分の承認を求めることについて(県議会議員及び知事の選挙における選挙運動の公費負担に関する条例の一部を改正する条例)",
+      "number": "109"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian383.html",
+      "name": "専決処分の承認を求めることについて(宮城県県税条例等の一部を改正する条例)",
+      "number": "108"
+    },
+    {
       "name": "令和4年度宮城県流域下水道事業会計補正予算",
       "number": "107",
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian383.html"
@@ -2469,6 +4268,71 @@
       "name": "令和3年度市町村受益負担金について",
       "number": "98",
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(渋井川水門新築工事)",
+      "number": "97"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(吉田川護岸等改良工事)",
+      "number": "96"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(吉田川堰等改良工事)",
+      "number": "95"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(吉田川堤防等改良工事(その2))",
+      "number": "94"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(吉田川堤防等改良工事)",
+      "number": "93"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(主要地方道気仙沼唐桑線本町道路改築工事)",
+      "number": "92"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負契約の締結について(仙台南部地区特別支援学校(仮称)校舎等新築衛生工事)",
+      "number": "91"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負契約の締結について(仙台南部地区特別支援学校(仮称)校舎等新築電気工事)",
+      "number": "90"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負契約の締結について(仙台南部地区特別支援学校(仮称)校舎等新築空調工事)",
+      "number": "89"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負契約の締結について(仙台南部地区特別支援学校(仮称)校舎等新築工事)",
+      "number": "88"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負契約の締結について(渋井川水門設備工事)",
+      "number": "87"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事委託変更契約の締結について(主要地方道仙台村田線菅生道路等改築工事)",
+      "number": "86"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事委託契約の締結について(一般国道347号漆沢道路改築工事)",
+      "number": "85"
     },
     {
       "name": "建築基準条例の一部を改正する条例",
@@ -2589,6 +4453,106 @@
       "name": "令和4年度市町村受益負担金について",
       "number": "61",
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(都市計画道路門脇流留線浦屋敷道路等改築工事)",
+      "number": "60"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(都市計画道路門脇流留線南光町道路改築工事)",
+      "number": "59"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(都市計画道路門脇流留線魚町道路改築工事(その2))",
+      "number": "58"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(旧砂押川護岸等改良工事(その2))",
+      "number": "57"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(旧砂押川護岸等改良工事(その1))",
+      "number": "56"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(神山川護岸等災害復旧工事)",
+      "number": "55"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(津谷川護岸等災害復旧工事(その4))",
+      "number": "54"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(追波沢川護岸等災害復旧工事)",
+      "number": "53"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(富士川堤防等災害復旧工事)",
+      "number": "52"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(野々島地区海岸護岸等災害復旧工事)",
+      "number": "51"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(大沢川護岸等災害復旧工事(その3))",
+      "number": "50"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(主要地方道石巻鮎川線大原浜道路改築工事)",
+      "number": "49"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(石巻市道湊町四丁目門脇町五丁目線鎮守大橋(仮称)新設(上部工)工事)",
+      "number": "48"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(主要地方道女川牡鹿線飯子浜道路改築工事)",
+      "number": "47"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(主要地方道奥松島松島公園線宮戸道路改築工事(その2))",
+      "number": "46"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(主要地方道河南米山線豊里大橋架換工事)",
+      "number": "45"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(気仙沼漁港防潮堤等災害復旧工事(その2))",
+      "number": "44"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(気仙沼漁港防潮堤等新築工事)",
+      "number": "43"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(気仙沼漁港防潮堤等災害復旧及び新築工事)",
+      "number": "42"
+    },
+    {
+      "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html",
+      "name": "工事請負変更契約の締結について(気仙沼漁港防潮堤災害復旧工事(その4))",
+      "number": "41"
     },
     {
       "name": "地方独立行政法人宮城県立こども病院が作成した業務運営に関する目標を達成するための計画の認可について",
@@ -2789,6 +4753,134 @@
       "name": "みやぎ子ども・子育て県民条例の一部を改正する条例",
       "number": "1",
       "source": "https://www.pref.miyagi.jp/site/kengikai/gian382.html"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "提出議案等第389回県議会(令和5年9月定例会)-宮城県議会",
+      "url": "https://www.pref.miyagi.jp/site/kengikai/gian389.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "提出議案等第393回県議会(令和6年9月定例会)-宮城県議会",
+      "url": "https://www.pref.miyagi.jp/site/kengikai/gian393.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "提出議案等第394回県議会(令和6年11月定例会)-宮城県議会",
+      "url": "https://www.pref.miyagi.jp/site/kengikai/gian394.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "提出議案等第395回県議会(令和7年2月定例会)-宮城県議会",
+      "url": "https://www.pref.miyagi.jp/site/kengikai/gian395.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "提出議案等第396回県議会(令和7年6月定例会)-宮城県議会",
+      "url": "https://www.pref.miyagi.jp/site/kengikai/gian396.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "提出議案等第397回県議会(令和7年9月定例会)-宮城県議会",
+      "url": "https://www.pref.miyagi.jp/site/kengikai/gian397.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "提出議案等第398回県議会(令和7年11月定例会)-宮城県議会",
+      "url": "https://www.pref.miyagi.jp/site/kengikai/gian398.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "提出議案等第382回県議会(令和4年2月定例会)-宮城県議会",
+      "url": "https://www.pref.miyagi.jp/site/kengikai/gian382.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "提出議案等第383回県議会(令和4年5月臨時会)-宮城県議会",
+      "url": "https://www.pref.miyagi.jp/site/kengikai/gian383.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "提出議案等第384回県議会(令和4年6月定例会)-宮城県議会",
+      "url": "https://www.pref.miyagi.jp/site/kengikai/gian384.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "提出議案等第385回県議会(令和4年9月定例会)-宮城県議会",
+      "url": "https://www.pref.miyagi.jp/site/kengikai/gian385.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "提出議案等第386回県議会(令和4年11月定例会)-宮城県議会",
+      "url": "https://www.pref.miyagi.jp/site/kengikai/gian386.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和5年2月定例会・議案",
+      "url": "https://www.pref.miyagi.jp/site/kengikai/gian387.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "提出議案等第391回県議会(令和6年2月定例会)-宮城県議会",
+      "url": "https://www.pref.miyagi.jp/site/kengikai/gian391.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "提出議案等第392回県議会(令和6年6月定例会)-宮城県議会",
+      "url": "https://www.pref.miyagi.jp/site/kengikai/gian392.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "提出議案等第399回県議会(令和8年2月定例会)-宮城県議会",
+      "url": "https://www.pref.miyagi.jp/site/kengikai/gian399.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "提出議案等第400回県議会(令和8年6月定例会)-宮城県議会",
+      "url": "https://www.pref.miyagi.jp/site/kengikai/gian400.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "提出議案等第401回県議会(令和8年9月定例会)-宮城県議会",
+      "url": "https://www.pref.miyagi.jp/site/kengikai/gian401.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "提出議案等第402回県議会(令和8年11月定例会)-宮城県議会",
+      "url": "https://www.pref.miyagi.jp/site/kengikai/gian402.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和5年6月定例会・議案",
+      "url": "https://www.pref.miyagi.jp/site/kengikai/gian388.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "提出議案等第390回県議会(令和5年11月定例会)-宮城県議会",
+      "url": "https://www.pref.miyagi.jp/site/kengikai/gian390.html"
     }
   ]
 }

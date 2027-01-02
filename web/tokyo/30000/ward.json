@@ -108,6 +108,20 @@
       "sequence": 20
     },
     {
+      "url": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "year": 2024,
+      "title": "2024年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "year": 2024,
+      "title": "2024年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
       "year": 2023,
       "title": "令和5年5月臨時会における議案等に対する各会派の賛否状況(PDF形式94キロバイト)",
       "url": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00213379_d/fil/R5-5sanpi.pdf",
@@ -1867,7 +1881,7 @@
     }
   ],
   "guides": [],
-  "checked": "2026-12-27",
+  "checked": "2027-01-02",
   "titleIndex": [
     {
       "name": "和歌山県教育委員会の委員の任命につき同意を求めるについて",
@@ -2208,6 +2222,11 @@
       "name": "和歌山県地域振興基金の設置、管理及び処分に関する条例の一部を改正する条例",
       "number": "議案第125号",
       "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00220769.html"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00220769.html",
+      "name": "和歌山県行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例",
+      "number": "議案第124号"
     },
     {
       "name": "和歌山県本人確認情報等の利用及び提供に関する条例の一部を改正する条例",
@@ -3205,6 +3224,11 @@
       "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00215954.html"
     },
     {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00215954.html",
+      "name": "和歌山県行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例",
+      "number": "議案第44号"
+    },
+    {
       "name": "和歌山県本人確認情報の利用及び提供に関する条例の一部を改正する条例",
       "number": "議案第43号",
       "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00215954.html"
@@ -3433,6 +3457,356 @@
       "name": "和歌山県議会会議規則の一部を改正する規則",
       "number": "議員提出議案第1号",
       "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00215954.html"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "和歌山県監査委員の選任につき同意を求めるについて",
+      "number": "議案第189号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "令和6年度建設事業施行に伴う市町村負担金について",
+      "number": "議案第188号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "令和6年度和歌山県流域下水道事業会計補正予算",
+      "number": "議案第187号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "令和6年度和歌山県一般会計補正予算",
+      "number": "議案第186号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "工事委託変更契約の締結について",
+      "number": "議案第185号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "工事請負変更契約の締結について",
+      "number": "議案第184号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "和歌山県和歌山マリーナの指定管理者の指定について",
+      "number": "議案第183号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "新宮港緑地の指定管理者の指定について",
+      "number": "議案第182号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "日高港緑地の指定管理者の指定について",
+      "number": "議案第181号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "和歌山県立橋本体育館の指定管理者の指定について",
+      "number": "議案第180号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "秋葉山公園県民水泳場の指定管理者の指定について",
+      "number": "議案第179号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "河西緩衝緑地湊緑地、河西緩衝緑地松江緑地、河西緩衝緑地河西公園、河西緩衝緑地西松江緑地及び河西緩衝緑地東松江緑地の指定管理者の指定について",
+      "number": "議案第178号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "紀三井寺公園及び和歌山県営相撲競技場の指定管理者の指定について",
+      "number": "議案第177号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "和歌公園の指定管理者の指定について",
+      "number": "議案第176号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "和歌山県和歌川河川公園の指定管理者の指定について",
+      "number": "議案第175号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "護摩壇山森林公園の指定管理者の指定について",
+      "number": "議案第174号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "根来山げんきの森の指定管理者の指定について",
+      "number": "議案第173号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "和歌山県植物公園緑花センターの指定管理者の指定について",
+      "number": "議案第172号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "和歌山県勤労福祉会館の指定管理者の指定について",
+      "number": "議案第171号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "和歌山県障害児(者)・高齢者歯科口腔保健センターの指定管理者の指定について",
+      "number": "議案第170号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "和歌山交通公園の指定管理者の指定について",
+      "number": "議案第169号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "和歌山県立体育館及び和歌山県立武道館の指定管理者の指定について",
+      "number": "議案第168号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "和歌山県国際交流センターの指定管理者の指定について",
+      "number": "議案第167号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "和歌山県民文化会館の指定管理者の指定について",
+      "number": "議案第166号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "損害賠償請求控訴事件に係る和解について",
+      "number": "議案第165号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "当せん金付証票の発売総額について",
+      "number": "議案第164号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "令和6年度建設事業施行に伴う市町村負担金について",
+      "number": "議案第163号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "和歌山県使用料及び手数料条例の一部を改正する条例",
+      "number": "議案第162号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "警察職員の給与に関する条例の一部を改正する条例",
+      "number": "議案第161号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "市町村立学校職員の給与に関する条例の一部を改正する条例",
+      "number": "議案第160号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "教育職員の給与に関する条例の一部を改正する条例",
+      "number": "議案第159号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "和歌山県情報通信技術を活用した行政の推進等に関する条例の一部を改正する条例",
+      "number": "議案第158号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "number": "議案第157号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例",
+      "number": "議案第156号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "一般職の任期付研究員の採用等に関する条例の一部を改正する条例",
+      "number": "議案第155号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "職員の給与に関する条例の一部を改正する条例",
+      "number": "議案第154号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "知事及び副知事の給与その他の給付条例の一部を改正する条例",
+      "number": "議案第153号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "令和6年度和歌山県土地造成事業会計補正予算",
+      "number": "議案第152号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "令和6年度和歌山県工業用水道事業会計補正予算",
+      "number": "議案第151号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "令和6年度和歌山県立こころの医療センター事業会計補正予算",
+      "number": "議案第150号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "令和6年度和歌山県営競輪事業特別会計補正予算",
+      "number": "議案第149号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html",
+      "name": "令和6年度和歌山県一般会計補正予算",
+      "number": "議案第148号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "和歌山県収用委員会の委員の任命につき同意を求めるについて",
+      "number": "議案第147号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "和歌山県教育委員会の委員の任命につき同意を求めるについて",
+      "number": "議案第146号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "和歌山県教育委員会の委員の任命につき同意を求めるについて",
+      "number": "議案第145号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "和歌山県公安委員会の委員の任命につき同意を求めるについて",
+      "number": "議案第144号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "令和5年度和歌山県公営企業決算の認定について",
+      "number": "議案第143号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "令和5年度和歌山県歳入歳出決算の認定について",
+      "number": "議案第142号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "工事請負変更契約の締結について",
+      "number": "議案第141号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "工事請負契約の締結について",
+      "number": "議案第140号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "権利の放棄について",
+      "number": "議案第139号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "権利の放棄について",
+      "number": "議案第138号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "権利の放棄について",
+      "number": "議案第137号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "権利の放棄について",
+      "number": "議案第136号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "権利の放棄について",
+      "number": "議案第135号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "権利の放棄について",
+      "number": "議案第134号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "訴訟の提起について",
+      "number": "議案第133号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "令和6年度建設事業施行に伴う市町村負担金について",
+      "number": "議案第132号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "和歌山県使用料及び手数料条例の一部を改正する条例",
+      "number": "議案第131号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "警察職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "number": "議案第130号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "警察署の名称、位置及び管轄区域に関する条例の一部を改正する条例",
+      "number": "議案第129号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "和歌山県薬物の濫用防止に関する条例の一部を改正する条例",
+      "number": "議案第128号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "和歌山県行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例",
+      "number": "議案第127号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "和歌山県本人確認情報等の利用及び提供に関する条例の一部を改正する条例",
+      "number": "議案第126号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "公衆浴場衛生基準等に関する条例の一部を改正する条例",
+      "number": "議案第125号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "和歌山県地方活力向上地域における県税の特別措置に関する条例の一部を改正する条例",
+      "number": "議案第124号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "和歌山県税条例の一部を改正する条例",
+      "number": "議案第123号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "number": "議案第122号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "令和6年度和歌山県営港湾施設管理特別会計補正予算",
+      "number": "議案第121号"
+    },
+    {
+      "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html",
+      "name": "令和6年度和歌山県一般会計補正予算",
+      "number": "議案第120号"
     },
     {
       "name": "和歌山県監査委員の選任につき同意を求めるについて",
@@ -4193,6 +4567,32 @@
       "name": "令和4年度和歌山県一般会計予算",
       "number": "議案第1号",
       "source": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00209638_d/fil/R4-2sanpi.pdf"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和6年2月定例会の議案・採決結果等一覧|和歌山県議会",
+      "url": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00215954.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2024年議会資料・議案",
+      "url": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218721.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2024年議会資料・議案",
+      "url": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218141.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和7年9月定例会の議案・採決結果等一覧|和歌山県議会",
+      "url": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00220769.html"
     }
   ]
 }

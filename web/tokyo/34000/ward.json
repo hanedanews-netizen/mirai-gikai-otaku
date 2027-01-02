@@ -188,6 +188,13 @@
       "sequence": 60
     },
     {
+      "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0602tei.html",
+      "year": 2024,
+      "title": "2024年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
       "year": 2023,
       "title": "令和5年12月定例会提出議案等|広島県議会",
       "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0512tei.html",
@@ -210,6 +217,34 @@
       "topics": ""
     },
     {
+      "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0509tei.html",
+      "year": 2023,
+      "title": "2023年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0506tei.html",
+      "year": 2023,
+      "title": "2023年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0502tei.html",
+      "year": 2023,
+      "title": "2023年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann-reiwa0505.html",
+      "year": 2023,
+      "title": "2023年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "令和4年12月定例会提出議案等|広島県議会",
       "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0412tei.html",
@@ -223,11 +258,32 @@
       "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/501223.pdf",
       "checked": "2026-12-28",
       "topics": ""
+    },
+    {
+      "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0409tei.html",
+      "year": 2022,
+      "title": "2022年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0406tei.html",
+      "year": 2022,
+      "title": "2022年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0402tei.html",
+      "year": 2022,
+      "title": "2022年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
     }
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27",
+  "checked": "2027-01-02",
   "titleIndex": [
     {
       "name": "医薬品・医療機器の安定供給確保を求める意見書",
@@ -248,6 +304,11 @@
       "name": "東京一極集中の是正に向けた偏在性の小さい地方税体系の構築等を求める意見書",
       "number": "発議第11号",
       "source": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/692818.pdf"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0812tei.html",
+      "name": "議案広島県議会議員の定数並びに選挙区及び各選挙区において選挙すべき議員の数を定める条例の一部を改正する条例案​県議第4号議案広島県議会個人情報保護条例の一部を改正する条例案",
+      "number": "県議第3号"
     },
     {
       "name": "令和8年度広島県一般会計補正予算(第3号)",
@@ -273,6 +334,11 @@
       "name": "令和8年度広島県一般会計補正予算(第2号)",
       "number": "",
       "source": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/684280.pdf"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0806tei.html",
+      "name": "議案広島県議会議員の定数並びに選挙区及び各選挙区において選挙すべき議員の数を定める条例の一部を改正する条例案",
+      "number": "県議第2号"
     },
     {
       "name": "非核三原則の堅持を求める意見書",
@@ -350,6 +416,26 @@
       "source": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/629825.pdf"
     },
     {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0704rinji.html",
+      "name": "地方独立行政法人広島県立病院機構の中期計画の認可について",
+      "number": "臨県第1号議案"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/614262.pdf",
+      "name": "社会インフラの老朽化対策のさらなる推進を求める意見書",
+      "number": "発議第3号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/614262.pdf",
+      "name": "刑事訴訟法の再審手続規定(再審法)の改正を求める意見書",
+      "number": "発議第2号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/614262.pdf",
+      "name": "「核兵器のない世界」の実現に向けたさらなるリーダーシップを求める意見書",
+      "number": "発議第1号"
+    },
+    {
       "name": "令和7年度広島県一般会計予算",
       "number": "",
       "source": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/614262.pdf"
@@ -358,6 +444,16 @@
       "name": "令和6年度広島県一般会計補正予算(第5号)",
       "number": "",
       "source": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/614262.pdf"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/602124.pdf",
+      "name": "中小企業等の人手不足対策の充実・強化を求める意見書",
+      "number": "発議第17号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/602124.pdf",
+      "name": "税制改正に伴う安定的な地方財源の確保等を求める意見書",
+      "number": "発議第16号"
     },
     {
       "name": "令和6年度広島県一般会計補正予算(第4号)",
@@ -425,6 +521,51 @@
       "source": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/584115.pdf"
     },
     {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0602tei.html",
+      "name": "技能実習制度及び特定技能制度の見直しに関する意見書",
+      "number": "発議第5号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0602tei.html",
+      "name": "国土強靱化の充実強化を求める意見書",
+      "number": "発議第4号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0602tei.html",
+      "name": "ブラッドパッチ療法の先進医療体制の充実等を求める意見書",
+      "number": "発議第3号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0602tei.html",
+      "name": "医薬品や医療機器の安定供給確保を求める意見書",
+      "number": "発議第2号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0602tei.html",
+      "name": "ライドシェアの全面解禁について慎重な検討を求める意見書",
+      "number": "発議第1号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0512tei.html",
+      "name": "帯状疱疹ワクチンへの助成並びに定期接種化を求める意見書",
+      "number": "発議第16号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0512tei.html",
+      "name": "診療報酬・介護報酬・障害福祉サービス等報酬及び保育等の公定価格の大幅改定を求める意見書",
+      "number": "発議第15号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0512tei.html",
+      "name": "生涯を通じた歯科健診の実現を求める意見書",
+      "number": "発議第14号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0512tei.html",
+      "name": "イスラエル・パレスチナの武力闘争の平和的解決を求める決議",
+      "number": "発議第13号"
+    },
+    {
       "name": "令和5年度広島県一般会計補正予算(第3号)",
       "number": "第89号議案",
       "source": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/557562.pdf"
@@ -435,9 +576,237 @@
       "source": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/547741.pdf"
     },
     {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0509tei.html",
+      "name": "私学助成の充実強化等を求める意見書",
+      "number": "発議第12号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0509tei.html",
+      "name": "森林環境譲与税の譲与基準の見直しを求める意見書",
+      "number": "発議第11号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0509tei.html",
+      "name": "持続性の高いエネルギー価格高騰対策を求める意見書",
+      "number": "発議第10号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0506tei.html",
+      "name": "こども・子育て政策の推進を求める意見書",
+      "number": "発議第9号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0506tei.html",
+      "name": "教育人材を確保し、児童生徒の学びの保障を求める意見書",
+      "number": "発議第8号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0506tei.html",
+      "name": "世界規模での感染拡大を踏まえた高病原性鳥インフルエンザの抜本的対策を求める意見書",
+      "number": "発議第7号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0506tei.html",
+      "name": "エネルギー価格の高騰に対する支援の継続・強化を求める意見書",
+      "number": "発議第6号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0506tei.html",
+      "name": "地方財政の充実・強化に関する意見書",
+      "number": "発議第5号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0502tei.html",
+      "name": "高病原性鳥インフルエンザ対策を求める意見書",
+      "number": "発議第4号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0502tei.html",
+      "name": "大雪被害を受けた農業者に対する支援を求める意見書",
+      "number": "発議第3号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0502tei.html",
+      "name": "新型コロナウイルス感染症の後遺症を訴える方々の日常を守る取組の強化を求める意見書",
+      "number": "発議第2号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0502tei.html",
+      "name": "電気料金等の価格高騰に対する支援の拡充を求める意見書​",
+      "number": "発議第1号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann-reiwa0505.html",
+      "name": "広島県監査委員の選任の同意について",
+      "number": "臨県第1号議案"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0412tei.html",
+      "name": "食料安全保障の強化を求める意見書",
+      "number": "発議第13号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0412tei.html",
+      "name": "台湾のCPTPP(環太平洋パートナーシップに関する包括的及び先進的な協定)加入を積極的に支援するよう求める意見書",
+      "number": "発議第12号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0412tei.html",
+      "name": "インボイス制度に関する意見書",
+      "number": "発議第11号"
+    },
+    {
       "name": "令和4年度広島県一般会計補正予算(第2号)",
       "number": "第66号議案",
       "source": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/501223.pdf"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0409tei.html",
+      "name": "私学助成の充実強化等を求める意見書",
+      "number": "発議第10号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0409tei.html",
+      "name": "地方鉄道の維持・確保を求める意見書",
+      "number": "発議第9号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0409tei.html",
+      "name": "G7広島サミットに関する意見書",
+      "number": "発議第8号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0406tei.html",
+      "name": "ロシア産石油禁輸に伴うエネルギーの代替調達等に関する意見書",
+      "number": "発議第7号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0406tei.html",
+      "name": "コロナ禍における児童生徒の学びの保障を求める意見書",
+      "number": "発議第6号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0406tei.html",
+      "name": "新型コロナウイルスワクチン接種に関する意見書",
+      "number": "発議第5号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0406tei.html",
+      "name": "地方財政の充実・強化に関する意見書",
+      "number": "発議第4号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0402tei.html",
+      "name": "在日米軍基地における新型コロナウイルスに対する水際対策の徹底等を求める意見書",
+      "number": "発議第3号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0402tei.html",
+      "name": "地方鉄道の維持・確保を求める意見書",
+      "number": "発議第2号"
+    },
+    {
+      "source": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0402tei.html",
+      "name": "ロシアによるウクライナ侵略に対する非難決議案",
+      "number": "発議第1号"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和7年4月臨時会提出議案等|広島県議会",
+      "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0704rinji.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和8年6月定例会提出議案等|広島県議会",
+      "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0806tei.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和8年12月定例会提出議案等|広島県議会",
+      "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0812tei.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2023年議会資料・議案",
+      "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann-reiwa0505.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和6年12月定例会 R06.12審議結果(PDFファイル)(279KB)",
+      "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/602124.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和7年2月定例会 R07.2審議結果(PDFファイル)(286KB)",
+      "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/614262.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2022年議会資料・議案",
+      "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0402tei.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2022年議会資料・議案",
+      "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0402tei.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2022年議会資料・議案",
+      "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0406tei.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2022年議会資料・議案",
+      "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0409tei.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和4年12月定例会提出議案等|広島県議会",
+      "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0412tei.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2023年議会資料・議案",
+      "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0502tei.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2023年議会資料・議案",
+      "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0506tei.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2023年議会資料・議案",
+      "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0509tei.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和5年12月定例会提出議案等|広島県議会",
+      "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0512tei.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2024年議会資料・議案",
+      "url": "https://www.pref.hiroshima.lg.jp/site/gikai/honkaigi-teisyutugiann0602tei.html"
     }
   ]
 }

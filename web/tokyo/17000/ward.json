@@ -115,10 +115,24 @@
       "sequence": 20
     },
     {
+      "url": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r6rokugatsu_gian2.pdf",
+      "year": 2024,
+      "title": "令和6年第2回石川県議会定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
       "year": 2024,
       "title": "令和6年第1回石川県議会定例会議案(その2)(PDF:161KB)",
       "url": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r6tousho_gian02.pdf",
       "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r6tousho_gian06.pdf",
+      "year": 2024,
+      "title": "令和6年第1回石川県議会定例会・議案",
+      "checked": "2027-01-02",
       "topics": ""
     },
     {
@@ -161,16 +175,30 @@
       "sequence": 30
     },
     {
+      "url": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r4_12_gian.pdf",
+      "year": 2022,
+      "title": "令和4年第5回石川県議会定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "令和4年第3回石川県議会定例会議案(その2)(議案第1号議決後)(PDF:628KB)",
       "url": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r4_6_gian_sono2_part2.pdf",
       "checked": "2026-12-27",
       "topics": ""
+    },
+    {
+      "url": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r4_6_gian_sono2.pdf",
+      "year": 2022,
+      "title": "令和4年第3回石川県議会定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
     }
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27",
+  "checked": "2027-01-02",
   "titleIndex": [
     {
       "name": "令和7年度石川県立こころの病院事業会計補正予算(第2号)",
@@ -188,9 +216,174 @@
       "source": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r8gian2.pdf"
     },
     {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202512/documents/kekka202512.pdf",
+      "name": "第31号令和7年度石川県一般会計補正予算(第6号)",
+      "number": "第59号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202512/documents/kekka202512.pdf",
+      "name": "第15号損害賠償額の決定について",
+      "number": "第44号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202512/documents/kekka202512.pdf",
+      "name": "第14号いしかわ子どもの権利基本条例について",
+      "number": "第43号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202512/documents/kekka202512.pdf",
+      "name": "第11号公の施設の指定管理者の指定について",
+      "number": "第40号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202512/documents/kekka202512.pdf",
+      "name": "第10号当せん金付証票の発売について",
+      "number": "第39号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202512/documents/kekka202512.pdf",
+      "name": "第9号石川県手数料条例の一部を改正する条例について",
+      "number": "第38号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202512/documents/kekka202512.pdf",
+      "name": "第7号令和7年度石川県水道用水供給事業会計補正予算(第1号)",
+      "number": "第37号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202512/documents/kekka202512.pdf",
+      "name": "第6号令和7年度石川県流域下水道事業会計補正予算(第1号)",
+      "number": "第36号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202512/documents/kekka202512.pdf",
+      "name": "第5号令和7年度石川県立こころの病院事業会計補正予算(第1号)",
+      "number": "第35号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202512/documents/kekka202512.pdf",
+      "name": "第4号令和7年度石川県立中央病院事業会計補正予算(第1号)",
+      "number": "第34号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202512/documents/kekka202512.pdf",
+      "name": "第3号令和7年度石川県港湾整備特別会計補正予算(第1号)",
+      "number": "第33号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202512/documents/kekka202512.pdf",
+      "name": "第2号令和7年度石川県公営競馬特別会計補正予算(第2号)",
+      "number": "第32号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202512/documents/kekka202512.pdf",
+      "name": "第1号令和7年度石川県一般会計補正予算(第5号)",
+      "number": "第31号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202506/documents/kekka202506.pdf",
+      "name": "第26号石川県公安委員会委員の任命につき同意を求めることについて",
+      "number": "第41号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202506/documents/kekka202506.pdf",
+      "name": "第25号令和7年度石川県一般会計補正予算(第3号)",
+      "number": "第37号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202506/documents/kekka202506.pdf",
+      "name": "第16号損害賠償額の決定について",
+      "number": "第29号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202506/documents/kekka202506.pdf",
+      "name": "第6号財産の取得について(空港用医療資器材搬送車)",
+      "number": "第22号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202506/documents/kekka202506.pdf",
+      "name": "第1号令和7年度石川県一般会計補正予算(第2号)",
+      "number": "第17号議案"
+    },
+    {
       "name": "令和6年度石川県一般会計補正予算(第7号)",
       "number": "議案第1号",
       "source": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r7tousho_gian01.pdf"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202412/documents/kekka202412_2.pdf",
+      "name": "第24号石川県収用委員会委員の任命につき同意を求めることについて",
+      "number": "第54号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202412/documents/kekka202412_2.pdf",
+      "name": "第12号能登復興応援基金条例について",
+      "number": "第43号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202412/documents/kekka202412_2.pdf",
+      "name": "第11号当せん金付証票の発売について",
+      "number": "第42号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202412/documents/kekka202412_2.pdf",
+      "name": "第8号石川県職員退職手当条例の一部を改正する条例について",
+      "number": "第41号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202412/documents/kekka202412_2.pdf",
+      "name": "第7号令和6年度石川県水道用水供給事業会計補正予算(第2号)",
+      "number": "第40号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202412/documents/kekka202412_2.pdf",
+      "name": "第6号令和6年度石川県流域下水道事業会計補正予算(第1号)",
+      "number": "第39号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202412/documents/kekka202412_2.pdf",
+      "name": "第5号令和6年度石川県立こころの病院事業会計補正予算(第1号)",
+      "number": "第38号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202412/documents/kekka202412_2.pdf",
+      "name": "第4号令和6年度石川県立中央病院事業特別会計補正予算(第1号)",
+      "number": "第37号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202412/documents/kekka202412_2.pdf",
+      "name": "第3号令和6年度石川県港湾整備特別会計補正予算(第1号)",
+      "number": "第36号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202412/documents/kekka202412_2.pdf",
+      "name": "第2号令和6年度石川県公営競馬特別会計補正予算(第1号)",
+      "number": "第35号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202412/documents/kekka202412_2.pdf",
+      "name": "第1号令和6年度石川県一般会計補正予算(第6号)",
+      "number": "第34号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202412/documents/kekka202412_2.pdf",
+      "name": "第10号令和5年度石川県流域下水道事業会計資本剰余金の処分について",
+      "number": "第3号議案"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r6rokugatsu_gian2.pdf",
+      "name": "令和6年度石川県一般会計補正予算(第2号)",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r6tousho_gian06.pdf",
+      "name": "令和5年度石川県港湾整備特別会計補正予算(第5号)",
+      "number": "議案第73号"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r6tousho_gian06.pdf",
+      "name": "令和5年度石川県一般会計補正予算(第7号)",
+      "number": "議案第72号"
     },
     {
       "name": "令和5年度石川県一般会計補正予算(第5号)",
@@ -208,9 +401,63 @@
       "source": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r5tousho_gian_sono2.pdf"
     },
     {
+      "source": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r4_12_gian.pdf",
+      "name": "石川県公立大学法人第3期中期目標を定めることについて",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r4_6_gian_sono2.pdf",
+      "name": "石川県名誉県民の選定につき同意を求めることについて",
+      "number": "議案第5号"
+    },
+    {
       "name": "令和4年度石川県一般会計補正予算(第2号)",
       "number": "議案第2号",
       "source": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r4_6_gian_sono2_part2.pdf"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和6年第2回石川県議会定例会・議案",
+      "url": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r6rokugatsu_gian2.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和4年第3回石川県議会定例会・議案",
+      "url": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r4_6_gian_sono2.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和4年第5回石川県議会定例会・議案",
+      "url": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r4_12_gian.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和6年第1回石川県議会定例会・議案",
+      "url": "https://www.pref.ishikawa.lg.jp/zaisei/gian/documents/r6tousho_gian06.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和6年12月定例会 議案議決結果(PDF:86KB)",
+      "url": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202412/documents/kekka202412_2.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和7年6月定例会 議案議決結果(PDF:102KB)",
+      "url": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202506/documents/kekka202506.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和7年12月定例会 議案議決結果(PDF:99KB)",
+      "url": "https://www.pref.ishikawa.lg.jp/gikai/gaiyou/202512/documents/kekka202512.pdf"
     }
   ]
 }

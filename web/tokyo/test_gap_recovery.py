@@ -69,7 +69,9 @@ class EntryTest(TestCase):
         other["itemLines"][0]="議案第1号試験町公園条例"
         self.assertEqual(recover(ward,dict(code="01000",checked="2026-12-30",pages=[other]),2026),ward)
         full=dict(ward,titleIndex=[dict(ward["titleIndex"][0],number=str(i)) for i in range(10)])
-        self.assertNotIn(2025,gaps(full,2026))
+        self.assertIn(2025,gaps(full,2026))
+        self.assertNotIn(2025,gaps(dict(full,code="01201"),2026))
+        self.assertNotIn(2025,gaps(dict(full,titleIndex=[dict(full["titleIndex"][0],number=str(i)) for i in range(101)]),2026))
 
     def test_reserved(self):
         for other in (dict(url="https://foreign.example/"),dict(label="令和6年臨時会"),

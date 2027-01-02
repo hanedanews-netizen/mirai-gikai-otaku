@@ -242,3 +242,64 @@ class LedgerTests(unittest.TestCase):
     def test_submission_routes(self):
         self.assertLess(rank("提出案件一覧","",{2026}),rank("本会議","",{2026}))
         self.assertIsNone(rank("令和3年第1回定例会","",{2026}))
+
+
+class PrefectureArchives(unittest.TestCase):
+    def test_focus(self):
+        from recovery import sparse
+        self.assertTrue(sparse({"code":"02000"},100))
+        self.assertFalse(sparse({"code":"02000"},101))
+        self.assertFalse(sparse({"code":"02201"},10))
+
+    def test_frontier(self):
+        from frontier import Frontier
+        import tempfile,os
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as d,patch.dict(os.environ,{"GIKAI_FRONTIER":d}):
+            allowed=lambda u:u.startswith("https://example.org/")
+            q={u:(1,"議案","",1) for u in ["https://example.org/a","https://example.org/?token=x","https://other.org/a"]}
+            Frontier("02000",allowed,100,{}).save(q,[{"url":"https://example.org/b"}],str)
+            loaded={}
+            self.assertTrue(Frontier("02000",allowed,101,loaded).recent)
+            self.assertEqual(list(loaded),["https://example.org/a"])
+            self.assertFalse(Frontier("02000",allowed,130,{}).recent)
+
+    def test_dated_register(self):
+        from annual_register import rows
+        from frontier import reconcile
+        w=dict(name="青森県",sources=[],bills=[])
+        p=dict(url="https://example.org/a",title="青森県議会令和6年第1回定例会提出議案",
+               tables=[[["議案番号","議案名"],["議案第1号","県道の路線の認定について"]]])
+        self.assertEqual(rows(p,w)["year"],2024)
+        self.assertEqual([r[-1] for r in reconcile(w,[p,p])],["review","repeat"])
+        self.assertFalse(rows(dict(p,label="令和5年議案"),w))
+        self.assertFalse(rows(dict(p,captions=["請願"]),w))
+        self.assertFalse(rows(p,dict(name="別県")))
+
+    def test_split_number_and_continuation(self):
+        from annual_register import rows
+        session="令和6年2月第3回定例会議決結果"
+        title="試験県一般会計補正予算案"
+        text=session+"第1号"+title+"第2号"+title+"\f"
+        p=dict(pdf=True,url="https://example.org/a",method="text",pageCount=1,
+               rawOrder=text,text=text,grids=[[["議案等番号","","件名"],
+               ["議案(継続審査分)","第1号",title],["議案","第2号",title]]])
+        self.assertEqual(rows(p,dict(name="試験県"))["rows"],[["議案第2号",title,""]])
+        self.assertFalse(rows(dict(p,rawOrder=""),dict(name="試験県")))
+
+    def test_single_heading(self):
+        from annual_register import rows
+        p=dict(url="https://example.org/a",title="試験県議会令和6年2月定例会",heading=["議案及び採決結果"],
+               tables=[[["議案番号件名議決年月日議決の結果"],["第1号","県道の路線の認定について","令和6.2.28","可決"]]])
+        self.assertEqual(rows(p,dict(name="試験県"))["rows"][0][-1],"")
+        p["tables"][0][1][2]="令和5.2.28"
+        self.assertFalse(rows(p,dict(name="試験県")))
+
+    def test_embedded_session(self):
+        from annual_register import rows
+        h="令和6年12月定例会議員別の賛否の状況"
+        t=[["議案番号","件名"],[h,h],["議案第1号","令和6年度試験県一般会計補正予算"]]
+        p=dict(url="https://example.org/a",title="知事提出議案|試験県議会",tables=[t])
+        self.assertEqual(rows(p,dict(name="試験県"))["year"],2024)
+        self.assertFalse(rows(dict(p,more=True),dict(name="試験県")))
+        self.assertFalse(rows(dict(p,tables=[t+t[1:]]),dict(name="試験県")))

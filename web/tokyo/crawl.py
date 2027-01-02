@@ -38,7 +38,7 @@ def recent(label):
 LOCKS=defaultdict(threading.Lock)
 LAST={}
 
-def collect(code, archive_only=False, explore=False, snapshot=None, alternatives=None, previous=None):
+def collect(code, archive_only=False, explore=False, snapshot=None, alternatives=None, previous=None, focus=None):
     urls = SEEDS[code]
     hosts = {urlsplit(x).netloc for x in urls}
     session = requests.Session()
@@ -99,7 +99,7 @@ def collect(code, archive_only=False, explore=False, snapshot=None, alternatives
             if r.status_code==200 and re.search(r"<(?:!doctype|html|head)\b",r.text[:512],re.I):
                 raise ValueError("robots unavailable")
             if r.status_code not in (200,404,410):
-                raise ValueError("robots unavailable")
+                raise ValueError("robots unavailable HTTP "+str(r.status_code))
             bot.parse(r.text.splitlines() if r.ok else [])
             robots[host]=bot
         bot=robots[host]
@@ -134,9 +134,9 @@ def collect(code, archive_only=False, explore=False, snapshot=None, alternatives
     # get a discovery pass on a rotating quarter of the daily schedule.
     pending=any(b["status"] in ("introduced","preparing") for b in archive["bills"])
     if explore or (AUTO and not archive_only and missing and not pending
-                   and (not any(recovery.coverage(archive,end).values()) or (NOW.toordinal()+int(code))%4==0)):
+                   and (not any(recovery.coverage(archive,end).values()) or recovery.rotation(code,NOW.toordinal())%4==0)):
         from discovery import explore_links
-        result=explore_links(archive,urls,read,allowed,NOW,end,alternatives,previous)
+        result=explore_links(archive,urls,read,allowed,NOW,end,alternatives,previous,focus)
         result["discovery"]=True
         return result
     while queue and len(seen)<(48 if AUTO else 18):

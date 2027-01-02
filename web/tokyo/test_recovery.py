@@ -70,7 +70,7 @@ class Recovery(unittest.TestCase):
         cm.__enter__=Mock(return_value=failed)
         cm.__exit__=Mock(return_value=False)
         session.return_value.get.side_effect=[robot,cm,cm]
-        with patch.dict(crawl.SEEDS,{code:[CODES[code][0]]}):
+        with patch.dict(crawl.SEEDS,{code:[CODES[code][0]]}), patch("crawl.recovery.targets",return_value=set()):
             result=crawl.collect(code)
         self.assertEqual(result["recovery"]["retry503"],1)
         self.assertEqual(session.return_value.get.call_count,3)

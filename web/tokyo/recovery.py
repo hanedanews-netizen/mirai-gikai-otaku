@@ -23,16 +23,24 @@ def coverage(ward, end):
     return counts
 
 
+def sparse(ward,count):
+    return count <= (100 if ward.get("code","").endswith("000") else 9)
+
+
 def gaps(ward, end):
     # A low count is a reason to look again, never evidence of missing bills.
-    return {year for year, count in coverage(ward, end).items() if count < 10}
+    return {year for year, count in coverage(ward, end).items() if sparse(ward,count)}
+
+
+def rotation(code,ordinal):
+    return ordinal+(int(code[:2]) if code.endswith("000") else int(code))
 
 
 def targets(ward, end, ordinal):
-    """Check sparse prior years once per 28 days, staggered across councils."""
+    """Check sparse prior years on staggered 4-day prefecture and 28-day local cycles."""
     counts = coverage(ward,end)
-    rotate = (ordinal + int(ward["code"])) % 28 == 0
-    return {y for y,n in counts.items() if not n or (rotate and y < end and n < 10)}
+    rotate = rotation(ward["code"],ordinal) % (4 if ward["code"].endswith("000") else 28) == 0
+    return {y for y,n in counts.items() if not n or (rotate and y < end and sparse(ward,n))}
 
 
 def alternatives(soup, base):

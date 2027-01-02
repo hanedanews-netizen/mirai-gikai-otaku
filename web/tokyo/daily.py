@@ -549,11 +549,27 @@ def backfill(w,patch):
     return sort_ward(w)
 
 
+def snapshot_overrides(snapshot):
+    """Retire an override only when its exact replacement is in the pinned source."""
+    saved=copy.deepcopy(snapshot.get("wards",{}))
+    for code, hashes in json.loads((ROOT/"archive_baselines.json").read_text()).items():
+        if code not in saved:continue
+        def fingerprint(w):
+            return hashlib.sha256(json.dumps(sort_ward(w),sort_keys=True).encode()).hexdigest()
+        if fingerprint(saved[code])==hashes["before"]:
+            base=json.loads((ROOT/code/"ward.json").read_text())
+            if base["code"]!=code or fingerprint(base)!=hashes["after"]:
+                raise ValueError("archive baseline mismatch "+code)
+            validate(base,code in ("13107","13118"))
+            del saved[code]
+    return saved
+
+
 def main(folder,portal,version,archive_only=False):
     state=portal/"updates.json"
     old=json.loads(state.read_text()) if state.exists() else {}
     if not state.exists() and (portal/"regions").exists():raise ValueError("missing previous snapshot")
-    saved=copy.deepcopy(old.get("wards",{}))
+    saved=snapshot_overrides(old)
     seed=json.loads((ROOT/"recovered.json").read_text())
     additions=json.loads((ROOT/"discovered.json").read_text())
     historical=[json.loads((ROOT/path).read_text()) for path in ("backfill.json","agenda_backfill.json","gap_backfill.json","supplement_backfill.json")]
@@ -652,6 +668,13 @@ def main(folder,portal,version,archive_only=False):
                      ocr_hold=sum(p.get("method")=="unreadable" for p in pages)+sum("OCR" in err or "scan over" in err for _,err in errors),
                      restricted=sum("robots" in err or "deferred" in err for _,err in errors),
                      bill_hold=int(document_hold),titles_only=int(title_pass))
+        if code.endswith("000"):
+            from frontier import audit,reconcile
+            records=reconcile(w,pages)
+            for offset in range(0,len(records),50):
+                print("REGISTER",code,json.dumps(records[offset:offset+50],ensure_ascii=False))
+            print("ARCHIVE",code,json.dumps(dict(years=audit(w,NOW.year-5,NOW.year-1),
+                pending=raw.get("remaining",0),failureKinds=raw.get("errors",{}) if raw.get("discovery") else {}),ensure_ascii=False))
         stats.update(metrics)
         outcome=next(iter(counts-before))
         print("COUNCIL",code,outcome,json.dumps(metrics,separators=(",",":")))
@@ -670,7 +693,7 @@ def restore(portal):
     if not state.exists():
         if (portal/"regions").exists():raise ValueError("missing previous snapshot")
         return
-    saved=json.loads(state.read_text())["wards"]
+    saved=snapshot_overrides(json.loads(state.read_text()))
     for code,w in saved.items():
         if code not in CODES or w["code"]!=code:raise ValueError("invalid previous snapshot")
         (ROOT/code/"ward.json").write_text(json.dumps(sort_ward(w),ensure_ascii=False,indent=2)+"\n")

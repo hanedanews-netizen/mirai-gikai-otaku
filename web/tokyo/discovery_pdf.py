@@ -13,7 +13,7 @@ def inspect_pdf(data,label,context):
         if not pages or not 1<=int(pages[1])<=limit:raise ValueError("page limit")
         text=command(['pdftotext','-layout',str(f),'-'])
         if text.count('\f')!=int(pages[1]) or len(text)>800000:raise ValueError("incomplete")
-        if int(pages[1])<=4 and len(clean(text))<30 and re.search("議案|議決|採決|審議結果",label):
+        if int(pages[1])<=12 and len(clean(text))<30 and re.search("議案|議決|採決|審議結果",label):
             from documents_scan import read_pdf
             return dict(read_pdf(data,label),pdf=True)
         out=dict(pdf=True,pageCount=int(pages[1]),method="text",text=text)

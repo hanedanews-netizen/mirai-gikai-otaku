@@ -116,6 +116,13 @@
       "sequence": 20
     },
     {
+      "url": "https://www.pref.toyama.jp/documents/39693/02giansyo.pdf",
+      "year": 2024,
+      "title": "2024年議会資料・議案",
+      "checked": "2026-12-30",
+      "topics": ""
+    },
+    {
       "year": 2023,
       "title": "令和5年6月定例会議決の内容(令和5年6月27日) ・議案議決結果(予算・条例等)(PDF:112KB)",
       "url": "https://www.pref.toyama.jp/documents/34660/050627giketukekka2.pdf",
@@ -130,11 +137,34 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 60
+    },
+    {
+      "url": "https://www.pref.toyama.jp/documents/33630/giketukekkasashikae0505.pdf",
+      "year": 2023,
+      "title": "2023年議案資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
     }
   ],
   "bills": [],
-  "guides": [],
-  "checked": "2026-12-27",
+  "guides": [
+    {
+      "url": "https://web.pref.toyama.dbsr.jp/",
+      "title": "会議録検索（議会が案内する外部サイト）",
+      "parent": "https://www.pref.toyama.jp/0100/gikai/index.html"
+    },
+    {
+      "url": "https://www.pref.toyama.dbsr.jp/index.php",
+      "title": "会議録検索（議会が案内する外部サイト）",
+      "parent": "https://www.pref.toyama.jp/0100/gikai/outline/gian/index.html"
+    },
+    {
+      "url": "https://web.pref.toyama.dbsr.jp/index.html",
+      "title": "会議録検索（議会が案内する外部サイト）",
+      "parent": "https://www.pref.toyama.jp/0100/gikai/outline/gian/r0706/1216giketsu.html"
+    }
+  ],
+  "checked": "2027-01-02",
   "titleIndex": [
     {
       "name": "令和8年度富山県一般会計補正予算(第3号)",
@@ -142,14 +172,75 @@
       "source": "https://www.pref.toyama.jp/documents/57465/giketsukekka080930.pdf"
     },
     {
+      "source": "https://www.pref.toyama.jp/documents/57465/giketsukekka080930.pdf",
+      "name": "令和7年度富山県歳入歳出決算認定の件",
+      "number": "議案第105号"
+    },
+    {
+      "source": "https://www.pref.toyama.jp/documents/57465/giketsukekka080930.pdf",
+      "name": "富山県地域未来基金条例制定の件",
+      "number": "議案第95号"
+    },
+    {
       "name": "令和8年度富山県一般会計補正予算(第2号)",
       "number": "議案第91号",
       "source": "https://www.pref.toyama.jp/documents/57465/giketsukekka080930.pdf"
     },
     {
+      "source": "https://www.pref.toyama.jp/documents/39693/02giansyo.pdf",
+      "name": "令和5年度富山県港湾施設特別会計補正予算(第5号)",
+      "number": "議案第91号"
+    },
+    {
+      "source": "https://www.pref.toyama.jp/documents/39693/02giansyo.pdf",
+      "name": "令和5年度富山県一般会計補正予算(第11号)",
+      "number": "議案第90号"
+    },
+    {
+      "source": "https://www.pref.toyama.jp/documents/34660/050627giketukekka2.pdf",
+      "name": "富山県知事の権限に属する事務の処理の特例に関する条例一部改正の件",
+      "number": "議案第72号"
+    },
+    {
       "name": "令和5年度富山県一般会計補正予算(第3号)",
       "number": "議案第71号",
       "source": "https://www.pref.toyama.jp/documents/34660/050627giketukekka2.pdf"
+    },
+    {
+      "source": "https://www.pref.toyama.jp/documents/33630/giketukekkasashikae0505.pdf",
+      "name": "富山県監査委員選任に関し同意を得るの件",
+      "number": "議案第70号"
+    },
+    {
+      "source": "https://www.pref.toyama.jp/documents/33630/giketukekkasashikae0505.pdf",
+      "name": "令和5年度富山県一般会計補正予算(第2号)",
+      "number": "議案第69号"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2023年議案資料・議案",
+      "url": "https://www.pref.toyama.jp/documents/33630/giketukekkasashikae0505.pdf"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "過去年の補完",
+      "title": "2024年議会資料・議案",
+      "url": "https://www.pref.toyama.jp/documents/39693/02giansyo.pdf"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "議案・結果追加",
+      "title": "令和8年9月定例会議決の内容(9月30日) 議案議決結果(予算、条例等)(PDF:125KB)",
+      "url": "https://www.pref.toyama.jp/documents/57465/giketsukekka080930.pdf"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "過去年の補完",
+      "title": "令和5年6月定例会議決の内容(令和5年6月27日) ・議案議決結果(予算・条例等)(PDF:112KB)",
+      "url": "https://www.pref.toyama.jp/documents/34660/050627giketukekka2.pdf"
     }
   ]
 }

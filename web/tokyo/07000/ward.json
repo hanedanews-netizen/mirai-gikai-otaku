@@ -52,6 +52,20 @@
       "sequence": 20
     },
     {
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "year": 2026,
+      "title": "2026年議案資料・議案",
+      "checked": "2026-12-29",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/732569.pdf",
+      "year": 2026,
+      "title": "令和8年2月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "2025年12月定例会結果-福島県ホームページ",
       "url": "https://www.pref.fukushima.lg.jp/site/gikai/202512kekka.html",
@@ -108,6 +122,13 @@
       "sequence": 20
     },
     {
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/716018.pdf",
+      "year": 2025,
+      "title": "2025年議案資料・議案",
+      "checked": "2026-12-29",
+      "topics": ""
+    },
+    {
       "year": 2024,
       "title": "2024年12月定例会結果-福島県ホームページ",
       "url": "https://www.pref.fukushima.lg.jp/site/gikai/202412kekka.html",
@@ -122,6 +143,13 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
+    },
+    {
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "year": 2024,
+      "title": "2024年議案資料・議案",
+      "checked": "2026-12-29",
+      "topics": ""
     },
     {
       "year": 2023,
@@ -145,11 +173,38 @@
       "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/607964.pdf",
       "checked": "2026-12-27",
       "topics": ""
+    },
+    {
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "year": 2022,
+      "title": "2022年議案資料・議案",
+      "checked": "2026-12-29",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "year": 2022,
+      "title": "2022年議案資料・議案",
+      "checked": "2026-12-29",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/500248.pdf",
+      "year": 2022,
+      "title": "2022年議案資料・議案",
+      "checked": "2026-12-29",
+      "topics": ""
     }
   ],
   "bills": [],
-  "guides": [],
-  "checked": "2026-12-27",
+  "guides": [
+    {
+      "url": "https://ssp.kaigiroku.net/tenant/fukushima/SpTop.html",
+      "title": "会議録検索（議会が案内する外部サイト）",
+      "parent": "https://www.pref.fukushima.lg.jp/site/gikai/202609kekka.html"
+    }
+  ],
+  "checked": "2027-01-02",
   "titleIndex": [
     {
       "name": "訴えの提起について",
@@ -277,6 +332,186 @@
       "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/774518.pdf"
     },
     {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/732569.pdf",
+      "name": "県の行う建設事業等に対する市町村の負担の一部変更について",
+      "number": "議案第85号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/732569.pdf",
+      "name": "福島県高等学校等教育改革促進基金条例",
+      "number": "議案第83号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/732569.pdf",
+      "name": "令和7年度福島県立病院事業会計補正予算(第3号)",
+      "number": "議案第82号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/732569.pdf",
+      "name": "令和7年度福島県工業用水道事業会計補正予算(第3号)",
+      "number": "議案第81号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/732569.pdf",
+      "name": "令和7年度福島県流域下水道事業会計補正予算(第5号)",
+      "number": "議案第80号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/732569.pdf",
+      "name": "令和7年度福島県奨学資金貸付金特別会計補正予算(第2号)",
+      "number": "議案第79号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/732569.pdf",
+      "name": "令和7年度福島県証紙収入整理特別会計補正予算(第1号)",
+      "number": "議案第78号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/732569.pdf",
+      "name": "令和7年度福島県港湾整備事業特別会計補正予算(第3号)",
+      "number": "議案第77号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/732569.pdf",
+      "name": "令和7年度福島県就農支援資金等貸付金特別会計補正予算(第2号)",
+      "number": "議案第75号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/732569.pdf",
+      "name": "令和7年度福島県国民健康保険特別会計補正予算(第3号)",
+      "number": "議案第72号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/732569.pdf",
+      "name": "令和7年度福島県土地取得事業特別会計補正予算(第2号)",
+      "number": "議案第71号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/732569.pdf",
+      "name": "令和7年度福島県公債管理特別会計補正予算(第1号)",
+      "number": "議案第70号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/732569.pdf",
+      "name": "令和7年度福島県一般会計補正予算(第8号)",
+      "number": "議案第69号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "name": "令和7年度福島県立病院事業会計決算の認定について",
+      "number": "議案第23号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "name": "令和7年度福島県工業用水道事業会計決算の認定について",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "name": "令和7年度福島県流域下水道事業会計決算の認定について",
+      "number": "議案第21号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "name": "決算の認定について",
+      "number": "議案第20号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "name": "民事調停の申立てについて",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "name": "工事請負契約の一部変更について",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "name": "工事請負契約の一部変更について",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "name": "工事請負契約について",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "name": "工事請負契約について",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "name": "工事請負契約について",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "name": "工事請負契約について",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "name": "工事請負契約について",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "name": "工事請負契約について",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "name": "工事請負契約について",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "name": "工事請負契約について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "name": "県の行う建設事業等に対する市町村の負担の一部変更について",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "name": "福島県収入証紙で納付しなければならないこととされている手数料等に係る納付方法の整理に関する条例",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "name": "福島県信用保証協会の中小企業者等に対する求償権に係る回収納付金を受け取る権利の放棄に関する条例の一部を改正する条例",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "name": "福島県環境影響評価条例の一部を改正する条例",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "name": "福島県税条例の一部を改正する条例",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "name": "福島県地域未来基金条例",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "name": "令和8年度福島県港湾整備事業特別会計補正予算(第1号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf",
+      "name": "令和8年度福島県一般会計補正予算(第2号)",
+      "number": "議案第1号"
+    },
+    {
       "name": "専決処分の報告及びその承認について",
       "number": "議案第28号",
       "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/695775.pdf"
@@ -337,6 +572,21 @@
       "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/695775.pdf"
     },
     {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/716018.pdf",
+      "name": "監査委員の選任につき同意を求めることについて",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/716018.pdf",
+      "name": "監査委員の選任につき同意を求めることについて",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/716018.pdf",
+      "name": "専決処分の報告及びその承認について",
+      "number": "議案第1号"
+    },
+    {
       "name": "令和6年度福島県一般会計補正予算(第8号)",
       "number": "議案第59号",
       "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/664270.pdf"
@@ -355,6 +605,156 @@
       "name": "令和6年度福島県一般会計補正予算(第6号)",
       "number": "議案第1号",
       "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/664270.pdf"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "専決処分の報告及びその承認について",
+      "number": "議案第30号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "令和5年度福島県立病院事業会計決算の認定について",
+      "number": "議案第29号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "令和5年度福島県地域開発事業会計決算の認定について",
+      "number": "議案第28号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "令和5年度福島県工業用水道事業会計利益の処分について",
+      "number": "議案第27号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "令和5年度福島県工業用水道事業会計決算の認定について",
+      "number": "議案第26号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "令和5年度福島県流域下水道事業会計決算の認定について",
+      "number": "議案第25号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "決算の認定について",
+      "number": "議案第24号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "不動産の処分について",
+      "number": "議案第23号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "工事施行協定について",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "工事請負契約の一部変更について",
+      "number": "議案第21号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "工事請負契約の一部変更について",
+      "number": "議案第20号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "工事請負契約の一部変更について",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "工事請負契約の一部変更について",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "工事請負契約の一部変更について",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "工事請負契約の一部変更について",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "工事請負契約について",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "工事請負契約について",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "工事請負契約について",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "工事請負契約について",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "工事請負契約について",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "工事請負契約について",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "県の行う建設事業等に対する市町村の負担の一部変更について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "大気汚染防止法に基づく排出基準及び水質汚濁防止法に基づく排水基準を定める条例の一部を改正する条例の一部を改正する条例",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "福島県二〇五〇年カーボンニュートラルの実現に向けた気候変動対策の推進に関する条例",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "福島県農業総合センター条例の一部を改正する条例",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "福島県総合社会福祉施設太陽の国条例の一部を改正する条例",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "福島県宅地造成及び特定盛土等規制法施行条例の一部を改正する条例",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "福島県特定再生資源物の屋外保管の適正化に関する条例",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "令和6年度福島県港湾整備事業特別会計補正予算(第1号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf",
+      "name": "令和6年度福島県一般会計補正予算(第4号)",
+      "number": "議案第1号"
     },
     {
       "name": "教育委員会の委員の任命につき同意を求めることについて",
@@ -780,6 +1180,440 @@
       "name": "私学助成の充実強化等を求める意見書",
       "number": "1",
       "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/607964.pdf"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/500248.pdf",
+      "name": "損害賠償の額の決定及び和解について",
+      "number": "議案第90号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/500248.pdf",
+      "name": "民事調停の申立てについて",
+      "number": "議案第89号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/500248.pdf",
+      "name": "県の行う建設事業等に対する市町村の負担の一部変更について",
+      "number": "議案第88号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/500248.pdf",
+      "name": "県の行う建設事業等に対する市町村の負担の追加及び一部変更について",
+      "number": "議案第87号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/500248.pdf",
+      "name": "令和3年度福島県立病院事業会計補正予算(第5号)",
+      "number": "議案第86号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/500248.pdf",
+      "name": "令和3年度福島県地域開発事業会計補正予算(第3号)",
+      "number": "議案第85号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/500248.pdf",
+      "name": "令和3年度福島県工業用水道事業会計補正予算(第3号)",
+      "number": "議案第84号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/500248.pdf",
+      "name": "令和3年度福島県流域下水道事業会計補正予算(第3号)",
+      "number": "議案第83号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/500248.pdf",
+      "name": "令和3年度福島県奨学資金貸付金特別会計補正予算(第2号)",
+      "number": "議案第82号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/500248.pdf",
+      "name": "令和3年度福島県証紙収入整理特別会計補正予算(第2号)",
+      "number": "議案第81号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/500248.pdf",
+      "name": "令和3年度福島県港湾整備事業特別会計補正予算(第3号)",
+      "number": "議案第80号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/500248.pdf",
+      "name": "令和3年度福島県小規模企業者等設備導入資金貸付金等特別会計補正予算(第1号)",
+      "number": "議案第79号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/500248.pdf",
+      "name": "令和3年度福島県母子父子寡婦福祉資金貸付金特別会計補正予算(第1号)",
+      "number": "議案第78号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/500248.pdf",
+      "name": "令和3年度福島県国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第77号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/500248.pdf",
+      "name": "令和3年度福島県土地取得事業特別会計補正予算(第1号)",
+      "number": "議案第76号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/500248.pdf",
+      "name": "令和3年度福島県公債管理特別会計補正予算(第1号)",
+      "number": "議案第75号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/500248.pdf",
+      "name": "令和3年度福島県一般会計補正予算(第18号)",
+      "number": "議案第74号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "専決処分の報告及びその承認について",
+      "number": "議案第33号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "民事調停の申立てについて",
+      "number": "議案第32号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "訴えの提起について",
+      "number": "議案第31号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "訴えの提起について",
+      "number": "議案第30号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "訴えの提起について",
+      "number": "議案第29号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "令和3年度福島県立病院事業会計決算の認定について",
+      "number": "議案第28号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "訴えの提起について",
+      "number": "議案第28号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "令和3年度福島県地域開発事業会計決算の認定について",
+      "number": "議案第27号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "訴えの提起について",
+      "number": "議案第27号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "令和3年度福島県工業用水道事業会計利益の処分について",
+      "number": "議案第26号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "訴えの提起について",
+      "number": "議案第26号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "令和3年度福島県工業用水道事業会計決算の認定について",
+      "number": "議案第25号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "訴えの提起について",
+      "number": "議案第25号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "令和3年度福島県流域下水道事業会計決算の認定について",
+      "number": "議案第24号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "訴えの提起について",
+      "number": "議案第24号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "決算の認定について",
+      "number": "議案第23号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "訴えの提起について",
+      "number": "議案第23号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "和解について",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "訴えの提起について",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "民事調停の申立てについて",
+      "number": "議案第21号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "工事施行協定の一部変更について",
+      "number": "議案第21号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "訴えの提起について",
+      "number": "議案第20号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "工事請負契約の一部変更について",
+      "number": "議案第20号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "訴えの提起について",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "工事請負契約の一部変更について",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "動産の取得について",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "県の行う建設事業等に対する市町村の負担について",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "工事施行協定について",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "県の行う建設事業等に対する市町村の負担の追加について",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "工事請負契約の一部変更について",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "市の境界変更について",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "工事請負契約の一部変更について",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "公立大学法人福島県立医科大学が徴収する料金の上限の一部変更の認可について",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "工事請負契約の一部変更について",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "福島県公営企業の設置等に関する条例の一部を改正する条例",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "工事請負契約の一部変更について",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "福島県流域下水道条例の一部を改正する条例",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "工事請負契約について",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "福島県建築基準法施行条例の一部を改正する条例",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "工事請負契約について",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "民生委員の定数を定める条例の一部を改正する条例",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "県の行う建設事業等に対する市町村の負担の追加及び一部変更について",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "福島県議会議員及び福島県知事の選挙における選挙運動の公営に関する条例の一部を改正する条例",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "県の行う建設事業等に対する市町村の負担の一部変更について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "職員の育児休業等に関する条例の一部を改正する条例",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "福島県県道の構造の技術的基準を定める条例の一部を改正する条例",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "福島県立病院事業の設置等に関する条例の一部を改正する条例",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "福島ロボットテストフィールド条例の一部を改正する条例",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "福島県児童相談所条例の一部を改正する条例",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "福島県教育職員免許法関係手数料条例の一部を改正する条例",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "福島県長期優良住宅の普及の促進に関する法律関係手数料条例の一部を改正する条例",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "福島県都市の低炭素化の促進に関する法律関係手数料条例の一部を改正する条例",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "福島県税特別措置条例の一部を改正する条例",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "令和4年度福島県流域下水道事業会計補正予算(第1号)",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "福島県税条例等の一部を改正する条例",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "令和4年度福島県奨学資金貸付金特別会計補正予算(第1号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "令和4年度福島県立病院事業会計補正予算(第1号)",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "令和4年度福島県港湾整備事業特別会計補正予算(第2号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "令和4年度福島県港湾整備事業特別会計補正予算(第1号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf",
+      "name": "令和4年度福島県一般会計補正予算(第6号)",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf",
+      "name": "令和4年度福島県一般会計補正予算(第4号)",
+      "number": "議案第1号"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和8年2月定例会・議案",
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/732569.pdf"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "過去年の補完",
+      "title": "2022年議案資料・議案",
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/500248.pdf"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "過去年の補完",
+      "title": "2022年議案資料・議案",
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/521970.pdf"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "過去年の補完",
+      "title": "2022年議案資料・議案",
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/535242.pdf"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "過去年の補完",
+      "title": "2024年議案資料・議案",
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/654703.pdf"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "過去年の補完",
+      "title": "2025年議案資料・議案",
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/716018.pdf"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "議案・結果追加",
+      "title": "2026年議案資料・議案",
+      "url": "https://www.pref.fukushima.lg.jp/uploaded/attachment/766362.pdf"
     }
   ]
 }

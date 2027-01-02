@@ -4,10 +4,31 @@
   "url": "https://web.pref.hyogo.lg.jp/gikai/index.html",
   "sources": [
     {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "year": 2026,
+      "title": "令和8年12月第377回定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
       "year": 2026,
       "title": "令和8年第376回定例会提出議案一覧(意見書・決議案を除く)(PDF:150KB)",
       "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/gianr81023.pdf",
       "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/taidor81023.pdf",
+      "year": 2026,
+      "title": "令和8年9月第376回定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/documents/taidor80611.pdf",
+      "year": 2026,
+      "title": "令和8年6月第375回定例会・議案",
+      "checked": "2027-01-02",
       "topics": ""
     },
     {
@@ -33,12 +54,367 @@
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 60
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212giann.pdf",
+      "year": 2025,
+      "title": "令和7年第373回定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/gianr071022.pdf",
+      "year": 2025,
+      "title": "令和7年第372回定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/gianr070612.pdf",
+      "year": 2025,
+      "title": "令和7年第371回定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "year": 2025,
+      "title": "2025年議会資料・議案",
+      "checked": "2026-12-30",
+      "topics": ""
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "year": 2025,
+      "title": "2025年議会資料・議案",
+      "checked": "2026-12-30",
+      "topics": ""
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/taido070612.pdf",
+      "year": 2025,
+      "title": "2025年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/gianr061213.pdf",
+      "year": 2024,
+      "title": "令和6年第369回定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "year": 2024,
+      "title": "令和6年12月第369回定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/gianr061128.pdf",
+      "year": 2024,
+      "title": "令和6年第368回定例会・議案",
+      "checked": "2026-12-30",
+      "topics": ""
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/taidor061023.pdf",
+      "year": 2024,
+      "title": "令和6年9月第368回定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_367/documents/gianr060604.pdf",
+      "year": 2024,
+      "title": "令和6年第367回定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_367/documents/taidor060614.pdf",
+      "year": 2024,
+      "title": "令和6年6月第367回定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "year": 2024,
+      "title": "令和6年第366回定例会・議案",
+      "checked": "2026-12-30",
+      "topics": ""
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/gian.html",
+      "year": 2023,
+      "title": "2023年議決資料・議案",
+      "checked": "2026-12-29",
+      "topics": ""
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_365/gian.html",
+      "year": 2023,
+      "title": "2023年議会資料・議案",
+      "checked": "2026-12-29",
+      "topics": ""
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "year": 2023,
+      "title": "2023年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_362/gian.html",
+      "year": 2023,
+      "title": "2023年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "year": 2023,
+      "title": "2023年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "year": 2022,
+      "title": "2022年議会資料・議案",
+      "checked": "2026-12-30",
+      "topics": ""
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_359/gian.html",
+      "year": 2022,
+      "title": "2022年議会資料・議案",
+      "checked": "2026-12-30",
+      "topics": ""
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_358/gian.html",
+      "year": 2022,
+      "title": "2022年議決資料・議案",
+      "checked": "2026-12-30",
+      "topics": ""
+    },
+    {
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "year": 2022,
+      "title": "2022年議会資料・議案",
+      "checked": "2026-12-30",
+      "topics": ""
     }
   ],
   "bills": [],
-  "guides": [],
-  "checked": "2026-12-27",
+  "guides": [
+    {
+      "url": "https://www.kensakusystem.jp/hyogopref/index.html",
+      "title": "会議録検索（議会が案内する外部サイト）",
+      "parent": "https://web.pref.hyogo.lg.jp/gikai/index.html"
+    }
+  ],
+  "checked": "2027-01-02",
   "titleIndex": [
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "職員の給与等に関する条例等の一部を改正する条例",
+      "number": "第128号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "令和8年度兵庫県流域下水道事業会計補正予算(第1号)",
+      "number": "第127号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "令和8年度兵庫県地域創生整備事業会計補正予算(第1号)",
+      "number": "第126号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "令和8年度兵庫県企業資産運用事業会計補正予算(第1号)",
+      "number": "第125号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "令和8年度兵庫県地域整備事業会計補正予算(第1号)",
+      "number": "第124号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "令和8年度兵庫県工業用水道事業会計補正予算(第1号)",
+      "number": "第123号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "令和8年度兵庫県水道用水供給事業会計補正予算(第1号)",
+      "number": "第122号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "すべての子どもたちへのゆきとどいた教育をめざし、35人以下学級の前進、教育費の軽減、教育条件の改善を求める件",
+      "number": "第122号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "令和8年度兵庫県病院事業会計補正予算(第1号)",
+      "number": "第121号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "兵庫県は、県民の安全で平穏な生活環境を守る立場から、神戸空港の「特定利用空港」指定について、慎重に対応することを求める件",
+      "number": "第121号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県営住宅東播磨地区(明石市(明舞団地を除く)・加古川市・高砂市・稲美町・播磨町))",
+      "number": "第120号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "県として、政府に、神戸空港を特定利用空港に指定しないよう、はたらきかけを求める件",
+      "number": "第120号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立淡路夢舞台公苑(夢舞台3番、4番))",
+      "number": "第119号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "兵庫県として国に対し、大阪国際空港(伊丹空港)を『特定利用空港』として指定しないことを求める件",
+      "number": "第119号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立淡路夢舞台国際会議場(夢舞台6番))",
+      "number": "第118号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "県として、政府に、姫路港を特定利用港湾に指定しないよう求める件",
+      "number": "第118号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立灘山緑地)",
+      "number": "第117号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "民間利用・経済活動の妨げになりかねない姫路港の特定利用港湾指定に同意しないことを求める件",
+      "number": "第117号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立あわじ石の寝屋緑地)",
+      "number": "第116号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立淡路島公園ハイウェイオアシスゾーン)",
+      "number": "第115号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立淡路島公園(ハイウェイオアシスゾーンを除く))",
+      "number": "第114号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立甲山森林公園)",
+      "number": "第113号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "公の施設の指定管理者の指定(淡路交流の翼港港湾施設)",
+      "number": "第112号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立三木山森林公園)",
+      "number": "第111号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "消防防災ヘリコプターの処分",
+      "number": "第110号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "損害賠償額の決定",
+      "number": "第109号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "和解及び損害賠償額の決定",
+      "number": "第108号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "県道路線の廃止及び変更",
+      "number": "第107号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "当せん金付証票の発売",
+      "number": "第106号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "兵庫県病院事業の設置等に関する条例の一部を改正する条例",
+      "number": "第105号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "使用料及び手数料徴収条例の一部を改正する条例",
+      "number": "第104号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "令和8年度兵庫県一般会計補正予算(第4号)",
+      "number": "第103号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "兵庫県議会の保有する個人情報の保護に関する条例の一部を改正する条例",
+      "number": "議員提出第25号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf",
+      "name": "議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+      "number": "議員提出第23号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/taidor81023.pdf",
+      "name": "兵庫県の港湾・空港の特定利用指定に同意しないことを求める件",
+      "number": "第110号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/taidor81023.pdf",
+      "name": "県として、国に対し、神戸空港の特定利用指定をしないよう、はたらきかけを求める件",
+      "number": "第109号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/taidor81023.pdf",
+      "name": "県として、国に対し、大阪国際空港(伊丹空港)の特定利用指定をしないよう、はたらきかけを求める件",
+      "number": "第108号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/taidor81023.pdf",
+      "name": "姫路港の「特定利用港湾」指定に同意しないことを求める件",
+      "number": "第107号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/taidor81023.pdf",
+      "name": "県として、姫路港の特定利用指定に同意しないことを求める件",
+      "number": "第106号"
+    },
     {
       "name": "令和8年度兵庫県一般会計補正予算(第3号)",
       "number": "第99号議案",
@@ -70,6 +446,56 @@
       "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/gianr81023.pdf"
     },
     {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/taidor81023.pdf",
+      "name": "公益財団法人都道府県センターに対する出捐",
+      "number": "第93号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/taidor81023.pdf",
+      "name": "和解及び損害賠償額の決定",
+      "number": "第92号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/taidor81023.pdf",
+      "name": "交付金交付決定取消決定取消等請求附帯控訴事件に係る出訴",
+      "number": "第91号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/taidor81023.pdf",
+      "name": "交付金返還等請求事件に係る出訴",
+      "number": "第90号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/taidor81023.pdf",
+      "name": "令和7年度兵庫県工業用水道事業の利益剰余金の処分",
+      "number": "第89号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/taidor81023.pdf",
+      "name": "令和7年度兵庫県水道用水供給事業の利益剰余金の処分",
+      "number": "第88号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/taidor81023.pdf",
+      "name": "国営明石海峡公園整備事業についての神戸市負担額の決定",
+      "number": "第87号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/taidor81023.pdf",
+      "name": "県が行う建設事業についての市町負担額の決定",
+      "number": "第86号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/taidor81023.pdf",
+      "name": "国営土地改良事業についての市町負担額の決定",
+      "number": "第85号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/taidor81023.pdf",
+      "name": "国営加古川水系広域農業水利施設総合管理事業についての市町負担額の決定",
+      "number": "第84号議案"
+    },
+    {
       "name": "兵庫県立特別支援学校の設置及び管理に関する条例の一部を改正する条例",
       "number": "第83号議案",
       "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/gianr81023.pdf"
@@ -90,9 +516,2711 @@
       "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/gianr81023.pdf"
     },
     {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/taidor81023.pdf",
+      "name": "兵庫県庁周辺等における児童の安全確保と生活環境への配慮を求める件",
+      "number": "第76号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/taidor81023.pdf",
+      "name": "医師需給推計および医師偏在指標の見直しを国に求める件",
+      "number": "第74号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/taidor81023.pdf",
+      "name": "初期研修を中断した研修医の把握と中断者を生まないための施策を講じることを求める件",
+      "number": "第73号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/taidor81023.pdf",
+      "name": "兵庫県庁周辺等における児童の安全確保と生活環境への配慮を求める件",
+      "number": "第71号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/taidor81023.pdf",
+      "name": "内部告発文書問題に関する処分の是正を求める件",
+      "number": "第69号"
+    },
+    {
       "name": "知事及び副知事の給与の特例に関する条例の一部を改正する条例",
       "number": "第67号議案",
       "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/gianr81023.pdf"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/documents/taidor80611.pdf",
+      "name": "収用委員会の委員及び予備委員の任命の同意",
+      "number": "第79号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/documents/taidor80611.pdf",
+      "name": "監査委員の選任の同意",
+      "number": "第78号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/documents/taidor80611.pdf",
+      "name": "人事委員会の委員の選任の同意",
+      "number": "第77号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/documents/taidor80611.pdf",
+      "name": "沼島漁港泊地区水門工事用仮締切設置工事請負契約の締結",
+      "number": "第76号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/documents/taidor80611.pdf",
+      "name": "県営洲本宇原住宅建築工事請負契約の変更",
+      "number": "第75号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/documents/taidor80611.pdf",
+      "name": "損害賠償額の決定",
+      "number": "第74号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/documents/taidor80611.pdf",
+      "name": "和解及び損害賠償額の決定",
+      "number": "第73号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/documents/taidor80611.pdf",
+      "name": "和解及び損害賠償額の決定",
+      "number": "第72号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/documents/taidor80611.pdf",
+      "name": "兵庫県監査委員に関する条例等の一部を改正する条例",
+      "number": "第71号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/documents/taidor80611.pdf",
+      "name": "兵庫県立学校授業料等徴収条例等の一部を改正する条例",
+      "number": "第70号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/documents/taidor80611.pdf",
+      "name": "知事の権限に属する事務に係る事務処理の特例に関する条例の一部を改正する条例",
+      "number": "第69号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/documents/taidor80611.pdf",
+      "name": "認定こども園の認可等に関する条例の一部を改正する条例",
+      "number": "第68号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/documents/taidor80611.pdf",
+      "name": "イベントにおける安全で平穏な観覧環境の確保と表現の自由の両立に関する件",
+      "number": "第68号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/documents/taidor80611.pdf",
+      "name": "大阪国際空港・姫路港の「特定利用空港・港湾」指定に同意しないことを求める件",
+      "number": "第67号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/documents/taidor80611.pdf",
+      "name": "職員の特殊勤務手当に関する条例等の一部を改正する条例",
+      "number": "第66号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/documents/taidor80611.pdf",
+      "name": "令和8年度兵庫県一般会計補正予算(第1号)",
+      "number": "第65号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212giann.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立尼崎の森中央緑地(スポーツ健康増進施設を除く))",
+      "number": "第132号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/gianr071022.pdf",
+      "name": "人事委員会の委員の選任の同意",
+      "number": "第104号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/gianr071022.pdf",
+      "name": "教育委員会の委員の任命の同意",
+      "number": "第103号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/gianr070612.pdf",
+      "name": "公安委員会の委員の任命の同意",
+      "number": "第79号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/gianr070612.pdf",
+      "name": "監査委員の選任の同意",
+      "number": "第78号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/gianr070612.pdf",
+      "name": "兵庫県公立大学法人に対する出資",
+      "number": "第68号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/gianr070612.pdf",
+      "name": "兵庫県公立大学法人定款の一部変更",
+      "number": "第67号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/gianr070612.pdf",
+      "name": "兵庫県議会基本条例の一部を改正する条例",
+      "number": "議員提出第14号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/gianr070612.pdf",
+      "name": "兵庫県議会議員の政治倫理に関する条例",
+      "number": "議員提出第13号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "土地利用審査会の委員の任命の同意",
+      "number": "第150号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "令和7年度兵庫県流域下水道事業会計補正予算(第2号)",
+      "number": "第149号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "令和7年度兵庫県農林水産資金特別会計補正予算(第1号)",
+      "number": "第148号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "令和7年度兵庫県一般会計補正予算(第4号)",
+      "number": "第147号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "知事及び副知事の給与の特例に関する条例の一部を改正する条例",
+      "number": "第146号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "公立学校教育職員等の給与に関する条例等の一部を改正する条例",
+      "number": "第145号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "職員の給与等に関する条例等の一部を改正する条例",
+      "number": "第144号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "令和7年度兵庫県流域下水道事業会計補正予算(第1号)",
+      "number": "第143号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "令和7年度兵庫県地域創生整備事業会計補正予算(第1号)",
+      "number": "第142号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "令和7年度兵庫県企業資産運用事業会計補正予算(第1号)",
+      "number": "第141号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "令和7年度兵庫県地域整備事業会計補正予算(第1号)",
+      "number": "第140号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "令和7年度兵庫県工業用水道事業会計補正予算(第1号)",
+      "number": "第139号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "令和7年度兵庫県水道用水供給事業会計補正予算(第1号)",
+      "number": "第138号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "令和7年度兵庫県病院事業会計補正予算(第1号)",
+      "number": "第137号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "令和7年度兵庫県一般会計補正予算(第3号)",
+      "number": "第136号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立円山川公苑)",
+      "number": "第135号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立奥猪名健康の郷)",
+      "number": "第134号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立丹波並木道中央公園)",
+      "number": "第133号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立有馬富士公園)",
+      "number": "第131号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立一庫公園)",
+      "number": "第130号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "公の施設の指定管理者の指定(姫路港網干沖小型船舶係留施設)",
+      "number": "第129号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "公の施設の指定管理者の指定(ひょうご環境体験館)",
+      "number": "第128号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立但馬長寿の郷)",
+      "number": "第127号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立武道館)",
+      "number": "第126号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立神戸西テニスコート)",
+      "number": "第125号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立文化体育館)",
+      "number": "第124号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立丹波の森公苑)",
+      "number": "第123号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立東播磨生活創造センター)",
+      "number": "第122号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "一般国道178号浜坂道路II期栃谷高架橋(仮称)上部工事請負契約の締結",
+      "number": "第121号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "一般国道178号浜坂道路II期浜坂第1・第2トンネル(仮称)建設工事請負契約の締結",
+      "number": "第120号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "妻鹿漁港大型浮桟橋製作・据付工事(その1)請負契約の締結",
+      "number": "第119号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "兵庫県立但馬地域新設特別支援学校(仮称)本館棟外機械設備工事請負契約の変更",
+      "number": "第118号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "上湊川高層住宅高層住宅耐震等改修建築工事請負契約の変更",
+      "number": "第117号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "一般国道178号浜坂道路II期新諸寄第1・第2トンネル(仮称)建設工事請負契約の変更",
+      "number": "第116号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "一般国道178号浜坂道路II期居組トンネル(仮称)建設工事請負契約の変更",
+      "number": "第115号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "一般国道178号浜坂道路II期浜坂第2トンネル(仮称)建設工事(西工区)請負契約の変更",
+      "number": "第114号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "フェニックス事業用地B-1ブロックの処分",
+      "number": "第113号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "当せん金付証票の発売",
+      "number": "第112号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "兵庫県立特別支援学校の設置及び管理に関する条例の一部を改正する条例",
+      "number": "第111号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "ひょうご防災減災推進条例の一部を改正する条例",
+      "number": "第110号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "兵庫県住宅再建共済制度条例の一部を改正する条例",
+      "number": "第109号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "インターネット上の誹謗中傷、差別等による人権侵害の防止に関する条例",
+      "number": "第108号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "本人確認情報等の提供、利用及び保護に関する条例及び個人番号の利用、特定個人情報の提供等に関する条例の一部を改正する条例",
+      "number": "第107号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "本人確認情報等の提供、利用及び保護に関する条例の一部を改正する条例",
+      "number": "第106号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "使用料及び手数料徴収条例の一部を改正する条例",
+      "number": "第105号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "兵庫県立いなみ野特別支援学校本館棟外機械設備工事請負契約の締結",
+      "number": "第102号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "兵庫県立いなみ野特別支援学校本館棟外電気設備工事請負契約の締結",
+      "number": "第101号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "兵庫県立いなみ野特別支援学校本館棟外建築工事請負契約の締結",
+      "number": "第100号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "兵庫県立但馬地域新設特別支援学校(仮称)本館棟外建築工事請負契約の締結",
+      "number": "第99号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "一級河川揖保川水系引原川引原ダム引原ダム放流設備製作据付工事請負契約の締結",
+      "number": "第98号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "一級河川揖保川水系引原川引原ダム引原ダム再生建設工事請負契約の締結",
+      "number": "第97号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "都市計画道路尼崎宝塚線(阪急立体工区)道路改良工事(その2)請負契約の締結",
+      "number": "第96号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "県営宝塚山本住宅第5期建築工事請負契約の変更",
+      "number": "第95号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "県営尼崎西昆陽住宅第2期建築工事請負契約の変更",
+      "number": "第94号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "青野運動公苑用地等の処分",
+      "number": "第93号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "損害賠償額の決定",
+      "number": "第92号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "令和6年度兵庫県工業用水道事業の利益剰余金の処分",
+      "number": "第91号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "令和6年度兵庫県水道用水供給事業の利益剰余金の処分",
+      "number": "第90号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "国営明石海峡公園整備事業についての神戸市負担額の決定",
+      "number": "第89号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "県が行う建設事業についての市町負担額の決定",
+      "number": "第88号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "国営土地改良事業についての市町負担額の決定",
+      "number": "第87号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "国営加古川水系広域農業水利施設総合管理事業についての市町負担額の決定",
+      "number": "第86号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "警察官等に対する被服の支給及び装備品の貸与に関する条例の一部を改正する条例",
+      "number": "第85号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "使用料及び手数料徴収条例の一部を改正する条例",
+      "number": "第84号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "県民緑税条例の一部を改正する条例",
+      "number": "第83号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "兵庫県税条例の一部を改正する条例",
+      "number": "第82号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "個人番号の利用、特定個人情報の提供等に関する条例の一部を改正する条例",
+      "number": "第81号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "令和7年度兵庫県一般会計補正予算(第2号)",
+      "number": "第80号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "知事及び副知事の給与の特例に関する条例の一部を改正する条例",
+      "number": "第77号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/taido070612.pdf",
+      "name": "兵庫県議会議員及び兵庫県知事の選挙における選挙運動用自動車の使用並びに選挙運動用ビラ及び選挙運動用ポスターの作成の公営に関する条例の一部を改正する条例",
+      "number": "第76号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/taido070612.pdf",
+      "name": "選挙長等の報酬及び費用弁償に関する条例の一部を改正する条例",
+      "number": "第75号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/taido070612.pdf",
+      "name": "兵庫県立但馬地域新設特別支援学校(仮称)本館棟外機械設備工事請負契約の締結",
+      "number": "第74号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/taido070612.pdf",
+      "name": "県営宝塚山本住宅第5期建築工事請負契約の締結",
+      "number": "第73号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/taido070612.pdf",
+      "name": "県営尼崎西昆陽住宅第2期建築工事請負契約の締結",
+      "number": "第72号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/taido070612.pdf",
+      "name": "一般国道178号浜坂道路II期新諸寄第1・第2トンネル(仮称)建設工事請負契約の変更",
+      "number": "第71号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/taido070612.pdf",
+      "name": "二級河川武庫川水系天神川堤防強化対策工事(その6)請負契約の変更",
+      "number": "第70号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/taido070612.pdf",
+      "name": "県立学校電子黒板一式の取得",
+      "number": "第69号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/taido070612.pdf",
+      "name": "不妊症等に関する支援推進条例",
+      "number": "第66号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/taido070612.pdf",
+      "name": "法令の規定により条例に委任された社会福祉施設等施設の基準等に関する条例の一部を改正する条例",
+      "number": "第65号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/taido070612.pdf",
+      "name": "兵庫県防災会議条例の一部を改正する条例",
+      "number": "第64号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/taido070612.pdf",
+      "name": "職員の勤務時間、休暇等に関する条例及び職員の子育て支援に関する条例の一部を改正する条例",
+      "number": "第63号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/taido070612.pdf",
+      "name": "令和7年度兵庫県一般会計補正予算(第1号)",
+      "number": "第62号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "全ての子どもたちへの行き届いた教育を目指し、35人以下学級の前進、教育費の軽減、教育条件の改善を求める件",
+      "number": "第57号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "障害児の豊かな教育のための整備を求める件",
+      "number": "第56号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "教育費負担の公私間格差をなくし、子どもたちに行き届いた教育を求める私学助成に関する件",
+      "number": "第55号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "兵庫県における医師臨床研修の充実・質向上を求める件",
+      "number": "第47号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "兵庫県における図書調達に関する件",
+      "number": "第45号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/taido070612.pdf",
+      "name": "兵庫県政記者クラブの運営による定例記者会見に関する件",
+      "number": "第42号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/taido070612.pdf",
+      "name": "公益通報者保護法違反疑惑について議会から監査委員への事務監査請求を求める件",
+      "number": "第41号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf",
+      "name": "県として国に対して、公立学校の教職員未配置解消のための施策に早急に取り組むことを求める件",
+      "number": "第40号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf",
+      "name": "障害児の豊かな教育のための条件整備を求める件",
+      "number": "第34号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/gianr061213.pdf",
+      "name": "収用委員会の委員の任命の同意",
+      "number": "第177号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "職員の給与等に関する条例等の一部を改正する条例",
+      "number": "第176号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "令和6年度兵庫県流域下水道事業会計補正予算(第1号)",
+      "number": "第175号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "令和6年度兵庫県地域創生整備事業会計補正予算(第1号)",
+      "number": "第174号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "令和6年度兵庫県企業資産運用事業会計補正予算(第1号)",
+      "number": "第173号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "令和6年度兵庫県地域整備事業会計補正予算(第1号)",
+      "number": "第172号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "令和6年度兵庫県工業用水道事業会計補正予算(第1号)",
+      "number": "第171号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "令和6年度兵庫県水道用水供給事業会計補正予算(第1号)",
+      "number": "第170号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "令和6年度兵庫県病院事業会計補正予算(第1号)",
+      "number": "第169号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "令和6年度兵庫県一般会計補正予算(第4号)",
+      "number": "第168号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "知事及び副知事の給与の特例に関する条例の一部を改正する条例",
+      "number": "第167号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県営住宅(北播磨地区・西播磨地区・但馬地区・丹波地区・淡路地区))",
+      "number": "第166号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立赤穂海浜公園)",
+      "number": "第165号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立播磨中央公園)",
+      "number": "第164号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立西猪名公園)",
+      "number": "第163号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立舞子公園)",
+      "number": "第162号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立公園あわじ花さじき)",
+      "number": "第161号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立フラワーセンター)",
+      "number": "第160号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県福祉センター)",
+      "number": "第159号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立海洋体育館)",
+      "number": "第158号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立総合体育館)",
+      "number": "第157号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "公の施設の指定管理者の指定(兵庫県立神戸生活創造センター)",
+      "number": "第156号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/gianr061213.pdf",
+      "name": "公共施設等運営権の設定",
+      "number": "第155号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "兵庫県庁本庁舎第3号館計画修繕電気設備工事請負契約の締結",
+      "number": "第154号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "一般国道178号浜坂道路II期居組トンネル(仮称)建設工事請負契約の締結",
+      "number": "第153号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "兵庫県立川西こども家庭センター一時保護所(仮称)建築工事請負契約の変更",
+      "number": "第152号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "県営宝塚山本住宅第4期建築工事請負契約の変更",
+      "number": "第151号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "二級河川新川水系新川新川・東川統合排水機場本体工事(下部工)請負契約の変更",
+      "number": "第150号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "都市計画道路尼崎宝塚線(阪急立体工区)道路改良工事(その1)請負契約の変更",
+      "number": "第149号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "主要地方道加古川小野線東播磨道北工区国道175号AB-3ランプ橋上部工事請負契約の変更",
+      "number": "第148号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "一般国道178号浜坂道路II期浜坂第2トンネル(仮称)建設工事(西工区)請負契約の変更",
+      "number": "第147号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "一般国道178号浜坂道路II期新諸寄第1・第2トンネル(仮称)建設工事請負契約の変更",
+      "number": "第146号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "主要地方道加古川小野線東播磨道北工区美嚢川橋上部工事請負契約の変更",
+      "number": "第145号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "フェニックス事業用地A-4ブロックの処分",
+      "number": "第144号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "県立学校学習者用コンピュータ一式の取得",
+      "number": "第143号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "兵庫県公立大学法人第三期中期目標の策定",
+      "number": "第142号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/gianr061213.pdf",
+      "name": "当せん金付証票の発売",
+      "number": "第141号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "警察手数料徴収条例の一部を改正する条例",
+      "number": "第140号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "兵庫県立高等学校の設置及び管理に関する条例の一部を改正する条例",
+      "number": "第139号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "国民健康保険事業の運営に関する条例の一部を改正する条例",
+      "number": "第138号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "使用料及び手数料徴収条例の一部を改正する条例",
+      "number": "第137号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "本人確認情報等の提供、利用及び保護に関する条例の一部を改正する条例",
+      "number": "第136号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "全ての子どもたちへの行き届いた教育を目指し、35人以下学級の前進、教育費の軽減、教育条件の改善を求める件",
+      "number": "第35号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "障害児の豊かな教育のための条件整備を求める件",
+      "number": "第34号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf",
+      "name": "教育費負担の公私間格差をなくし、子どもたちに行き届いた教育を求める私学助成に関する件",
+      "number": "第33号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/taidor061023.pdf",
+      "name": "令和6年度兵庫県一般会計補正予算(第3号)",
+      "number": "第135号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/taidor061023.pdf",
+      "name": "令和6年度兵庫県一般会計補正予算(第2号)",
+      "number": "第134号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/gianr061128.pdf",
+      "name": "損害賠償額の決定",
+      "number": "第118号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/gianr061128.pdf",
+      "name": "交付金返還請求反訴事件に係る出訴",
+      "number": "第117号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/taidor061023.pdf",
+      "name": "令和5年度兵庫県企業資産運用事業の利益剰余金の処分",
+      "number": "第116号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/taidor061023.pdf",
+      "name": "令和5年度兵庫県工業用水道事業の利益剰余金の処分",
+      "number": "第115号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/taidor061023.pdf",
+      "name": "令和5年度兵庫県水道用水供給事業の利益剰余金の処分",
+      "number": "第114号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/taidor061023.pdf",
+      "name": "兵庫県道路公社が行う遠阪トンネル有料道路の事業変更についての同意",
+      "number": "第113号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/taidor061023.pdf",
+      "name": "国営明石海峡公園整備事業についての神戸市負担額の決定",
+      "number": "第112号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/taidor061023.pdf",
+      "name": "県が行う建設事業についての市町負担額の決定",
+      "number": "第111号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/taidor061023.pdf",
+      "name": "国営土地改良事業についての市町負担額の決定",
+      "number": "第110号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/taidor061023.pdf",
+      "name": "国営加古川水系広域農業水利施設総合管理事業についての市町負担額の決定",
+      "number": "第109号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/taidor061023.pdf",
+      "name": "警察職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "number": "第108号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/taidor061023.pdf",
+      "name": "使用料及び手数料徴収条例の一部を改正する条例",
+      "number": "第107号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/gianr061128.pdf",
+      "name": "建築基準条例の一部を改正する条例",
+      "number": "第106号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/taidor061023.pdf",
+      "name": "個人番号の利用、特定個人情報の提供等に関する条例の一部を改正する条例",
+      "number": "第105号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/taidor061023.pdf",
+      "name": "令和6年度兵庫県一般会計補正予算(第1号)",
+      "number": "第104号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/taidor061023.pdf",
+      "name": "物価高騰の深刻な影響を受ける学校給食への公的援助を急ぎ、こどもたちの食と学びを守ることを求める件",
+      "number": "第28号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/taidor061023.pdf",
+      "name": "PFASの実態把握の徹底検査をし、国に基準見直し、対応策を求める件",
+      "number": "第26号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/taidor061023.pdf",
+      "name": "子どもの医療費を所得制限なしに18歳まで無料にすることを求める件",
+      "number": "第2号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_367/documents/gianr060604.pdf",
+      "name": "収用委員会の委員の任命の同意",
+      "number": "第103号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_367/documents/gianr060604.pdf",
+      "name": "公安委員会の委員の任命の同意",
+      "number": "第102号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_367/documents/gianr060604.pdf",
+      "name": "監査委員の選任の同意",
+      "number": "第101号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_367/documents/gianr060604.pdf",
+      "name": "消防防災ヘリコプター取得契約の締結",
+      "number": "第97号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_367/documents/gianr060604.pdf",
+      "name": "特定調停及び債権の放棄",
+      "number": "第95号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_367/documents/taidor060614.pdf",
+      "name": "百条委員会の設置を求める件",
+      "number": "第19号"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "兵庫県立総合衛生学院電気設備工事請負契約の変更",
+      "number": "第175号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "安心子ども基金等設置条例の一部を改正する条例",
+      "number": "第162号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "国際人材育成基金条例",
+      "number": "第161号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和5年度兵庫県一般会計補正予算(第6号)",
+      "number": "第157号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和5年度兵庫県病院事業会計補正予算(第2号)",
+      "number": "第149号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和5年度兵庫県公債費特別会計補正予算(第1号)",
+      "number": "第142号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和5年度兵庫県庁用自動車管理特別会計補正予算(第1号)",
+      "number": "第141号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和5年度兵庫県勤労者総合福祉施設整備事業特別会計補正予算(第2号)",
+      "number": "第140号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和5年度兵庫県営住宅事業特別会計補正予算(第2号)",
+      "number": "第139号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和5年度兵庫県公共事業用地先行取得事業特別会計補正予算(第1号)",
+      "number": "第138号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和5年度兵庫県港湾整備事業特別会計補正予算(第1号)",
+      "number": "第137号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和5年度兵庫県県有環境林等特別会計補正予算(第1号)",
+      "number": "第136号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和5年度兵庫県一般会計補正予算(第5号)",
+      "number": "第135号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "包括外部監査契約の締結",
+      "number": "第50号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "兵庫県県政改革方針の変更",
+      "number": "第49号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "暴力団排除条例の一部を改正する条例",
+      "number": "第47号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "兵庫県学校教職員定数条例の一部を改正する条例",
+      "number": "第44号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "建築基準条例の一部を改正する条例",
+      "number": "第42号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "兵庫県立総合射撃場の設置及び管理に関する条例",
+      "number": "第40号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "漁港管理条例等の一部を改正する条例",
+      "number": "第39号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "青少年愛護条例の一部を改正する条例",
+      "number": "第33号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "兵庫県税条例の一部を改正する条例",
+      "number": "第32号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "使用料及び手数料徴収条例等の一部を改正する条例",
+      "number": "第31号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "兵庫県監査委員に関する条例等の一部を改正する条例",
+      "number": "第30号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和6年度兵庫県流域下水道事業会計予算",
+      "number": "第22号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和6年度兵庫県地域創生整備事業会計予算",
+      "number": "第21号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和6年度兵庫県企業資産運用事業会計予算",
+      "number": "第20号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和6年度兵庫県地域整備事業会計予算",
+      "number": "第19号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和6年度兵庫県水源開発事業会計予算",
+      "number": "第18号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和6年度兵庫県工業用水道事業会計予算",
+      "number": "第17号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和6年度兵庫県水道用水供給事業会計予算",
+      "number": "第16号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和6年度兵庫県病院事業会計予算",
+      "number": "第15号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和6年度兵庫県国民健康保険事業特別会計予算",
+      "number": "第14号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和6年度兵庫県地方消費税清算特別会計予算",
+      "number": "第13号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和6年度兵庫県農林水産資金特別会計予算",
+      "number": "第12号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和6年度兵庫県母子父子寡婦福祉資金特別会計予算",
+      "number": "第10号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和6年度兵庫県自治振興助成事業特別会計予算",
+      "number": "第9号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和6年度兵庫県公債費特別会計予算",
+      "number": "第8号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和6年度兵庫県庁用自動車管理特別会計予算",
+      "number": "第7号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和6年度兵庫県勤労者総合福祉施設整備事業特別会計予算",
+      "number": "第6号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和6年度兵庫県営住宅事業特別会計予算",
+      "number": "第5号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和6年度兵庫県公共事業用地先行取得事業特別会計予算",
+      "number": "第4号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和6年度兵庫県港湾整備事業特別会計予算",
+      "number": "第3号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和6年度兵庫県県有環境林等特別会計予算",
+      "number": "第2号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf",
+      "name": "令和6年度兵庫県一般会計予算",
+      "number": "第1号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和4年度兵庫県営住宅事業特別会計補正予算(第2号)",
+      "number": "第178号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和4年度兵庫県港湾整備事業特別会計補正予算(第2号)",
+      "number": "第177号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和4年度兵庫県一般会計補正予算(第5号)",
+      "number": "第176号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_365/gian.html",
+      "name": "土地利用審査会の委員の任命の同意",
+      "number": "第134号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "公安委員会の委員の任命の同意",
+      "number": "第104号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "人事委員会の委員の選任の同意",
+      "number": "第103号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "教育委員会の委員の任命の同意",
+      "number": "第102号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "損害賠償請求反訴控訴事件に係る出訴",
+      "number": "第101号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "兵庫県立川西こども家庭センター一時保護所(仮称)建築工事請負契約の締結",
+      "number": "第100号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "尼崎西宮芦屋港港湾荷役用機械更新工事請負契約の締結",
+      "number": "第99号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "大鳴門橋自転車道設置工事委託契約の締結",
+      "number": "第98号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "上湊川高層住宅高層住宅耐震等改修建築工事請負契約の変更",
+      "number": "第97号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "県営尼崎西川住宅第2期建築工事請負契約の変更",
+      "number": "第96号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "都市計画道路国道2号線加古川橋加古川橋上部工工事請負契約の変更",
+      "number": "第95号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "主要地方道加古川小野線東播磨道北工区宗佐第5、第6、第7、高架橋上部工事請負契約の変更",
+      "number": "第94号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "和解及び損害賠償額の決定",
+      "number": "第93号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "和解及び損害賠償額の決定",
+      "number": "第92号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "令和4年度兵庫県企業資産運用事業の利益剰余金の処分",
+      "number": "第91号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "令和4年度兵庫県工業用水道事業の利益剰余金の処分",
+      "number": "第90号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "令和4年度兵庫県水道用水供給事業の利益剰余金の処分",
+      "number": "第89号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "国営明石海峡公園整備事業についての神戸市負担額の決定",
+      "number": "第88号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "県が行う建設事業についての市町負担額の決定",
+      "number": "第87号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "国営土地改良事業についての市町負担額の決定",
+      "number": "第86号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "国営加古川水系広域農業水利施設総合管理事業についての市町負担額の決定",
+      "number": "第85号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "兵庫県水道用水供給条例の一部を改正する条例",
+      "number": "第84号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "兵庫県立特別支援学校の設置及び管理に関する条例の一部を改正する条例",
+      "number": "第83号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "風致地区内における建築等の規制に関する条例の一部を改正する条例",
+      "number": "第82号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "旅館業法施行条例等の一部を改正する条例",
+      "number": "第81号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "令和5年度兵庫県農林水産資金特別会計補正予算(第1号)",
+      "number": "第80号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "令和5年度兵庫県勤労者総合福祉施設整備事業特別会計補正予算(第1号)",
+      "number": "第79号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "令和5年度兵庫県営住宅事業特別会計補正予算(第1号)",
+      "number": "第78号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html",
+      "name": "令和5年度兵庫県一般会計補正予算(第3号)",
+      "number": "第77号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/gian.html",
+      "name": "収用委員会の委員及び予備委員の任命の同意",
+      "number": "第76号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/gian.html",
+      "name": "主要地方道加古川小野線東播磨道北工区国道175号AB-3ランプ橋上部工事請負契約の締結",
+      "number": "第75号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/gian.html",
+      "name": "県営伊川谷住宅建築工事請負契約の変更",
+      "number": "第74号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/gian.html",
+      "name": "県営明石舞子北第1住宅第2期建築工事請負契約の変更",
+      "number": "第73号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/gian.html",
+      "name": "県立総合射撃場(仮称)整備事業敷地造成・整備工事請負契約の変更",
+      "number": "第72号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/gian.html",
+      "name": "損害賠償額の決定",
+      "number": "第71号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/gian.html",
+      "name": "警察手数料徴収条例の一部を改正する条例",
+      "number": "第70号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/gian.html",
+      "name": "警察職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "number": "第69号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/gian.html",
+      "name": "知事の権限に属する事務に係る事務処理の特例に関する条例及び使用料及び手数料徴収条例の一部を改正する条例",
+      "number": "第68号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/gian.html",
+      "name": "離島振興対策実施地域における県税の課税免除に関する条例の一部を改正する条例",
+      "number": "第67号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_363/gian.html",
+      "name": "令和5年度兵庫県一般会計補正予算(第2号)",
+      "number": "第66号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_362/gian.html",
+      "name": "監査委員の選任の同意",
+      "number": "第65号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "収用委員会の委員の任命の同意",
+      "number": "第64号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "監査委員の選任の同意",
+      "number": "第63号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和5年度兵庫県一般会計補正予算(第1号)",
+      "number": "第62号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "公の施設の指定管理者の指定(兵庫県立兎和野高原野外教育センター)",
+      "number": "第61号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "公の施設の指定管理者の指定(津名港志筑来訪船舶桟橋)",
+      "number": "第60号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "公の施設の指定管理者の指定(相生港那波旅客来訪船舶桟橋)",
+      "number": "第59号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "公の施設の指定管理者の指定(東播磨港小型船舶係留施設)",
+      "number": "第58号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "公の施設の指定管理者の指定(尼崎西宮芦屋港利便機能付係留施設)",
+      "number": "第57号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "公の施設の指定管理者の指定(兵庫県立公園あわじ花さじき)",
+      "number": "第56号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "公の施設の指定管理者の指定(兵庫県立フラワーセンター)",
+      "number": "第55号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "公の施設の指定管理者の指定(兵庫県立但馬ドーム)",
+      "number": "第54号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "公の施設の指定管理者の指定(兵庫県こころのケアセンター)",
+      "number": "第53号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "公の施設の指定管理者の指定(兵庫県立障害児者リハビリテーションセンター)",
+      "number": "第52号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "公の施設の指定管理者の指定(兵庫県立山の学校)",
+      "number": "第51号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "公の施設の指定管理者の指定(兵庫県立こどもの館)",
+      "number": "第50号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "公の施設の指定管理者の指定(兵庫県立芸術文化センター)",
+      "number": "第49号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "公の施設の指定管理者の指定(兵庫県立淡路文化会館)",
+      "number": "第48号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "公の施設の指定管理者の指定(兵庫県立西播磨文化会館)",
+      "number": "第47号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "公の施設の指定管理者の指定(兵庫県立但馬文教府)",
+      "number": "第46号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "公の施設の指定管理者の指定(兵庫県立嬉野台生涯教育センター)",
+      "number": "第45号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "包括外部監査契約の締結",
+      "number": "第44号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "兵庫県県政改革方針の変更",
+      "number": "第43号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "関西広域連合公平委員会に係る事務の受託",
+      "number": "第42号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "日本海西部地区直轄特定漁港漁場整備事業に係る費用の一部を県が負担することについての同意",
+      "number": "第41号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "流域下水道事業についての市町負担額の決定",
+      "number": "第40号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "教育委員会の職務権限の特例に関する条例",
+      "number": "第39号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "兵庫県立人と自然の博物館の設置及び管理に関する条例等の一部を改正する条例",
+      "number": "第38号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "兵庫県立特別支援教育センターの設置及び管理に関する条例の一部を改正する条例",
+      "number": "第37号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "兵庫県学校教職員定数条例の一部を改正する条例",
+      "number": "第36号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "建築基準条例の一部を改正する条例",
+      "number": "第35号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "兵庫県開発審査会条例の一部を改正する条例",
+      "number": "第34号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "高齢者、障害者等が円滑に旅行することができる環境の整備に関する条例",
+      "number": "第33号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "産業立地の促進による経済及び雇用の活性化に関する条例の一部を改正する条例",
+      "number": "第32号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "兵庫県子ども・子育て会議条例の一部を改正する条例",
+      "number": "第31号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "犯罪被害者等の権利利益の保護等を図るための施策の推進に関する条例",
+      "number": "第30号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "兵庫県税条例の一部を改正する条例",
+      "number": "第29号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "使用料及び手数料徴収条例等の一部を改正する条例",
+      "number": "第28号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "特別職に属する常勤の職員の給与及び旅費に関する条例の一部を改正する条例",
+      "number": "第27号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "職員の給与等に関する条例等の一部を改正する条例",
+      "number": "第26号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "兵庫県職員定数条例及び兵庫県病院事業職員定数条例の一部を改正する条例",
+      "number": "第25号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "退職手当基金条例",
+      "number": "第24号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "知事の権限に属する事務に係る事務処理の特例に関する条例の一部を改正する条例",
+      "number": "第23号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和5年度兵庫県流域下水道事業会計予算",
+      "number": "第22号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和5年度兵庫県地域創生整備事業会計予算",
+      "number": "第21号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和5年度兵庫県企業資産運用事業会計予算",
+      "number": "第20号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和5年度兵庫県地域整備事業会計予算",
+      "number": "第19号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和5年度兵庫県水源開発事業会計予算",
+      "number": "第18号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和5年度兵庫県工業用水道事業会計予算",
+      "number": "第17号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和5年度兵庫県水道用水供給事業会計予算",
+      "number": "第16号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和5年度兵庫県病院事業会計予算",
+      "number": "第15号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和5年度兵庫県国民健康保険事業特別会計予算",
+      "number": "第14号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和5年度兵庫県地方消費税清算特別会計予算",
+      "number": "第13号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和5年度兵庫県農林水産資金特別会計予算",
+      "number": "第12号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和5年度兵庫県小規模企業者等振興資金特別会計予算",
+      "number": "第11号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和5年度兵庫県母子父子寡婦福祉資金特別会計予算",
+      "number": "第10号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和5年度兵庫県自治振興助成事業特別会計予算",
+      "number": "第9号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和5年度兵庫県公債費特別会計予算",
+      "number": "第8号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和5年度兵庫県庁用自動車管理特別会計予算",
+      "number": "第7号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和5年度兵庫県勤労者総合福祉施設整備事業特別会計予算",
+      "number": "第6号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和5年度兵庫県営住宅事業特別会計予算",
+      "number": "第5号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和5年度兵庫県公共事業用地先行取得事業特別会計予算",
+      "number": "第4号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和5年度兵庫県港湾整備事業特別会計予算",
+      "number": "第3号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和5年度兵庫県県有環境林等特別会計予算",
+      "number": "第2号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_362/gian.html",
+      "name": "議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例(維新案)",
+      "number": "議員提出第2号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html",
+      "name": "令和5年度兵庫県一般会計予算",
+      "number": "第1号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_362/gian.html",
+      "name": "議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例(自民・公明・県民案)",
+      "number": "議員提出第1号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県勤労者総合福祉施設整備事業特別会計補正予算(第3号)",
+      "number": "第221号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県営住宅事業特別会計補正予算(第2号)",
+      "number": "第220号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県港湾整備事業特別会計補正予算(第2号)",
+      "number": "第219号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県一般会計補正予算(第10号)",
+      "number": "第218号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "県営明石大久保南住宅第2期建築工事請負契約の締結",
+      "number": "第217号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "県営尼崎西川住宅第2期建築工事請負契約の締結",
+      "number": "第216号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "一般国道178号浜坂道路II期新釜屋トンネル(仮称)建設工事請負契約の締結",
+      "number": "第215号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "主要地方道加古川小野線東播磨道北工区宗佐第2高架橋上部工事請負契約の締結",
+      "number": "第214号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "主要地方道加古川小野線東播磨道北工区室山高架橋上部工事請負契約の締結",
+      "number": "第213号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "主要地方道加古川小野線東播磨道北工区国道175号Dランプ橋上部工事請負契約の締結",
+      "number": "第212号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "主要地方道加古川小野線東播磨道北工区国道175号AB-1ランプ橋上部工事請負契約の締結",
+      "number": "第211号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "兵庫県立総合衛生学院空気調和設備工事請負契約の締結",
+      "number": "第210号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "兵庫県立総合衛生学院電気設備工事請負契約の締結",
+      "number": "第209号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "兵庫県立阪神北地域新設特別支援学校(仮称)本館棟外建築工事請負契約の締結",
+      "number": "第208号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "兵庫県立総合衛生学院建築工事請負契約の締結",
+      "number": "第207号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "公益財団法人ひょうご震災記念21世紀研究機構に対する出捐",
+      "number": "第206号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "和解及び損害賠償額の決定",
+      "number": "第205号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "兵庫県公立大学法人第二期中期目標の一部変更",
+      "number": "第204号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "第2期兵庫県スポーツ推進計画の策定",
+      "number": "第203号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "兵庫県住生活基本計画の改定",
+      "number": "第202号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "まちづくり基本方針の改定",
+      "number": "第201号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "健康づくり推進プラン(第3次)の策定",
+      "number": "第200号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "ひょうごビジョン2050の策定",
+      "number": "第199号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "阪神高速道路株式会社が行う兵庫県道高速大阪池田線等の事業の変更についての同意",
+      "number": "第198号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "県が保有する債権の放棄に関する条例の一部を改正する条例",
+      "number": "第197号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "関連法人事業基金条例の一部を改正する条例",
+      "number": "第196号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "ボーガンの安全な使用及び適正な管理の確保に関する条例を廃止する条例",
+      "number": "第195号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "消費者行政活性化事業基金等設置条例の一部を改正する条例",
+      "number": "第194号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "情報通信技術を活用した県行政の推進等に関する条例の一部を改正する条例",
+      "number": "第193号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県流域下水道事業会計補正予算(第3号)",
+      "number": "第192号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県地域創生整備事業会計補正予算(第1号)",
+      "number": "第191号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県企業資産運用事業会計補正予算(第1号)",
+      "number": "第190号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県地域整備事業会計補正予算(第1号)",
+      "number": "第189号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県水源開発事業会計補正予算(第1号)",
+      "number": "第188号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県工業用水道事業会計補正予算(第1号)",
+      "number": "第187号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県水道用水供給事業会計補正予算(第1号)",
+      "number": "第186号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県病院事業会計補正予算(第1号)",
+      "number": "第185号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県国民健康保険事業特別会計補正予算(第1号)",
+      "number": "第184号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県地方消費税清算特別会計補正予算(第1号)",
+      "number": "第183号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県基金管理特別会計補正予算(第1号)",
+      "number": "第182号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県農林水産資金特別会計補正予算(第2号)",
+      "number": "第181号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県小規模企業者等振興資金特別会計補正予算(第1号)",
+      "number": "第180号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県自治振興助成事業特別会計補正予算(第1号)",
+      "number": "第179号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県公債費特別会計補正予算(第1号)",
+      "number": "第178号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県庁用自動車管理特別会計補正予算(第1号)",
+      "number": "第177号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県勤労者総合福祉施設整備事業特別会計補正予算(第2号)",
+      "number": "第176号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県営住宅事業特別会計補正予算(第1号)",
+      "number": "第175号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県公共事業用地先行取得事業特別会計補正予算(第1号)",
+      "number": "第174号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県港湾整備事業特別会計補正予算(第1号)",
+      "number": "第173号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県県有環境林等特別会計補正予算(第1号)",
+      "number": "第172号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県一般会計補正予算(第9号)",
+      "number": "第171号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県流域下水道事業会計補正予算(第2号)",
+      "number": "第170号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県勤労者総合福祉施設整備事業特別会計補正予算(第1号)",
+      "number": "第169号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和3年度兵庫県一般会計補正予算(第8号)",
+      "number": "第168号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "土地利用審査会の委員の任命の同意",
+      "number": "第121号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "職員の給与等に関する条例等の一部を改正する条例",
+      "number": "第120号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "令和4年度兵庫県流域下水道事業会計補正予算(第1号)",
+      "number": "第119号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "令和4年度兵庫県地域創生整備事業会計補正予算(第1号)",
+      "number": "第118号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "令和4年度兵庫県企業資産運用事業会計補正予算(第1号)",
+      "number": "第117号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "令和4年度兵庫県地域整備事業会計補正予算(第1号)",
+      "number": "第116号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "令和4年度兵庫県工業用水道事業会計補正予算(第1号)",
+      "number": "第115号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "令和4年度兵庫県水道用水供給事業会計補正予算(第1号)",
+      "number": "第114号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "令和4年度兵庫県病院事業会計補正予算(第1号)",
+      "number": "第113号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "令和4年度兵庫県農林水産資金特別会計補正予算(第1号)",
+      "number": "第112号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "令和4年度兵庫県一般会計補正予算(第3号)",
+      "number": "第111号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "公の施設の指定管理者の指定(兵庫県営住宅(阪神南地区(尼崎市・西宮市・芦屋市)))",
+      "number": "第110号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "公の施設の指定管理者の指定(兵庫県営住宅(神戸地区(西区・明舞地区を除く)))",
+      "number": "第109号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "公の施設の指定管理者の指定(兵庫県立淡路佐野運動公園)",
+      "number": "第108号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "公の施設の指定管理者の指定(兵庫県立尼崎の森中央緑地スポーツ健康増進施設)",
+      "number": "第107号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "公の施設の指定管理者の指定(兵庫県立先端科学技術支援センター)",
+      "number": "第106号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "県営尼崎西昆陽住宅建築工事請負契約の締結",
+      "number": "第105号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "主要地方道加古川小野線東播磨道北工区宗佐第5、第6、第7高架橋上部工事請負契約の締結",
+      "number": "第104号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "主要地方道豊岡竹野線城崎大橋橋梁下部工工事請負契約の変更",
+      "number": "第103号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "主要地方道加古川小野線東播磨道北工区宗佐第4高架橋上部工事請負契約の変更",
+      "number": "第102号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "県立総合射撃場(仮称)整備事業敷地造成・整備工事請負契約の変更",
+      "number": "第101号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "兵庫県道路公社が行う播但連絡有料道路及び播但連絡有料道路(2期)の事業の変更についての同意",
+      "number": "第100号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "兵庫県道路公社が行う遠阪トンネル有料道路の事業の変更についての同意",
+      "number": "第99号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "阪神高速道路株式会社が行う兵庫県道高速大阪池田線等の事業の変更についての同意",
+      "number": "第98号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "当せん金付証票の発売",
+      "number": "第97号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "情報公開・個人情報保護審議会条例",
+      "number": "第96号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_360/gian.html",
+      "name": "個人情報の保護に関する法律施行条例",
+      "number": "第95号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_359/gian.html",
+      "name": "教育委員会の委員の任命の同意",
+      "number": "第94号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_358/gian.html",
+      "name": "公安委員会の委員の任命の同意",
+      "number": "第75号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_358/gian.html",
+      "name": "監査委員の選任の同意",
+      "number": "第74号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_358/gian.html",
+      "name": "人事委員会の委員の選任の同意",
+      "number": "第73号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_358/gian.html",
+      "name": "主要地方道豊岡竹野線城崎大橋橋梁下部工工事請負契約の締結",
+      "number": "第72号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_358/gian.html",
+      "name": "主要地方道加古川小野線東播磨道北工区宗佐第4高架橋上部工事請負契約の締結",
+      "number": "第71号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_358/gian.html",
+      "name": "兵庫県立但馬ドーム修繕工事請負契約の締結",
+      "number": "第70号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_358/gian.html",
+      "name": "水難事故等の防止に関する条例の一部を改正する条例",
+      "number": "第69号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_358/gian.html",
+      "name": "本人確認情報の提供、利用及び保護に関する条例の一部を改正する条例",
+      "number": "第68号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_358/gian.html",
+      "name": "兵庫県営住宅の設置及び管理に関する条例の一部を改正する条例",
+      "number": "第67号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_358/gian.html",
+      "name": "使用料及び手数料徴収条例の一部を改正する条例",
+      "number": "第66号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_358/gian.html",
+      "name": "兵庫県議会議員及び兵庫県知事の選挙における選挙運動用自動車の使用並びに選挙運動用ビラ及び選挙運動用ポスターの作成の公営に関する条例の一部を改正する条例",
+      "number": "第65号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_358/gian.html",
+      "name": "職員の子育て支援に関する条例の一部を改正する条例",
+      "number": "第64号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_358/gian.html",
+      "name": "令和4年度兵庫県一般会計補正予算(第1号)",
+      "number": "第63号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "人事委員会の委員の選任の同意",
+      "number": "第62号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "教育長の任命の同意",
+      "number": "第61号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "副知事の選任の同意",
+      "number": "第60号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "行財政の運営に関する条例の一部を改正する条例",
+      "number": "第59号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "公の施設の指定管理者の指定(兵庫県立兎和野高原野外教育センター)",
+      "number": "第58号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "公の施設の指定管理者の指定(東播磨港小型船舶係留施設)",
+      "number": "第57号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "公の施設の指定管理者の指定(相生港那波旅客来訪船舶桟橋)",
+      "number": "第56号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "公の施設の指定管理者の指定(津名港志筑来訪船舶桟橋)",
+      "number": "第55号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "公の施設の指定管理者の指定(兵庫県立公園あわじ花さじき)",
+      "number": "第54号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "公の施設の指定管理者の指定(兵庫県立障害児者リハビリテーションセンター)",
+      "number": "第53号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "公の施設の指定管理者の指定(兵庫県立芸術文化センター)",
+      "number": "第52号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "公の施設の指定管理者の指定(兵庫県立兵庫津ミュージアム)",
+      "number": "第51号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "包括外部監査契約の締結",
+      "number": "第50号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "兵庫県行財政運営方針の変更",
+      "number": "第49号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "日本海西部地区直轄特定漁港漁場整備事業に係る費用の一部を県が負担することについての同意",
+      "number": "第48号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "流域下水道事業についての市町負担額の決定",
+      "number": "第47号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "兵庫県病院事業の設置等に関する条例の一部を改正する条例",
+      "number": "第46号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "兵庫県学校教職員定数条例の一部を改正する条例",
+      "number": "第45号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "収入証紙条例及び警察手数料徴収条例の一部を改正する条例",
+      "number": "第44号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "都市計画法施行条例の一部を改正する条例",
+      "number": "第43号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "建築基準条例の一部を改正する条例",
+      "number": "第42号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "兵庫県営住宅の設置及び管理に関する条例の一部を改正する条例",
+      "number": "第41号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "空家等活用促進特別区域の指定等による空家等の活用の促進に関する条例",
+      "number": "第40号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "景観の形成等に関する条例の一部を改正する条例",
+      "number": "第39号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "知事の権限に属する事務に係る事務処理の特例に関する条例の一部を改正する条例",
+      "number": "第38号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "兵庫県立自然公園条例の一部を改正する条例",
+      "number": "第37号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "歯と口腔の健康づくり推進条例",
+      "number": "第36号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "後期高齢者医療財政安定化基金の管理等に関する条例の一部を改正する条例",
+      "number": "第35号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "兵庫県立兵庫津ミュージアムの設置及び管理に関する条例の一部を改正する条例",
+      "number": "第34号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "個人情報の保護に関する条例の一部を改正する条例",
+      "number": "第33号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "恩給条例等の一部を改正する条例",
+      "number": "第32号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "職員の勤務時間、休暇等に関する条例等の一部を改正する条例",
+      "number": "第31号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "特別職に属する常勤の職員の給与及び旅費に関する条例の一部を改正する条例",
+      "number": "第30号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "職員の給与等に関する条例及び公立学校教育職員等の給与に関する条例の一部を改正する条例",
+      "number": "第29号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "兵庫県職員定数条例等の一部を改正する条例",
+      "number": "第28号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "行財政の運営に関する条例の一部を改正する条例",
+      "number": "第27号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "部制条例の一部を改正する条例",
+      "number": "第26号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "兵庫県税条例等の一部を改正する条例",
+      "number": "第25号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "使用料及び手数料徴収条例等の一部を改正する条例",
+      "number": "第24号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和4年度兵庫県流域下水道事業会計予算",
+      "number": "第23号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和4年度兵庫県地域創生整備事業会計予算",
+      "number": "第22号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和4年度兵庫県企業資産運用事業会計予算",
+      "number": "第21号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和4年度兵庫県地域整備事業会計予算",
+      "number": "第20号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和4年度兵庫県水源開発事業会計予算",
+      "number": "第19号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和4年度兵庫県工業用水道事業会計予算",
+      "number": "第18号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和4年度兵庫県水道用水供給事業会計予算",
+      "number": "第17号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和4年度兵庫県病院事業会計予算",
+      "number": "第16号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和4年度兵庫県国民健康保険事業特別会計予算",
+      "number": "第15号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和4年度兵庫県地方消費税清算特別会計予算",
+      "number": "第14号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和4年度兵庫県基金管理特別会計予算",
+      "number": "第13号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和4年度兵庫県農林水産資金特別会計予算",
+      "number": "第12号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和4年度兵庫県小規模企業者等振興資金特別会計予算",
+      "number": "第11号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和4年度兵庫県母子父子寡婦福祉資金特別会計予算",
+      "number": "第10号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和4年度兵庫県自治振興助成事業特別会計予算",
+      "number": "第9号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和4年度兵庫県公債費特別会計予算",
+      "number": "第8号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和4年度兵庫県庁用自動車管理特別会計予算",
+      "number": "第7号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和4年度兵庫県勤労者総合福祉施設整備事業特別会計予算",
+      "number": "第6号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和4年度兵庫県営住宅事業特別会計予算",
+      "number": "第5号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和4年度兵庫県公共事業用地先行取得事業特別会計予算",
+      "number": "第4号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和4年度兵庫県港湾整備事業特別会計予算",
+      "number": "第3号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和4年度兵庫県県有環境林等特別会計予算",
+      "number": "第2号議案"
+    },
+    {
+      "source": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html",
+      "name": "令和4年度兵庫県一般会計予算",
+      "number": "第1号議案"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和6年12月第369回定例会・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/taidor061218.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和6年6月第367回定例会・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_367/documents/taidor060614.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和6年9月第368回定例会・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/taidor061023.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和6年第367回定例会・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_367/documents/gianr060604.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和6年第369回定例会・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_369/documents/gianr061213.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和6年第366回定例会・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和6年第368回定例会・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/gianr061128.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2025年議会資料・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/taido070612.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和7年第371回定例会・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/gianr070612.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和7年第372回定例会・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/gianr071022.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和7年第373回定例会・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212giann.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2025年議会資料・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2025年議会資料・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和8年9月第376回定例会・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_376/documents/taidor81023.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和8年6月第375回定例会・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_375/documents/taidor80611.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和8年12月第377回定例会・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r08/r8_377/documents/giantaidor81211.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和6年第367回定例会・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_367/documents/gianr060604.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2023年議会資料・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_362/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2025年議会資料・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_371/documents/taido070612.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2023年議会資料・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2023年議会資料・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_361/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2023年議会資料・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_362/gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2023年議会資料・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_364/gian.html"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "過去年の補完",
+      "title": "令和6年第368回定例会・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r06/r6_368/documents/gianr061128.pdf"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "過去年の補完",
+      "title": "2025年議会資料・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_372/documents/taidor071022.pdf"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "過去年の補完",
+      "title": "2025年議会資料・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r07/r7_373/documents/r71212taido.pdf"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "過去年の補完",
+      "title": "令和6年第366回定例会・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r05/r5_366/documents/gianr060322.pdf"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "過去年の補完",
+      "title": "2022年議会資料・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r03/r3_357/gian.html"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "過去年の補完",
+      "title": "2022年議決資料・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_358/gian.html"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "過去年の補完",
+      "title": "2022年議会資料・議案",
+      "url": "https://web.pref.hyogo.lg.jp/gikai/teireikai/r04/r4_359/gian.html"
     }
   ]
 }

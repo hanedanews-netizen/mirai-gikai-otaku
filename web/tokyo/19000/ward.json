@@ -60,6 +60,34 @@
       "sequence": 20
     },
     {
+      "url": "https://www.pref.yamanashi.jp/documents/124423/260203_giketu.pdf",
+      "year": 2026,
+      "title": "令和8年2月臨時会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.yamanashi.jp/documents/127399/gian0809.pdf",
+      "year": 2026,
+      "title": "令和8年9月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.yamanashi.jp/documents/126127/260706_gian.pdf",
+      "year": 2026,
+      "title": "令和8年6月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "year": 2026,
+      "title": "令和8年2月定例会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
       "year": 2025,
       "title": "山梨県/令和7年12月定例会会期並びに議事予定(会期16日間)",
       "url": "https://www.pref.yamanashi.jp/gikaisom/r7/yotei_0712.html",
@@ -108,6 +136,34 @@
       "sequence": 60
     },
     {
+      "url": "https://www.pref.yamanashi.jp/documents/123624/gian.pdf",
+      "year": 2025,
+      "title": "令和7年12月定例会・議案",
+      "checked": "2026-12-29",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0709_2.html",
+      "year": 2025,
+      "title": "2025年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html",
+      "year": 2025,
+      "title": "2025年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "year": 2025,
+      "title": "2025年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
       "year": 2024,
       "title": "山梨県/令和6年12月定例会会期並びに議事予定(会期16日間)",
       "url": "https://www.pref.yamanashi.jp/gikaisom/r6/202412gijiyotei.html",
@@ -140,6 +196,34 @@
       "sequence": 120
     },
     {
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html",
+      "year": 2024,
+      "title": "2024年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html",
+      "year": 2024,
+      "title": "2024年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "year": 2024,
+      "title": "2024年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r5/202402rinjikaigiketsukekka.html",
+      "year": 2024,
+      "title": "令和6年2月臨時会・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
       "year": 2023,
       "title": "山梨県/令和5年12月定例会会期並びに議事予定(会期18日間)",
       "url": "https://www.pref.yamanashi.jp/gikaisom/tenmure.html",
@@ -148,18 +232,250 @@
       "sequence": 120
     },
     {
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html",
+      "year": 2023,
+      "title": "2023年議会資料・議案",
+      "checked": "2026-12-29",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r5/teisyutugiai__20230620.html",
+      "year": 2023,
+      "title": "2023年議会資料・議案",
+      "checked": "2026-12-29",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "year": 2023,
+      "title": "2023年議会資料・議案",
+      "checked": "2026-12-29",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "year": 2023,
+      "title": "2023年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r5/teishitugian_202305.html",
+      "year": 2023,
+      "title": "2023年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
       "year": 2022,
       "title": "山梨県/令和4年12月定例会会期並びに議事予定(会期16日間)",
       "url": "https://www.pref.yamanashi.jp/gikaisom/r4/11gastu_gijinittei.html",
       "checked": "2026-12-27",
       "topics": "",
       "sequence": 120
+    },
+    {
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_rinjikai_teisyutugian.html",
+      "year": 2022,
+      "title": "令和4年12月臨時会・議案",
+      "checked": "2026-12-29",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r4/rinjikai_giketukekka.html",
+      "year": 2022,
+      "title": "令和4年4月臨時会・議案",
+      "checked": "2026-12-29",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "year": 2022,
+      "title": "2022年議会資料・議案",
+      "checked": "2026-12-29",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "year": 2022,
+      "title": "2022年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r4/teisyutugian2.html",
+      "year": 2022,
+      "title": "2022年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
+    },
+    {
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r4/9gatsu_teisyutugianitiran.html",
+      "year": 2022,
+      "title": "2022年議会資料・議案",
+      "checked": "2027-01-02",
+      "topics": ""
     }
   ],
   "bills": [],
   "guides": [],
-  "checked": "2026-12-27",
+  "checked": "2027-01-02",
   "titleIndex": [
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "山梨県非常勤職員の報酬等に関する条例等中改正の件",
+      "number": "第138号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "当せん金付証票発売の件",
+      "number": "第137号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第136号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第135号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第134号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第133号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第132号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第131号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第130号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第129号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第128号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第127号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第126号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第125号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第124号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第123号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第122号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第121号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第120号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第119号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第118号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第117号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第116号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第115号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第114号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第113号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第112号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第111号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "契約締結の件",
+      "number": "第110号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "契約締結の件",
+      "number": "第109号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "契約締結の件",
+      "number": "第108号"
+    },
     {
       "name": "令和8年度山梨県流域下水道事業会計補正予算(第3号)",
       "number": "第107号",
@@ -176,9 +492,84 @@
       "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf"
     },
     {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "山梨県都市公園条例中改正の件",
+      "number": "第102号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "山梨県道路法施行条例及び山梨県流水占用料等に関する条例中改正の件",
+      "number": "第101号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "山梨県環境影響評価条例及び山梨県世界遺産富士山の保全に係る景観配慮の手続に関する条例中改正の件",
+      "number": "第100号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "山梨県警察職員給与条例及び山梨県一般職の任期付研究員及び任期付職員の採用等に関する条例中改正の件",
+      "number": "第99号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "山梨県学校職員給与条例及び山梨県一般職の任期付研究員及び任期付職員の採用等に関する条例中改正の件",
+      "number": "第98号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "山梨県職員給与条例及び山梨県一般職の任期付研究員及び任期付職員の採用等に関する条例中改正の件",
+      "number": "第97号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "山梨県議会議員の議員報酬及び費用弁償等に関する条例中改正の件",
+      "number": "第96号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "山梨県知事、副知事、公営企業の管理者、教育長及び常勤監査委員の通勤手当及び期末手当支給条例及び山梨県特別職の秘書の職の指定等に関する条例中改正の件",
+      "number": "第95号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "山梨県地域未来基金条例制定の件",
+      "number": "第94号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "山梨県青少年国際交流基金条例制定の件",
+      "number": "第93号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "ロシアによるウクライナ侵略に改めて厳重に抗議し、国際法の遵守及び公正かつ永続的な平和の実現を求める決議",
+      "number": "議第22号"
+    },
+    {
       "name": "化学物質過敏症及び香害に関する対策の推進を求める意見書",
       "number": "議第21号",
       "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "新たな時代の国際交流の推進に関する政策提言",
+      "number": "議第20号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "山梨県拉致問題等の啓発の推進に関する条例制定の件",
+      "number": "議第19号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "山梨県議会の保有する個人情報の保護に関する条例中改正の件",
+      "number": "議第18号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf",
+      "name": "指定管理施設・出資法人調査特別委員会設置の件",
+      "number": "議第17号"
     },
     {
       "name": "令和8年度山梨県一般会計補正予算(第11号)",
@@ -189,6 +580,526 @@
       "name": "令和8年度山梨県一般会計補正予算(第12号)",
       "number": "",
       "source": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/127399/gian0809.pdf",
+      "name": "令和8年度山梨県一般会計補正予算(第8号)",
+      "number": "第92号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/127399/gian0809.pdf",
+      "name": "訴えの提起の件",
+      "number": "第91号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/127399/gian0809.pdf",
+      "name": "動産購入の件",
+      "number": "第90号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/127399/gian0809.pdf",
+      "name": "動産購入の件",
+      "number": "第89号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/127399/gian0809.pdf",
+      "name": "契約締結の件",
+      "number": "第88号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/127399/gian0809.pdf",
+      "name": "令和8年度山梨県流域下水道事業会計補正予算(第2号)",
+      "number": "第87号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/127399/gian0809.pdf",
+      "name": "令和8年度山梨県恩賜県有財産特別会計補正予算(第2号)",
+      "number": "第86号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/127399/gian0809.pdf",
+      "name": "令和8年度山梨県一般会計補正予算(第7号)",
+      "number": "第85号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/127399/gian0809.pdf",
+      "name": "山梨県建築基準法施行条例中改正の件",
+      "number": "第84号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/127399/gian0809.pdf",
+      "name": "山梨県中小企業者等の事業の再生を支援するための措置に関する条例中改正の件",
+      "number": "第83号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/127399/gian0809.pdf",
+      "name": "山梨県職員の勤務時間、休日及び休暇に関する条例及び山梨県学校職員の勤務時間等に関する条例中改正の件",
+      "number": "第82号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/126127/260706_gian.pdf",
+      "name": "和解及び損害賠償額の決定の件",
+      "number": "第81号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/126127/260706_gian.pdf",
+      "name": "令和8年度山梨県流域下水道事業会計補正予算(第1号)",
+      "number": "第80号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/126127/260706_gian.pdf",
+      "name": "令和8年度山梨県営温泉事業会計補正予算(第1号)",
+      "number": "第79号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/126127/260706_gian.pdf",
+      "name": "令和8年度山梨県営電気事業会計補正予算(第1号)",
+      "number": "第78号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/126127/260706_gian.pdf",
+      "name": "令和8年度山梨県国民健康保険特別会計補正予算(第1号)",
+      "number": "第77号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/126127/260706_gian.pdf",
+      "name": "令和8年度山梨県恩賜県有財産特別会計補正予算(第1号)",
+      "number": "第76号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/126127/260706_gian.pdf",
+      "name": "令和8年度山梨県一般会計補正予算(第2号)",
+      "number": "第75号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/126127/260706_gian.pdf",
+      "name": "山梨県暴力団排除条例中改正の件",
+      "number": "第74号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/126127/260706_gian.pdf",
+      "name": "山梨県医師修学資金及び医師研修資金貸与条例中改正の件",
+      "number": "第73号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/126127/260706_gian.pdf",
+      "name": "山梨県認定こども園の認定に係る要件を定める条例等中改正の件",
+      "number": "第72号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/126127/260706_gian.pdf",
+      "name": "山梨県地方活力向上地域における県税の特別措置に関する条例中改正の件",
+      "number": "第71号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/126127/260706_gian.pdf",
+      "name": "山梨県県税条例中改正の件",
+      "number": "第70号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/126127/260706_gian.pdf",
+      "name": "山梨県職員旅費条例中改正の件",
+      "number": "第69号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/126127/260706_gian.pdf",
+      "name": "山梨県附属機関の設置に関する条例中改正の件",
+      "number": "第68号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/126127/260706_gian.pdf",
+      "name": "山梨県一時保護委託者の登録等に関する基準を定める条例制定の件",
+      "number": "第67号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和7年度山梨県一般会計補正予算(第13号)",
+      "number": "第66号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和7年度山梨県一般会計補正予算(第12号)",
+      "number": "第65号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第64号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "指定管理者の指定の件",
+      "number": "第63号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "権利放棄の件",
+      "number": "第62号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "権利放棄の件",
+      "number": "第61号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "権利放棄の件",
+      "number": "第60号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "権利放棄の件",
+      "number": "第59号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和7年度山梨県流域下水道事業会計補正予算(第3号)",
+      "number": "第58号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和7年度山梨県営電気事業会計補正予算(第2号)",
+      "number": "第57号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和7年度山梨県国民健康保険特別会計補正予算(第1号)",
+      "number": "第56号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和7年度山梨県公債管理特別会計補正予算(第1号)",
+      "number": "第55号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和7年度山梨県県税証紙特別会計補正予算(第1号)",
+      "number": "第54号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和7年度山梨県市町村振興資金特別会計補正予算(第1号)",
+      "number": "第53号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和7年度山梨県災害救助基金特別会計補正予算(第1号)",
+      "number": "第52号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和7年度山梨県恩賜県有財産特別会計補正予算(第4号)",
+      "number": "第51号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和7年度山梨県一般会計補正予算(第11号)",
+      "number": "第50号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "山梨県営住宅設置及び管理条例中改正の件",
+      "number": "第49号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "山梨県高等学校等教育改革促進基金条例制定の件",
+      "number": "第48号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "公立大学法人山梨県立大学が徴収する料金の上限の変更の認可の件",
+      "number": "第47号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "公立大学法人山梨県立大学の定款変更の件",
+      "number": "第46号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "急傾斜地崩壊対策事業施行に伴う市町村負担の件",
+      "number": "第45号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "林道事業施行に伴う市町村負担の件",
+      "number": "第44号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "県営土地改良事業施行に伴う市町村負担の件",
+      "number": "第43号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "包括外部監査契約締結の件",
+      "number": "第42号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和8年度山梨県流域下水道事業会計予算",
+      "number": "第41号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和8年度山梨県営地域振興事業会計予算",
+      "number": "第40号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和8年度山梨県営温泉事業会計予算",
+      "number": "第39号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和8年度山梨県営電気事業会計予算",
+      "number": "第38号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和8年度山梨県国民健康保険特別会計予算",
+      "number": "第37号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和8年度山梨県公債管理特別会計予算",
+      "number": "第36号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和8年度山梨県林業・木材産業改善資金特別会計予算",
+      "number": "第35号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和8年度山梨県集中管理特別会計予算",
+      "number": "第34号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和8年度山梨県県税証紙特別会計予算",
+      "number": "第33号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和8年度山梨県市町村振興資金特別会計予算",
+      "number": "第32号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和8年度山梨県中小企業近代化資金特別会計予算",
+      "number": "第31号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和8年度山梨県母子父子寡婦福祉資金特別会計予算",
+      "number": "第30号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和8年度山梨県災害救助基金特別会計予算",
+      "number": "第29号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和8年度山梨県恩賜県有財産特別会計予算",
+      "number": "第28号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "令和8年度山梨県一般会計予算",
+      "number": "第27号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "山梨県森林総合研究所手数料条例廃止の件",
+      "number": "第26号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "山梨県運転適性検査手数料条例及び山梨県警察関係手数料条例中改正の件",
+      "number": "第25号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "山梨県立青少年センター設置及び管理条例等中改正の件",
+      "number": "第24号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "山梨県公営企業の設置等に関する条例中改正の件",
+      "number": "第23号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "山梨県建築基準法施行条例等中改正の件",
+      "number": "第22号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "山梨県家畜保健衛生所手数料条例等中改正の件",
+      "number": "第21号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "山梨県立美術館設置及び管理条例等中改正の件",
+      "number": "第20号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "山梨県立職業能力開発校設置及び管理条例等中改正の件",
+      "number": "第19号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "山梨県ゴルフ場等造成事業の適正化に関する条例等中改正の件",
+      "number": "第18号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "山梨県立精神保健福祉センター設置及び管理条例等中改正の件",
+      "number": "第17号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/127399/gian0809.pdf",
+      "name": "自衛隊員の処遇改善及び退職自衛官の再就職促進に関する意見書",
+      "number": "議第16号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "山梨県証明事務手数料条例等中改正の件",
+      "number": "第16号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/127399/gian0809.pdf",
+      "name": "私学助成の充実強化等に関する意見書",
+      "number": "議第15号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "山梨県立リニア見学センター設置及び管理条例中改正の件",
+      "number": "第15号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/127399/gian0809.pdf",
+      "name": "議員派遣の件",
+      "number": "議第14号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "山梨県立愛宕山こどもの国設置及び管理条例等中改正の件",
+      "number": "第14号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/127399/gian0809.pdf",
+      "name": "議員派遣の件",
+      "number": "議第13号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "山梨県産業技術センター諸収入条例中改正の件",
+      "number": "第13号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/126127/260706_gian.pdf",
+      "name": "皇室の伝統に基づく安定的皇位継承を確保するための法整備の早期実現を求める意見書",
+      "number": "議第12号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "山梨県国民健康保険条例中改正の件",
+      "number": "第12号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/126127/260706_gian.pdf",
+      "name": "子供たちの豊かな学びと学校の働き方改革を実現するための教職員定数の改善及び義務教育費国庫負担制度の拡充を求める意見書",
+      "number": "議第11号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "山梨県介護保険審査会の公益を代表する委員の定数等に関する条例等中改正の件",
+      "number": "第11号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/126127/260706_gian.pdf",
+      "name": "議員派遣の件",
+      "number": "議第10号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "山梨県衛生環境研究所手数料条例中改正の件",
+      "number": "第10号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/126127/260706_gian.pdf",
+      "name": "議員派遣の件",
+      "number": "議第9号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "山梨県手数料条例中改正の件",
+      "number": "第9号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "米軍機による飛行等に関する意見書",
+      "number": "議第8号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "北朝鮮による日本人拉致問題に対する理解を深めるための広報啓発を推進する決議",
+      "number": "議第7号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "我が国のエネルギーの安定供給及び安全保障の確保を求める意見書",
+      "number": "議第6号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "県内経済の活性化策に関する政策提言",
+      "number": "議第5号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "やまなしこども基本条例制定の件",
+      "number": "議第4号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "山梨県議会の保有する個人情報の保護に関する条例中改正の件",
+      "number": "議第3号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "山梨県議会委員会条例中改正の件",
+      "number": "議第2号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124423/260203_giketu.pdf",
+      "name": "訴えの提起の件",
+      "number": "第1号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf",
+      "name": "山梨県議会会議規則中改正の件",
+      "number": "議第1号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/123624/giketu.pdf",
+      "name": "県道の路線の変更の件",
+      "number": "第119号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/123624/giketu.pdf",
+      "name": "当せん金付証票発売の件",
+      "number": "第118号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/123624/giketu.pdf",
+      "name": "契約締結の件",
+      "number": "第117号"
     },
     {
       "name": "令和7年度山梨県流域下水道事業会計補正予算(第2号)",
@@ -206,6 +1117,66 @@
       "source": "https://www.pref.yamanashi.jp/documents/123624/sanpiitiran.pdf"
     },
     {
+      "source": "https://www.pref.yamanashi.jp/documents/123624/giketu.pdf",
+      "name": "山梨県義務教育諸学校等の教育職員の給与等に関する特別措置に関する条例及び山梨県学校職員給与条例中改正の件",
+      "number": "第112号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/123624/giketu.pdf",
+      "name": "山梨県学校職員給与条例等中改正の件",
+      "number": "第111号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/123624/giketu.pdf",
+      "name": "山梨県食品衛生法施行条例中改正の件",
+      "number": "第110号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/123624/giketu.pdf",
+      "name": "山梨県認定こども園の認定に係る要件を定める条例等中改正の件",
+      "number": "第109号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/123624/giketu.pdf",
+      "name": "山梨県児童福祉施設に関する基準を定める条例及び山梨県一時保護施設に関する基準を定める条例中改正の件",
+      "number": "第108号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/123624/giketu.pdf",
+      "name": "山梨県児童福祉施設に関する基準を定める条例等中改正の件",
+      "number": "第107号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/123624/giketu.pdf",
+      "name": "山梨県警察職員給与条例及び山梨県一般職の任期付研究員及び任期付職員の採用等に関する条例中改正の件",
+      "number": "第106号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/123624/giketu.pdf",
+      "name": "山梨県学校職員給与条例及び山梨県一般職の任期付研究員及び任期付職員の採用等に関する条例中改正の件",
+      "number": "第105号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/123624/giketu.pdf",
+      "name": "山梨県職員給与条例及び山梨県一般職の任期付研究員及び任期付職員の採用等に関する条例中改正の件",
+      "number": "第104号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/123624/giketu.pdf",
+      "name": "山梨県議会議員の議員報酬及び費用弁償等に関する条例中改正の件",
+      "number": "第103号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/123624/giketu.pdf",
+      "name": "山梨県知事、副知事、公営企業の管理者、教育長及び常勤監査委員の通勤手当及び期末手当支給条例及び山梨県特別職の秘書の職の指定等に関する条例中改正の件",
+      "number": "第102号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/123624/giketu.pdf",
+      "name": "山梨県中小企業者等の事業の再生を支援するための措置に関する条例制定の件",
+      "number": "第101号"
+    },
+    {
       "name": "令和7年度山梨県一般会計補正予算(第7号)",
       "number": "",
       "source": "https://www.pref.yamanashi.jp/documents/123624/giketu.pdf"
@@ -216,9 +1187,649 @@
       "source": "https://www.pref.yamanashi.jp/documents/123624/giketu.pdf"
     },
     {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0709_2.html",
+      "name": "契約締結の件",
+      "number": "第100号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0709_2.html",
+      "name": "契約締結の件",
+      "number": "第99号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0709_2.html",
+      "name": "令和7年度山梨県営電気事業会計補正予算(第1号)",
+      "number": "第98号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0709_2.html",
+      "name": "令和7年度山梨県恩賜県有財産特別会計補正予算(第2号)",
+      "number": "第97号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0709_2.html",
+      "name": "令和7年度山梨県一般会計補正予算(第5号)",
+      "number": "第96号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0709_2.html",
+      "name": "山梨県立学校授業料、入学料及び入学審査料条例中改正の件",
+      "number": "第95号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0709_2.html",
+      "name": "山梨県営住宅設置及び管理条例中改正の件",
+      "number": "第94号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0709_2.html",
+      "name": "山梨県立育精福祉センター設置及び管理条例中改正の件",
+      "number": "第93号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0709_2.html",
+      "name": "山梨県県税条例中改正の件",
+      "number": "第92号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0709_2.html",
+      "name": "山梨県住民基本台帳法施行条例中改正の件",
+      "number": "第91号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0709_2.html",
+      "name": "山梨県個人番号の利用等に関する条例中改正の件",
+      "number": "第90号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0709_2.html",
+      "name": "山梨県防災会議条例中改正の件",
+      "number": "第89号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html",
+      "name": "公立大学法人山梨県立大学の定款変更の件",
+      "number": "第88号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html",
+      "name": "山梨県道路公社が行う有料道路の料金及び料金の徴収期間の変更に関する同意の件",
+      "number": "第87号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html",
+      "name": "動産購入の件",
+      "number": "第86号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html",
+      "name": "動産購入の件",
+      "number": "第85号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html",
+      "name": "契約締結の件",
+      "number": "第84号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html",
+      "name": "令和7年度山梨県流域下水道事業会計補正予算(第1号)",
+      "number": "第83号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html",
+      "name": "令和7年度山梨県恩賜県有財産特別会計補正予算(第1号)",
+      "number": "第82号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html",
+      "name": "令和7年度山梨県一般会計補正予算(第2号)",
+      "number": "第81号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html",
+      "name": "山梨県警察官支給品及び貸与品条例及び山梨県交通巡視員支給品及び貸与品条例中改正の件",
+      "number": "第80号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html",
+      "name": "山梨県地域経済牽引事業促進区域における県税の特別措置に関する条例中改正の件",
+      "number": "第79号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html",
+      "name": "山梨県県税条例及び山梨県県税条例及び合衆国軍隊の構成員等の所有する自動車に対する自動車税の種別割の賦課徴収の特例に関する条例の一部を改正する条例中改正の件",
+      "number": "第78号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html",
+      "name": "山梨県職員の育児休業等に関する条例等中改正の件",
+      "number": "第77号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html",
+      "name": "選挙長等の報酬及び費用弁償条例中改正の件",
+      "number": "第76号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html",
+      "name": "山梨県行政手続等における情報通信の技術の利用に関する条例中改正の件",
+      "number": "第75号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html",
+      "name": "山梨県議会議員及び山梨県知事の選挙における選挙運動の公費負担に関する条例中改正の件",
+      "number": "第74号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和6年度山梨県一般会計補正予算(第16号)",
+      "number": "第73号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "県道の路線の認定及び廃止の件",
+      "number": "第72号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "指定管理者の指定の件",
+      "number": "第71号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "権利放棄の件",
+      "number": "第70号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "権利放棄の件",
+      "number": "第69号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "権利放棄の件",
+      "number": "第68号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "権利放棄の件",
+      "number": "第67号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "権利放棄の件",
+      "number": "第66号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "契約締結の件",
+      "number": "第65号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和6年度山梨県流域下水道事業会計補正予算(第2号)",
+      "number": "第64号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和6年度山梨県営電気事業会計補正予算(第3号)",
+      "number": "第63号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和6年度山梨県国民健康保険特別会計補正予算(第2号)",
+      "number": "第62号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和6年度山梨県公債管理特別会計補正予算(第1号)",
+      "number": "第61号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和6年度山梨県県税証紙特別会計補正予算(第1号)",
+      "number": "第60号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和6年度山梨県市町村振興資金特別会計補正予算(第1号)",
+      "number": "第59号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和6年度山梨県中小企業近代化資金特別会計補正予算(第1号)",
+      "number": "第58号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和6年度山梨県災害救助基金特別会計補正予算(第1号)",
+      "number": "第57号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和6年度山梨県恩賜県有財産特別会計補正予算(第4号)",
+      "number": "第56号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和6年度山梨県一般会計補正予算(第15号)",
+      "number": "第55号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県営住宅設置及び管理条例中改正の件",
+      "number": "第54号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県家畜改良増殖法施行条例中改正の件",
+      "number": "第53号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "やまなし教育環境・介護基盤整備基金条例及びやまなし人材定着奨学金返還支援基金条例中改正の件",
+      "number": "第52号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県富士山吉田口県有登下山道設置及び管理条例中改正等の件",
+      "number": "第51号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県個人番号の利用等に関する条例及び山梨県住民基本台帳法施行条例中改正の件",
+      "number": "第50号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県産業振興基金条例制定の件",
+      "number": "第49号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県人口減少危機対策基金条例制定の件",
+      "number": "第48号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "流域下水道の維持管理に要する費用の市町村負担の件",
+      "number": "第47号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "流域下水道の維持管理に要する費用の市町村負担の件",
+      "number": "第46号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "流域下水道の維持管理に要する費用の市町村負担の件",
+      "number": "第45号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "流域下水道の維持管理に要する費用の市町村負担の件",
+      "number": "第44号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "急傾斜地崩壊対策事業施行に伴う市町村負担の件",
+      "number": "第43号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "林道事業施行に伴う市町村負担の件",
+      "number": "第42号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "県営土地改良事業施行に伴う市町村負担の件",
+      "number": "第41号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "包括外部監査契約締結の件",
+      "number": "第40号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "普通財産貸付料減額の件",
+      "number": "第39号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和7年度山梨県流域下水道事業会計予算",
+      "number": "第38号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和7年度山梨県営地域振興事業会計予算",
+      "number": "第37号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和7年度山梨県営温泉事業会計予算",
+      "number": "第36号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和7年度山梨県営電気事業会計予算",
+      "number": "第35号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和7年度山梨県国民健康保険特別会計予算",
+      "number": "第34号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和7年度山梨県公債管理特別会計予算",
+      "number": "第33号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和7年度山梨県林業・木材産業改善資金特別会計予算",
+      "number": "第32号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和7年度山梨県集中管理特別会計予算",
+      "number": "第31号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和7年度山梨県県税証紙特別会計予算",
+      "number": "第30号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和7年度山梨県市町村振興資金特別会計予算",
+      "number": "第29号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和7年度山梨県中小企業近代化資金特別会計予算",
+      "number": "第28号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和7年度山梨県母子父子寡婦福祉資金特別会計予算",
+      "number": "第27号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和7年度山梨県災害救助基金特別会計予算",
+      "number": "第26号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和7年度山梨県恩賜県有財産特別会計予算",
+      "number": "第25号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "令和7年度山梨県一般会計予算",
+      "number": "第24号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県土砂の埋立て等の規制に関する条例廃止の件",
+      "number": "第23号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県収入証紙条例廃止等の件",
+      "number": "第22号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県甲府駅南口駅前広場設置及び管理条例中改正の件",
+      "number": "第21号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県建築基準法施行条例及び山梨県建築物のエネルギー消費性能の向上等に関する法律関係手数料条例中改正の件",
+      "number": "第20号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県産業技術センター諸収入条例中改正の件",
+      "number": "第19号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県軽費老人ホームに関する基準を定める条例等中改正の件",
+      "number": "第18号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県民生委員定数条例中改正の件",
+      "number": "第17号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/documents/123624/gian.pdf",
+      "name": "指定管理施設・出資法人調査特別委員会設置の件",
+      "number": "議第16号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県市町村振興資金条例中改正の件",
+      "number": "第16号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0709_2.html",
+      "name": "私学助成の充実強化等に関する意見書",
+      "number": "議第15号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県手数料条例中改正の件",
+      "number": "第15号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0709_2.html",
+      "name": "議員派遣の件",
+      "number": "議第14号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県職員の勤務時間、休日及び休暇に関する条例等中改正の件",
+      "number": "第14号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0709_2.html",
+      "name": "議員派遣の件",
+      "number": "議第13号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "附属機関の委員等の報酬及び費用弁償に関する条例及び山梨県手数料条例中改正の件",
+      "number": "第13号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0709_2.html",
+      "name": "議員派遣の件",
+      "number": "議第12号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県職員旅費条例等中改正の件",
+      "number": "第12号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html",
+      "name": "ケアラー支援の充実・強化を求める意見書",
+      "number": "議第11号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県職員の退職手当に関する条例中改正の件",
+      "number": "第11号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html",
+      "name": "学校の働き方改革・長時間労働是正の実現のための教職員定数改善及び「カリキュラム・オーバーロード」の改善並びに義務教育費国庫負担制度拡充を求める意見書",
+      "number": "議第10号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県職員給与条例等中改正の件",
+      "number": "第10号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html",
+      "name": "議員派遣の件",
+      "number": "議第9号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県議会議員の議員報酬及び費用弁償等に関する条例中改正の件",
+      "number": "第9号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html",
+      "name": "議員派遣の件",
+      "number": "議第8号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県知事、副知事、公営企業の管理者、教育長及び常勤監査委員の通勤手当及び期末手当支給条例及び山梨県特別職の秘書の職の指定等に関する条例中改正の件",
+      "number": "第8号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html",
+      "name": "山梨県議会委員会条例中改正の件",
+      "number": "議第7号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県の事務処理の特例に関する条例中改正の件",
+      "number": "第7号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html",
+      "name": "山梨県議会会議規則中改正の件",
+      "number": "議第6号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県部等設置条例及び山梨県附属機関の設置に関する条例中改正の件",
+      "number": "第6号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "東京一極集中の是正に向けた抜本的な改善策を求める意見書",
+      "number": "議第5号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県都市の低炭素化の促進に関する法律関係手数料条例制定の件",
+      "number": "第5号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "多様な学びの場の提供に関する政策提言",
+      "number": "議第4号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県雨水貯留浸透施設等の標識の設置に関する条例制定の件",
+      "number": "第4号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県の豊かな農業と農村を守る条例制定の件",
+      "number": "議第3号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県立スタートアップ支援センター設置及び管理条例制定の件",
+      "number": "第3号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県議会委員会条例中改正の件",
+      "number": "議第2号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県一時保護施設に関する基準を定める条例制定の件",
+      "number": "第2号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "山梨県議会会議規則中改正の件",
+      "number": "議第1号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html",
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理等に関する条例制定の件",
+      "number": "第1号"
+    },
+    {
       "name": "令和6年度山梨県一般会計補正予算(第13号)",
       "number": "第125号",
       "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html",
+      "name": "当せん金付証票発売の件",
+      "number": "第124号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html",
+      "name": "指定管理者の指定の件",
+      "number": "第123号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html",
+      "name": "指定管理者の指定の件",
+      "number": "第122号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html",
+      "name": "指定管理者の指定の件",
+      "number": "第121号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html",
+      "name": "指定管理者の指定の件",
+      "number": "第120号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html",
+      "name": "指定管理者の指定の件",
+      "number": "第119号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html",
+      "name": "指定管理者の指定の件",
+      "number": "第118号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html",
+      "name": "指定管理者の指定の件",
+      "number": "第117号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html",
+      "name": "指定管理者の指定の件",
+      "number": "第116号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html",
+      "name": "指定管理者の指定の件",
+      "number": "第115号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html",
+      "name": "契約締結の件",
+      "number": "第114号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html",
+      "name": "契約締結の件",
+      "number": "第113号"
     },
     {
       "name": "令和6年度山梨県集中管理特別会計補正予算(第1号)",
@@ -234,6 +1845,2648 @@
       "name": "令和6年度山梨県一般会計補正予算(第12号)",
       "number": "第110号",
       "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html",
+      "name": "山梨県幼保連携型認定こども園に関する基準を定める条例中改正の件",
+      "number": "第109号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html",
+      "name": "山梨県警察関係手数料条例中改正の件",
+      "number": "第108号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html",
+      "name": "山梨県手数料条例中改正の件",
+      "number": "第107号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html",
+      "name": "山梨県警察職員給与条例及び山梨県一般職の任期付研究員及び任期付職員の採用等に関する条例中改正の件",
+      "number": "第106号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html",
+      "name": "山梨県学校職員給与条例及び山梨県一般職の任期付研究員及び任期付職員の採用等に関する条例中改正の件",
+      "number": "第105号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html",
+      "name": "山梨県職員給与条例及び山梨県一般職の任期付研究員及び任期付職員の採用等に関する条例中改正の件",
+      "number": "第104号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html",
+      "name": "山梨県議会議員の議員報酬及び費用弁償等に関する条例中改正の件",
+      "number": "第103号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html",
+      "name": "山梨県知事、副知事、公営企業の管理者、教育長及び常勤監査委員の通勤手当及び期末手当支給条例及び山梨県特別職の秘書の職の指定等に関する条例中改正の件",
+      "number": "第102号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html",
+      "name": "「持続可能な学校の実現を目指す」実効性ある学校の働き方改革、長時間労働是正を求める意見書",
+      "number": "議第16号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html",
+      "name": "令和6年度山梨県一般会計補正予算(第9号)",
+      "number": "第101号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html",
+      "name": "令和6年度山梨県一般会計補正予算(第8号)",
+      "number": "第100号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html",
+      "name": "調停の申立ての件",
+      "number": "第99号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html",
+      "name": "調停の申立ての件",
+      "number": "第98号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html",
+      "name": "調停の申立ての件",
+      "number": "第97号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html",
+      "name": "調停の申立ての件",
+      "number": "第96号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html",
+      "name": "調停の申立ての件",
+      "number": "第95号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html",
+      "name": "調停の申立ての件",
+      "number": "第94号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html",
+      "name": "訴えの提起の件",
+      "number": "第93号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html",
+      "name": "契約締結の件",
+      "number": "第92号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html",
+      "name": "契約締結の件",
+      "number": "第91号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html",
+      "name": "令和6年度山梨県営電気事業会計補正予算(第2号)",
+      "number": "第90号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html",
+      "name": "令和6年度山梨県国民健康保険特別会計補正予算(第1号)",
+      "number": "第89号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html",
+      "name": "令和6年度山梨県恩賜県有財産特別会計補正予算(第2号)",
+      "number": "第88号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html",
+      "name": "令和6年度山梨県一般会計補正予算(第7号)",
+      "number": "第87号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html",
+      "name": "山梨県手数料条例中改正の件",
+      "number": "第86号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html",
+      "name": "山梨県立やまなし地域づくり交流センター設置及び管理条例中改正の件",
+      "number": "第85号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html",
+      "name": "動産購入の件",
+      "number": "第84号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html",
+      "name": "令和6年度山梨県流域下水道事業会計補正予算(第1号)",
+      "number": "第83号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html",
+      "name": "令和6年度山梨県営電気事業会計補正予算(第1号)",
+      "number": "第82号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html",
+      "name": "令和6年度山梨県恩賜県有財産特別会計補正予算(第1号)",
+      "number": "第81号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html",
+      "name": "令和6年度山梨県一般会計補正予算(第5号)",
+      "number": "第80号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html",
+      "name": "山梨県学校職員給与条例中改正の件",
+      "number": "第79号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html",
+      "name": "山梨県公営企業の設置等に関する条例中改正の件",
+      "number": "第78号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html",
+      "name": "山梨県ゴルフ場等造成事業の適正化に関する条例中改正の件",
+      "number": "第77号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html",
+      "name": "山梨県営住宅設置及び管理条例中改正の件",
+      "number": "第76号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html",
+      "name": "山梨県旅館業法施行条例及び山梨県公衆浴場法施行条例中改正の件",
+      "number": "第75号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html",
+      "name": "山梨県認定こども園の認定に係る要件を定める条例等中改正の件",
+      "number": "第74号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html",
+      "name": "山梨県地方活力向上地域における県税の特別措置に関する条例中改正の件",
+      "number": "第73号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html",
+      "name": "山梨県県税条例及び合衆国軍隊の構成員等の所有する自動車に対する自動車税の種別割の賦課徴収の特例に関する条例中改正の件",
+      "number": "第72号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html",
+      "name": "山梨県安心こども基金条例中改正の件",
+      "number": "第71号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html",
+      "name": "山梨県職員の定年等に関する条例及び山梨県県費負担教職員の定年等に関する条例中改正の件",
+      "number": "第70号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html",
+      "name": "山梨県物流基盤の強化に関する条例制定の件",
+      "number": "第69号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html",
+      "name": "やまなし人材定着奨学金返還支援基金条例制定の件",
+      "number": "第68号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和5年度山梨県一般会計補正予算(第10号)",
+      "number": "第67号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県副知事の定数条例中改正の件",
+      "number": "第66号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "不動産売却の件",
+      "number": "第65号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "変更契約締結の件",
+      "number": "第64号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "契約締結の件",
+      "number": "第63号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和5年度山梨県流域下水道事業会計補正予算(第3号)",
+      "number": "第62号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和5年度山梨県営地域振興事業会計補正予算(第1号)",
+      "number": "第61号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和5年度山梨県営電気事業会計補正予算(第4号)",
+      "number": "第60号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和5年度山梨県国民健康保険特別会計補正予算(第1号)",
+      "number": "第59号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和5年度山梨県公債管理特別会計補正予算(第1号)",
+      "number": "第58号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和5年度山梨県集中管理特別会計補正予算(第2号)",
+      "number": "第57号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和5年度山梨県県税証紙特別会計補正予算(第1号)",
+      "number": "第56号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和5年度山梨県市町村振興資金特別会計補正予算(第2号)",
+      "number": "第55号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和5年度山梨県恩賜県有財産特別会計補正予算(第5号)",
+      "number": "第54号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和5年度山梨県一般会計補正予算(第9号)",
+      "number": "第53号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県県税条例中改正の件",
+      "number": "第52号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県安心こども基金条例中改正の件",
+      "number": "第51号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県職員給与条例等中改正の件",
+      "number": "第50号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県公立学校情報通信機器整備基金条例制定の件",
+      "number": "第49号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県富士山吉田口県有登下山道整備等事業基金条例制定の件",
+      "number": "第48号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県富士山吉田口県有登下山道設置及び管理条例制定の件",
+      "number": "第47号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県富士山における登山の適正化に関する条例制定の件",
+      "number": "第46号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県指定居宅サービス等の事業に関する基準等を定める条例等中改正の件",
+      "number": "第45号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県指定通所支援の事業等に関する基準等を定める条例等中改正の件",
+      "number": "第44号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県軽費老人ホームに関する基準を定める条例等中改正の件",
+      "number": "第43号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県指定障害福祉サービスの事業等に関する基準等を定める条例等中改正の件",
+      "number": "第42号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "地方独立行政法人山梨県立病院機構中期計画の認可の件",
+      "number": "第41号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "公立大学法人山梨県立大学が徴収する料金の上限の変更の認可の件",
+      "number": "第40号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "急傾斜地崩壊対策事業施行に伴う市町村負担の件",
+      "number": "第39号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "林道事業施行に伴う市町村負担の件",
+      "number": "第38号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "県営土地改良事業施行に伴う市町村負担の件",
+      "number": "第37号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "包括外部監査契約締結の件",
+      "number": "第36号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和6年度山梨県流域下水道事業会計予算",
+      "number": "第35号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和6年度山梨県営地域振興事業会計予算",
+      "number": "第34号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和6年度山梨県営温泉事業会計予算",
+      "number": "第33号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和6年度山梨県営電気事業会計予算",
+      "number": "第32号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和6年度山梨県国民健康保険特別会計予算",
+      "number": "第31号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和6年度山梨県公債管理特別会計予算",
+      "number": "第30号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和6年度山梨県林業・木材産業改善資金特別会計予算",
+      "number": "第29号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和6年度山梨県集中管理特別会計予算",
+      "number": "第28号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和6年度山梨県県税証紙特別会計予算",
+      "number": "第27号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和6年度山梨県市町村振興資金特別会計予算",
+      "number": "第26号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和6年度山梨県中小企業近代化資金特別会計予算",
+      "number": "第25号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和6年度山梨県母子父子寡婦福祉資金特別会計予算",
+      "number": "第24号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和6年度山梨県災害救助基金特別会計予算",
+      "number": "第23号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和6年度山梨県恩賜県有財産特別会計予算",
+      "number": "第22号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "令和6年度山梨県一般会計予算",
+      "number": "第21号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県指定介護療養型医療施設に関する基準を定める条例廃止の件",
+      "number": "第20号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県建築基準法施行条例中改正の件",
+      "number": "第19号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県産業技術センター諸収入条例中改正の件",
+      "number": "第18号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県生活環境の保全に関する条例中改正の件",
+      "number": "第17号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県立精神保健福祉センター設置及び管理条例及び山梨県精神科病院に入院中の任意入院者の症状等の報告に関する条例中改正の件",
+      "number": "第16号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html",
+      "name": "私学助成の充実強化等に関する意見書",
+      "number": "議第15号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県医師修学資金及び医師研修資金貸与条例中改正の件",
+      "number": "第15号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html",
+      "name": "ひきこもり支援基本法の制定を求める意見書",
+      "number": "議第14号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県障害者幸住条例中改正の件",
+      "number": "第14号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html",
+      "name": "議員派遣の件",
+      "number": "議第13号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県県税条例及び山梨県知事等の損害賠償責任の一部免責に関する条例中改正の件",
+      "number": "第13号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html",
+      "name": "議員派遣の件",
+      "number": "議第12号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県警察関係手数料条例中改正の件",
+      "number": "第12号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html",
+      "name": "議員派遣の件",
+      "number": "議第11号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県職業能力開発促進法関係手数料条例中改正の件",
+      "number": "第11号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html",
+      "name": "人口減少の危機を克服するための抜本的・集中的な取組を求める意見書",
+      "number": "議第10号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県消防法関係手数料条例及び山梨県高圧ガス保安法関係手数料条例中改正の件",
+      "number": "第10号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html",
+      "name": "加配定数の振りかえによらない小学校35人学級の実施、中学校での35人学級の実施、教職員定数改善及び義務教育費国庫負担制度拡充を求める意見書",
+      "number": "議第9号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県職員の勤務時間、休日及び休暇に関する条例及び山梨県学校職員の勤務時間等に関する条例中改正の件",
+      "number": "第9号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html",
+      "name": "地方消費者行政に対する財政支援の継続・拡充を求める意見書",
+      "number": "議第8号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県個人番号の利用等に関する条例中改正の件",
+      "number": "第8号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html",
+      "name": "生涯を通じた国民皆歯科健診の実現を求める意見書",
+      "number": "議第7号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県行政手続等における情報通信の技術の利用に関する条例中改正の件",
+      "number": "第7号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html",
+      "name": "指定管理施設・出資法人調査特別委員会設置の件",
+      "number": "議第6号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県住民基本台帳法施行条例及び山梨県個人情報の保護に関する法律施行条例中改正の件",
+      "number": "第6号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "人口減少危機を克服するための取り組みの推進を求める意見書",
+      "number": "議第5号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県の事務処理の特例に関する条例中改正の件",
+      "number": "第5号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "やまなし子どもの貧困対策推進政策提言",
+      "number": "議第4号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県行政機関等の設置に関する条例等中改正等の件",
+      "number": "第4号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "地域における介護及び医療の提供体制の確保に関する条例制定の件",
+      "number": "議第3号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県部等設置条例中改正の件",
+      "number": "第3号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "専決処分事項を指定する件中改正の件",
+      "number": "議第2号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県立やまなしパラスポーツセンター設置及び管理条例制定の件",
+      "number": "第2号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html",
+      "name": "山梨県議会委員会条例中改正の件",
+      "number": "議第1号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/202402rinjikaigiketsukekka.html",
+      "name": "令和5年度山梨県一般会計補正予算(第8号)",
+      "number": "第1号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "令和5年度山梨県流域下水道事業会計補正予算(第2号)",
+      "number": "第102号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "令和5年度山梨県恩賜県有財産特別会計補正予算(第4号)",
+      "number": "第101号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "令和5年度山梨県一般会計補正予算(第7号)",
+      "number": "第100号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "地方独立行政法人山梨県立病院機構の中期目標を定める件",
+      "number": "第99号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "当せん金付証票発売の件",
+      "number": "第98号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "指定管理者の指定の件",
+      "number": "第97号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "訴えの提起の件",
+      "number": "第96号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "訴えの提起の件",
+      "number": "第95号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "変更契約締結の件",
+      "number": "第94号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "契約締結の件",
+      "number": "第93号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "契約締結の件",
+      "number": "第92号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "契約締結の件",
+      "number": "第91号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "契約締結の件",
+      "number": "第90号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "令和5年度山梨県営電気事業会計補正予算(第3号)",
+      "number": "第89号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "令和5年度山梨県集中管理特別会計補正予算(第1号)",
+      "number": "第88号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "令和5年度山梨県恩賜県有財産特別会計補正予算(第3号)",
+      "number": "第87号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "令和5年度山梨県一般会計補正予算(第6号)",
+      "number": "第86号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "山梨県道路法施行条例及び山梨県流水占用料等に関する条例中改正の件",
+      "number": "第85号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "山梨県職員給与条例等中改正の件",
+      "number": "第84号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "山梨県警察職員給与条例及び山梨県一般職の任期付研究員及び任期付職員の採用等に関する条例中改正の件",
+      "number": "第83号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "山梨県学校職員給与条例及び山梨県一般職の任期付研究員及び任期付職員の採用等に関する条例中改正の件",
+      "number": "第82号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "山梨県職員給与条例及び山梨県一般職の任期付研究員及び任期付職員の採用等に関する条例中改正の件",
+      "number": "第81号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "山梨県議会議員の議員報酬及び費用弁償等に関する条例中改正の件",
+      "number": "第80号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "山梨県知事、副知事、公営企業の管理者、教育長及び常勤監査委員の通勤手当及び期末手当支給条例及び山梨県特別職の秘書の職の指定等に関する条例中改正の件",
+      "number": "第79号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html",
+      "name": "山梨県再生資源物の不適正保管等の防止及び産業廃棄物の適正管理の促進に関する条例制定の件",
+      "number": "第78号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html",
+      "name": "恩賜県有財産の貸付料の件",
+      "number": "第77号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html",
+      "name": "山梨県総合計画策定の件",
+      "number": "第76号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html",
+      "name": "権利放棄の件",
+      "number": "第75号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html",
+      "name": "動産購入の件",
+      "number": "第74号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html",
+      "name": "動産購入の件",
+      "number": "第73号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html",
+      "name": "動産購入の件",
+      "number": "第72号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html",
+      "name": "動産購入の件",
+      "number": "第71号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html",
+      "name": "動産購入の件",
+      "number": "第70号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html",
+      "name": "令和5年度山梨県営電気事業会計補正予算(第2号)",
+      "number": "第69号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html",
+      "name": "令和5年度山梨県恩賜県有財産特別会計補正予算(第2号)",
+      "number": "第68号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html",
+      "name": "令和5年度山梨県一般会計補正予算(第5号)",
+      "number": "第67号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html",
+      "name": "山梨県特定公共賃貸住宅設置及び管理条例及び山梨県営住宅設置及び管理条例中改正の件",
+      "number": "第66号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html",
+      "name": "山梨県旅館業法施行条例及び山梨県手数料条例中改正の件",
+      "number": "第65号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html",
+      "name": "山梨県部等設置条例中改正の件",
+      "number": "第64号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html",
+      "name": "令和5年度山梨県一般会計補正予算(第4号)",
+      "number": "第63号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teisyutugiai__20230620.html",
+      "name": "動産購入の件",
+      "number": "第62号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teisyutugiai__20230620.html",
+      "name": "契約締結の件",
+      "number": "第61号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teisyutugiai__20230620.html",
+      "name": "令和5年度山梨県流域下水道事業会計補正予算(第1号)",
+      "number": "第60号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teisyutugiai__20230620.html",
+      "name": "令和5年度山梨県営電気事業会計補正予算(第1号)",
+      "number": "第59号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teisyutugiai__20230620.html",
+      "name": "令和5年度山梨県市町村振興資金特別会計補正予算(第1号)",
+      "number": "第58号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teisyutugiai__20230620.html",
+      "name": "令和5年度山梨県恩賜県有財産特別会計補正予算(第1号)",
+      "number": "第57号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teisyutugiai__20230620.html",
+      "name": "令和5年度山梨県一般会計補正予算(第3号)",
+      "number": "第56号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teisyutugiai__20230620.html",
+      "name": "山梨県高齢者、障害者等の移動等の円滑化の促進に係る信号機等に関する基準を定める条例中改正の件",
+      "number": "第55号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teisyutugiai__20230620.html",
+      "name": "山梨県公営企業の設置等に関する条例中改正の件",
+      "number": "第54号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teisyutugiai__20230620.html",
+      "name": "山梨県家畜伝染病予防法施行条例中改正の件",
+      "number": "第53号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teisyutugiai__20230620.html",
+      "name": "山梨県地域経済牽引事業促進区域における県税の特別措置に関する条例中改正の件",
+      "number": "第52号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teisyutugiai__20230620.html",
+      "name": "山梨県県税条例中改正の件",
+      "number": "第51号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teisyutugiai__20230620.html",
+      "name": "山梨県職員給与条例等中改正の件",
+      "number": "第50号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishitugian_202305.html",
+      "name": "令和5年度山梨県一般会計補正予算(第2号)",
+      "number": "第49号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teishitugian_202305.html",
+      "name": "山梨県警察関係手数料条例中改正の件",
+      "number": "第48号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和4年度山梨県一般会計補正予算",
+      "number": "第47号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "山梨県部等設置条例中改正の件",
+      "number": "第46号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "訴えの提起の件",
+      "number": "第45号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "契約締結の件",
+      "number": "第44号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "契約締結の件",
+      "number": "第43号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和4年度山梨県流域下水道事業会計補正予算",
+      "number": "第42号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和4年度山梨県営地域振興事業会計補正予算",
+      "number": "第41号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和4年度山梨県国民健康保険特別会計補正予算",
+      "number": "第40号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和4年度山梨県公債管理特別会計補正予算",
+      "number": "第39号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和4年度山梨県集中管理特別会計補正予算",
+      "number": "第38号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和4年度山梨県県税証紙特別会計補正予算",
+      "number": "第37号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和4年度山梨県市町村振興資金特別会計補正予算",
+      "number": "第36号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和4年度山梨県恩賜県有財産特別会計補正予算",
+      "number": "第35号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和4年度山梨県一般会計補正予算",
+      "number": "第34号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "山梨県手数料条例中改正の件",
+      "number": "第33号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "山梨県建築物のエネルギー消費性能の向上に関する法律関係手数料条例制定の件",
+      "number": "第32号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "国営土地改良事業完了に伴う市町村負担の件",
+      "number": "第31号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "急傾斜地崩壊対策事業施行に伴う市町村負担の件",
+      "number": "第30号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "林道事業施行に伴う市町村負担の件",
+      "number": "第29号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "県営土地改良事業施行に伴う市町村負担の件",
+      "number": "第28号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "包括外部監査契約締結の件",
+      "number": "第27号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和5年度山梨県流域下水道事業会計予算",
+      "number": "第26号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和5年度山梨県営地域振興事業会計予算",
+      "number": "第25号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和5年度山梨県営温泉事業会計予算",
+      "number": "第24号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和5年度山梨県営電気事業会計予算",
+      "number": "第23号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和5年度山梨県国民健康保険特別会計予算",
+      "number": "第22号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和5年度山梨県公債管理特別会計予算",
+      "number": "第21号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html",
+      "name": "再審法改正を求める意見書",
+      "number": "議第20号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和5年度山梨県林業・木材産業改善資金特別会計予算",
+      "number": "第20号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html",
+      "name": "保育施設における職員配置基準等の改善を求める意見書",
+      "number": "議第19号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和5年度山梨県集中管理特別会計予算",
+      "number": "第19号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html",
+      "name": "地方財政の充実強化を求める意見書",
+      "number": "議第18号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和5年度山梨県県税証紙特別会計予算",
+      "number": "第18号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html",
+      "name": "私学助成の充実強化等に関する意見書",
+      "number": "議第17号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和5年度山梨県市町村振興資金特別会計予算",
+      "number": "第17号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html",
+      "name": "議員派遣の件",
+      "number": "議第16号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和5年度山梨県中小企業近代化資金特別会計予算",
+      "number": "第16号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html",
+      "name": "議員派遣の件",
+      "number": "議第15号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和5年度山梨県母子父子寡婦福祉資金特別会計予算",
+      "number": "第15号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html",
+      "name": "山梨県議会委員会条例中改正の件",
+      "number": "議第14号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和5年度山梨県災害救助基金特別会計予算",
+      "number": "第14号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teisyutugiai__20230620.html",
+      "name": "第86回国民スポーツ大会及び第31回全国障害者スポーツ大会の招致に関する決議",
+      "number": "議第13号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和5年度山梨県恩賜県有財産特別会計予算",
+      "number": "第13号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teisyutugiai__20230620.html",
+      "name": "森林環境譲与税の譲与基準の見直しを求める意見書",
+      "number": "議第12号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "令和5年度山梨県一般会計予算",
+      "number": "第12号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teisyutugiai__20230620.html",
+      "name": "防災・減災、国土強靱化のさらなる推進を求める意見書",
+      "number": "議第11号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "山梨県建築基準法施行条例中改正の件",
+      "number": "第11号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teisyutugiai__20230620.html",
+      "name": "加配定数の振りかえによらない小学校35人学級の実施、中学校での35人学級の実施、教職員定数改善及び義務教育費国庫負担制度拡充を求める意見書",
+      "number": "議第10号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "山梨県産業技術センター諸収入条例中改正の件",
+      "number": "第10号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teisyutugiai__20230620.html",
+      "name": "議員派遣の件",
+      "number": "議第9号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "山梨県児童福祉施設に関する基準を定める条例等中改正の件",
+      "number": "第9号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teisyutugiai__20230620.html",
+      "name": "議員派遣の件",
+      "number": "議第8号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "山梨県環境保全基金条例中改正の件",
+      "number": "第8号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teisyutugiai__20230620.html",
+      "name": "議員派遣の件",
+      "number": "議第7号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "山梨県警察関係手数料条例中改正の件",
+      "number": "第7号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r5/teisyutugiai__20230620.html",
+      "name": "指定管理施設・出資法人調査特別委員会設置の件",
+      "number": "議第6号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "附属機関の委員等の報酬及び費用弁償に関する条例中改正の件",
+      "number": "第6号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "山梨県議会委員会条例中改正の件",
+      "number": "議第5号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "山梨県自転車の安全で適正な利用の促進に関する条例中改正の件",
+      "number": "第5号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "手話言語法(仮称)の制定を求める意見書",
+      "number": "議第4号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "山梨県行政手続等における情報通信の技術の利用に関する条例中改正の件",
+      "number": "第4号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "本県の強靱化と高付加価値化に向けた土地利用規制の在り方に関する政策提言",
+      "number": "議第3号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "山梨県の事務処理の特例に関する条例中改正の件",
+      "number": "第3号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "山梨県手話言語条例制定の件",
+      "number": "議第2号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "山梨県行政機関等の設置に関する条例中改正の件",
+      "number": "第2号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "山梨県多様性を認め合う共生社会づくり条例制定の件",
+      "number": "議第1号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html",
+      "name": "山梨県職員退職手当基金条例制定の件",
+      "number": "第1号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_rinjikai_teisyutugian.html",
+      "name": "訴えの提起の件",
+      "number": "第236号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_rinjikai_teisyutugian.html",
+      "name": "令和4年度山梨県一般会計補正予算",
+      "number": "第235号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "令和4年度山梨県流域下水道事業会計補正予算",
+      "number": "第234号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "令和4年度山梨県恩賜県有財産特別会計補正予算",
+      "number": "第233号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "令和4年度山梨県一般会計補正予算",
+      "number": "第232号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "山梨県道路公社が行う有料道路の料金の変更に関する同意の件",
+      "number": "第231号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "当せん金付証票発売の件",
+      "number": "第230号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第229号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第228号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第227号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第226号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第225号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第224号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第223号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第222号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第221号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第220号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第219号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第218号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第217号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第216号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第215号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第214号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第213号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第212号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第211号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第210号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第209号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第208号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第207号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第206号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第205号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第204号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第203号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第202号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "指定管理者の指定の件",
+      "number": "第201号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "契約締結の件",
+      "number": "第200号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "令和4年度山梨県営電気事業会計補正予算",
+      "number": "第199号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "令和4年度山梨県集中管理特別会計補正予算",
+      "number": "第198号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "令和4年度山梨県恩賜県有財産特別会計補正予算",
+      "number": "第197号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "令和4年度山梨県一般会計補正予算",
+      "number": "第196号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "山梨県立介護実習普及センター設置及び管理条例廃止の件",
+      "number": "第195号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "山梨県警察職員給与条例及び山梨県一般職の任期付研究員及び任期付職員の採用等に関する条例中改正の件",
+      "number": "第194号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "山梨県学校職員給与条例及び山梨県一般職の任期付研究員及び任期付職員の採用等に関する条例中改正の件",
+      "number": "第193号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "山梨県職員給与条例及び山梨県一般職の任期付研究員及び任期付職員の採用等に関する条例中改正の件",
+      "number": "第192号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "山梨県議会議員の議員報酬及び費用弁償等に関する条例中改正の件",
+      "number": "第191号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "山梨県知事、副知事、公営企業の管理者、教育長及び常勤監査委員の通勤手当及び期末手当支給条例及び山梨県特別職の秘書の職の指定等に関する条例中改正の件",
+      "number": "第190号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "山梨県個人情報の保護に関する法律施行条例制定の件",
+      "number": "第189号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "山梨県犯罪被害者等支援条例制定の件",
+      "number": "第188号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "令和4年度山梨県一般会計補正予算",
+      "number": "第187号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/9gatsu_teisyutugianitiran.html",
+      "name": "令和4年度山梨県一般会計補正予算",
+      "number": "第186号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/9gatsu_teisyutugianitiran.html",
+      "name": "令和4年度山梨県一般会計補正予算",
+      "number": "第185号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/9gatsu_teisyutugianitiran.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第184号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/9gatsu_teisyutugianitiran.html",
+      "name": "公立大学法人山梨県立大学が徴収する料金の上限の変更の認可の件",
+      "number": "第183号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/9gatsu_teisyutugianitiran.html",
+      "name": "契約締結の件",
+      "number": "第182号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/9gatsu_teisyutugianitiran.html",
+      "name": "令和4年度山梨県営電気事業会計補正予算",
+      "number": "第181号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/9gatsu_teisyutugianitiran.html",
+      "name": "令和4年度山梨県恩賜県有財産特別会計補正予算",
+      "number": "第180号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/9gatsu_teisyutugianitiran.html",
+      "name": "令和4年度山梨県一般会計補正予算",
+      "number": "第179号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/9gatsu_teisyutugianitiran.html",
+      "name": "山梨県職員の定年等に関する条例等中改正等の件",
+      "number": "第178号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/9gatsu_teisyutugianitiran.html",
+      "name": "山梨県職員の育児休業等に関する条例中改正の件",
+      "number": "第177号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/teisyutugian2.html",
+      "name": "令和4年度山梨県一般会計補正予算",
+      "number": "第176号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/teisyutugian2.html",
+      "name": "和解及び損害賠償額の決定の件",
+      "number": "第175号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/teisyutugian2.html",
+      "name": "契約締結の件",
+      "number": "第174号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/teisyutugian2.html",
+      "name": "令和4年度山梨県流域下水道事業会計補正予算",
+      "number": "第173号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/teisyutugian2.html",
+      "name": "令和4年度山梨県恩賜県有財産特別会計補正予算",
+      "number": "第172号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/teisyutugian2.html",
+      "name": "令和4年度山梨県一般会計補正予算",
+      "number": "第171号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/teisyutugian2.html",
+      "name": "山梨県立男女共同参画推進センター設置及び管理条例中改正の件",
+      "number": "第170号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/teisyutugian2.html",
+      "name": "山梨県公営企業の設置等に関する条例中改正の件",
+      "number": "第169号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/teisyutugian2.html",
+      "name": "山梨県立自然公園条例中改正の件",
+      "number": "第168号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/teisyutugian2.html",
+      "name": "山梨県立青少年センター設置及び管理条例中改正の件",
+      "number": "第167号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/teisyutugian2.html",
+      "name": "山梨県地方活力向上地域における県税の特別措置に関する条例中改正の件",
+      "number": "第166号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/teisyutugian2.html",
+      "name": "山梨県県税条例中改正の件",
+      "number": "第165号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/teisyutugian2.html",
+      "name": "山梨県安心こども基金条例中改正の件",
+      "number": "第164号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/teisyutugian2.html",
+      "name": "山梨県警察関係手数料条例中改正の件",
+      "number": "第163号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/teisyutugian2.html",
+      "name": "山梨県手数料条例中改正の件",
+      "number": "第162号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/teisyutugian2.html",
+      "name": "山梨県議会議員及び山梨県知事の選挙における選挙運動の公費負担に関する条例中改正の件",
+      "number": "第161号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/teisyutugian2.html",
+      "name": "山梨県立国際交流センター設置及び管理条例中改正の件",
+      "number": "第160号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/teisyutugian2.html",
+      "name": "山梨県部等設置条例中改正の件",
+      "number": "第159号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/rinjikai_giketukekka.html",
+      "name": "令和4年度山梨県一般会計補正予算",
+      "number": "第158号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和3年度山梨県一般会計補正予算",
+      "number": "第157号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和4年度山梨県一般会計補正予算",
+      "number": "第156号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和3年度山梨県一般会計補正予算",
+      "number": "第155号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第154号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第153号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第152号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第151号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第150号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第149号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第148号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第147号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第146号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第145号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第144号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第143号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第142号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第141号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第140号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第139号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第138号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第137号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第136号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第135号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第134号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第133号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第132号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第131号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第130号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第129号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第128号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第127号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第126号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第125号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第124号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第123号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第122号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第121号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第120号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第119号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第118号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第117号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第116号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第115号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第114号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第113号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第112号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第111号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第110号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第109号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第108号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第107号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第106号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第105号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第104号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第103号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第102号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第101号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第100号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第99号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第98号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第97号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第96号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第95号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第94号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第93号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第92号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第91号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第90号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第89号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第88号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第87号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第86号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第85号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第84号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第83号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第82号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第81号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第80号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第79号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第78号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第77号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第76号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第75号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第74号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第73号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第72号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第71号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第70号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第69号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第68号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第67号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第66号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第65号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第64号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第63号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第62号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第61号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "恩賜県有財産貸付料減額の件",
+      "number": "第60号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "権利放棄の件",
+      "number": "第59号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和3年度山梨県流域下水道事業会計補正予算",
+      "number": "第58号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和3年度山梨県営地域振興事業会計補正予算",
+      "number": "第57号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和3年度山梨県営温泉事業会計補正予算",
+      "number": "第56号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和3年度山梨県営電気事業会計補正予算",
+      "number": "第55号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和3年度山梨県国民健康保険特別会計補正予算",
+      "number": "第54号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和3年度山梨県公債管理特別会計補正予算",
+      "number": "第53号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和3年度山梨県集中管理特別会計補正予算",
+      "number": "第52号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和3年度山梨県県税証紙特別会計補正予算",
+      "number": "第51号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和3年度山梨県市町村振興資金特別会計補正予算",
+      "number": "第50号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和3年度山梨県母子父子寡婦福祉資金特別会計補正予算",
+      "number": "第49号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和3年度山梨県恩賜県有財産特別会計補正予算",
+      "number": "第48号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和3年度山梨県一般会計補正予算",
+      "number": "第47号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "山梨県太陽光発電施設の適正な設置及び維持管理に関する条例中改正の件",
+      "number": "第46号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "流域下水道の維持管理に要する費用の市町村負担の件",
+      "number": "第45号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "流域下水道の維持管理に要する費用の市町村負担の件",
+      "number": "第44号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "流域下水道の維持管理に要する費用の市町村負担の件",
+      "number": "第43号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "流域下水道の維持管理に要する費用の市町村負担の件",
+      "number": "第42号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "国営土地改良事業完了に伴う市町村負担の件",
+      "number": "第41号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "急傾斜地崩壊対策事業施行に伴う市町村負担の件",
+      "number": "第40号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "林道事業施行に伴う市町村負担の件",
+      "number": "第39号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "県営土地改良事業施行に伴う市町村負担の件",
+      "number": "第38号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "包括外部監査契約締結の件",
+      "number": "第37号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "普通財産貸付料減額の件",
+      "number": "第36号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和4年度山梨県流域下水道事業会計予算",
+      "number": "第35号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和4年度山梨県営地域振興事業会計予算",
+      "number": "第34号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和4年度山梨県営温泉事業会計予算",
+      "number": "第33号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和4年度山梨県営電気事業会計予算",
+      "number": "第32号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和4年度山梨県国民健康保険特別会計予算",
+      "number": "第31号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和4年度山梨県公債管理特別会計予算",
+      "number": "第30号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和4年度山梨県林業・木材産業改善資金特別会計予算",
+      "number": "第29号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和4年度山梨県集中管理特別会計予算",
+      "number": "第28号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和4年度山梨県県税証紙特別会計予算",
+      "number": "第27号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和4年度山梨県市町村振興資金特別会計予算",
+      "number": "第26号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和4年度山梨県中小企業近代化資金特別会計予算",
+      "number": "第25号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和4年度山梨県母子父子寡婦福祉資金特別会計予算",
+      "number": "第24号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和4年度山梨県災害救助基金特別会計予算",
+      "number": "第23号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和4年度山梨県恩賜県有財産特別会計予算",
+      "number": "第22号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "令和4年度山梨県一般会計予算",
+      "number": "第21号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "山梨県立青少年自然の里設置及び管理条例廃止の件",
+      "number": "第20号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "山梨県立男女共同参画推進センター設置及び管理条例中改正の件",
+      "number": "第19号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "台湾のCPTPP(環太平洋パートナーシップに関する包括的及び先進的な協定)への加盟に向けた積極的な支援を求める意見書",
+      "number": "議第18号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "山梨県立少年自然の家設置及び管理条例中改正の件",
+      "number": "第18号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html",
+      "name": "山梨県議会の保有する個人情報の保護に関する条例制定の件",
+      "number": "議第17号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "山梨県立学校設置条例中改正の件",
+      "number": "第17号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "山梨県産業技術センター諸収入条例中改正の件",
+      "number": "第16号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "山梨県公衆浴場法施行条例中改正の件",
+      "number": "第15号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "青少年保護育成のための環境浄化に関する条例及び山梨県高齢者居室等整備資金及び重度心身障害者居室等整備資金貸付条例中改正の件",
+      "number": "第14号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "山梨県指定障害福祉サービスの事業等に関する基準等を定める条例等の一部を改正する条例及び山梨県指定通所支援の事業等に関する基準等を定める条例等の一部を改正する条例中改正の件",
+      "number": "第13号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "山梨県民生委員定数条例中改正の件",
+      "number": "第12号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "山梨県国民健康保険財政安定化基金条例中改正の件",
+      "number": "第11号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "山梨県警察関係手数料条例中改正の件",
+      "number": "第10号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "山梨県職業能力開発促進法関係手数料条例中改正の件",
+      "number": "第9号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "山梨県高圧ガス保安法関係手数料条例及び山梨県液化石油ガスの保安の確保及び取引の適正化に関する法律関係手数料条例中改正の件",
+      "number": "第8号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "自殺防止対策の強化を求める意見書",
+      "number": "議第7号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "山梨県手数料条例中改正の件",
+      "number": "第7号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "新型コロナウイルスのワクチン未接種者等への差別や偏見を防ぐ対策を求める意見書",
+      "number": "議第6号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "山梨県職員の育児休業等に関する条例中改正の件",
+      "number": "第6号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "公共施設のトイレ等の環境整備に関する政策提言",
+      "number": "議第5号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "山梨県職員の勤務時間、休日及び休暇に関する条例及び山梨県学校職員の勤務時間等に関する条例中改正の件",
+      "number": "第5号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "山梨県議会委員会条例中改正の件",
+      "number": "議第4号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "山梨県の事務処理の特例に関する条例中改正の件",
+      "number": "第4号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "山梨県主要農作物種子条例制定の件",
+      "number": "議第3号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "山梨県附属機関の設置に関する条例中改正の件",
+      "number": "第3号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "やまなし子ども条例制定の件",
+      "number": "議第2号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "山梨県部等設置条例及び山梨県防災会議条例中改正の件",
+      "number": "第2号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "ロシアによるウクライナ侵攻に対して厳重に抗議し、ロシア軍の即時撤退等を求める決議",
+      "number": "議第1号"
+    },
+    {
+      "source": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html",
+      "name": "山梨県畜舎等の建築等及び利用の特例に関する法律施行条例制定の件",
+      "number": "第1号"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和7年12月定例会 議決結果(PDF:95KB)",
+      "url": "https://www.pref.yamanashi.jp/documents/123624/giketu.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和8年2月定例会・議案",
+      "url": "https://www.pref.yamanashi.jp/documents/124451/gian_0323.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和8年6月定例会・議案",
+      "url": "https://www.pref.yamanashi.jp/documents/126127/260706_gian.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和8年9月定例会・議案",
+      "url": "https://www.pref.yamanashi.jp/documents/127399/gian0809.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "山梨県/令和8年12月定例会 提出議案(PDF:138KB)",
+      "url": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2023年議会資料・議案",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r5/teishitugian_202305.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "山梨県/令和8年12月定例会 提出議案(PDF:138KB)",
+      "url": "https://www.pref.yamanashi.jp/documents/128311/gian1217.pdf"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2022年議会資料・議案",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r4/9gatsu_teisyutugianitiran.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2025年議会資料・議案",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0709_2.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2022年議会資料・議案",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r4/teisyutugian2.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2025年議会資料・議案",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2023年議会資料・議案",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r5/teisyutugiai__20230620.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2024年議会資料・議案",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2024年議会資料・議案",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2023年議会資料・議案",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r5/r509ggiketsukekka.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "山梨県/令和6年12月定例会(提出議案と議決結果)",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0612.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2023年議会資料・議案",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r5/teishutsugiantogiketsukekka.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2022年議会資料・議案",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r4/12gatsu_teisyutugian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2023年議会資料・議案",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r4/2gatsu_teisyutugian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2024年議会資料・議案",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2025年議会資料・議案",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2022年議会資料・議案",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2022年議会資料・議案",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r4_2gian.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "令和6年2月臨時会・議案",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r5/202402rinjikaigiketsukekka.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2024年議会資料・議案",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r5/gian0602.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2024年議会資料・議案",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0606.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2024年議会資料・議案",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r6/gian_0609.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2025年議会資料・議案",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0702.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2025年議会資料・議案",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0706.html"
+    },
+    {
+      "date": "2027-01-02",
+      "type": "過去年の補完",
+      "title": "2025年議会資料・議案",
+      "url": "https://www.pref.yamanashi.jp/gikaisom/r7/gian_0709_2.html"
     }
   ]
 }
