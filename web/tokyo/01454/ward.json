@@ -1,0 +1,666 @@
+{
+  "code": "01454",
+  "name": "当麻町",
+  "url": "https://www.town.tohma.hokkaido.jp/parliament",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "議会だより 2026年5月号",
+      "url": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 50
+    },
+    {
+      "year": 2026,
+      "title": "議会だより 2026年2月号",
+      "url": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC207%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-2-9.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2025,
+      "title": "議会だより 2025年11月号",
+      "url": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC206%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8_2025-11-6.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2025,
+      "title": "議会だより 2025年8月号",
+      "url": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC205%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2025-8-8.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 80
+    },
+    {
+      "year": 2025,
+      "title": "議会だより 2025年5月号",
+      "url": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC204%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8_2025-5-9.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 50
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第4回定例会 議会資料",
+      "url": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC203%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2025-2-7.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第3回定例会 議会資料",
+      "url": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/202%E5%8F%B7.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第2回定例会 議会資料",
+      "url": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A201%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2024-8-7.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回定例会 議会資料",
+      "url": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E5%BD%93%E9%BA%BB%E8%AD%B0%E4%BC%9A%E5%A0%B1200%E5%8F%B7.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第4回定例会 議会資料",
+      "url": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    }
+  ],
+  "bills": [],
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "令和8年度当麻町公共下水道事業会計予算",
+      "number": "議案第25号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "令和8年度当麻町水道事業会計予算",
+      "number": "議案第24号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "令和8年度当麻町介護保険特別会計予算",
+      "number": "議案第23号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "令和8年度当麻町後期高齢者医療特別会計予算",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "令和8年度当麻町一般会計予算",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "令和7年度当麻町介護保険特別会計補正予算(第5号)",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "令和7年度当麻町後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "令和7年度当麻町一般会計補正予算(第10号)",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "当麻町スポーツ公園条例の一部を改正する条例について",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "当麻町中小企業経営安定化資金利子補給条例の一部を改正する条例について",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "当麻町スクールバスの運行及び管理に関する条例を廃止する条例について",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "当麻町立学校設置条例の一部を改正する条例について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "令和7年度当麻町公共下水道事業会計補正予算(第3号)",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "令和7年度当麻町水道事業会計補正予算(第4号)",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "当麻町職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "令和7年度当麻町介護保険特別会計補正予算(第6号)",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "令和7年度当麻町後期高齢者医療特別会計補正予算(第3号)",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "当麻町行政手続条例の一部を改正する条例について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "令和7年度当麻町一般会計補正予算(第8号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "令和7年度当麻町一般会計補正予算(第11号)",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "当麻町特別職の職員の給与に関する条例の一部を改正する条例",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "令和8年度各会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "当麻町立診療所の医師の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC208%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2026-5-11.pdf",
+      "name": "当麻町議会委員会条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC206%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8_2025-11-6.pdf",
+      "name": "令和7年度当麻町公共下水道事業会計補正予算(第1号)",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC206%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8_2025-11-6.pdf",
+      "name": "令和7年度当麻町水道事業会計補正予算(第2号)",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC206%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8_2025-11-6.pdf",
+      "name": "令和7年度当麻町介護保険特別会計補正予算(第2号)",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC206%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8_2025-11-6.pdf",
+      "name": "令和7年度当麻町一般会計補正予算(第4号)",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC206%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8_2025-11-6.pdf",
+      "name": "当麻町子ども医療費の助成に関する条例の一部を改正する条例について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC206%E5%8F%B7_%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8_2025-11-6.pdf",
+      "name": "当麻町立診療所条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC203%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2025-2-7.pdf",
+      "name": "令和6年度当麻町公共下水道事業会計補正予算(第2号)",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC203%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2025-2-7.pdf",
+      "name": "令和6年度当麻町公共下水道事業会計補正予算(第3号)",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC203%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2025-2-7.pdf",
+      "name": "令和6年度当麻町水道事業会計補正予算(第2号)",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC203%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2025-2-7.pdf",
+      "name": "令和6年度当麻町介護保険特別会計補正予算(第4号)",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC203%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2025-2-7.pdf",
+      "name": "令和6年度当麻町介護保険特別会計補正予算(第3号)",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC203%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2025-2-7.pdf",
+      "name": "令和6年度当麻町国民健康保険特別会計(医科診療施設勘定)補正予算(第4号)",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC203%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2025-2-7.pdf",
+      "name": "令和6年度当麻町一般会計補正予算(第7号)",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC203%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2025-2-7.pdf",
+      "name": "令和6年度当麻町国民健康保険特別会計(医科診療施設勘定)補正予算(第3号)",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC203%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2025-2-7.pdf",
+      "name": "令和6年度当麻町一般会計補正予算(第6号)",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC203%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2025-2-7.pdf",
+      "name": "連携中枢都市圏形成に係る連携協約の変更について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC203%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2025-2-7.pdf",
+      "name": "当麻町水道事業給水条例の一部を改正する条例について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC203%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2025-2-7.pdf",
+      "name": "当麻町福祉サービス手数料徴収条例の一部を改正する条例について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC203%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2025-2-7.pdf",
+      "name": "当麻町特別職の職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC203%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2025-2-7.pdf",
+      "name": "当麻町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC203%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2025-2-7.pdf",
+      "name": "当麻町基金条例の一部を改正する条例について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC203%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2025-2-7.pdf",
+      "name": "当麻町職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC203%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2025-2-7.pdf",
+      "name": "当麻町議会議員の議員報酬及び費用弁償に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC203%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2025-2-7.pdf",
+      "name": "当麻町立診療所の医師の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A%E7%AC%AC203%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2025-2-7.pdf",
+      "name": "国民健康保険当麻町立診療所の医師の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/202%E5%8F%B7.pdf",
+      "name": "令和6年度当麻町公共下水道事業会計補正予算(第1号)",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/202%E5%8F%B7.pdf",
+      "name": "令和6年度当麻町介護保険特別会計補正予算(第2号)",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/202%E5%8F%B7.pdf",
+      "name": "令和6年度当麻町後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/202%E5%8F%B7.pdf",
+      "name": "令和6年度当麻町国民健康保険特別会計(医科診療施設勘定)補正予算(第2号)",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/202%E5%8F%B7.pdf",
+      "name": "令和6年度当麻町一般会計補正予算(第4号)",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/202%E5%8F%B7.pdf",
+      "name": "北海道後期高齢者医療広域連合規約の変更について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/202%E5%8F%B7.pdf",
+      "name": "当麻町地域包括支援センター設置条例の一部を改正する条例について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/202%E5%8F%B7.pdf",
+      "name": "当麻町国民健康保険条例の一部を改正する条例について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/202%E5%8F%B7.pdf",
+      "name": "当麻町印鑑の登録及び証明に関する条例の一部を改正する条例について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A201%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2024-8-7.pdf",
+      "name": "令和6年度当麻町水道事業会計補正予算(第1号)",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A201%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2024-8-7.pdf",
+      "name": "令和6年度当麻町介護保険特別会計補正予算(第1号)",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A201%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2024-8-7.pdf",
+      "name": "令和6年度当麻町後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A201%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2024-8-7.pdf",
+      "name": "令和6年度当麻町国民健康保険特別会計(医科診療施設勘定)補正予算(第1号)",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A201%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2024-8-7.pdf",
+      "name": "令和6年度当麻町国民健康保険特別会計(事業勘定)補正予算(第1号)",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A201%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2024-8-7.pdf",
+      "name": "令和6年度当麻町一般会計補正予算(第2号)",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A201%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2024-8-7.pdf",
+      "name": "財産の取得について",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A201%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2024-8-7.pdf",
+      "name": "当麻町国民健康保険税条例の一部を改正する条例について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A201%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2024-8-7.pdf",
+      "name": "令和6年度当麻町一般会計補正予算(第1号)",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A201%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2024-8-7.pdf",
+      "name": "当麻町税条例の一部を改正する条例について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A201%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2024-8-7.pdf",
+      "name": "財産の処分について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A201%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2024-8-7.pdf",
+      "name": "財産の貸付について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A201%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2024-8-7.pdf",
+      "name": "工事請負契約の締結について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E3%81%A8%E3%81%86%E3%81%BE%E3%81%AE%E8%AD%B0%E4%BC%9A201%E5%8F%B7%E3%83%9B%E3%83%BC%E3%83%A0%E3%83%9A%E3%83%BC%E3%82%B8%E7%94%A8PDF_2024-8-7.pdf",
+      "name": "当麻町過疎地域持続的発展市町村計画の変更について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E5%BD%93%E9%BA%BB%E8%AD%B0%E4%BC%9A%E5%A0%B1200%E5%8F%B7.pdf",
+      "name": "令和6年度当麻町公共下水道事業会計予算",
+      "number": "議案第21号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E5%BD%93%E9%BA%BB%E8%AD%B0%E4%BC%9A%E5%A0%B1200%E5%8F%B7.pdf",
+      "name": "令和6年度当麻町介護保険特別会計予算",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E5%BD%93%E9%BA%BB%E8%AD%B0%E4%BC%9A%E5%A0%B1200%E5%8F%B7.pdf",
+      "name": "令和6年度当麻町後期高齢者医療特別会計予算",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E5%BD%93%E9%BA%BB%E8%AD%B0%E4%BC%9A%E5%A0%B1200%E5%8F%B7.pdf",
+      "name": "令和6年度当麻町一般会計予算",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E5%BD%93%E9%BA%BB%E8%AD%B0%E4%BC%9A%E5%A0%B1200%E5%8F%B7.pdf",
+      "name": "令和5年度当麻町水道事業会計補正予算(第2号)",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E5%BD%93%E9%BA%BB%E8%AD%B0%E4%BC%9A%E5%A0%B1200%E5%8F%B7.pdf",
+      "name": "令和5年度当麻町公共下水道事業特別会計補正予算(第3号)",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E5%BD%93%E9%BA%BB%E8%AD%B0%E4%BC%9A%E5%A0%B1200%E5%8F%B7.pdf",
+      "name": "令和5年度当麻町介護保険特別会計補正予算(第5号)",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E5%BD%93%E9%BA%BB%E8%AD%B0%E4%BC%9A%E5%A0%B1200%E5%8F%B7.pdf",
+      "name": "令和5年度当麻町国民健康保険特別会計(医科診療施設勘定)補正予算(第5号)",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E5%BD%93%E9%BA%BB%E8%AD%B0%E4%BC%9A%E5%A0%B1200%E5%8F%B7.pdf",
+      "name": "令和5年度当麻町一般会計補正予算(第12号)",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E5%BD%93%E9%BA%BB%E8%AD%B0%E4%BC%9A%E5%A0%B1200%E5%8F%B7.pdf",
+      "name": "当麻町介護保険条例の一部を改正する条例について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E5%BD%93%E9%BA%BB%E8%AD%B0%E4%BC%9A%E5%A0%B1200%E5%8F%B7.pdf",
+      "name": "当麻町手数料徴収条例の一部を改正する条例について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E5%BD%93%E9%BA%BB%E8%AD%B0%E4%BC%9A%E5%A0%B1200%E5%8F%B7.pdf",
+      "name": "当麻町監査委員条例の一部を改正する条例について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E5%BD%93%E9%BA%BB%E8%AD%B0%E4%BC%9A%E5%A0%B1200%E5%8F%B7.pdf",
+      "name": "令和5年度当麻町後期高齢者医療特別会計補正予算(第2号)案",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E5%BD%93%E9%BA%BB%E8%AD%B0%E4%BC%9A%E5%A0%B1200%E5%8F%B7.pdf",
+      "name": "令和5年度当麻町介護保険特別会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E5%BD%93%E9%BA%BB%E8%AD%B0%E4%BC%9A%E5%A0%B1200%E5%8F%B7.pdf",
+      "name": "令和5年度当麻町水道事業会計補正予算(第3号)案",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E5%BD%93%E9%BA%BB%E8%AD%B0%E4%BC%9A%E5%A0%B1200%E5%8F%B7.pdf",
+      "name": "令和5年度当麻町一般会計補正予算(第11号)案",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E5%BD%93%E9%BA%BB%E8%AD%B0%E4%BC%9A%E5%A0%B1200%E5%8F%B7.pdf",
+      "name": "令和5年度当麻町一般会計補正予算(第13号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E5%BD%93%E9%BA%BB%E8%AD%B0%E4%BC%9A%E5%A0%B1200%E5%8F%B7.pdf",
+      "name": "令和6年度当麻町水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E5%BD%93%E9%BA%BB%E8%AD%B0%E4%BC%9A%E5%A0%B1200%E5%8F%B7.pdf",
+      "name": "当麻町長等の損害賠償責任の一部の免責に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/manager/%E5%BD%93%E9%BA%BB%E8%AD%B0%E4%BC%9A%E5%A0%B1200%E5%8F%B7.pdf",
+      "name": "公の施設に係る指定管理者の指定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "令和5年度当麻町公共下水道事業特別会計補正予算(第2号)",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "令和5年度当麻町介護保険特別会計補正予算(第4号)",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "令和5年度当麻町後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "令和5年度当麻町国民健康保険特別会計(医科診療施設勘定)補正予算(第4号)",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "令和5年度当麻町国民健康保険特別会計(事業勘定)補正予算(第2号)",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "令和5年度当麻町水道事業会計補正予算(第1号)",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "令和5年度当麻町一般会計補正予算(第10号)",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "令和5年度当麻町公共下水道事業特別会計補正予算(第1号)",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "連携中枢都市圏形成に係る連携協約の変更について",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "令和5年度当麻町介護保険特別会計補正予算(第3号)",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "当麻町空家等の適切な管理に関する条例の一部を改正する条例について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "当麻町営住宅条例の一部を改正する条例について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "令和5年度当麻町国民健康保険特別会計(医科診療施設勘定)補正予算(第3号)",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "令和5年度当麻町一般会計補正予算(第8号)",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "当麻町定住促進住宅条例の一部を改正する条例について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "令和5年度当麻町一般会計補正予算(第7号)",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "当麻町公営住宅条例の一部を改正する条例について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "当麻町特別職の職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "当麻町国民健康保険税条例の一部を改正する条例について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "当麻町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "工事請負契約の締結について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "当麻町職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "財産の貸付について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.town.tohma.hokkaido.jp/sites/default/files/image/public-relations/pdf/gikai/gikaihou199.pdf",
+      "name": "当麻町議会議員の議員報酬及び費用弁償に関する条例の一部を改正する条例",
+      "number": ""
+    }
+  ]
+}

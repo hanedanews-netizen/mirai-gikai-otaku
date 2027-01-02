@@ -1,0 +1,5017 @@
+{
+  "code": "13203",
+  "name": "武蔵野市",
+  "url": "https://www.city.musashino.lg.jp/shigikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年議員提出議案",
+      "url": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1054064.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年市長提出議案",
+      "url": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年議員提出議案",
+      "url": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1049384.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年市長提出議案",
+      "url": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年議員提出議案・動議",
+      "url": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1046523.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年市長提出議案",
+      "url": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年議員提出議案・動議",
+      "url": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1041445.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年市長提出議案",
+      "url": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "市議会だより(令和5年~)",
+      "url": "https://www.city.musashino.lg.jp/shigikai/koho/shigikaidayori/dayori/1041342.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年議員提出議案・動議",
+      "url": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1036099.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年市長提出議案",
+      "url": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    }
+  ],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "106",
+      "name": "物損事故に係る損害賠償の額の確定及び和解について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "105",
+      "name": "令和8年度武蔵野市介護保険事業会計補正予算(第2回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "104",
+      "name": "令和8年度武蔵野市一般会計補正予算(第4回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "103",
+      "name": "武蔵野市立武蔵野市民会館等における什器備品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "102",
+      "name": "武蔵野市民会館大規模改修に伴う機械設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "101",
+      "name": "武蔵野市民会館大規模改修工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "100",
+      "name": "吉祥寺南町コミュニティセンター解体工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "99",
+      "name": "中央コミュニティセンターバリアフリー化等改修工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "98",
+      "name": "大野田小学校空調設備更新工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "97",
+      "name": "武蔵野総合体育館大規模改修に伴う機械設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "96",
+      "name": "武蔵野総合体育館大規模改修に伴う電気設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "95",
+      "name": "武蔵野総合体育館大規模改修工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "94",
+      "name": "保健センター増築及び大規模改修等工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "93",
+      "name": "井之頭小学校改築に伴う機械設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "92",
+      "name": "井之頭小学校改築に伴う電気設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "91",
+      "name": "井之頭小学校改築工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "90",
+      "name": "市道路線の認定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "89",
+      "name": "武蔵野市吉祥寺パークエリアまちの将来像策定委員会設置条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "88",
+      "name": "武蔵野市一般職の職員の給与に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "87",
+      "name": "武蔵野市教育委員会教育長の給与、旅費、勤務時間及びその他の勤務条件に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "86",
+      "name": "武蔵野市特別職の職員の給与及び旅費に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "85",
+      "name": "武蔵野市非常勤職員の報酬等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "84",
+      "name": "武蔵野市議会議員の議員報酬等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "83",
+      "name": "武蔵野市職員定数条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "82",
+      "name": "令和7年度武蔵野市下水道事業会計利益の処分及び決算の認定について",
+      "result": "可決及び認定",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "81",
+      "name": "令和7年度武蔵野市水道事業会計利益の処分及び決算の認定について",
+      "result": "可決及び認定",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "79",
+      "name": "コンテナイン消毒保管機の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "78",
+      "name": "境南ふれあい広場公園改修工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "77",
+      "name": "令和8年度武蔵野市水道事業会計補正予算(第2回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "76",
+      "name": "令和8年度武蔵野市介護保険事業会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "75",
+      "name": "令和8年度武蔵野市一般会計補正予算(第3回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "74",
+      "name": "権利の放棄について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "73",
+      "name": "負担付きの寄附を受けることについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "72",
+      "name": "北町調理場調理室空調設備設置工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "71",
+      "name": "市庁舎非常用発電機更新工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "70",
+      "name": "武蔵野市障害者福祉センター改築に伴う機械設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "69",
+      "name": "武蔵野市障害者福祉センター改築に伴う電気設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "68",
+      "name": "武蔵野市障害者福祉センター改築工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "67",
+      "name": "東京都市公平委員会共同設置規約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "66",
+      "name": "武蔵野市下水道事業の設置等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "65",
+      "name": "武蔵野市高齢者福祉サービス事業の利用に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "64",
+      "name": "武蔵野市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "63",
+      "name": "武蔵野市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "62",
+      "name": "武蔵野市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "61",
+      "name": "武蔵野市長等の損害賠償責任の一部免責に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "60",
+      "name": "市道第17号線電線共同溝整備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "59",
+      "name": "物損事故に係る損害賠償の額の確定及び和解について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "58",
+      "name": "武蔵野市非常勤消防団員等公務災害補償条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "57",
+      "name": "令和8年度武蔵野市一般会計補正予算(第2回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "56",
+      "name": "武蔵野市市税条例等の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "55",
+      "name": "武蔵野市議会議員及び武蔵野市長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "40",
+      "name": "令和8年度武蔵野市水道事業会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "39",
+      "name": "令和8年度武蔵野市一般会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "38",
+      "name": "吉祥寺南町コミュニティセンター解体工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "33",
+      "name": "第五小学校改築に伴う機械設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "32",
+      "name": "第五小学校改築に伴う電気設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "31",
+      "name": "第五小学校改築工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "30",
+      "name": "武蔵野市非常勤消防団員等公務災害補償条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "29",
+      "name": "令和8年度武蔵野市下水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "28",
+      "name": "令和8年度武蔵野市水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "27",
+      "name": "令和8年度武蔵野市介護保険事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "26",
+      "name": "令和8年度武蔵野市後期高齢者医療会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "25",
+      "name": "令和8年度武蔵野市国民健康保険事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "24",
+      "name": "令和8年度武蔵野市一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "23",
+      "name": "令和7年度武蔵野市水道事業会計補正予算(第2回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "22",
+      "name": "令和7年度武蔵野市介護保険事業会計補正予算(第2回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "21",
+      "name": "令和7年度武蔵野市後期高齢者医療会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "20",
+      "name": "令和7年度武蔵野市国民健康保険事業会計補正予算(第2回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "19",
+      "name": "令和7年度武蔵野市一般会計補正予算(第10回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "18",
+      "name": "東京都後期高齢者医療広域連合規約の一部を変更する規約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "17",
+      "name": "武蔵野市立学校設置条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "16",
+      "name": "武蔵野市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "15",
+      "name": "武蔵野市介護保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "14",
+      "name": "武蔵野市国民健康保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "13",
+      "name": "武蔵野市学童クラブ条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "12",
+      "name": "武蔵野市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議員提出議案",
+      "number": "11",
+      "name": "安心して住み続けられる家賃制度等を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1054064.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "11",
+      "name": "武蔵野市印鑑条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議員提出議案",
+      "number": "10",
+      "name": "衆議院の比例定数を削減しないことを求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1054064.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "10",
+      "name": "武蔵野市コミュニティ条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議員提出議案",
+      "number": "9",
+      "name": "米国産生食用ジャガイモの輸入解禁を見合わせ、日本の農業を守ることを求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1054064.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "9",
+      "name": "武蔵野市手数料徴収条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議員提出議案",
+      "number": "8",
+      "name": "米国による国際刑事裁判所(ICC)とその関係者への制裁に強く抗議し、制裁の早期撤回、ICCの独立及び機能の確保を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1054064.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "8",
+      "name": "武蔵野市一般職の職員の旅費に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議員提出議案",
+      "number": "7",
+      "name": "武蔵野市議会個人情報の保護に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1054064.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "7",
+      "name": "武蔵野市一般職の職員の給与に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議員提出議案",
+      "number": "6",
+      "name": "改憲論議に関する意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1054064.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "6",
+      "name": "武蔵野市特別職の職員の給与及び旅費に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議員提出議案",
+      "number": "5",
+      "name": "愛の手帳3度・4度の医療費軽減を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1054064.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "5",
+      "name": "武蔵野市非常勤職員の報酬等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議員提出議案",
+      "number": "4",
+      "name": "武蔵野市議会会議規則の一部を改正する規則",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1054064.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年市長提出議案",
+      "number": "4",
+      "name": "公告方法の変更に伴う関係条例の整備に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1053667.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議員提出議案",
+      "number": "3",
+      "name": "議案第24号令和8年度武蔵野市一般会計予算に関する付帯決議",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1054064.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議員提出議案",
+      "number": "2",
+      "name": "日本政府に非核三原則の堅持を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1054064.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年議員提出議案",
+      "number": "1",
+      "name": "米国とイスラエルの軍事行動の即時中止とそれに伴う報復の連鎖に対し、外交努力による即時停戦を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1054064.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "115",
+      "name": "令和7年度武蔵野市一般会計補正予算(第8回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "114",
+      "name": "武蔵野市特別職の職員の給与及び旅費に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "113",
+      "name": "武蔵野市非常勤職員の報酬等に関する条例等の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "112",
+      "name": "令和7年度武蔵野市一般会計補正予算(第7回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "111",
+      "name": "井之頭小学校解体工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "110",
+      "name": "武蔵野市特定乳児等通園支援事業の運営に関する基準を定める条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "109",
+      "name": "武蔵野市一般職の職員の給与に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "108",
+      "name": "武蔵野市教育委員会教育長の給与、旅費、勤務時間及びその他の勤務条件に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "105",
+      "name": "武蔵野市議会議員の議員報酬等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "104",
+      "name": "令和7年度武蔵野市国民健康保険事業会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "103",
+      "name": "令和7年度武蔵野市一般会計補正予算(第6回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "102",
+      "name": "災害用トイレトラックの買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "101",
+      "name": "市庁舎屋上防水改修工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "100",
+      "name": "高齢者総合センター大規模改修に伴う機械設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "99",
+      "name": "高齢者総合センター大規模改修工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "98",
+      "name": "武蔵野庭球場等改修工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "97",
+      "name": "中央コミュニティセンターバリアフリー化等改修工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "96",
+      "name": "東京都六市競艇事業組合規約の一部を変更する規約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "95",
+      "name": "物損事故に係る損害賠償の額の確定及び和解について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "94",
+      "name": "武蔵野市給水条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "93",
+      "name": "武蔵野市下水道事業審議会設置条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "92",
+      "name": "武蔵野市下水道条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "91",
+      "name": "武蔵野市中小企業勤労者等福利厚生資金融資条例を廃止する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "90",
+      "name": "武蔵野市障害者福祉センター条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "89",
+      "name": "武蔵野市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "88",
+      "name": "武蔵野市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "87",
+      "name": "武蔵野市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "86",
+      "name": "武蔵野市一時保育事業の実施に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "85",
+      "name": "武蔵野市手数料徴収条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "83",
+      "name": "武蔵野市職員の育児休業等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "82",
+      "name": "武蔵野市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "80",
+      "name": "令和6年度武蔵野市下水道事業会計利益の処分及び決算の認定について",
+      "result": "可決及び認定",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "79",
+      "name": "令和6年度武蔵野市水道事業会計利益の処分及び決算の認定について",
+      "result": "可決及び認定",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "77",
+      "name": "武蔵野市民会館大規模改修に伴う機械設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "76",
+      "name": "武蔵野市民会館大規模改修工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "75",
+      "name": "令和7年度武蔵野市下水道事業会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "74",
+      "name": "令和7年度武蔵野市一般会計補正予算(第4回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "73",
+      "name": "令和7年度武蔵野市介護保険事業会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "72",
+      "name": "令和7年度武蔵野市一般会計補正予算(第3回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "71",
+      "name": "武蔵野市立第一中学校軽量什器備品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "70",
+      "name": "武蔵野市立第一中学校コモンズ系・特別教室軽量什器備品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "69",
+      "name": "武蔵野市立第一中学校重量什器備品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "68",
+      "name": "市庁舎屋上防水改修工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "67",
+      "name": "契約解除に係る損害賠償の額の確定及び和解について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "66",
+      "name": "武蔵野市放課後等デイサービス施設条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "65",
+      "name": "武蔵野市立みどりのこども館条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "64",
+      "name": "武蔵野市障害者福祉センター条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "63",
+      "name": "武蔵野市子どもの医療費の助成に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "62",
+      "name": "武蔵野市子育て支援0123条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "61",
+      "name": "武蔵野市乳児等通園支援事業の設備及び運営に関する基準を定める条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "60",
+      "name": "令和7年度武蔵野市水道事業会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "59",
+      "name": "令和7年度武蔵野市一般会計補正予算(第2回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "58",
+      "name": "令和7年度武蔵野市一般会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "57",
+      "name": "校内通信ネットワーク機器の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "56",
+      "name": "学習者用コンピュータの買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "55",
+      "name": "市庁舎空調設備改修工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "54",
+      "name": "武蔵野市立高齢者総合センター条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "53",
+      "name": "武蔵野市立老人デイサービスセンター条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "52",
+      "name": "武蔵野市ひとり親家庭等の医療費の助成に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "51",
+      "name": "武蔵野市子どもの医療費の助成に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "50",
+      "name": "武蔵野市市税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "45",
+      "name": "武蔵野市非常勤消防団員等公務災害補償条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "44",
+      "name": "武蔵野市旅館業者の責務等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "43",
+      "name": "武蔵野市学童クラブ条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "42",
+      "name": "武蔵野市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "41",
+      "name": "武蔵野市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "40",
+      "name": "武蔵野市手数料徴収条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "39",
+      "name": "令和7年度武蔵野市下水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "38",
+      "name": "令和7年度武蔵野市水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "37",
+      "name": "令和7年度武蔵野市介護保険事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "36",
+      "name": "令和7年度武蔵野市後期高齢者医療会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "35",
+      "name": "令和7年度武蔵野市国民健康保険事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "34",
+      "name": "令和7年度武蔵野市一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "33",
+      "name": "令和6年度武蔵野市水道事業会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "32",
+      "name": "令和6年度武蔵野市介護保険事業会計補正予算(第3回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "31",
+      "name": "令和6年度武蔵野市後期高齢者医療会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "30",
+      "name": "令和6年度武蔵野市国民健康保険事業会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "29",
+      "name": "令和6年度武蔵野市一般会計補正予算(第9回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "28",
+      "name": "契約解除に係る損害賠償の額の確定及び和解について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "27",
+      "name": "武蔵野市布設工事監督者の配置基準及び資格基準並びに水道技術管理者の資格基準に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "26",
+      "name": "武蔵野市立学校設置条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "25",
+      "name": "武蔵野市教育委員会の所管する計画の策定に関する審議会設置条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "24",
+      "name": "武蔵野市非常勤消防団員に係る退職報償金の支給に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "23",
+      "name": "武蔵野市が設置する都市公園における移動等円滑化の基準に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "22",
+      "name": "武蔵野市下水道条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "21",
+      "name": "武蔵野市三鷹駅北口街づくりビジョン改定委員会設置条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "20",
+      "name": "武蔵野市まちづくり条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "19",
+      "name": "武蔵野市農業振興基本計画策定委員会設置条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "18",
+      "name": "武蔵野市高齢者福祉サービス事業の利用に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "17",
+      "name": "武蔵野市高齢者福祉総合条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "16",
+      "name": "武蔵野市都市計画事業基金条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "15",
+      "name": "武蔵野市介護給付費等準備基金条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "14",
+      "name": "武蔵野市高齢者住宅運営基金条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "13",
+      "name": "武蔵野市青少年善行表彰基金条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "12",
+      "name": "武蔵野市財政調整基金条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "11",
+      "name": "武蔵野市職員の退職手当に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "10",
+      "name": "武蔵野市一般職の職員の給与に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "9",
+      "name": "武蔵野市教育委員会教育長の給与、旅費、勤務時間及びその他の勤務条件に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "8",
+      "name": "武蔵野市特別職の職員の給与及び旅費に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年議員提出議案",
+      "number": "7",
+      "name": "市民の命と健康を守るために、地域特性を踏まえた持続可能な病院を整備するための病床配分を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1049384.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "7",
+      "name": "武蔵野市議会議員の議員報酬等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年議員提出議案",
+      "number": "6",
+      "name": "刑事訴訟法における再審規定(再審法)の改正を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1049384.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "6",
+      "name": "武蔵野市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年議員提出議案",
+      "number": "5",
+      "name": "第7次エネルギー基本計画の閣議決定の見直しを求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1049384.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "5",
+      "name": "武蔵野市個人番号及び特定個人情報の利用に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年議員提出議案",
+      "number": "4",
+      "name": "選択的夫婦別姓制度の導入を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1049384.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年市長提出議案",
+      "number": "4",
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1049380.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年議員提出議案",
+      "number": "3",
+      "name": "東京外かく環状道路(関越~東名)事業に関する意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1049384.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年議員提出議案",
+      "number": "2",
+      "name": "武蔵野市議会個人情報の保護に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1049384.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年議員提出議案",
+      "number": "1",
+      "name": "武蔵野市議会委員会条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1049384.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "126",
+      "name": "令和6年度武蔵野市一般会計補正予算(第7回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "125",
+      "name": "第五小学校解体工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "124",
+      "name": "武蔵野市一般職の職員の給与に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "123",
+      "name": "武蔵野市教育委員会教育長の給与、旅費、勤務時間及びその他の勤務条件に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "122",
+      "name": "武蔵野市特別職の職員の給与及び旅費に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "121",
+      "name": "武蔵野市非常勤職員の報酬等に関する条例の一部を改正する条例",
+      "result": "可決(注釈)",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "120",
+      "name": "武蔵野市議会議員の議員報酬等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "119",
+      "name": "令和6年度武蔵野市介護保険事業会計補正予算(第2回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "118",
+      "name": "令和6年度武蔵野市一般会計補正予算(第6回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "117",
+      "name": "武蔵野市立第五中学校軽量什器備品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "116",
+      "name": "武蔵野市立第五中学校コモンズ系・特別教室軽量什器備品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "115",
+      "name": "武蔵野市立第五中学校重量什器備品の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "114",
+      "name": "武蔵野市立第五中学校改築に伴う機械設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "113",
+      "name": "武蔵野市立第五中学校改築に伴う電気設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "112",
+      "name": "武蔵野市立第五中学校改築工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "111",
+      "name": "武蔵野市立第一中学校改築に伴う機械設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "110",
+      "name": "武蔵野市立第一中学校改築に伴う電気設備工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "109",
+      "name": "武蔵野市立第一中学校改築工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "108",
+      "name": "武蔵野市立吉祥寺図書館の指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "107",
+      "name": "武蔵野市立体育施設の指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "106",
+      "name": "武蔵野市立ひと・まち・情報創造館武蔵野プレイスの指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "105",
+      "name": "武蔵野市立自然の村の指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "104",
+      "name": "武蔵野市立0123吉祥寺及び武蔵野市立0123はらっぱの指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "103",
+      "name": "武蔵野市放課後等デイサービス施設の指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "102",
+      "name": "武蔵野市障害者福祉センターの指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "101",
+      "name": "武蔵野市立みどりのこども館の指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "100",
+      "name": "武蔵野市立高齢者総合センター及び武蔵野市立北町高齢者センターの指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "99",
+      "name": "武蔵野市桜堤ケアハウスの指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "98",
+      "name": "コミュニティセンターの指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "97",
+      "name": "武蔵野市立吉祥寺シアターの指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "96",
+      "name": "武蔵野市立松露庵の指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "95",
+      "name": "武蔵野市立吉祥寺美術館の指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "94",
+      "name": "武蔵野市立武蔵野市民文化会館の指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "93",
+      "name": "武蔵野市立武蔵野公会堂の指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "92",
+      "name": "武蔵野市立武蔵野商工会館市民会議室の指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "91",
+      "name": "物損事故に係る損害賠償の額の確定及び和解について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "90",
+      "name": "武蔵野市緑化推進審議会設置条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "89",
+      "name": "武蔵野市立体育施設条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "88",
+      "name": "武蔵野市立武蔵野プレイス条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "87",
+      "name": "武蔵野市立武蔵野商工会館条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "86",
+      "name": "武蔵野市指定介護予防支援等の事業の人員及び運営並びに指定介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "85",
+      "name": "武蔵野市地域包括支援センターの人員及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "84",
+      "name": "武蔵野市国民健康保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "83",
+      "name": "武蔵野市立北町高齢者センター条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "82",
+      "name": "武蔵野市軽費老人ホーム条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "81",
+      "name": "武蔵野市立かたらいの道市民スペース条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "80",
+      "name": "武蔵野市立自然の村条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "79",
+      "name": "武蔵野市立吉祥寺シアター条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "78",
+      "name": "武蔵野市立松露庵条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "77",
+      "name": "武蔵野市立吉祥寺美術館条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "76",
+      "name": "武蔵野市立武蔵野スイングホール条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "75",
+      "name": "武蔵野市立武蔵野芸能劇場条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "74",
+      "name": "武蔵野市立武蔵野市民文化会館条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "73",
+      "name": "武蔵野市立武蔵野公会堂条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "69",
+      "name": "令和5年度武蔵野市下水道事業会計利益の処分及び決算の認定について",
+      "result": "可決及び認定",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "68",
+      "name": "令和5年度武蔵野市水道事業会計利益の処分及び決算の認定について",
+      "result": "可決及び認定",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "66",
+      "name": "令和6年度武蔵野市一般会計補正予算(第3回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "65",
+      "name": "武蔵野市手数料徴収条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "64",
+      "name": "令和6年度武蔵野市介護保険事業会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "63",
+      "name": "令和6年度武蔵野市一般会計補正予算(第2回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "62",
+      "name": "武蔵野市立武蔵野芸能劇場ほか2施設の指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "61",
+      "name": "武蔵野市国民健康保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "60",
+      "name": "武蔵野市印鑑条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "58",
+      "name": "令和6年度武蔵野市一般会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "57",
+      "name": "グランドピアノの買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "56",
+      "name": "武蔵野市空家等の適正管理に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "55",
+      "name": "武蔵野市市民農園条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "54",
+      "name": "武蔵野市国民健康保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "53",
+      "name": "武蔵野市立高齢者総合センター条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "52",
+      "name": "武蔵野市立老人デイサービスセンター条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "51",
+      "name": "武蔵野市高齢者福祉サービス事業の利用に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "50",
+      "name": "武蔵野市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "49",
+      "name": "武蔵野市市税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "48",
+      "name": "武蔵野市旧赤星鉄馬邸保存活用計画策定委員会設置条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "47",
+      "name": "武蔵野市個人番号及び特定個人情報の利用に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "46",
+      "name": "武蔵野市長及び副市長に支給する給料の特例に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "45",
+      "name": "教師用指導書の買入れについて(追認)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "44",
+      "name": "教師用指導書の買入れについて(追認)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "37",
+      "name": "武蔵野市市税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "36",
+      "name": "令和5年度武蔵野市介護保険事業会計補正予算(第3回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "35",
+      "name": "令和5年度武蔵野市後期高齢者医療会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "34",
+      "name": "令和5年度武蔵野市国民健康保険事業会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "33",
+      "name": "令和5年度武蔵野市一般会計補正予算(第10回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "32",
+      "name": "高齢者総合センター大規模改修に伴う機械設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "31",
+      "name": "高齢者総合センター大規模改修に伴う電気設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "30",
+      "name": "高齢者総合センター大規模改修工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "29",
+      "name": "武蔵野市手数料徴収条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "28",
+      "name": "武蔵野市非常勤消防団員等公務災害補償条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "26",
+      "name": "令和6年度武蔵野市下水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "25",
+      "name": "令和6年度武蔵野市水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "24",
+      "name": "令和6年度武蔵野市介護保険事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "23",
+      "name": "令和6年度武蔵野市後期高齢者医療会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "22",
+      "name": "令和6年度武蔵野市国民健康保険事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "21",
+      "name": "令和6年度武蔵野市一般会計予算",
+      "result": "修正可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "20",
+      "name": "東京都後期高齢者医療広域連合規約の一部を変更する規約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "19",
+      "name": "武蔵野市布設工事監督者の配置基準及び資格基準並びに水道技術管理者の資格基準に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "18",
+      "name": "武蔵野市給水条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "17",
+      "name": "武蔵野市下水道事業の設置等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "16",
+      "name": "武蔵野市下水道条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "15",
+      "name": "武蔵野市指定地域密着型介護予防サービスの事業の人員、設備及び運営並びに指定地域密着型介護予防サービスに係る介護予防のための効果的な支援の方法に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "14",
+      "name": "武蔵野市指定地域密着型サービスの事業の人員、設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "13",
+      "name": "武蔵野市指定介護予防支援等の事業の人員及び運営並びに指定介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "12",
+      "name": "武蔵野市指定居宅介護支援等の事業の人員及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年議員提出議案・動議",
+      "number": "11",
+      "name": "武蔵野市議会委員会条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1046523.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "11",
+      "name": "武蔵野市介護保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年議員提出議案・動議",
+      "number": "10",
+      "name": "当面の間、現行の健康保険証とマイナ保険証の両立を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1046523.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "10",
+      "name": "武蔵野市放課後等デイサービス施設条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年議員提出議案・動議",
+      "number": "9",
+      "name": "小美濃市長に対する問責決議",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1046523.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "9",
+      "name": "武蔵野市立みどりのこども館条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年議員提出議案・動議",
+      "number": "8",
+      "name": "ミャンマーの民主化と平和の回復へ向け迅速な行動を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1046523.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "8",
+      "name": "武蔵野市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "7",
+      "name": "武蔵野市印鑑条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年議員提出議案・動議",
+      "number": "6",
+      "name": "パレスチナ自治区ガザ地区における即時停戦を求める決議",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1046523.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "6",
+      "name": "武蔵野市恩給条例を廃止する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年議員提出議案・動議",
+      "number": "5",
+      "name": "共同親権導入の法制化に対し慎重審議を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1046523.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "5",
+      "name": "武蔵野市非常勤職員の報酬、費用弁償及び期末手当に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年議員提出議案・動議",
+      "number": "4",
+      "name": "有機フッ素化合物汚染対策の強化に関する意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1046523.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "4",
+      "name": "武蔵野市長等の損害賠償責任の一部免責に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年議員提出議案・動議",
+      "number": "3",
+      "name": "地方自治法の一部を改正する法律案に関する意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1046523.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年市長提出議案",
+      "number": "3",
+      "name": "武蔵野市個人番号及び特定個人情報の利用に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1046420.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年議員提出議案・動議",
+      "number": "2",
+      "name": "女性差別撤廃条約選択議定書の批准を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1046523.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年議員提出議案・動議",
+      "number": "1",
+      "name": "武蔵野市議会委員会条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1046523.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "101",
+      "name": "令和5年度武蔵野市水道事業会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "100",
+      "name": "令和5年度武蔵野市介護保険事業会計補正予算(第2回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "99",
+      "name": "令和5年度武蔵野市一般会計補正予算(第8回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "98",
+      "name": "武蔵野市国民健康保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "97",
+      "name": "武蔵野市手数料徴収条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "96",
+      "name": "武蔵野市一般職の職員の給与に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "95",
+      "name": "武蔵野市教育委員会教育長の給与、旅費、勤務時間及びその他の勤務条件に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "94",
+      "name": "武蔵野市特別職の職員の給与及び旅費に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "93",
+      "name": "武蔵野市議会議員の議員報酬等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "91",
+      "name": "非常用浄水器の買入れについて",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "90",
+      "name": "東京都市公平委員会を共同設置する地方公共団体の数の増加及び東京都市公平委員会共同設置規約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "89",
+      "name": "武蔵野市水道部企業職員の給与の種類及び基準に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "88",
+      "name": "武蔵野市市営住宅条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "87",
+      "name": "武蔵野市中小規模事業者事業資金融資あっせん条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "86",
+      "name": "武蔵野市福祉型住宅管理条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "85",
+      "name": "武蔵野市下水道事業基金条例を廃止する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "84",
+      "name": "武蔵野市職員の退職手当に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "83",
+      "name": "武蔵野市一般職の職員の旅費に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "82",
+      "name": "武蔵野市職員の育児休業等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "81",
+      "name": "武蔵野市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "80",
+      "name": "令和5年度武蔵野市一般会計補正予算(第6回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "79",
+      "name": "令和4年度武蔵野市下水道事業会計利益の処分及び決算の認定について",
+      "result": "可決及び認定",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "78",
+      "name": "令和4年度武蔵野市水道事業会計利益の処分及び決算の認定について",
+      "result": "可決及び認定",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "76",
+      "name": "武蔵野市立第一中学校改築に伴う機械設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "75",
+      "name": "武蔵野市立第一中学校改築に伴う電気設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "74",
+      "name": "武蔵野市立第一中学校改築工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "73",
+      "name": "令和5年度武蔵野市介護保険事業会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "72",
+      "name": "令和5年度武蔵野市一般会計補正予算(第5回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "71",
+      "name": "武蔵野市空家等の適正管理に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "70",
+      "name": "武蔵野市下水道条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "69",
+      "name": "武蔵野市みどりの保護育成と緑化推進に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "68",
+      "name": "武蔵野市市民農園条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "67",
+      "name": "武蔵野市高齢者福祉サービス事業の利用に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "66",
+      "name": "武蔵野市手数料徴収条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "65",
+      "name": "令和5年度武蔵野市下水道事業会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "64",
+      "name": "令和5年度武蔵野市一般会計補正予算(第4回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "63",
+      "name": "武蔵野市立第五中学校改築に伴う機械設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "62",
+      "name": "武蔵野市立第五中学校改築に伴う電気設備工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "61",
+      "name": "武蔵野市立第五中学校改築工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "60",
+      "name": "東京地方裁判所立川支部令和4年(ワ)第2140号建物明渡等請求事件に係る和解について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "59",
+      "name": "武蔵野市下水道施設長期包括業務委託事業者選定委員会設置条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "58",
+      "name": "武蔵野市放課後等デイサービス施設条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "57",
+      "name": "武蔵野市障害者福祉センター条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "56",
+      "name": "武蔵野市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "55",
+      "name": "武蔵野市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "54",
+      "name": "武蔵野市立武蔵野公会堂改修等工事設計事業者選定委員会設置条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "53",
+      "name": "武蔵野市市税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "52",
+      "name": "武蔵野市非常勤職員の報酬、費用弁償及び期末手当に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "36",
+      "name": "令和5年度武蔵野市一般会計補正予算(第3回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "29",
+      "name": "武蔵野市印鑑条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "28",
+      "name": "武蔵野市国民健康保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "27",
+      "name": "令和5年度武蔵野市下水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "26",
+      "name": "令和5年度武蔵野市水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "25",
+      "name": "令和5年度武蔵野市介護保険事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "24",
+      "name": "令和5年度武蔵野市後期高齢者医療会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "23",
+      "name": "令和5年度武蔵野市国民健康保険事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "22",
+      "name": "令和5年度武蔵野市一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "21",
+      "name": "令和4年度武蔵野市介護保険事業会計補正予算(第2回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "20",
+      "name": "令和4年度武蔵野市後期高齢者医療会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "19",
+      "name": "令和4年度武蔵野市国民健康保険事業会計補正予算(第2回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "18",
+      "name": "令和4年度武蔵野市一般会計補正予算(第6回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "17",
+      "name": "人身事故に係る損害賠償の額の確定及び和解について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "16",
+      "name": "武蔵野市給水条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "15",
+      "name": "武蔵野市教育委員会の所管する計画の策定に関する審議会設置条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "14",
+      "name": "武蔵野市中小規模事業者事業資金融資あっせん条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "13",
+      "name": "武蔵野市福祉型住宅管理条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "12",
+      "name": "武蔵野市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "11",
+      "name": "武蔵野市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "10",
+      "name": "武蔵野市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "9",
+      "name": "武蔵野市一時保育事業の実施に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "8",
+      "name": "武蔵野市立保育園条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "7",
+      "name": "武蔵野市子どもプラン推進地域協議会条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "6",
+      "name": "武蔵野市子どもの権利条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "5",
+      "name": "武蔵野市情報公開・個人情報保護審議会条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "4",
+      "name": "武蔵野市情報公開・個人情報保護審査会条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年議員提出議案・動議",
+      "number": "3",
+      "name": "健康保険証の存続を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1041445.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年市長提出議案",
+      "number": "3",
+      "name": "武蔵野市公の施設の指定管理者の指定の手続等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1041446.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年議員提出議案・動議",
+      "number": "2",
+      "name": "東京外かく環状道路(関越~東名)事業に関する意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1041445.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年議員提出議案・動議",
+      "number": "1",
+      "name": "武蔵野市議会個人情報の保護に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1041445.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "91",
+      "name": "武蔵野市一般職の職員の給与に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "90",
+      "name": "武蔵野市教育委員会教育長の給与、旅費、勤務時間及びその他の勤務条件に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "89",
+      "name": "武蔵野市特別職の職員の給与及び旅費に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "88",
+      "name": "武蔵野市議会議員の議員報酬等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "87",
+      "name": "武蔵野市死者情報の開示に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "86",
+      "name": "武蔵野市情報公開・個人情報保護審議会条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "85",
+      "name": "武蔵野市情報公開・個人情報保護審査会条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "84",
+      "name": "武蔵野市個人情報の保護に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "83",
+      "name": "令和4年度武蔵野市水道事業会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "82",
+      "name": "令和4年度武蔵野市国民健康保険事業会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "81",
+      "name": "令和4年度武蔵野市一般会計補正予算(第5回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "80",
+      "name": "武蔵野市消防団に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "79",
+      "name": "武蔵野市国民健康保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "78",
+      "name": "武蔵野市ひとり親家庭等の住宅費の助成に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "77",
+      "name": "武蔵野市健康福祉施策推進審議会設置条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "76",
+      "name": "武蔵野市立吉祥寺シアター条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "75",
+      "name": "武蔵野市立武蔵野芸能劇場条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "74",
+      "name": "よろず橋架け替え工事請負契約の変更について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "73",
+      "name": "令和4年度武蔵野市一般会計補正予算(第4回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "69",
+      "name": "令和4年度武蔵野市介護保険事業会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "68",
+      "name": "令和4年度武蔵野市一般会計補正予算(第3回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "67",
+      "name": "市庁舎空調設備改修工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "66",
+      "name": "湖南衛生組合規約の一部を変更する規約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "65",
+      "name": "武蔵野市水道部企業職員の給与の種類及び基準に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "64",
+      "name": "武蔵野市子どもの医療費の助成に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "63",
+      "name": "武蔵野市手数料徴収条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "62",
+      "name": "武蔵野市職員の退職手当に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "61",
+      "name": "武蔵野市一般職の職員の給与に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "60",
+      "name": "武蔵野市非常勤職員の報酬、費用弁償及び期末手当に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "59",
+      "name": "武蔵野市人事行政の運営等の状況の公表に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "58",
+      "name": "公益的法人等への武蔵野市職員の派遣等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "57",
+      "name": "外国の地方公共団体の機関等に派遣される武蔵野市職員の処遇等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "56",
+      "name": "武蔵野市職員の育児休業等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "55",
+      "name": "武蔵野市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "54",
+      "name": "武蔵野市職員の懲戒の手続及び効果に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "53",
+      "name": "武蔵野市一般職の職員の定年等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "52",
+      "name": "武蔵野市職員定数条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "51",
+      "name": "武蔵野市議会議員及び武蔵野市長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "49",
+      "name": "関前南小学校校舎増築工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "48",
+      "name": "武蔵野市産業振興条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "47",
+      "name": "令和4年度武蔵野市一般会計補正予算(第2回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "46",
+      "name": "第一中学校校舎棟解体工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "45",
+      "name": "第五中学校校舎棟解体工事請負契約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "44",
+      "name": "建物明渡請求に係る訴えの提起について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "43",
+      "name": "武蔵野市緑被地確保のための農地保全条例を廃止する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "42",
+      "name": "武蔵野市手数料徴収条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "41",
+      "name": "武蔵野市市税条例等の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "40",
+      "name": "武蔵野市市有地活用事業者審査委員会設置条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "39",
+      "name": "武蔵野市職員の育児休業等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "38",
+      "name": "武蔵野市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "33",
+      "name": "武蔵野市非常勤消防団員等公務災害補償条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "32",
+      "name": "武蔵野市恩給条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "28",
+      "name": "令和4年度武蔵野市下水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "27",
+      "name": "令和4年度武蔵野市水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "26",
+      "name": "令和4年度武蔵野市介護保険事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "25",
+      "name": "令和4年度武蔵野市後期高齢者医療会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "24",
+      "name": "令和4年度武蔵野市国民健康保険事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "23",
+      "name": "令和4年度武蔵野市一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "22",
+      "name": "令和3年度武蔵野市介護保険事業会計補正予算(第2回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "21",
+      "name": "令和3年度武蔵野市後期高齢者医療会計補正予算(第1回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "20",
+      "name": "令和3年度武蔵野市国民健康保険事業会計補正予算(第2回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "19",
+      "name": "令和3年度武蔵野市一般会計補正予算(第9回)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "18",
+      "name": "東京都後期高齢者医療広域連合規約の一部を変更する規約",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "17",
+      "name": "武蔵野市立かたらいの道市民スペースの指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "16",
+      "name": "武蔵野市立吉祥寺シアターの指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "15",
+      "name": "武蔵野市立松露庵の指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "14",
+      "name": "武蔵野市立吉祥寺美術館の指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "13",
+      "name": "武蔵野市立武蔵野スイングホールの指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "12",
+      "name": "武蔵野市立武蔵野芸能劇場の指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "11",
+      "name": "武蔵野市立武蔵野市民文化会館の指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "10",
+      "name": "武蔵野市立武蔵野公会堂の指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "9",
+      "name": "人身事故に係る損害賠償の額の確定及び和解について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年議員提出議案・動議",
+      "number": "8",
+      "name": "中学校英語スピーキングテスト(ESAT-J)の検証を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1036099.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "8",
+      "name": "武蔵野市立図書館条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年議員提出議案・動議",
+      "number": "7",
+      "name": "議案第84号武蔵野市個人情報の保護に関する条例に関する付帯決議",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1036099.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "7",
+      "name": "武蔵野市文化財保護条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年議員提出議案・動議",
+      "number": "6",
+      "name": "世界平和統一家庭連合及び関連団体による被害者の救済と実態解明を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1036099.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "6",
+      "name": "武蔵野市中小規模事業者事業資金融資あっせん条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年議員提出議案・動議",
+      "number": "5",
+      "name": "郵便等による不在者投票の対象者拡大等を求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1036099.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "5",
+      "name": "武蔵野市高齢者福祉サービス事業の利用に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年議員提出議案・動議",
+      "number": "4",
+      "name": "都立武蔵野中央公園から掘削が行われる石神井川上流第一調節池(仮称)工事に対する安全対策を徹底することを求める意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1036099.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "4",
+      "name": "公益的法人等への武蔵野市職員の派遣等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "3",
+      "name": "武蔵野市職員の服務の宣誓に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年議員提出議案・動議",
+      "number": "2",
+      "name": "東京外かく環状道路(関越~東名)工事に関する意見書",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1036099.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "2",
+      "name": "武蔵野市特定個人情報の保護に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年議員提出議案・動議",
+      "number": "1",
+      "name": "ロシア軍のウクライナからの撤退と平和の実現を求める決議",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/giingian/1036099.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年市長提出議案",
+      "number": "1",
+      "name": "武蔵野市個人情報保護条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.city.musashino.lg.jp/shigikai/gian_seigan_chinzyo/shichogian/1035763.html",
+      "tags": []
+    }
+  ],
+  "checked": "2026-12-26"
+}

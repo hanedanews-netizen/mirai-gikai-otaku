@@ -1,0 +1,8 @@
+.next/
+out/
+next-env.d.ts
+node_modules/
+__pycache__/
+/public/petitions.json
+/.petition-cache.json
+/public/petitions/[0-9]*/

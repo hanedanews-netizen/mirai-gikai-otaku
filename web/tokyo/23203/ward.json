@@ -1,0 +1,2831 @@
+{
+  "code": "23203",
+  "name": "一宮市",
+  "url": "https://www.city.ichinomiya.aichi.jp/shigikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年12月一宮市議会定例会議案(PDF2.3MB)",
+      "url": "https://www.city.ichinomiya.aichi.jp/_res/projects/default_project/_page_/001/019/392/0812gian.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "議案・議決結果一覧(令和8年12月定例会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "議案・議決結果一覧(令和8年9月定例会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "議案・議決結果一覧(令和8年6月定例会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1075836.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "議案・議決結果一覧(令和8年3月定例会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "議案・議決結果一覧(令和8年第2回臨時会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1075646.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "議案・議決結果一覧(令和8年第1回臨時会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1069298.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "議員・委員会提出議案(令和8年提出)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1010722/1075991.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年12月市議会定例会単行議案集(PDF1.8MB)",
+      "url": "https://www.city.ichinomiya.aichi.jp/_res/projects/default_project/_page_/001/019/392/0712gian.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "議案・議決結果一覧(令和7年12月定例会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "議案・議決結果一覧(令和7年9月定例会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067876.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "議案・議決結果一覧(令和7年6月定例会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067038.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "議案・議決結果一覧(令和7年3月定例会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "議案・議決結果一覧(令和7年第1回臨時会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1066848.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "議案・議決結果一覧(令和6年12月定例会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "議案・議決結果一覧(令和6年9月定例会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1063438.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "議案・議決結果一覧(令和6年6月定例会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1062248.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "議案・議決結果一覧(令和6年3月定例会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "議案・議決結果一覧(令和6年第1回臨時会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1062106.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "議案・議決結果一覧(令和5年12月定例会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "議案・議決結果一覧(令和5年9月定例会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "議案・議決結果一覧(令和5年6月定例会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1056091.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "議案・議決結果一覧(令和5年第1回臨時会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1055824.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "議案・議決結果一覧(令和4年12月定例会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "議案・議決結果一覧(令和4年9月定例会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1052542.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "議案・議決結果一覧(令和4年6月定例会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1050211.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "議案・議決結果一覧(令和4年第1回臨時会)|一宮市",
+      "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1050043.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8年度愛知県一宮市下水道事業会計補正予算",
+      "number": "市長提出118",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出117",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市下水道事業会計利益の処分について",
+      "number": "市長提出116",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "市道路線の廃止及び認定について",
+      "number": "市長提出115",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "一宮スポーツ文化センターの管理に係る指定管理者の指定について",
+      "number": "市長提出114",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "一宮地域文化広場及び尾西文化広場の管理に係る指定管理者の指定について",
+      "number": "市長提出113",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "普通財産の無償譲渡及び無償貸付について",
+      "number": "市長提出112",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "普通財産の無償譲渡及び無償貸付について",
+      "number": "市長提出111",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "一宮市病院事業の設置等に関する条例の一部改正について",
+      "number": "市長提出110",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "一宮市が設置する一般廃棄物処理施設に係る生活環境影響調査書類の縦覧等の手続に関する条例の一部改正について",
+      "number": "市長提出109",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "一宮市職員の給与に関する条例及び一般職の任期付職員の採用等に関する条例の一部改正について",
+      "number": "市長提出108",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "特別職員の給与に関する条例の一部改正について",
+      "number": "市長提出107",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "一宮市議会議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "number": "市長提出106",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市下水道事業会計補正予算",
+      "number": "市長提出105",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市水道事業会計補正予算",
+      "number": "市長提出104",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市病院事業会計補正予算",
+      "number": "市長提出103",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市母子父子寡婦福祉資金貸付事業特別会計補正予算",
+      "number": "市長提出102",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市外崎土地区画整理事業特別会計補正予算",
+      "number": "市長提出101",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市公共駐車場事業特別会計補正予算",
+      "number": "市長提出100",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市介護保険事業特別会計補正予算",
+      "number": "市長提出99",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市後期高齢者医療事業特別会計補正予算",
+      "number": "市長提出98",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市国民健康保険事業特別会計補正予算",
+      "number": "市長提出97",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出96",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "一宮市議会委員会条例の一部を改正する条例について",
+      "number": "委員会提出7",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "一宮市議会会議規則の一部を改正する規則について",
+      "number": "委員会提出6",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "一宮市議会の個人情報の保護に関する条例の一部を改正する条例について",
+      "number": "委員会提出5",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1077559.html"
+    },
+    {
+      "name": "損害賠償の額の決定について",
+      "number": "市長提出95",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "市道路線の廃止及び認定について",
+      "number": "市長提出94",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "和解及び損害賠償の額の決定について",
+      "number": "市長提出93",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "パーティション及び簡易ベッドの売買契約の締結について",
+      "number": "市長提出92",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "高規格救急自動車の売買契約の締結について",
+      "number": "市長提出91",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "小型動力ポンプ付積載車(B2級)の売買契約の締結について",
+      "number": "市長提出90",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "水槽付消防ポンプ自動車(CD-I型)の売買契約の締結について",
+      "number": "市長提出89",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "旧中央看護専門学校及び旧スケート場の解体工事の請負契約の締結に係る議決内容の変更について",
+      "number": "市長提出88",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "森本中央公園流域貯留施設築造工事の請負契約の締結について",
+      "number": "市長提出87",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "旧温水プール解体工事の請負契約の締結について",
+      "number": "市長提出86",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "アイプラザ一宮講堂解体その他工事の請負契約の締結について",
+      "number": "市長提出85",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "旧今伊勢分院解体その他工事の請負契約の締結について",
+      "number": "市長提出84",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "萩原中学校ほか2校屋内運動場空調設備設置工事の請負契約の締結について",
+      "number": "市長提出83",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "西成中学校ほか2校屋内運動場空調設備設置工事の請負契約の締結について",
+      "number": "市長提出82",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "南部中学校ほか2校屋内運動場空調設備設置工事の請負契約の締結について",
+      "number": "市長提出81",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "葉栗中学校ほか2校屋内運動場空調設備設置工事の請負契約の締結について",
+      "number": "市長提出80",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "中部中学校ほか2校屋内運動場空調設備設置工事の請負契約の締結について",
+      "number": "市長提出79",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "一宮市火災予防条例の一部改正について",
+      "number": "市長提出78",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "一宮市廃棄物の処理及び清掃に関する条例の一部改正について",
+      "number": "市長提出77",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "一宮市幼保連携型認定こども園の学級の編制、職員、設備及び運営の基準に関する条例及び一宮市幼保連携型認定こども園以外の認定こども園の認定の要件を定める条例の一部改正について",
+      "number": "市長提出76",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "一宮市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について",
+      "number": "市長提出75",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "一宮市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について",
+      "number": "市長提出74",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "一宮市家庭的保育事業等の設備及び運営に関する基準を定める条例及び一宮市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "number": "市長提出73",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "一宮市認可地縁団体印鑑の登録及び証明に関する条例の一部改正について",
+      "number": "市長提出72",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "一宮市部等の設置に関する条例の一部改正について",
+      "number": "市長提出71",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市下水道事業会計補正予算",
+      "number": "市長提出70",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市水道事業会計補正予算",
+      "number": "市長提出69",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市病院事業会計補正予算",
+      "number": "市長提出68",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市公共駐車場事業特別会計補正予算",
+      "number": "市長提出67",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市介護保険事業特別会計補正予算",
+      "number": "市長提出66",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市後期高齢者医療事業特別会計補正予算",
+      "number": "市長提出65",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市国民健康保険事業特別会計補正予算",
+      "number": "市長提出64",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出63",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "特別委員会の設置について",
+      "number": "委員会提出4",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1076787.html"
+    },
+    {
+      "name": "外割田保育園建設工事の請負契約の締結に係る議決内容の変更について",
+      "number": "市長提出62",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1075836.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出61",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1075836.html"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "市長提出60",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1075836.html"
+    },
+    {
+      "name": "ごみ焼却施設定期修繕用部品の売買契約の締結について",
+      "number": "市長提出59",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1075836.html"
+    },
+    {
+      "name": "パーティション及び簡易ベッドの売買契約の締結について",
+      "number": "市長提出58",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1075836.html"
+    },
+    {
+      "name": "一宮市民会館特定天井等改修工事の請負契約の締結に係る議決内容の変更について",
+      "number": "市長提出56",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1075836.html"
+    },
+    {
+      "name": "衛生処理施設基幹的設備改良工事の請負契約の締結について",
+      "number": "市長提出55",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1075836.html"
+    },
+    {
+      "name": "環境センターごみ焼却施設定期修繕工事の請負契約の締結について",
+      "number": "市長提出54",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1075836.html"
+    },
+    {
+      "name": "1号調整池築造工事の請負契約の締結について",
+      "number": "市長提出53",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1075836.html"
+    },
+    {
+      "name": "小信ポンプ場の改築工事委託に関する協定の締結について",
+      "number": "市長提出52",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1075836.html"
+    },
+    {
+      "name": "一宮市水道事業及び下水道事業の設置等に関する条例の一部改正について",
+      "number": "市長提出51",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1075836.html"
+    },
+    {
+      "name": "一宮市都市計画法に基づく開発行為等の許可の基準に関する条例の一部改正について",
+      "number": "市長提出50",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1075836.html"
+    },
+    {
+      "name": "一宮市市税条例及び一宮市都市計画税条例の一部改正について",
+      "number": "市長提出49",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1075836.html"
+    },
+    {
+      "name": "恩給法による恩給改定率の改定等に関する政令の一部改正に伴う関係条例の整備について",
+      "number": "市長提出48",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1075836.html"
+    },
+    {
+      "name": "一宮市行政手続条例の一部改正について",
+      "number": "市長提出47",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1075836.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出46",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1075836.html"
+    },
+    {
+      "name": "交通事故等による被害を受けた胎児に係る法整備を求める意見書",
+      "number": "委員会提出2",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1075836.html"
+    },
+    {
+      "name": "放課後児童クラブの利便性向上を求める決議について",
+      "number": "委員会提出1",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1075836.html"
+    },
+    {
+      "name": "市道路線の廃止及び認定について",
+      "number": "市長提出45",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "包括外部監査契約の締結について",
+      "number": "市長提出44",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "和解及び損害賠償の額の決定について",
+      "number": "市長提出43",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "和解及び損害賠償の額の決定について",
+      "number": "市長提出42",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "和解及び損害賠償の額の決定について",
+      "number": "市長提出41",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "三ツ井公園流域貯留施設築造工事の請負契約の締結に係る議決内容の変更について",
+      "number": "市長提出40",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "一宮市火災予防条例の一部改正について",
+      "number": "市長提出39",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "一宮市文化広場条例の一部改正について",
+      "number": "市長提出38",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "一宮市立学校施設使用条例の一部改正について",
+      "number": "市長提出37",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "展望塔の管理及び運営に関する条例の一部改正について",
+      "number": "市長提出36",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "一宮市都市公園条例の一部改正について",
+      "number": "市長提出35",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "一宮市営住宅条例の一部改正について",
+      "number": "市長提出34",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "一宮市介護保険条例の一部改正について",
+      "number": "市長提出33",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "一宮市国民健康保険税条例の一部改正について",
+      "number": "市長提出32",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "一宮市が設置する一般廃棄物処理施設に係る生活環境影響調査書類の縦覧等の手続に関する条例の一部改正について",
+      "number": "市長提出31",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "一宮市児童福祉施設の設備及び運営の基準に関する条例の一部改正について",
+      "number": "市長提出30",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "一宮市保育所条例の一部改正について",
+      "number": "市長提出29",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "一宮市市税条例の一部改正について",
+      "number": "市長提出28",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "一宮市手数料条例の一部改正について",
+      "number": "市長提出27",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "一宮市教育振興基金の設置及び管理に関する条例の制定について",
+      "number": "市長提出26",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "一宮市職員の給与に関する条例の一部改正について",
+      "number": "市長提出25",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "特別職員の給与に関する条例の一部改正について",
+      "number": "市長提出24",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "一宮市報酬及び費用弁償に関する条例の一部改正について",
+      "number": "市長提出23",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "一宮市議会議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "number": "市長提出22",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "一宮市職員の配偶者同行休業に関する条例の一部改正について",
+      "number": "市長提出21",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "一宮市職員定数条例の一部改正について",
+      "number": "市長提出20",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "一宮市の議会議員及び長の選挙における選挙運動用自動車の使用及び選挙運動用ポスターの作成の公営に関する条例及び一宮市の議会議員及び長の選挙におけるビラの作成の公費負担に関する条例の一部改正について",
+      "number": "市長提出19",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "一宮市の議会議員及び長の選挙におけるポスターの掲示場の設置に関する条例の一部改正について",
+      "number": "市長提出18",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "一宮市公告式条例の一部改正について",
+      "number": "市長提出17",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市下水道事業会計補正予算",
+      "number": "市長提出16",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市水道事業会計補正予算",
+      "number": "市長提出15",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市公共駐車場事業特別会計補正予算",
+      "number": "市長提出14",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出13",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市下水道事業会計予算",
+      "number": "市長提出12",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市水道事業会計予算",
+      "number": "市長提出11",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市病院事業会計予算",
+      "number": "市長提出10",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市母子父子寡婦福祉資金貸付事業特別会計予算",
+      "number": "市長提出9",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市外崎土地区画整理事業特別会計予算",
+      "number": "市長提出8",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市公共駐車場事業特別会計予算",
+      "number": "市長提出7",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市介護保険事業特別会計予算",
+      "number": "市長提出6",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市後期高齢者医療事業特別会計予算",
+      "number": "市長提出5",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市国民健康保険事業特別会計予算",
+      "number": "市長提出4",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "令和8年度愛知県一宮市一般会計予算",
+      "number": "市長提出3",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1074652.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出2",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1069298.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出1",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1069298.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市水道事業会計補正予算",
+      "number": "市長提出143",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出142",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "控訴の提起について",
+      "number": "市長提出141",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市下水道事業会計利益の処分について",
+      "number": "市長提出140",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市水道事業会計利益の処分について",
+      "number": "市長提出139",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "損害賠償の額の決定について",
+      "number": "市長提出138",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "市長提出137",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市斎場の管理に係る指定管理者の指定について",
+      "number": "市長提出136",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市市民会館等の管理に係る指定管理者の指定について",
+      "number": "市長提出135",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市テニス場等の管理に係る指定管理者の指定について",
+      "number": "市長提出134",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市営住宅のうち改良住宅及び単独住宅並びにこれらに付随する共同施設の管理に係る指定管理者の指定について",
+      "number": "市長提出133",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "大野極楽寺公園等の管理に係る指定管理者の指定について",
+      "number": "市長提出132",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市チューリップ教室の管理に係る指定管理者の指定について",
+      "number": "市長提出131",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市はとぽっぽの管理に係る指定管理者の指定について",
+      "number": "市長提出130",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市けやき児童クラブの管理に係る指定管理者の指定について",
+      "number": "市長提出129",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市ポプラ児童クラブの管理に係る指定管理者の指定について",
+      "number": "市長提出128",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市立児童館の管理に係る指定管理者の指定について",
+      "number": "市長提出127",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市萩の里特別養護老人ホームの管理に係る指定管理者の指定について",
+      "number": "市長提出126",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市高齢者生きがいセンターの管理に係る指定管理者の指定について",
+      "number": "市長提出125",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市つどいの里の管理に係る指定管理者の指定について",
+      "number": "市長提出124",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市高齢者作業センターの管理に係る指定管理者の指定について",
+      "number": "市長提出123",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市いきいきセンター等の管理に係る指定管理者の指定について",
+      "number": "市長提出122",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市立はぎわら生活介護センター及び一宮市萩原いきいきセンターの管理に係る指定管理者の指定について",
+      "number": "市長提出121",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市社会福祉センターききょう会館の管理に係る指定管理者の指定について",
+      "number": "市長提出119",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市口腔衛生センターの管理に係る指定管理者の指定について",
+      "number": "市長提出118",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "普通財産の無償譲渡について",
+      "number": "市長提出117",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "普通財産の無償譲渡について",
+      "number": "市長提出116",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "高規格救急自動車の売買契約の締結について",
+      "number": "市長提出115",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "外割田保育園建設工事の請負契約の締結について",
+      "number": "市長提出114",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "救助工作車(3.型)の売買契約の締結に係る議決内容の変更について",
+      "number": "市長提出113",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "多加木公園流域貯留施設築造工事の請負契約の締結に係る議決内容の変更について",
+      "number": "市長提出112",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市水道事業給水条例及び一宮市下水道条例の一部改正について",
+      "number": "市長提出111",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市都市公園条例の一部改正について",
+      "number": "市長提出110",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市建築物における駐車施設の附置等に関する条例の一部改正について",
+      "number": "市長提出109",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市道路占用条例等の一部改正について",
+      "number": "市長提出108",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市つどいの里の設置及び管理に関する条例の一部改正について",
+      "number": "市長提出107",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市遺児手当支給条例の廃止について",
+      "number": "市長提出106",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "number": "市長提出105",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市家庭的保育事業等の設備及び運営に関する基準を定める条例及び一宮市児童福祉施設の設備及び運営の基準に関する条例の一部改正について",
+      "number": "市長提出104",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について",
+      "number": "市長提出103",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市保育所条例の一部改正について",
+      "number": "市長提出102",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市手数料条例の一部改正について",
+      "number": "市長提出101",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市パートタイム会計年度任用職員の給与及び費用弁償に関する条例及び一宮市フルタイム会計年度任用職員の給与に関する条例の一部改正について",
+      "number": "市長提出99",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市職員の給与に関する条例及び一般職の任期付職員の採用等に関する条例の一部改正について",
+      "number": "市長提出98",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "特別職員の給与に関する条例の一部改正について",
+      "number": "市長提出97",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "一宮市議会議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "number": "市長提出96",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市下水道事業会計補正予算",
+      "number": "市長提出95",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市水道事業会計補正予算",
+      "number": "市長提出94",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市病院事業会計補正予算",
+      "number": "市長提出93",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市母子父子寡婦福祉資金貸付事業特別会計補正予算",
+      "number": "市長提出92",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市外崎土地区画整理事業特別会計補正予算",
+      "number": "市長提出91",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市公共駐車場事業特別会計補正予算",
+      "number": "市長提出90",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市介護保険事業特別会計補正予算",
+      "number": "市長提出89",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市後期高齢者医療事業特別会計補正予算",
+      "number": "市長提出88",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市国民健康保険事業特別会計補正予算",
+      "number": "市長提出87",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出86",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1068783.html"
+    },
+    {
+      "name": "ツインアーチ138外壁塗装塗替工事の請負契約の締結について",
+      "number": "市長提出85",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067876.html"
+    },
+    {
+      "name": "市道路線の廃止及び認定について",
+      "number": "市長提出84",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067876.html"
+    },
+    {
+      "name": "電話交換機の売買契約の締結について",
+      "number": "市長提出83",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067876.html"
+    },
+    {
+      "name": "議場等映像音響システム関連機器の売買契約の締結について",
+      "number": "市長提出82",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067876.html"
+    },
+    {
+      "name": "パーティション及び簡易ベッドの売買契約の締結について",
+      "number": "市長提出81",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067876.html"
+    },
+    {
+      "name": "簡易防災備蓄倉庫の売買契約の締結について",
+      "number": "市長提出80",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067876.html"
+    },
+    {
+      "name": "救助工作車(3型)の売買契約の締結について",
+      "number": "市長提出79",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067876.html"
+    },
+    {
+      "name": "河川等水位監視システム再構築業務委託契約の締結について",
+      "number": "市長提出78",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067876.html"
+    },
+    {
+      "name": "一宮市斎場条例の一部改正について",
+      "number": "市長提出77",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067876.html"
+    },
+    {
+      "name": "一宮市職員の勤務時間、休暇等に関する条例及び一宮市職員の育児休業等に関する条例の一部改正について",
+      "number": "市長提出76",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067876.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市下水道事業会計補正予算",
+      "number": "市長提出75",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067876.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市水道事業会計補正予算",
+      "number": "市長提出74",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067876.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市公共駐車場事業特別会計補正予算",
+      "number": "市長提出73",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067876.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市介護保険事業特別会計補正予算",
+      "number": "市長提出72",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067876.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市後期高齢者医療事業特別会計補正予算",
+      "number": "市長提出71",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067876.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市国民健康保険事業特別会計補正予算",
+      "number": "市長提出70",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067876.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出69",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067876.html"
+    },
+    {
+      "name": "定数改善計画の早期策定・実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書",
+      "number": "委員会提出2",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067876.html"
+    },
+    {
+      "name": "外割田保育園仮設園舎設置工事の請負契約の締結について",
+      "number": "市長提出68",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067038.html"
+    },
+    {
+      "name": "市道路線の廃止及び認定について",
+      "number": "市長提出67",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067038.html"
+    },
+    {
+      "name": "和解及び損害賠償の額の決定について",
+      "number": "市長提出66",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067038.html"
+    },
+    {
+      "name": "簡易防災備蓄倉庫の売買契約の締結について",
+      "number": "市長提出65",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067038.html"
+    },
+    {
+      "name": "高機能消防指令センター設備及び消防救急デジタル無線設備の更新業務委託契約の締結について",
+      "number": "市長提出64",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067038.html"
+    },
+    {
+      "name": "新保健所建設電気設備工事の請負契約の締結に係る議決内容の変更について",
+      "number": "市長提出63",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067038.html"
+    },
+    {
+      "name": "新保健所建設工事の請負契約の締結に係る議決内容の変更について",
+      "number": "市長提出62",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067038.html"
+    },
+    {
+      "name": "準用河川千間堀川橋梁改良工事の請負契約の締結について",
+      "number": "市長提出61",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067038.html"
+    },
+    {
+      "name": "平島公園野球場改修工事の請負契約の締結について",
+      "number": "市長提出60",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067038.html"
+    },
+    {
+      "name": "旧中央看護専門学校及び旧スケート場の解体工事の請負契約の締結について",
+      "number": "市長提出59",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067038.html"
+    },
+    {
+      "name": "環境センターごみ焼却施設定期修繕工事の請負契約の締結について",
+      "number": "市長提出58",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067038.html"
+    },
+    {
+      "name": "一宮市民会館外壁等改修工事の請負契約の締結について",
+      "number": "市長提出57",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067038.html"
+    },
+    {
+      "name": "愛知県中核市小児慢性特定疾病審査会共同設置規約の変更に関する協議について",
+      "number": "市長提出56",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067038.html"
+    },
+    {
+      "name": "一宮市温水プールの設置及び管理等に関する条例の廃止について",
+      "number": "市長提出55",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067038.html"
+    },
+    {
+      "name": "一宮市企業の立地の促進に関する条例の一部改正について",
+      "number": "市長提出54",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067038.html"
+    },
+    {
+      "name": "一宮市保健所等設置条例の一部改正について",
+      "number": "市長提出53",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067038.html"
+    },
+    {
+      "name": "一宮市指定障害福祉サービスの事業等の設備、運営等に関する基準等を定める条例の一部改正について",
+      "number": "市長提出52",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067038.html"
+    },
+    {
+      "name": "一宮市市税条例及び一宮市都市計画税条例の一部改正について",
+      "number": "市長提出51",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067038.html"
+    },
+    {
+      "name": "一宮市退隠料遺族扶助料退職及死亡給与金条例臨時特例条例の一部を改正する条例の一部を改正する条例等の一部改正について",
+      "number": "市長提出50",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067038.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市下水道事業会計補正予算",
+      "number": "市長提出49",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067038.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出48",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1067038.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市病院事業会計補正予算",
+      "number": "市長提出47",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "市道路線の廃止及び認定について",
+      "number": "市長提出46",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "包括外部監査契約の締結について",
+      "number": "市長提出45",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "和解及び損害賠償の額の決定について",
+      "number": "市長提出44",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "高速液体クロマトグラフ質量分析計の売買契約の締結について",
+      "number": "市長提出43",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "実験台及びドラフトチャンバーの売買契約の締結について",
+      "number": "市長提出42",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "三ツ井公園流域貯留施設築造工事の請負契約の締結に係る議決内容の変更について",
+      "number": "市長提出41",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "多加木公園流域貯留施設築造工事の請負契約の締結に係る議決内容の変更について",
+      "number": "市長提出40",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "一宮市病院事業職員の給与の種類及び基準に関する条例の一部改正について",
+      "number": "市長提出39",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "アイプラザ一宮の設置及び管理に関する条例の一部改正について",
+      "number": "市長提出38",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "一宮市市民会館条例及び一宮市木曽川文化会館の設置及び管理に関する条例の一部改正について",
+      "number": "市長提出37",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "一宮市テニス場の設置及び管理等に関する条例の一部改正について",
+      "number": "市長提出36",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "展望塔の管理及び運営に関する条例の一部改正について",
+      "number": "市長提出35",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "一宮市斎場条例の一部改正について",
+      "number": "市長提出34",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "一宮市国民健康保険税条例の一部改正について",
+      "number": "市長提出33",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "一宮市歯と口の健康づくり推進条例の一部改正について",
+      "number": "市長提出32",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "一宮市公衆浴場法施行条例の一部改正について",
+      "number": "市長提出31",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "一宮市火災被災者用緊急避難所の設置及び管理に関する条例の廃止について",
+      "number": "市長提出30",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "一宮市子ども医療費の助成に関する条例の一部改正について",
+      "number": "市長提出29",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "一宮市乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について",
+      "number": "市長提出28",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "一宮市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について",
+      "number": "市長提出27",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "一宮市保育所条例等の一部改正について",
+      "number": "市長提出26",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "一宮市民生委員定数条例の一部改正について",
+      "number": "市長提出25",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "一宮市手数料条例の一部改正について",
+      "number": "市長提出24",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "一宮市職員の退職手当に関する条例の一部改正について",
+      "number": "市長提出23",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "一宮市職員旅費額条例の一部改正について",
+      "number": "市長提出22",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "一宮市職員の給与に関する条例等の一部改正について",
+      "number": "市長提出21",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "公益的法人等への職員の派遣等に関する条例の一部改正について",
+      "number": "市長提出20",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "一宮市職員の勤務時間、休暇等に関する条例及び一宮市職員の育児休業等に関する条例の一部改正について",
+      "number": "市長提出19",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "一宮市職員等のハラスメント防止に関する条例の制定について",
+      "number": "市長提出18",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "一宮市職員定数条例の一部改正について",
+      "number": "市長提出17",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市下水道事業会計補正予算",
+      "number": "市長提出15",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市水道事業会計補正予算",
+      "number": "市長提出14",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市外崎土地区画整理事業特別会計補正予算",
+      "number": "市長提出13",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市介護保険事業特別会計補正予算",
+      "number": "市長提出12",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出11",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市下水道事業会計予算",
+      "number": "市長提出10",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市水道事業会計予算",
+      "number": "市長提出9",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市病院事業会計予算",
+      "number": "市長提出8",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市母子父子寡婦福祉資金貸付事業特別会計予算",
+      "number": "市長提出7",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市外崎土地区画整理事業特別会計予算",
+      "number": "市長提出6",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市公共駐車場事業特別会計予算",
+      "number": "市長提出5",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市介護保険事業特別会計予算",
+      "number": "市長提出4",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市後期高齢者医療事業特別会計予算",
+      "number": "市長提出3",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市国民健康保険事業特別会計予算",
+      "number": "市長提出2",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "令和7年度愛知県一宮市一般会計予算",
+      "number": "市長提出1",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "一宮市議会の個人情報の保護に関する条例の一部を改正する条例",
+      "number": "委員会提出1",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1065757.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出105",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市下水道事業会計利益の処分について",
+      "number": "市長提出104",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市水道事業会計利益の処分について",
+      "number": "市長提出103",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "ツインアーチ138の管理に係る指定管理者の指定について",
+      "number": "市長提出102",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "和解及び損害賠償の額の決定について",
+      "number": "市長提出101",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "和解及び損害賠償の額の決定について",
+      "number": "市長提出100",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "小型動力ポンプ付積載車(B2級)の売買契約の締結について",
+      "number": "市長提出99",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "平島公園野球場スコアボード改修電気設備工事の請負契約の締結について",
+      "number": "市長提出98",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "一宮市民会館特定天井等改修電気設備工事の請負契約の締結について",
+      "number": "市長提出97",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "一宮市民会館特定天井等改修工事の請負契約の締結について",
+      "number": "市長提出96",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "大平島公園流域貯留施設築造工事の請負契約の締結に係る議決内容の変更について",
+      "number": "市長提出95",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "一宮市立学校施設使用条例の一部改正について",
+      "number": "市長提出94",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "一宮市自転車駐車場条例の一部改正について",
+      "number": "市長提出93",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "一宮市子育て支援センターの設置及び管理に関する条例の一部改正について",
+      "number": "市長提出92",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "一宮市児童厚生施設条例の一部改正について",
+      "number": "市長提出91",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "一宮市福祉型児童発達支援センターの設置及び管理に関する条例の一部改正について",
+      "number": "市長提出90",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "一宮市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について",
+      "number": "市長提出89",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "一宮市保育所条例の一部改正について",
+      "number": "市長提出88",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "一宮市退隠料遺族扶助料退職及死亡給与金条例臨時特例条例の一部を改正する条例等の一部改正について",
+      "number": "市長提出87",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "地方自治法の一部を改正する法律の施行に伴う関係条例の整理について",
+      "number": "市長提出86",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理について",
+      "number": "市長提出85",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "一宮市職員の給与に関する条例及び一般職の任期付職員の採用等に関する条例の一部改正について",
+      "number": "市長提出84",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "特別職員の給与に関する条例の一部改正について",
+      "number": "市長提出83",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "一宮市議会議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "number": "市長提出82",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市下水道事業会計補正予算",
+      "number": "市長提出81",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市水道事業会計補正予算",
+      "number": "市長提出80",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市病院事業会計補正予算",
+      "number": "市長提出79",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市外崎土地区画整理事業特別会計補正予算",
+      "number": "市長提出78",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市公共駐車場事業特別会計補正予算",
+      "number": "市長提出77",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市介護保険事業特別会計補正予算",
+      "number": "市長提出76",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市後期高齢者医療事業特別会計補正予算",
+      "number": "市長提出75",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市国民健康保険事業特別会計補正予算",
+      "number": "市長提出74",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出73",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "一宮市議会会議規則及び一宮市議会事務局条例施行規則の一部を改正する規則",
+      "number": "委員会提出11",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "一宮市議会事務局条例の一部を改正する条例",
+      "number": "委員会提出10",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "一宮市議会の個人情報の保護に関する条例の一部を改正する条例",
+      "number": "委員会提出9",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "一宮市議会基本条例の一部を改正する条例",
+      "number": "委員会提出8",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "市長の専決処分事項の指定についての一部改正",
+      "number": "委員会提出7",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "再審法(刑事訴訟法の再審規定)の見直しに向けた速やかな議論を求める意見書",
+      "number": "委員会提出6",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1064472.html"
+    },
+    {
+      "name": "一宮市国民健康保険条例の一部改正について",
+      "number": "市長提出72",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1063438.html"
+    },
+    {
+      "name": "市道路線の廃止及び認定について",
+      "number": "市長提出71",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1063438.html"
+    },
+    {
+      "name": "愛知県後期高齢者医療広域連合規約の変更に関する協議について",
+      "number": "市長提出70",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1063438.html"
+    },
+    {
+      "name": "水槽付消防ポンプ自動車の売買契約の締結について",
+      "number": "市長提出69",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1063438.html"
+    },
+    {
+      "name": "新保健所建設工事の請負契約の締結に係る議決内容の変更について",
+      "number": "市長提出68",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1063438.html"
+    },
+    {
+      "name": "一宮市病院事業の設置等に関する条例の一部改正について",
+      "number": "市長提出67",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1063438.html"
+    },
+    {
+      "name": "一宮市下水道事業受益者負担に関する条例の一部改正について",
+      "number": "市長提出66",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1063438.html"
+    },
+    {
+      "name": "一宮市一般旅券収入印紙購入基金の設置及び管理に関する条例の廃止について",
+      "number": "市長提出65",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1063438.html"
+    },
+    {
+      "name": "一宮市空家等対策協議会条例の一部改正について",
+      "number": "市長提出64",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1063438.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市下水道事業会計補正予算",
+      "number": "市長提出63",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1063438.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市水道事業会計補正予算",
+      "number": "市長提出62",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1063438.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市病院事業会計補正予算",
+      "number": "市長提出61",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1063438.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市公共駐車場事業特別会計補正予算",
+      "number": "市長提出60",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1063438.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市介護保険事業特別会計補正予算",
+      "number": "市長提出59",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1063438.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市後期高齢者医療事業特別会計補正予算",
+      "number": "市長提出58",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1063438.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市国民健康保険事業特別会計補正予算",
+      "number": "市長提出57",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1063438.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出56",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1063438.html"
+    },
+    {
+      "name": "有害鳥獣対策の推進を求める意見書",
+      "number": "委員会提出5",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1063438.html"
+    },
+    {
+      "name": "定数改善計画の早期策定・実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書",
+      "number": "委員会提出4",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1063438.html"
+    },
+    {
+      "name": "一宮市土地開発公社定款の一部改正について",
+      "number": "市長提出55",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1062248.html"
+    },
+    {
+      "name": "三ツ井公園流域貯留施設築造工事の請負契約の締結について",
+      "number": "市長提出54",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1062248.html"
+    },
+    {
+      "name": "環境センターごみ焼却施設定期修繕工事の請負契約の締結について",
+      "number": "市長提出53",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1062248.html"
+    },
+    {
+      "name": "ツインアーチ138エレベーター改修工事の請負契約の締結について",
+      "number": "市長提出52",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1062248.html"
+    },
+    {
+      "name": "一宮市病院事業職員の給与の種類及び基準に関する条例の一部改正について",
+      "number": "市長提出51",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1062248.html"
+    },
+    {
+      "name": "一宮市市税条例及び一宮市都市計画税条例の一部改正について",
+      "number": "市長提出50",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1062248.html"
+    },
+    {
+      "name": "公益的法人等への職員の派遣等に関する条例の一部改正について",
+      "number": "市長提出49",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1062248.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市下水道事業会計補正予算",
+      "number": "市長提出48",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1062248.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市介護保険事業特別会計補正予算",
+      "number": "市長提出47",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1062248.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市国民健康保険事業特別会計補正予算",
+      "number": "市長提出46",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1062248.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出45",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1062248.html"
+    },
+    {
+      "name": "多様な人材の地方議会への参画促進を求める意見書",
+      "number": "委員会提出3",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1062248.html"
+    },
+    {
+      "name": "損害賠償の額の決定について",
+      "number": "市長提出44",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "市長提出43",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "包括外部監査契約の締結について",
+      "number": "市長提出42",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "和解及び損害賠償の額の決定について",
+      "number": "市長提出41",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "新保健所建設衛生設備工事(週休2日)の請負契約の締結について",
+      "number": "市長提出40",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "新保健所建設空調設備工事(週休2日)の請負契約の締結について",
+      "number": "市長提出39",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "新保健所建設電気設備工事(週休2日)の請負契約の締結について",
+      "number": "市長提出38",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "新保健所建設工事(週休2日)の請負契約の締結について",
+      "number": "市長提出37",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "一宮市水道事業給水条例の一部改正について",
+      "number": "市長提出36",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "展望塔の管理及び運営に関する条例の一部改正について",
+      "number": "市長提出35",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "一宮市都市計画法に基づく開発行為等の許可の基準に関する条例の一部改正について",
+      "number": "市長提出34",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "一宮市指定居宅サービスの事業等の人員、設備、運営等に関する基準等を定める条例の一部改正について",
+      "number": "市長提出33",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "一宮市介護保険条例の一部改正について",
+      "number": "市長提出32",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "一宮市国民健康保険税条例の一部改正について",
+      "number": "市長提出31",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "一宮市児童福祉施設の設備及び運営の基準に関する条例の一部改正について",
+      "number": "市長提出30",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "一宮市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "number": "市長提出29",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "一宮市保育所条例の一部改正について",
+      "number": "市長提出28",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "一宮市指定通所支援の事業の人員、設備及び運営に関する基準等を定める条例の一部改正について",
+      "number": "市長提出27",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "一宮市手数料条例の一部改正について",
+      "number": "市長提出26",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "一宮市職員の給与に関する条例の一部改正について",
+      "number": "市長提出25",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "一宮市パートタイム会計年度任用職員の給与及び費用弁償に関する条例及び一宮市フルタイム会計年度任用職員の給与に関する条例の一部改正について",
+      "number": "市長提出24",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "特別職員の給与に関する条例の一部改正について",
+      "number": "市長提出23",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "一宮市報酬及び費用弁償に関する条例の一部改正について",
+      "number": "市長提出22",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "一宮市議会議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "number": "市長提出21",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "地方自治法の一部を改正する法律の施行に伴う関係条例の整理について",
+      "number": "市長提出20",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "一宮市職員定数条例の一部改正について",
+      "number": "市長提出19",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "一宮市部等の設置に関する条例の一部改正について",
+      "number": "市長提出17",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市下水道事業会計補正予算",
+      "number": "市長提出16",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市水道事業会計補正予算",
+      "number": "市長提出15",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市病院事業会計補正予算",
+      "number": "市長提出14",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市介護保険事業特別会計補正予算",
+      "number": "市長提出13",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市国民健康保険事業特別会計補正予算",
+      "number": "市長提出12",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出11",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市下水道事業会計予算",
+      "number": "市長提出10",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市水道事業会計予算",
+      "number": "市長提出9",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市病院事業会計予算",
+      "number": "市長提出8",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市母子父子寡婦福祉資金貸付事業特別会計予算",
+      "number": "市長提出7",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市外崎土地区画整理事業特別会計予算",
+      "number": "市長提出6",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市公共駐車場事業特別会計予算",
+      "number": "市長提出5",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市介護保険事業特別会計予算",
+      "number": "市長提出4",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市後期高齢者医療事業特別会計予算",
+      "number": "市長提出3",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市国民健康保険事業特別会計予算",
+      "number": "市長提出2",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "医療用医薬品の安定供給の実現を求める意見書",
+      "number": "委員会提出2",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "令和6年度愛知県一宮市一般会計予算",
+      "number": "市長提出1",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "市長の専決処分事項の指定についての一部改正",
+      "number": "委員会提出1",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1060542.html"
+    },
+    {
+      "name": "一宮市手数料条例の一部改正について",
+      "number": "市長提出議案102",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出議案101",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市下水道事業会計利益の処分について",
+      "number": "市長提出議案100",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市水道事業会計利益の処分について",
+      "number": "市長提出議案99",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "損害賠償の額の決定について",
+      "number": "市長提出議案98",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "市道路線の廃止及び認定について",
+      "number": "市長提出議案97",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "一宮地域文化広場及び尾西文化広場の管理に係る指定管理者の指定について",
+      "number": "市長提出議案96",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "一宮市尾張一宮駅前ビルの管理に係る指定管理者の指定について",
+      "number": "市長提出議案95",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "小型動力ポンプ付積載車(B2級)の売買契約の締結について",
+      "number": "市長提出議案94",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "多加木公園流域貯留施設築造工事の請負契約の締結に係る議決内容の変更について",
+      "number": "市長提出議案93",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "大平島公園流域貯留施設築造工事の請負契約の締結に係る議決内容の変更について",
+      "number": "市長提出議案92",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "一宮市下水道条例の一部改正について",
+      "number": "市長提出議案91",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "一宮市水道事業給水条例の一部改正について",
+      "number": "市長提出議案90",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "一宮市学校給食共同調理場設置条例の一部改正について",
+      "number": "市長提出議案89",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "一宮市国民健康保険税条例の一部改正について",
+      "number": "市長提出議案88",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "一宮市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "number": "市長提出議案87",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "一宮市犯罪被害者等支援条例の制定について",
+      "number": "市長提出議案86",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "一宮市退職手当支給条例等の一部を改正する条例の一部改正について",
+      "number": "市長提出議案85",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "一宮市パートタイム会計年度任用職員の給与及び費用弁償に関する条例及び一宮市職員の給与に関する条例の一部改正について",
+      "number": "市長提出議案84",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "一宮市職員の給与に関する条例及び一般職の任期付職員の採用等に関する条例の一部改正について",
+      "number": "市長提出議案83",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "特別職員の給与に関する条例の一部改正について",
+      "number": "市長提出議案82",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "一宮市議会議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "number": "市長提出議案81",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市下水道事業会計補正予算",
+      "number": "市長提出議案80",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市水道事業会計補正予算",
+      "number": "市長提出議案79",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市病院事業会計補正予算",
+      "number": "市長提出議案78",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市外崎土地区画整理事業特別会計補正予算",
+      "number": "市長提出議案77",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市公共駐車場事業特別会計補正予算",
+      "number": "市長提出議案76",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市介護保険事業特別会計補正予算",
+      "number": "市長提出議案75",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市後期高齢者医療事業特別会計補正予算",
+      "number": "市長提出議案74",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市国民健康保険事業特別会計補正予算",
+      "number": "市長提出議案73",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出議案72",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "生涯を通じた国民皆歯科健診の実現を求める意見書",
+      "number": "委員会提出8",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1058433.html"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "市長提出71",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html"
+    },
+    {
+      "name": "インターホンシステムの売買契約の締結について",
+      "number": "市長提出70",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html"
+    },
+    {
+      "name": "IP対応デジタルコードレスシステム用基地局及びIP-BS用ローカル給電アダプタの売買契約の締結について",
+      "number": "市長提出69",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html"
+    },
+    {
+      "name": "インターホンシステムの売買契約の締結について",
+      "number": "市長提出68",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html"
+    },
+    {
+      "name": "電子黒板の売買契約の締結について",
+      "number": "市長提出67",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html"
+    },
+    {
+      "name": "水槽付消防ポンプ自動車の売買契約の締結について",
+      "number": "市長提出66",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html"
+    },
+    {
+      "name": "市道J920号線橋梁新設(上部)工事の請負契約の締結について",
+      "number": "市長提出65",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html"
+    },
+    {
+      "name": "一宮市火災予防条例の一部改正について",
+      "number": "市長提出64",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html"
+    },
+    {
+      "name": "一宮市営地下駐車場の駐車料金の徴収に関する条例及び一宮市尾張一宮駅前ビルの設置及び管理に関する条例の一部改正について",
+      "number": "市長提出63",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html"
+    },
+    {
+      "name": "一宮市営墓地条例の一部改正について",
+      "number": "市長提出62",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html"
+    },
+    {
+      "name": "一宮市保健所等設置条例等の一部改正について",
+      "number": "市長提出61",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市下水道事業会計補正予算",
+      "number": "市長提出60",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市水道事業会計補正予算",
+      "number": "市長提出59",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市公共駐車場事業特別会計補正予算",
+      "number": "市長提出58",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市介護保険事業特別会計補正予算",
+      "number": "市長提出57",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市後期高齢者医療事業特別会計補正予算",
+      "number": "市長提出56",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市国民健康保険事業特別会計補正予算",
+      "number": "市長提出55",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出54",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html"
+    },
+    {
+      "name": "名岐道路の早期事業化及び名神高速道路尾張一宮パーキングエリアにおけるスマートインターチェンジ設置を求める決議について",
+      "number": "委員会提出7",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html"
+    },
+    {
+      "name": "定数改善計画の早期策定・実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書",
+      "number": "委員会提出6",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html"
+    },
+    {
+      "name": "保育士配置基準の引上げによる保育士の増員及び処遇改善を求める意見書",
+      "number": "委員会提出5",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html"
+    },
+    {
+      "name": "一宮市議会委員会条例の一部改正について",
+      "number": "委員会提出4",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html"
+    },
+    {
+      "name": "一宮市議会会議規則の一部改正について",
+      "number": "委員会提出3",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1057326.html"
+    },
+    {
+      "name": "損害賠償の額の決定について",
+      "number": "市長提出53",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1056091.html"
+    },
+    {
+      "name": "多加木公園流域貯留施設築造工事の請負契約の締結について",
+      "number": "市長提出52",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1056091.html"
+    },
+    {
+      "name": "大平島公園流域貯留施設築造工事の請負契約の締結について",
+      "number": "市長提出51",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1056091.html"
+    },
+    {
+      "name": "環境センターごみ焼却施設分散型制御装置修繕工事の請負契約の締結について",
+      "number": "市長提出50",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1056091.html"
+    },
+    {
+      "name": "環境センターごみ焼却施設定期修繕工事の請負契約の締結について",
+      "number": "市長提出49",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1056091.html"
+    },
+    {
+      "name": "一宮市火災予防条例の一部改正について",
+      "number": "市長提出48",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1056091.html"
+    },
+    {
+      "name": "一宮市子ども医療費の助成に関する条例の一部改正について",
+      "number": "市長提出47",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1056091.html"
+    },
+    {
+      "name": "一宮市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について",
+      "number": "市長提出46",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1056091.html"
+    },
+    {
+      "name": "一宮市市税条例及び一宮市都市計画税条例の一部改正について",
+      "number": "市長提出45",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1056091.html"
+    },
+    {
+      "name": "一宮市印鑑の登録及び証明に関する条例の一部改正について",
+      "number": "市長提出44",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1056091.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市水道事業会計補正予算",
+      "number": "市長提出42",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1056091.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市病院事業会計補正予算",
+      "number": "市長提出41",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1056091.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出40",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1056091.html"
+    },
+    {
+      "name": "令和5年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出39",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1056091.html"
+    },
+    {
+      "name": "一宮市議会議員の請負の状況の公表に関する条例の制定について",
+      "number": "委員会提出2",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1056091.html"
+    },
+    {
+      "name": "特別委員会の設置について",
+      "number": "議員提出1",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1055824.html"
+    },
+    {
+      "name": "令和3年度愛知県一宮市下水道事業会計利益の処分について",
+      "number": "市長提出108",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "令和3年度愛知県一宮市水道事業会計利益の処分について",
+      "number": "市長提出107",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "市道路線の廃止及び認定について",
+      "number": "市長提出106",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "一宮市営住宅のうち改良住宅及び単独住宅並びにこれらに付随する共同施設の管理に係る指定管理者の指定について",
+      "number": "市長提出105",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "アイプラザ一宮の管理に係る指定管理者の指定について",
+      "number": "市長提出104",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "一宮市総合体育館等の管理に係る指定管理者の指定について",
+      "number": "市長提出103",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "エコハウス138及び一宮市ゆうゆうのやかたの管理に係る指定管理者の指定について",
+      "number": "市長提出102",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "一宮市社会福祉センターききょう会館の管理に係る指定管理者の指定について",
+      "number": "市長提出101",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "訴えの提起について",
+      "number": "市長提出100",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "普通財産の無償譲渡について",
+      "number": "市長提出99",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "小型動力ポンプ付積載車(B2級)の売買契約の締結について",
+      "number": "市長提出98",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "一宮市公民館設置及び管理に関する条例及び一宮市生涯学習センターの設置及び管理に関する条例の一部改正について",
+      "number": "市長提出97",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "一宮市緑地の保全及び緑化の推進に関する条例の制定について",
+      "number": "市長提出96",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "一宮市地区計画等の区域内における建築物の制限に関する条例の一部改正について",
+      "number": "市長提出95",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "一宮市道路占用条例等の一部改正について",
+      "number": "市長提出94",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "一宮市手数料条例の一部改正について",
+      "number": "市長提出93",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "一宮市職員の退職手当に関する条例及び一宮市病院事業職員の退職手当に関する条例の一部改正について",
+      "number": "市長提出92",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "一宮市職員の給与に関する条例及び一般職の任期付職員の採用等に関する条例の一部改正について",
+      "number": "市長提出91",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "特別職員の給与に関する条例の一部改正について",
+      "number": "市長提出90",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "一宮市議会議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "number": "市長提出89",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律等の施行に関する条例等の一部改正について",
+      "number": "市長提出88",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "一宮市個人情報保護法施行条例の制定について",
+      "number": "市長提出87",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市下水道事業会計補正予算",
+      "number": "市長提出86",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市水道事業会計補正予算",
+      "number": "市長提出85",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市病院事業会計補正予算",
+      "number": "市長提出84",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市外崎土地区画整理事業特別会計補正予算",
+      "number": "市長提出83",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市公共駐車場事業特別会計補正予算",
+      "number": "市長提出82",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市介護保険事業特別会計補正予算",
+      "number": "市長提出81",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市後期高齢者医療事業特別会計補正予算",
+      "number": "市長提出80",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市国民健康保険事業特別会計補正予算",
+      "number": "市長提出79",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出78",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出77",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "家庭教育の総合的推進に基づいた施策の充実を求める意見書",
+      "number": "議員提出2",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1053672.html"
+    },
+    {
+      "name": "損害賠償の額の決定について",
+      "number": "市長提出76",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1052542.html"
+    },
+    {
+      "name": "電子黒板の売買契約の締結について",
+      "number": "市長提出75",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1052542.html"
+    },
+    {
+      "name": "水槽付消防ポンプ自動車の売買契約の締結について",
+      "number": "市長提出74",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1052542.html"
+    },
+    {
+      "name": "一宮市地区計画等の区域内における建築物の制限に関する条例の一部改正について",
+      "number": "市長提出73",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1052542.html"
+    },
+    {
+      "name": "一宮市手数料条例の一部改正について",
+      "number": "市長提出72",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1052542.html"
+    },
+    {
+      "name": "一宮市職員の育児休業等に関する条例の一部改正について",
+      "number": "市長提出71",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1052542.html"
+    },
+    {
+      "name": "地方公務員法の一部を改正する法律の施行に伴う関係条例の整理について",
+      "number": "市長提出70",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1052542.html"
+    },
+    {
+      "name": "一宮市の議会議員及び長の選挙における選挙運動用自動車の使用及び選挙運動用ポスターの作成の公営に関する条例及び一宮市の議会議員及び長の選挙におけるビラの作成の公費負担に関する条例の一部改正について",
+      "number": "市長提出69",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1052542.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市下水道事業会計補正予算",
+      "number": "市長提出68",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1052542.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市水道事業会計補正予算",
+      "number": "市長提出67",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1052542.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市病院事業会計補正予算",
+      "number": "市長提出66",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1052542.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市公共駐車場事業特別会計補正予算",
+      "number": "市長提出65",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1052542.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市介護保険事業特別会計補正予算",
+      "number": "市長提出64",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1052542.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市後期高齢者医療事業特別会計補正予算",
+      "number": "市長提出63",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1052542.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市国民健康保険事業特別会計補正予算",
+      "number": "市長提出62",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1052542.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出61",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1052542.html"
+    },
+    {
+      "name": "地方公共団体情報システムの標準化に向けての意見書",
+      "number": "委員会提出5",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1052542.html"
+    },
+    {
+      "name": "定数改善計画の早期策定・実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書",
+      "number": "委員会提出4",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1052542.html"
+    },
+    {
+      "name": "特別委員会の設置について",
+      "number": "議員提出1",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1052542.html"
+    },
+    {
+      "name": "市道路線の廃止及び認定について",
+      "number": "市長提出60",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1050211.html"
+    },
+    {
+      "name": "学校給食用食器(わん)の売買契約の締結について",
+      "number": "市長提出59",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1050211.html"
+    },
+    {
+      "name": "環境センターごみ焼却施設定期修繕工事の請負契約の締結について",
+      "number": "市長提出58",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1050211.html"
+    },
+    {
+      "name": "一宮市下水道事業受益者負担に関する条例の一部改正について",
+      "number": "市長提出57",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1050211.html"
+    },
+    {
+      "name": "一宮市地区計画等の区域内における建築物の制限に関する条例の一部改正について",
+      "number": "市長提出56",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1050211.html"
+    },
+    {
+      "name": "一宮市市税条例等の一部改正について",
+      "number": "市長提出55",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1050211.html"
+    },
+    {
+      "name": "一宮市防災会議条例の一部改正について",
+      "number": "市長提出54",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1050211.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市下水道事業会計補正予算",
+      "number": "市長提出53",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1050211.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市水道事業会計補正予算",
+      "number": "市長提出52",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1050211.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市病院事業会計補正予算",
+      "number": "市長提出51",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1050211.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市外崎土地区画整理事業特別会計補正予算",
+      "number": "市長提出50",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1050211.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市介護保険事業特別会計補正予算",
+      "number": "市長提出49",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1050211.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市国民健康保険事業特別会計補正予算",
+      "number": "市長提出48",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1050211.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出47",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1050211.html"
+    },
+    {
+      "name": "令和4年度愛知県一宮市一般会計補正予算",
+      "number": "市長提出46",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1050211.html"
+    },
+    {
+      "name": "家庭教育支援法の早期制定を求める意見書",
+      "number": "委員会提出3",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1050211.html"
+    },
+    {
+      "name": "一宮市職員の給与に関する条例及び一般職に関する条例及び一般職の任期付職員の採用等に関する条例の一部改正について",
+      "number": "市長提出45",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1050043.html"
+    },
+    {
+      "name": "特別職員の給与に関する条例の一部改正について",
+      "number": "市長提出44",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1050043.html"
+    },
+    {
+      "name": "一宮市議会議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "number": "市長提出43",
+      "source": "https://www.city.ichinomiya.aichi.jp/shigikai/1000085/1000357/1050043.html"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "code": "22225",
+  "name": "伊豆の国市",
+  "url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "審議結果、賛否一覧、議員報酬改定など(PDF:194KB)",
+      "url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/80_p10-12.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "審議結果、TOPICなど(PDF:545KB)",
+      "url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/70_10-12.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "審議結果、TOPICなど(PDF:733KB)",
+      "url": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/64_10-12.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8年度伊豆の国市下水道事業会計予算",
+      "number": "議案第31号",
+      "source": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/80_p10-12.pdf"
+    },
+    {
+      "name": "令和8年度伊豆の国市介護保険特別会計予算",
+      "number": "議案第28号",
+      "source": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/80_p10-12.pdf"
+    },
+    {
+      "name": "令和8年度伊豆の国市後期高齢者医療特別会計予算",
+      "number": "議案第27号",
+      "source": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/80_p10-12.pdf"
+    },
+    {
+      "name": "令和8年度伊豆の国市国民健康保険特別会計予算",
+      "number": "議案第26号",
+      "source": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/80_p10-12.pdf"
+    },
+    {
+      "name": "令和8年度伊豆の国市一般会計予算",
+      "number": "議案第25号",
+      "source": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/80_p10-12.pdf"
+    },
+    {
+      "name": "令和5年度伊豆の国市介護保険特別会計補正予算(第2号)",
+      "number": "議案第63号",
+      "source": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/70_10-12.pdf"
+    },
+    {
+      "name": "令和5年度伊豆の国市介護保険特別会計補正予算(第1号)",
+      "number": "議案第54号",
+      "source": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/70_10-12.pdf"
+    },
+    {
+      "name": "令和5年度伊豆の国市国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第52号",
+      "source": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/70_10-12.pdf"
+    },
+    {
+      "name": "令和5年度伊豆の国市一般会計補正予算(第3号)",
+      "number": "議案第51号",
+      "source": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/70_10-12.pdf"
+    },
+    {
+      "name": "令和4年度伊豆の国市水道事業会計予算",
+      "number": "第21号",
+      "source": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/64_10-12.pdf"
+    },
+    {
+      "name": "令和4年度伊豆の国市介護保険特別会計予算",
+      "number": "第19号",
+      "source": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/64_10-12.pdf"
+    },
+    {
+      "name": "令和4年度伊豆の国市国民健康保険特別会計予算",
+      "number": "第17号",
+      "source": "https://www.city.izunokuni.shizuoka.jp/gikai/shisei/gikai/documents/64_10-12.pdf"
+    }
+  ]
+}

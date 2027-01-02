@@ -1,0 +1,2737 @@
+{
+  "code": "07210",
+  "name": "二本松市",
+  "url": "https://www.city.nihonmatsu.lg.jp/gikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "会議結果令和8年第7回(12月)",
+      "url": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "会議結果令和8年第6回(9月)",
+      "url": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014442.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第6回(9月)定例会の結果を掲載しました",
+      "url": "https://www.city.nihonmatsu.lg.jp/gikai/info/page014461.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "会議結果令和8年第4回(7月)",
+      "url": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014244.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 70
+    },
+    {
+      "year": 2026,
+      "title": "会議結果令和8年第5回(7月)",
+      "url": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014256.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 70
+    },
+    {
+      "year": 2026,
+      "title": "会議結果令和8年第3回(6月)",
+      "url": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第2回(3月)定例会の結果を掲載しました",
+      "url": "https://www.city.nihonmatsu.lg.jp/gikai/info/page013912.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "会議結果令和8年第2回(3月)",
+      "url": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "会議結果令和8年",
+      "url": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "会議結果令和7年第6回(12月)",
+      "url": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第6回(12月)定例会 採決結果一覧",
+      "url": "https://www.city.nihonmatsu.lg.jp/data/doc/1766458638_doc_75_0.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "会議結果令和7年",
+      "url": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "会議結果令和6年第6回(12月)",
+      "url": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第6回(12月)定例会 採決結果一覧",
+      "url": "https://www.city.nihonmatsu.lg.jp/data/doc/1734421333_doc_75_0.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "会議結果令和6年",
+      "url": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "会議結果令和5年第6回(12月)",
+      "url": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "会議結果令和5年",
+      "url": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "会議結果令和4年第8回(12月)",
+      "url": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第8回(12月)定例会 採決結果一覧",
+      "url": "https://www.city.nihonmatsu.lg.jp/data/doc/1671758282_doc_75_0.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "会議結果令和4年",
+      "url": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/",
+      "checked": "2026-12-26",
+      "topics": ""
+    }
+  ],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第107号",
+      "name": "令和8年度二本松市下水道事業会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第106号",
+      "name": "令和8年度二本松市水道事業会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第105号",
+      "name": "令和8年度二本松市宅地造成事業会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第104号",
+      "name": "令和8年度二本松市工業団地造成事業会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第103号",
+      "name": "令和8年度二本松市介護保険特別会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第102号",
+      "name": "令和8年度二本松市後期高齢者医療特別会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第101号",
+      "name": "令和8年度二本松市国民健康保険特別会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第100号",
+      "name": "令和8年度二本松市一般会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第99号",
+      "name": "工事請負契約の変更について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第98号",
+      "name": "損害賠償額の決定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第97号",
+      "name": "損害賠償額の決定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第96号",
+      "name": "二本松市道の駅さくらの郷の指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第95号",
+      "name": "二本松市老人デイサービスセンターの指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第94号",
+      "name": "二本松市生きがいデイサービスセンター条例を廃止する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第93号",
+      "name": "二本松市地域子育て支援センター条例を廃止する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第92号",
+      "name": "二本松市公共下水道の構造の技術上の基準等に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第91号",
+      "name": "二本松市工場等立地促進条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第90号",
+      "name": "二本松市家庭的保育事業等の設備及び運営の基準に関する条例及び二本松市特定教育・保育施設及び特定地域型保育事業の運営の基準に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第89号",
+      "name": "二本松市ひとり親家庭医療費の助成に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第88号",
+      "name": "二本松市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第87号",
+      "name": "二本松市一般職の任期付職員の採用等に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第86号",
+      "name": "二本松市職員の給与に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第85号",
+      "name": "二本松市常勤の特別職の給与の支給等に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第84号",
+      "name": "二本松市議会議員の議員報酬等に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第10号",
+      "name": "診療報酬のさらなる引き上げを求める意見書の提出について",
+      "result": "原案可決(賛成多数)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第9号",
+      "name": "安全・安心の介護・ケア事業体制を守るため、介護報酬など公定価格の引き上げを求める意見書の提出について",
+      "result": "原案可決(賛成多数)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第8号",
+      "name": "中山間地域等直接支払交付金の交付単価引き上げに関する意見書の提出について",
+      "result": "原案可決(賛成多数)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第7号",
+      "name": "生食用ジャガイモの輸入解禁を行わず、国内生産への支援強化を求める意見書の提出について",
+      "result": "原案可決(賛成多数)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第7回(12月)",
+      "number": "第6号",
+      "name": "国が主食用米の価格と需給に責任を持ち、国民への安定供給を支えるに十分な備蓄水準への早期回復と米価下落阻止を求める意見書の提出について",
+      "result": "原案可決(賛成多数)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第6回(9月)定例会の結果を掲載しました",
+      "number": "第83号",
+      "name": "令和8年度二本松市水道事業会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/info/page014461.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第6回(9月)定例会の結果を掲載しました",
+      "number": "第82号",
+      "name": "令和8年度二本松市介護保険特別会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/info/page014461.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第6回(9月)定例会の結果を掲載しました",
+      "number": "第81号",
+      "name": "令和8年度二本松市後期高齢者医療特別会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/info/page014461.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第6回(9月)定例会の結果を掲載しました",
+      "number": "第80号",
+      "name": "令和8年度二本松市国民健康保険特別会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/info/page014461.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第6回(9月)定例会の結果を掲載しました",
+      "number": "第79号",
+      "name": "令和8年度二本松市一般会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/info/page014461.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第6回(9月)定例会の結果を掲載しました",
+      "number": "第78号",
+      "name": "財産の処分について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/info/page014461.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第6回(9月)定例会の結果を掲載しました",
+      "number": "第77号",
+      "name": "二本松市立小学校及び中学校条例等の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/info/page014461.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第6回(9月)定例会の結果を掲載しました",
+      "number": "第76号",
+      "name": "二本松市営住宅設置条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/info/page014461.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第6回(9月)定例会の結果を掲載しました",
+      "number": "第75号",
+      "name": "二本松市家庭的保育事業等の設備及び運営の基準に関する条例及び二本松市特定乳児等通園支援事業の運営の基準に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/info/page014461.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第6回(9月)定例会の結果を掲載しました",
+      "number": "第74号",
+      "name": "二本松市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/info/page014461.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第6回(9月)定例会の結果を掲載しました",
+      "number": "第73号",
+      "name": "二本松市印鑑の登録及び証明に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/info/page014461.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第6回(9月)定例会の結果を掲載しました",
+      "number": "第72号",
+      "name": "二本松市税条例の一部を改正する条例制定について",
+      "result": "原案可決(賛成多数)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/info/page014461.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第6回(9月)定例会の結果を掲載しました",
+      "number": "第5号",
+      "name": "学校給食費の無償化充実を求める意見書の提出について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/info/page014461.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第6回(9月)定例会の結果を掲載しました",
+      "number": "第4号",
+      "name": "「被災児童生徒就学支援等事業」の継続と被災児童生徒の十分な就学支援を求める意見書の提出について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/info/page014461.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第6回(9月)定例会の結果を掲載しました",
+      "number": "第3号",
+      "name": "交通事故等による被害を受けた胎児に係る法整備についての意見書の提出について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/info/page014461.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第5回(7月)",
+      "number": "第55号",
+      "name": "令和8年度二本松市一般会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014256.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第5回(7月)",
+      "number": "第54号",
+      "name": "契約の締結について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014256.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第3回(6月)",
+      "number": "第53号",
+      "name": "令和8年度二本松市介護保険特別会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第3回(6月)",
+      "number": "第52号",
+      "name": "令和8年度二本松市国民健康保険特別会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第3回(6月)",
+      "number": "第51号",
+      "name": "令和8年度二本松市一般会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第3回(6月)",
+      "number": "第50号",
+      "name": "訴えの提起について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第3回(6月)",
+      "number": "第49号",
+      "name": "財産の取得について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第3回(6月)",
+      "number": "第48号",
+      "name": "財産の取得について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第3回(6月)",
+      "number": "第47号",
+      "name": "財産の取得について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第3回(6月)",
+      "number": "第46号",
+      "name": "二本松市介護保険条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第3回(6月)",
+      "number": "第45号",
+      "name": "二本松市家庭的保育事業等の設備及び運営の基準に関する条例等の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第3回(6月)",
+      "number": "第44号",
+      "name": "二本松市コミュニティバス等運行条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第3回(6月)",
+      "number": "第43号",
+      "name": "二本松市東日本大震災による被災者に対する市民税等の減免に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第3回(6月)",
+      "number": "第42号",
+      "name": "二本松市国民健康保険税条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第3回(6月)",
+      "number": "第41号",
+      "name": "二本松市監査委員条例及び二本松市が経営する企業の設置等に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第3回(6月)",
+      "number": "第40号",
+      "name": "二本松市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第3回(6月)",
+      "number": "第39号",
+      "name": "二本松市太陽光発電施設の適切な設置及び管理に関する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第3回(6月)",
+      "number": "第38号",
+      "name": "二本松市犯罪被害者等支援条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第3回(6月)",
+      "number": "第2号",
+      "name": "地方財政の充実・強化を求める意見書の提出について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第35号",
+      "name": "令和8年度二本松市下水道事業会計予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第34号",
+      "name": "令和8年度二本松市水道事業会計予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第33号",
+      "name": "令和8年度二本松市宅地造成事業会計予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第32号",
+      "name": "令和8年度二本松市工業団地造成事業会計予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第31号",
+      "name": "令和8年度二本松市小手森財産区特別会計予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第30号",
+      "name": "令和8年度二本松市針道財産区特別会計予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第29号",
+      "name": "令和8年度二本松市石平財産区特別会計予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第28号",
+      "name": "令和8年度二本松市田沢財産区特別会計予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第27号",
+      "name": "令和8年度二本松市茂原財産区特別会計予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第26号",
+      "name": "令和8年度二本松市公設地方卸売市場特別会計予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第25号",
+      "name": "令和8年度二本松市土地取得特別会計予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第24号",
+      "name": "令和8年度二本松市介護保険特別会計予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第23号",
+      "name": "令和8年度二本松市後期高齢者医療特別会計予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第22号",
+      "name": "令和8年度二本松市国民健康保険特別会計予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第21号",
+      "name": "令和8年度二本松市一般会計予算",
+      "result": "原案可決(賛成多数)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第20号",
+      "name": "令和7年度二本松市下水道事業会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第19号",
+      "name": "令和7年度二本松市水道事業会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第18号",
+      "name": "令和7年度二本松市国民健康保険特別会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第17号",
+      "name": "令和7年度二本松市一般会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第16号",
+      "name": "市道路線の認定及び廃止について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第15号",
+      "name": "二本松市都市公園条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第14号",
+      "name": "二本松市道路占用料徴収条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第13号",
+      "name": "二本松市公設地方卸売市場条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第12号",
+      "name": "二本松市乳児等通園支援事業の設備及び運営の基準に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第11号",
+      "name": "二本松市行政財産使用料条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第10号",
+      "name": "二本松市国民健康保険税条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第9号",
+      "name": "二本松市職員の給与に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第8号",
+      "name": "二本松市合併振興基金条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第7号",
+      "name": "二本松市総合計画の変更について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第6号",
+      "name": "二本松市過疎地域持続的発展計画の策定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第5号",
+      "name": "福島県最低賃金の引き上げと早期発効を求める意見書の提出について",
+      "result": "原案可決(賛成多数)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第4号",
+      "name": "事業所の継続とケア労働者が働き続けられる環境整備のため、介護報酬など公定価格の引き上げを求める意見書の提出について",
+      "result": "原案可決(賛成多数)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第3号",
+      "name": "病院・診療所等の継続と医療労働者が働き続けられる環境整備のため、診療報酬など公定価格の引き上げを求める意見書の提出について",
+      "result": "原案可決(賛成多数)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第2号",
+      "name": "最低賃金を引き上げやすい環境整備のために、中小企業・小規模事業者支援の拡充を求める意見書の提出について",
+      "result": "原案可決(賛成多数)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第1号",
+      "name": "二本松市議会委員会条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "会議結果令和8年第2回(3月)",
+      "number": "第1号",
+      "name": "中東地域における軍事行動の即時停止と対話による平和的解決を求める決議",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第129号",
+      "name": "令和7年度二本松市下水道事業会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第128号",
+      "name": "令和7年度二本松市水道事業会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第127号",
+      "name": "令和7年度二本松市公設地方卸売市場特別会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第126号",
+      "name": "令和7年度二本松市介護保険特別会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第125号",
+      "name": "令和7年度二本松市後期高齢者医療特別会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第124号",
+      "name": "令和7年度二本松市国民健康保険特別会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第123号",
+      "name": "令和7年度二本松市一般会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第122号",
+      "name": "二本松市城山市民プールの指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第121号",
+      "name": "二本松市スカイピアあだたらアクティブパークの指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第120号",
+      "name": "二本松市スカイピアあだたら温泉保養館の指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第119号",
+      "name": "二本松市大平学童保育所の指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第118号",
+      "name": "二本松市石井学童保育所の指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第117号",
+      "name": "二本松市杉田学童保育所の指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第116号",
+      "name": "二本松市原瀬学童保育所の指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第115号",
+      "name": "二本松市安達太良学童保育所の指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第114号",
+      "name": "二本松市岳下学童保育所の指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第113号",
+      "name": "二本松市塩沢学童保育所の指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第112号",
+      "name": "二本松市二本松南学童保育所の指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第111号",
+      "name": "二本松市杉田子ども館の指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第110号",
+      "name": "損害賠償額の決定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第109号",
+      "name": "二本松市下水道条例及び二本松市安達処理区及び岩代処理区下水道条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第108号",
+      "name": "二本松市営住宅管理条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第107号",
+      "name": "二本松市緑地広場条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第106号",
+      "name": "二本松市和紙伝承館条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第105号",
+      "name": "二本松市家庭的保育事業等の設備及び運営の基準に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第104号",
+      "name": "二本松市重度心身障がい者医療費の給付に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第103号",
+      "name": "二本松市印鑑の登録及び証明に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第102号",
+      "name": "二本松市税特別措置条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第101号",
+      "name": "二本松市税条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第100号",
+      "name": "二本松市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第99号",
+      "name": "二本松市一般職の任期付職員の採用等に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第97号",
+      "name": "二本松市常勤の特別職の給与の支給等に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(賛成多数)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第96号",
+      "name": "二本松市議会議員の議員報酬等に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(賛成多数)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第95号",
+      "name": "児童福祉法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第94号",
+      "name": "二本松市特定乳児等通園支援事業の運営の基準に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "会議結果令和7年第6回(12月)",
+      "number": "第5号",
+      "name": "物価上昇に見合う年金引き上げを求める意見書の提出について",
+      "result": "原案可決(賛成多数)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第135号",
+      "name": "二本松市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第134号",
+      "name": "二本松市一般職の任期付職員の採用等に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第133号",
+      "name": "二本松市職員の給与に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第132号",
+      "name": "令和6年度二本松市下水道事業会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第131号",
+      "name": "令和6年度二本松市水道事業会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第130号",
+      "name": "令和6年度二本松市小手森財産区特別会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第129号",
+      "name": "令和6年度二本松市公設地方卸売市場特別会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第128号",
+      "name": "令和6年度二本松市介護保険特別会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第127号",
+      "name": "令和6年度二本松市後期高齢者医療特別会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第126号",
+      "name": "令和6年度二本松市国民健康保険特別会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第125号",
+      "name": "令和6年度二本松市一般会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第124号",
+      "name": "二本松市市民交流センターの指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第123号",
+      "name": "二本松市名目津温泉の指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第122号",
+      "name": "二本松市和紙伝承館の指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第121号",
+      "name": "二本松市道の駅「安達」智恵子の里の指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第120号",
+      "name": "工事委託施行協定の変更について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第119号",
+      "name": "財産の処分について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第118号",
+      "name": "二本松市水道事業に係る布設工事監督者及び水道技術管理者に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第117号",
+      "name": "二本松市営住宅管理条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第116号",
+      "name": "二本松市緑地広場条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第115号",
+      "name": "二本松市名目津温泉条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第114号",
+      "name": "二本松市スカイピアあだたら条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第113号",
+      "name": "二本松市介護保険法に基づき地域包括支援センターの設置者が遵守すべき基準に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第112号",
+      "name": "二本松市ひとり親家庭医療費の助成に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第111号",
+      "name": "二本松市手数料条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第110号",
+      "name": "二本松市職員の育児休業等に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第109号",
+      "name": "二本松市職員の定年等に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第107号",
+      "name": "財産の取得の追認について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第106号",
+      "name": "財産の取得の追認について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第105号",
+      "name": "財産の取得の追認について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第104号",
+      "name": "財産の取得の追認について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "会議結果令和6年第6回(12月)",
+      "number": "第4号",
+      "name": "再審法(刑事訴訟法の再審規定)の改正を求める意見書の提出について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第118号",
+      "name": "令和5年度二本松市一般会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第117号",
+      "name": "訴えの提起について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第116号",
+      "name": "訴えの提起について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第115号",
+      "name": "令和5年度二本松市下水道事業会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第114号",
+      "name": "令和5年度二本松市水道事業会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第113号",
+      "name": "令和5年度二本松市介護保険特別会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第112号",
+      "name": "令和5年度二本松市後期高齢者医療特別会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第111号",
+      "name": "令和5年度二本松市国民健康保険特別会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第110号",
+      "name": "令和5年度二本松市一般会計補正予算",
+      "result": "原案可決(賛成多数)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第109号",
+      "name": "二本松市ウッディハウスとうわの指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第108号",
+      "name": "二本松市道の駅ふくしま東和及び二本松市東和活性化センターの指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第107号",
+      "name": "二本松市道の駅さくらの郷の指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第106号",
+      "name": "二本松市岩代生きがいデイサービスセンターの指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第105号",
+      "name": "二本松市二本松生きがいデイサービスセンターの指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第104号",
+      "name": "二本松市岩代老人デイサービスセンターの指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第103号",
+      "name": "二本松市安達老人デイサービスセンターの指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第102号",
+      "name": "二本松市二本松老人デイサービスセンターの指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第101号",
+      "name": "二本松市空家等対策協議会条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第100号",
+      "name": "二本松市特定教育・保育施設及び特定地域型保育事業の運営の基準に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第99号",
+      "name": "二本松市国民健康保険税条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第98号",
+      "name": "二本松市税特別措置条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第97号",
+      "name": "二本松市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第96号",
+      "name": "二本松市一般職の任期付職員の採用等に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第95号",
+      "name": "二本松市職員の給与に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第94号",
+      "name": "二本松市常勤の特別職の給与の支給等に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第93号",
+      "name": "二本松市議会議員の議員報酬等に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(賛成多数)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第92号",
+      "name": "二本松市グリーンフィールド条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第7号",
+      "name": "二本松市議会委員会条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第6号",
+      "name": "二本松市議会会議規則の一部を改正する規則制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第2号",
+      "name": "すべての医療・介護従事者の処遇改善と人員増を求める意見書の提出について",
+      "result": "原案可決(賛成多数)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "会議結果令和5年第6回(12月)",
+      "number": "第1号",
+      "name": "加齢性難聴者の補聴器購入に対する公的支援制度を求める意見書の提出について",
+      "result": "原案可決(賛成多数)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "会議結果令和4年第8回(12月)",
+      "number": "第109号",
+      "name": "訴えの提起について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "会議結果令和4年第8回(12月)",
+      "number": "第108号",
+      "name": "令和4年度二本松市下水道事業会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "会議結果令和4年第8回(12月)",
+      "number": "第107号",
+      "name": "令和4年度二本松市水道事業会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "会議結果令和4年第8回(12月)",
+      "number": "第106号",
+      "name": "令和4年度二本松市介護保険特別会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "会議結果令和4年第8回(12月)",
+      "number": "第105号",
+      "name": "令和4年度二本松市国民健康保険特別会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "会議結果令和4年第8回(12月)",
+      "number": "第104号",
+      "name": "令和4年度二本松市一般会計補正予算",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "会議結果令和4年第8回(12月)",
+      "number": "第103号",
+      "name": "二本松市城山市民プールの指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "会議結果令和4年第8回(12月)",
+      "number": "第102号",
+      "name": "二本松市スカイピアあだたらアクティブパークの指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "会議結果令和4年第8回(12月)",
+      "number": "第101号",
+      "name": "二本松市スカイピアあだたら温泉保養館の指定管理者の指定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "会議結果令和4年第8回(12月)",
+      "number": "第100号",
+      "name": "損害賠償額の決定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "会議結果令和4年第8回(12月)",
+      "number": "第99号",
+      "name": "工事委託施行協定の変更について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "会議結果令和4年第8回(12月)",
+      "number": "第98号",
+      "name": "二本松市特別会計条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "会議結果令和4年第8回(12月)",
+      "number": "第97号",
+      "name": "二本松市地方活力向上地域における固定資産税の課税免除及び不均一課税に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "会議結果令和4年第8回(12月)",
+      "number": "第96号",
+      "name": "二本松市英語指導を行う外国青年の報酬及び費用弁償に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "会議結果令和4年第8回(12月)",
+      "number": "第95号",
+      "name": "二本松市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "会議結果令和4年第8回(12月)",
+      "number": "第94号",
+      "name": "二本松市一般職の任期付職員の採用等に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "会議結果令和4年第8回(12月)",
+      "number": "第93号",
+      "name": "二本松市職員の給与に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "会議結果令和4年第8回(12月)",
+      "number": "第92号",
+      "name": "二本松市常勤の特別職の給与の支給等に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "会議結果令和4年第8回(12月)",
+      "number": "第91号",
+      "name": "二本松市議会議員の議員報酬等に関する条例の一部を改正する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "会議結果令和4年第8回(12月)",
+      "number": "第90号",
+      "name": "地方公務員法の一部を改正する法律の施行に伴う関係条例の整備に関する条例制定について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "会議結果令和4年第8回(12月)",
+      "number": "第4号",
+      "name": "ミニマム・アクセス米の削減など運用を改め、生産費を償う価格下支えと食料支援の制度化を求める意見書の提出について",
+      "result": "原案可決(賛成多数)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "会議結果令和4年第8回(12月)",
+      "number": "第3号",
+      "name": "議会改革調査特別委員会の設置について",
+      "result": "原案可決(全会一致)",
+      "status": "enacted",
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "tags": []
+    }
+  ],
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "name": "二本松市議会議員の議員報酬等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "name": "二本松市常勤の特別職の給与の支給等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "name": "二本松市職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "name": "二本松市一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "name": "二本松市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "name": "二本松市ひとり親家庭医療費の助成に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "name": "二本松市特定教育・保育施設及び特定地域型保育事業の運営の基準に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "name": "二本松市工場等立地促進条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "name": "二本松市公共下水道の構造の技術上の基準等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "name": "二本松市地域子育て支援センター条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014668.html",
+      "name": "二本松市生きがいデイサービスセンター条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014442.html",
+      "name": "二本松市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014442.html",
+      "name": "二本松市印鑑の登録及び証明に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014442.html",
+      "name": "二本松市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014442.html",
+      "name": "二本松市家庭的保育事業等の設備及び運営の基準に関する条例及び二本松市特定乳児等通園支援事業の運営の基準に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014442.html",
+      "name": "二本松市営住宅設置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014442.html",
+      "name": "二本松市立小学校及び中学校条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "name": "二本松市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "name": "二本松市監査委員条例及び二本松市が経営する企業の設置等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "name": "二本松市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "name": "二本松市コミュニティバス等運行条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "name": "二本松市家庭的保育事業等の設備及び運営の基準に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page014184.html",
+      "name": "二本松市介護保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "name": "二本松市行政財産使用料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "name": "二本松市乳児等通園支援事業の設備及び運営の基準に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "name": "二本松市公設地方卸売市場条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "name": "二本松市道路占用料徴収条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "name": "二本松市都市公園条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r8/page013884.html",
+      "name": "二本松市議会委員会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "name": "二本松市特定乳児等通園支援事業の運営の基準に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "name": "二本松市議会議員の議員報酬等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "name": "二本松市常勤の特別職の給与の支給等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "name": "二本松市職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "name": "二本松市一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "name": "二本松市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "name": "二本松市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "name": "二本松市税特別措置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "name": "二本松市印鑑の登録及び証明に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "name": "二本松市重度心身障がい者医療費の給付に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "name": "二本松市家庭的保育事業等の設備及び運営の基準に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "name": "二本松市和紙伝承館条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "name": "二本松市緑地広場条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "name": "二本松市営住宅管理条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r7/page013598.html",
+      "name": "二本松市下水道条例及び二本松市安達処理区及び岩代処理区下水道条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "name": "二本松市職員の定年等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "name": "二本松市職員の育児休業等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "name": "二本松市手数料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "name": "二本松市ひとり親家庭医療費の助成に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "name": "二本松市スカイピアあだたら条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "name": "二本松市名目津温泉条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "name": "二本松市緑地広場条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "name": "二本松市営住宅管理条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "name": "二本松市水道事業に係る布設工事監督者及び水道技術管理者に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "name": "二本松市職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "name": "二本松市一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r6/page012564.html",
+      "name": "二本松市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "name": "二本松市議会議員の議員報酬等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "name": "二本松市常勤の特別職の給与の支給等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "name": "二本松市職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "name": "二本松市一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "name": "二本松市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "name": "二本松市税特別措置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "name": "二本松市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "name": "二本松市特定教育・保育施設及び特定地域型保育事業の運営の基準に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "name": "二本松市空家等対策協議会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r5/page011488.html",
+      "name": "二本松市議会委員会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "name": "二本松市議会議員の議員報酬等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "name": "二本松市常勤の特別職の給与の支給等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "name": "二本松市職員の給与に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "name": "二本松市一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "name": "二本松市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "name": "二本松市英語指導を行う外国青年の報酬及び費用弁償に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "name": "二本松市地方活力向上地域における固定資産税の課税免除及び不均一課税に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.nihonmatsu.lg.jp/gikai/kaigi_kekka/r4/page010073.html",
+      "name": "二本松市特別会計条例の一部を改正する条例",
+      "number": ""
+    }
+  ]
+}

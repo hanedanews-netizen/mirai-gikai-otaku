@@ -1,0 +1,1574 @@
+{
+  "code": "15205",
+  "name": "柏崎市",
+  "url": "https://www.city.kashiwazaki.lg.jp/shigikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "議案・審議結果(令和8(2026)年)/柏崎市公式ホームページ",
+      "url": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8(2026)年の議案・審議結果/柏崎市公式ホームページ",
+      "url": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/index.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "議案・審議結果(令和7(2025)年)/柏崎市公式ホームページ",
+      "url": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7(2025)年の議案・審議結果/柏崎市公式ホームページ",
+      "url": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/index.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6(2024)年の議案・審議結果/柏崎市公式ホームページ",
+      "url": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/index.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "議案・審議結果(令和6(2024)年)/柏崎市公式ホームページ",
+      "url": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8(2026)年度一般会計補正予算(第12号)",
+      "number": "議第117号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "調停の成立について",
+      "number": "議第116号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "国民健康保険財政調整基金条例の一部を改正する条例の制定について",
+      "number": "議第112号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "原子力災害対策重点区域除排雪体制整備基金条例の制定について",
+      "number": "議第111号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "特別職の給与に関する条例の一部を改正する条例の制定について",
+      "number": "議第110号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "number": "議第109号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "議第108号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "公営企業の設置等に関する条例の一部を改正する条例の制定について",
+      "number": "議第107号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "柏崎セントラルガーデン設置及び管理に関する条例の制定について",
+      "number": "議第106号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "教育プラザ条例の制定について",
+      "number": "議第105号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "市立保育所条例の一部を改正する条例の制定について",
+      "number": "議第104号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議第103号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "火災予防条例の一部を改正する条例の制定について",
+      "number": "議第102号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度下水道事業会計補正予算(第3号)",
+      "number": "議第100号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度水道事業会計補正予算(第2号)",
+      "number": "議第99号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度介護保険特別会計補正予算(第3号)",
+      "number": "議第98号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度国民健康保険事業特別会計補正予算(第2号)",
+      "number": "議第97号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度一般会計補正予算(第11号)",
+      "number": "議第96号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和7(2025)年度下水道事業会計未処分利益剰余金の処分について",
+      "number": "議第93号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和7(2025)年度水道事業会計未処分利益剰余金の処分について",
+      "number": "議第92号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "文化会館アルフォーレ設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "議第91号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "ふるさと体験村設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "議第90号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "会計年度任用職員の報酬等に関する条例の一部を改正する条例の制定について",
+      "number": "議第89号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "新潟県柏崎港観光交流センター設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "議第88号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "学校給食共同調理場設置条例の一部を改正する条例の制定について",
+      "number": "議第87号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "地域包括支援センターの包括的支援事業の実施に必要な基準を定める条例の一部を改正する条例の制定について",
+      "number": "議第86号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "公益通報に関する条例の一部を改正する条例の制定について",
+      "number": "議第85号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度下水道事業会計補正予算(第2号)",
+      "number": "議第84号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度水道事業会計補正予算(第1号)",
+      "number": "議第83号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度介護保険特別会計補正予算(第2号)",
+      "number": "議第82号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議第81号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度一般会計補正予算(第9号)",
+      "number": "議第80号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度一般会計補正予算(第7号)",
+      "number": "議第78号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度一般会計補正予算(第5号)",
+      "number": "議第75号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "税条例の一部を改正する条例の制定について",
+      "number": "議第69号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議第68号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正する条例の制定について",
+      "number": "議第67号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議第66号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "印鑑条例の一部を改正する条例の制定について",
+      "number": "議第65号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度下水道事業会計補正予算(第1号)",
+      "number": "議第64号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度土地取得事業特別会計補正予算(第1号)",
+      "number": "議第63号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度介護保険特別会計補正予算(第1号)",
+      "number": "議第62号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議第61号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度一般会計補正予算(第4号)",
+      "number": "議第60号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度一般会計補正予算(第3号)",
+      "number": "議第57号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度一般会計補正予算(第2号)",
+      "number": "議第56号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和7(2025)年度一般会計補正予算(第23号)",
+      "number": "議第55号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "特別職の給与に関する条例の一部を改正する条例の制定について",
+      "number": "議第54号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "number": "議第53号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議第52号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議第51号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "職員の育児休業等に関する条例の一部を改正する条例の制定について",
+      "number": "議第50号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度一般会計補正予算(第1号)",
+      "number": "議第49号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和7(2025)年度産業団地事業特別会計補正予算(第2号)",
+      "number": "議第48号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和7(2025)年度一般会計補正予算(第22号)",
+      "number": "議第47号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "柏崎市過疎地域持続的発展計画の策定について",
+      "number": "議第46号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和7(2025)年度一般会計補正予算(第21号)",
+      "number": "議第45号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "海岸保全区域占用料等徴収条例の一部を改正する条例の制定について",
+      "number": "議第44号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "漁港管理条例の一部を改正する条例の制定について",
+      "number": "議第43号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "国民健康保険税条例の一部を改正する条例の制定について",
+      "number": "議第42号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "介護保険条例の一部を改正する条例の制定について",
+      "number": "議第41号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "特別職の職員で非常勤のものの報酬、費用弁償及び実費弁償に関する条例の一部を改正する条例の制定について",
+      "number": "議第40号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "会計年度任用職員の報酬等に関する条例の一部を改正する条例の制定について",
+      "number": "議第39号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "米山登山道大平口休憩施設設置及び管理に関する条例の制定について",
+      "number": "議第38号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "市立学校設置条例の一部を改正する条例の制定について",
+      "number": "議第37号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "消費生活センターの組織及び運営等に関する条例の一部を改正する条例の制定について",
+      "number": "議第36号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度下水道事業会計予算",
+      "number": "議第35号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度水道事業会計予算",
+      "number": "議第34号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度産業団地事業特別会計予算",
+      "number": "議第33号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度墓園事業特別会計予算",
+      "number": "議第32号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度土地取得事業特別会計予算",
+      "number": "議第31号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度介護保険特別会計予算",
+      "number": "議第30号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度後期高齢者医療特別会計予算",
+      "number": "議第29号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度国民健康保険事業特別会計予算",
+      "number": "議第28号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和8(2026)年度一般会計予算",
+      "number": "議第27号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議第26号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "手数料条例の一部を改正する条例の制定について",
+      "number": "議第24号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "診療所の使用料及び手数料条例の一部を改正する条例の制定について",
+      "number": "議第23号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "旅費に関する条例の一部を改正する条例の制定について",
+      "number": "議第22号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "number": "議第21号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議第20号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "国民健康保険条例の一部を改正する条例の制定について",
+      "number": "議第19号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "火災予防条例の一部を改正する条例の制定について",
+      "number": "議第18号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "税条例の一部を改正する条例の制定について",
+      "number": "議第17号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "印鑑条例及び行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例の一部を改正する条例の制定について",
+      "number": "議第16号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "行政手続条例の一部を改正する条例の制定について",
+      "number": "議第15号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和7(2025)年度下水道事業会計補正予算(第4号)",
+      "number": "議第14号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和7(2025)年度水道事業会計補正予算(第8号)",
+      "number": "議第13号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和7(2025)年度産業団地事業特別会計補正予算(第1号)",
+      "number": "議第12号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和7(2025)年度墓園事業特別会計補正予算(第1号)",
+      "number": "議第11号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和7(2025)年度土地取得事業特別会計補正予算(第1号)",
+      "number": "議第10号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和7(2025)年度介護保険特別会計補正予算(第3号)",
+      "number": "議第9号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和7(2025)年度後期高齢者医療特別会計補正予算(第3号)",
+      "number": "議第8号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和7(2025)年度国民健康保険事業特別会計補正予算(第4号)",
+      "number": "議第7号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和7(2025)年度一般会計補正予算(第20号)",
+      "number": "議第6号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和7(2025)年度下水道事業会計補正予算(第3号)",
+      "number": "議第5号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和7(2025)年度水道事業会計補正予算(第7号)",
+      "number": "議第4号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和7(2025)年度一般会計補正予算(第16号)",
+      "number": "議第3号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和7(2025)年度水道事業会計補正予算(第6号)",
+      "number": "議第2号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和7(2025)年度一般会計補正予算(第15号)",
+      "number": "議第1号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2026gian/47834.html"
+    },
+    {
+      "name": "令和7(2025)年度一般会計補正予算(第14号)",
+      "number": "議第136号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度一般会計補正予算(第13号)",
+      "number": "議第135号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "柏崎市、刈羽村及び出雲崎町の公の施設の相互利用に関する協定の一部を変更する協定の締結について",
+      "number": "議第132号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "柏崎市第六次総合計画基本構想及び前期基本計画の施策の体系の策定について",
+      "number": "議第124号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "自転車等駐車場設置及び管理に関する条例及び自転車等放置防止に関する条例の一部を改正する条例の制定について",
+      "number": "議第123号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "市立博物館設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "議第122号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "交流プラザ設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "議第121号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "公民館条例の一部を改正する条例の制定について",
+      "number": "議第120号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "市立児童クラブ設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "議第119号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "手数料条例の一部を改正する条例の制定について",
+      "number": "議第118号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "特別職の給与に関する条例の一部を改正する条例の制定について",
+      "number": "議第117号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "number": "議第116号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "議第115号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "市立保育所条例の一部を改正する条例の制定について",
+      "number": "議第114号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "火災予防条例の一部を改正する条例の制定について",
+      "number": "議第113号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度下水道事業会計補正予算(第2号)",
+      "number": "議第112号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度水道事業会計補正予算(第5号)",
+      "number": "議第111号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度介護保険特別会計補正予算(第2号)",
+      "number": "議第110号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度国民健康保険事業特別会計補正予算(第3号)",
+      "number": "議第109号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度一般会計補正予算(第12号)",
+      "number": "議第108号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度一般会計補正予算(第11号)",
+      "number": "議第107号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議第106号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議第105号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度一般会計補正予算(第10号)",
+      "number": "議第104号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度一般会計補正予算(第9号)",
+      "number": "議第103号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和6(2024)年度下水道事業会計未処分利益剰余金の処分について",
+      "number": "議第102号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和6(2024)年度水道事業会計未処分利益剰余金の処分について",
+      "number": "議第101号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議第100号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "都市公園条例の一部を改正する条例の制定について",
+      "number": "議第98号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "新潟県立柏崎アクアパーク管理条例の一部を改正する条例の制定について",
+      "number": "議第97号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "体育施設設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "議第96号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "産業文化会館設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "議第95号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "柏崎市議会議員及び柏崎市長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例の制定について",
+      "number": "議第94号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "有償運送の実施に関する条例の一部を改正する条例の制定について",
+      "number": "議第93号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "会計年度任用職員の報酬等に関する条例の一部を改正する条例の制定について",
+      "number": "議第92号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "農業集落排水処理施設条例の一部を改正する条例の制定について",
+      "number": "議第91号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "下水道条例の一部を改正する条例の制定について",
+      "number": "議第90号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "上水道事業給水条例の一部を改正する条例の制定について",
+      "number": "議第89号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "企業職員の給与の種類及び基準を定める条例の一部を改正する条例の制定について",
+      "number": "議第88号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "空家等の適正な管理に関する条例の一部を改正する条例の制定について",
+      "number": "議第87号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "火入れに関する条例の一部を改正する条例の制定について",
+      "number": "議第86号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "健康づくり推進会議設置条例の一部を改正する条例の制定について",
+      "number": "議第85号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "廃棄物の処理及び清掃に関する条例の一部を改正する条例の制定について",
+      "number": "議第84号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "印鑑条例及び行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例の制定について",
+      "number": "議第83号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度下水道事業会計補正予算(第1号)",
+      "number": "議第82号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度水道事業会計補正予算(第4号)",
+      "number": "議第81号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度介護保険特別会計補正予算(第1号)",
+      "number": "議第80号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議第79号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度国民健康保険事業特別会計補正予算(第2号)",
+      "number": "議第78号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度一般会計補正予算(第8号)",
+      "number": "議第77号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度水道事業会計補正予算(第2号)",
+      "number": "議第75号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度一般会計補正予算(第5号)",
+      "number": "議第74号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議第71号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "市道路線の廃止について",
+      "number": "議第70号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "駐車場設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "議第68号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "税条例の一部を改正する条例の制定について",
+      "number": "議第67号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "職員の勤務時間、休暇等に関する条例の一部を改正する条例の制定について",
+      "number": "議第66号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "職員の育児休業等に関する条例の一部を改正する条例の制定について",
+      "number": "議第65号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議第64号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議第63号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度一般会計補正予算(第4号)",
+      "number": "議第62号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度一般会計補正予算(第2号)",
+      "number": "議第53号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "柏崎市、刈羽村及び出雲崎町の公の施設の相互利用に関する協定の一部を変更する協定の締結について",
+      "number": "議第50号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "特別職の給与に関する条例の一部を改正する条例の制定について",
+      "number": "議第49号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "number": "議第48号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議第47号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度一般会計補正予算(第1号)",
+      "number": "議第45号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和6(2024)年度一般会計補正予算(第21号)",
+      "number": "議第44号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和6(2024)年度一般会計補正予算(第20号)",
+      "number": "議第43号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和6(2024)年度一般会計補正予算(第19号)",
+      "number": "議第42号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "市立博物館設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "議第41号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例の制定について",
+      "number": "議第40号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "旅費に関する条例の一部を改正する条例の制定について",
+      "number": "議第39号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "職員の特殊勤務手当に関する条例の一部を改正する条例の制定について",
+      "number": "議第38号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "企業職員の給与の種類及び基準を定める条例の一部を改正する条例の制定について",
+      "number": "議第37号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "会計年度任用職員の報酬等に関する条例の一部を改正する条例の制定について",
+      "number": "議第36号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "議第35号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "水道法施行条例及び学校教育法の一部を改正する法律の施行に伴う関係条例の整備に関する条例の一部を改正する条例の制定について",
+      "number": "議第34号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "市立学校設置条例の一部を改正する条例の制定について",
+      "number": "議第33号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について",
+      "number": "議第32号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "子ども・子育て会議設置条例の一部を改正する条例の制定について",
+      "number": "議第31号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "子どもの屋内遊び場設置及び管理に関する条例の制定について",
+      "number": "議第30号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "コツコツ貯筋体操センター設置及び管理に関する条例の制定について",
+      "number": "議第29号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "職員退職手当支給条例の一部を改正する条例の制定について",
+      "number": "議第28号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "職員の勤務時間、休暇等に関する条例の一部を改正する条例の制定について",
+      "number": "議第27号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度下水道事業会計予算",
+      "number": "議第26号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度水道事業会計予算",
+      "number": "議第25号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度産業団地事業特別会計予算",
+      "number": "議第24号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度墓園事業特別会計予算",
+      "number": "議第23号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度土地取得事業特別会計予算",
+      "number": "議第22号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度介護保険特別会計予算",
+      "number": "議第21号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度後期高齢者医療特別会計予算",
+      "number": "議第20号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度国民健康保険事業特別会計予算",
+      "number": "議第19号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和7(2025)年度一般会計予算",
+      "number": "議第18号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議第17号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "市道路線の廃止について",
+      "number": "議第16号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "鯨波産業団地整備基金条例の制定について",
+      "number": "議第14号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "体育施設設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "議第13号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "産業団地事業特別会計条例の制定について",
+      "number": "議第12号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "特別職の職員の退職手当支給条例の一部を改正する条例の制定について",
+      "number": "議第11号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議第10号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和6(2024)年度水道事業会計補正予算(第6号)",
+      "number": "議第9号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和6(2024)年度産業団地事業特別会計予算",
+      "number": "議第8号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和6(2024)年度介護保険特別会計補正予算(第3号)",
+      "number": "議第7号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和6(2024)年度後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議第6号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和6(2024)年度国民健康保険事業特別会計補正予算(第4号)",
+      "number": "議第5号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和6(2024)年度一般会計補正予算(第18号)",
+      "number": "議第4号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和6(2024)年度水道事業会計補正予算(第5号)",
+      "number": "議第2号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和6(2024)年度一般会計補正予算(第15号)",
+      "number": "議第1号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2025gian/44533.html"
+    },
+    {
+      "name": "令和6(2024)年度一般会計補正予算(第14号)",
+      "number": "議第116号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "特別職の給与に関する条例の一部を改正する条例の制定について",
+      "number": "議第115号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "number": "議第114号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度一般会計補正予算(第13号)",
+      "number": "議第113号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "市道路線の廃止について",
+      "number": "議第112号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "手数料条例の一部を改正する条例の制定について",
+      "number": "議第107号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "一般旅券収入証紙購買基金条例を廃止する条例の制定について",
+      "number": "議第106号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "議第105号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "市立保育所条例の一部を改正する条例の制定について",
+      "number": "議第104号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "市立児童クラブ設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "議第103号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "地域包括支援センターの包括的支援事業の実施に必要な基準を定める条例の一部を改正する条例の制定について",
+      "number": "議第102号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について",
+      "number": "議第101号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度下水道事業会計補正予算(第4号)",
+      "number": "議第100号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度水道事業会計補正予算(第4号)",
+      "number": "議第99号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度介護保険特別会計補正予算(第2号)",
+      "number": "議第98号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度国民健康保険事業特別会計補正予算(第3号)",
+      "number": "議第97号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度一般会計補正予算(第12号)",
+      "number": "議第96号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度一般会計補正予算(第10号)",
+      "number": "議第93号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度一般会計補正予算(第9号)",
+      "number": "議第92号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度一般会計補正予算(第8号)",
+      "number": "議第91号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和5(2023)年度下水道事業会計未処分利益剰余金の処分について",
+      "number": "議第88号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和5(2023)年度水道事業会計未処分利益剰余金の処分について",
+      "number": "議第87号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "露店管理条例の一部を改正する条例の制定について",
+      "number": "議第85号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "ふるさと体験村設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "議第84号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "会計年度任用職員の報酬等に関する条例の一部を改正する条例の制定について",
+      "number": "議第83号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "歯科保健推進会議設置条例の一部を改正する条例の制定について",
+      "number": "議第82号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "国民健康保険条例の一部を改正する条例の制定について",
+      "number": "議第81号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "コミュニティセンター設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "議第80号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度下水道事業会計補正予算(第3号)",
+      "number": "議第79号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度水道事業会計補正予算(第3号)",
+      "number": "議第78号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度介護保険特別会計補正予算(第1号)",
+      "number": "議第77号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度国民健康保険事業特別会計補正予算(第2号)",
+      "number": "議第76号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度一般会計補正予算(第7号)",
+      "number": "議第75号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度一般会計補正予算(第6号)",
+      "number": "議第74号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議第67号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "市道路線の廃止について",
+      "number": "議第66号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議第65号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "市立保育所条例の一部を改正する条例の制定について",
+      "number": "議第64号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度下水道事業会計補正予算(第2号)",
+      "number": "議第63号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議第62号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度一般会計補正予算(第5号)",
+      "number": "議第61号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "海岸保全区域占用料等徴収条例の一部を改正する条例の制定について",
+      "number": "議第55号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "漁港管理条例の一部を改正する条例の制定について",
+      "number": "議第54号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度一般会計補正予算(第4号)",
+      "number": "議第53号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "税条例の一部を改正する条例の制定について",
+      "number": "議第51号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度一般会計補正予算(第2号)",
+      "number": "議第50号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和5(2023)年度一般会計補正予算(第22号)",
+      "number": "議第49号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "障害者相談支援事業の委託料に係る消費税取扱いの誤りにより発生した損害に係る和解及び損害賠償額の決定について",
+      "number": "議第48号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "障害者相談支援事業の委託料に係る消費税取扱いの誤りにより発生した損害に係る和解及び損害賠償額の決定について",
+      "number": "議第47号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "障害者相談支援事業の委託料に係る消費税取扱いの誤りにより発生した損害に係る和解及び損害賠償額の決定について",
+      "number": "議第46号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度一般会計補正予算(第1号)",
+      "number": "議第45号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和5(2023)年度一般会計補正予算(第21号)",
+      "number": "議第44号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "西山町地区有償運送の実施に関する条例の一部を改正する条例の制定について",
+      "number": "議第43号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "空家等の適正な管理に関する条例の一部を改正する条例の制定について",
+      "number": "議第42号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "道路占用料徴収条例の一部を改正する条例の制定について",
+      "number": "議第41号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "都市公園条例の一部を改正する条例の制定について",
+      "number": "議第40号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "新潟県柏崎港公園管理に関する条例の一部を改正する条例の制定について",
+      "number": "議第39号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "製造業戦略的イノベーション推進基金条例の一部を改正する条例の制定について",
+      "number": "議第38号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "介護保険条例の一部を改正する条例の制定について",
+      "number": "議第37号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例の制定について",
+      "number": "議第36号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "行政財産使用料徴収条例の一部を改正する条例の制定について",
+      "number": "議第35号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "公営企業経営安定基金条例を廃止する条例の制定について",
+      "number": "議第34号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "会計年度任用職員の報酬等に関する条例の一部を改正する条例の制定について",
+      "number": "議第33号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "学校給食共同調理場設置条例の一部を改正する条例の制定について",
+      "number": "議第32号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "指定居宅介護支援等の事業の人員及び運営等に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議第31号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "指定介護予防支援等の事業の人員及び運営並びに指定介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準等を定める条例の一部を改正する条例の制定について",
+      "number": "議第30号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "指定地域密着型介護予防サービスに関する条例の一部を改正する条例の制定について",
+      "number": "議第29号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "指定地域密着型サービスに関する条例の一部を改正する条例の制定について",
+      "number": "議第28号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度下水道事業会計予算",
+      "number": "議第27号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度水道事業会計予算",
+      "number": "議第26号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度墓園事業特別会計予算",
+      "number": "議第25号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度土地取得事業特別会計予算",
+      "number": "議第24号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度介護保険特別会計予算",
+      "number": "議第23号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度後期高齢者医療特別会計予算",
+      "number": "議第22号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度国民健康保険事業特別会計予算",
+      "number": "議第21号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和6(2024)年度一般会計予算",
+      "number": "議第20号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議第19号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "市道路線の廃止について",
+      "number": "議第18号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "税条例の一部を改正する条例の制定について",
+      "number": "議第17号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "手数料条例の一部を改正する条例の制定について",
+      "number": "議第16号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "企業振興条例の一部を改正する条例の制定について",
+      "number": "議第15号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議第14号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "議第13号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "西山町産業会館設置及び管理に関する条例を廃止する条例の制定について",
+      "number": "議第12号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例の制定について",
+      "number": "議第11号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "昭和天皇の崩御に伴う新潟県柏崎市職員の懲戒免除及び新潟県柏崎市職員の賠償責任に基づく債務の免除に関する条例を廃止する条例の制定について",
+      "number": "議第10号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "副市長定数条例の一部を改正する条例の制定について",
+      "number": "議第9号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和5(2023)年度下水道事業会計補正予算(第4号)",
+      "number": "議第8号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和5(2023)年度水道事業会計補正予算(第5号)",
+      "number": "議第7号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和5(2023)年度水道事業会計補正予算(第4号)",
+      "number": "議第6号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和5(2023)年度介護保険特別会計補正予算(第3号)",
+      "number": "議第5号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和5(2023)年度後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議第4号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和5(2023)年度国民健康保険事業特別会計補正予算(第5号)",
+      "number": "議第3号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和5(2023)年度一般会計補正予算(第20号)",
+      "number": "議第2号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    },
+    {
+      "name": "令和5(2023)年度一般会計補正予算(第18号)",
+      "number": "議第1号",
+      "source": "https://www.city.kashiwazaki.lg.jp/shigikai/kaigikekka/gian_shingikekka/2024gian/39454.html"
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "code": "16205",
+  "name": "氷見市",
+  "url": "https://www.city.himi.toyama.jp/gyosei/shisei/shigikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年12月定例会 2026.12定例会(PDFファイル:226.5KB)",
+      "url": "https://www.city.himi.toyama.jp/material/files/group/36/202612giketukekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年9月定例会 2026.09定例会(PDFファイル:286.6KB)",
+      "url": "https://www.city.himi.toyama.jp/material/files/group/36/202609giketukekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年6月定例会 2026.06定例会(PDFファイル:191.6KB)",
+      "url": "https://www.city.himi.toyama.jp/material/files/group/36/202606giketukekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年3月定例会 2026.03定例会(PDFファイル:208.6KB)",
+      "url": "https://www.city.himi.toyama.jp/material/files/group/36/202603giketukekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年12月定例会 2025.12定例会(PDFファイル:231.3KB)",
+      "url": "https://www.city.himi.toyama.jp/material/files/group/36/202512giketukekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年9月定例会 2025.09定例会(PDFファイル:194.8KB)",
+      "url": "https://www.city.himi.toyama.jp/material/files/group/36/202509giketukekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年9月4日提出議案 2024.09定例会(PDFファイル:127.8KB)",
+      "url": "https://www.city.himi.toyama.jp/material/files/group/36/202409giketukekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年9月4日提出議案 2024.12定例会(PDFファイル:72.2KB)",
+      "url": "https://www.city.himi.toyama.jp/material/files/group/36/202412giketukekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年12月定例会 2023.12定例会(PDFファイル:138.5KB)",
+      "url": "https://www.city.himi.toyama.jp/material/files/group/36/giketsukekka_20231219.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年9月定例会 2023.09定例会(PDFファイル:122.9KB)",
+      "url": "https://www.city.himi.toyama.jp/material/files/group/36/giketsukekka_20230920.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年12月定例会 2022.12定例会(PDFファイル:129.5KB)",
+      "url": "https://www.city.himi.toyama.jp/material/files/group/36/giketsukekka_02212.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8年度氷見市一般会計補正予算(第6号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202612giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度氷見市水道事業会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202612giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度氷見市下水道事業会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202612giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度氷見市国民健康保険特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202612giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度氷見市介護保険特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202612giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度氷見市一般会計補正予算(第7号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202612giketukekka.pdf"
+    },
+    {
+      "name": "下水道事業会計補正予算(第3号)",
+      "number": "59",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202609giketukekka.pdf"
+    },
+    {
+      "name": "水道事業会計補正予算(第2号)",
+      "number": "58",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202609giketukekka.pdf"
+    },
+    {
+      "name": "一般会計補正予算(第4号)",
+      "number": "57",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202609giketukekka.pdf"
+    },
+    {
+      "name": "下水道事業会計補正予算(第2号)",
+      "number": "52",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202609giketukekka.pdf"
+    },
+    {
+      "name": "水道事業会計補正予算(第1号)",
+      "number": "50",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202609giketukekka.pdf"
+    },
+    {
+      "name": "一般会計補正予算(第3号)",
+      "number": "49",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202609giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度氷見市一般会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202609giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度氷見市水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202609giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度氷見市下水道事業会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202609giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度氷見市国民健康保険特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202609giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度氷見市介護保険特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202609giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度氷見市一般会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202609giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度氷見市水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202609giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度氷見市下水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202609giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度氷見市一般会計補正予算(第5号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202609giketukekka.pdf"
+    },
+    {
+      "name": "氷見市国民健康保険税条例の一部改正について",
+      "number": "議案第33号",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202606giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度氷見市一般会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202606giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度氷見市下水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202606giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度氷見市一般会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202606giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度氷見市一般会計予算",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202603giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度氷見市水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202603giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度氷見市下水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202603giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度氷見市国民健康保険特別会計予算",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202603giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度氷見市介護保険特別会計予算",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202603giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度氷見市一般会計補正予算(第7号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202603giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度氷見市水道事業会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202603giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度氷見市下水道事業会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202603giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度氷見市国民健康保険特別会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202603giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度氷見市介護保険特別会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202603giketukekka.pdf"
+    },
+    {
+      "name": "氷見市監査委員の選任について",
+      "number": "議案第94号",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202512giketukekka.pdf"
+    },
+    {
+      "name": "氷見市国民健康保険税条例の一部改正について",
+      "number": "議案第71号",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202512giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度氷見市一般会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202512giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度氷見市水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202512giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度氷見市下水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202512giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度氷見市国民健康保険特別会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202512giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度氷見市介護保険特別会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202512giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度氷見市一般会計補正予算(第5号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202512giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度氷見市一般会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202509giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度氷見市水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202509giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度氷見市下水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202509giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度氷見市国民健康保険特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202509giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度氷見市介護保険特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202509giketukekka.pdf"
+    },
+    {
+      "name": "氷見市職員の特殊勤務手当に関する条例の一部改正について",
+      "number": "議案第56号",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202409giketukekka.pdf"
+    },
+    {
+      "name": "令和6年度氷見市一般会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202409giketukekka.pdf"
+    },
+    {
+      "name": "令和6年度氷見市水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202409giketukekka.pdf"
+    },
+    {
+      "name": "令和6年度氷見市下水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202409giketukekka.pdf"
+    },
+    {
+      "name": "令和6年度氷見市国民健康保険特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202409giketukekka.pdf"
+    },
+    {
+      "name": "令和6年度氷見市介護保険特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202409giketukekka.pdf"
+    },
+    {
+      "name": "令和6年度氷見市一般会計補正予算(第6号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202412giketukekka.pdf"
+    },
+    {
+      "name": "令和6年度氷見市水道事業会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202412giketukekka.pdf"
+    },
+    {
+      "name": "令和6年度氷見市下水道事業会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202412giketukekka.pdf"
+    },
+    {
+      "name": "令和6年度氷見市国民健康保険特別会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202412giketukekka.pdf"
+    },
+    {
+      "name": "令和6年度氷見市介護保険特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202412giketukekka.pdf"
+    },
+    {
+      "name": "令和6年度氷見市一般会計補正予算(第7号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202412giketukekka.pdf"
+    },
+    {
+      "name": "令和6年度氷見市水道事業会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202412giketukekka.pdf"
+    },
+    {
+      "name": "令和6年度氷見市下水道事業会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202412giketukekka.pdf"
+    },
+    {
+      "name": "令和6年度氷見市国民健康保険特別会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202412giketukekka.pdf"
+    },
+    {
+      "name": "令和6年度氷見市介護保険特別会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/202412giketukekka.pdf"
+    },
+    {
+      "name": "氷見市監査委員の選任について",
+      "number": "議案第76号",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/giketsukekka_20231219.pdf"
+    },
+    {
+      "name": "令和5年度氷見市一般会計補正予算(第5号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/giketsukekka_20231219.pdf"
+    },
+    {
+      "name": "令和5年度氷見市水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/giketsukekka_20231219.pdf"
+    },
+    {
+      "name": "令和5年度氷見市下水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/giketsukekka_20231219.pdf"
+    },
+    {
+      "name": "令和5年度氷見市国民健康保険特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/giketsukekka_20231219.pdf"
+    },
+    {
+      "name": "令和5年度氷見市介護保険特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/giketsukekka_20231219.pdf"
+    },
+    {
+      "name": "令和5年度氷見市一般会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/giketsukekka_20230920.pdf"
+    },
+    {
+      "name": "令和5年度氷見市水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/giketsukekka_20230920.pdf"
+    },
+    {
+      "name": "令和5年度氷見市下水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/giketsukekka_20230920.pdf"
+    },
+    {
+      "name": "令和5年度氷見市国民健康保険特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/giketsukekka_20230920.pdf"
+    },
+    {
+      "name": "令和5年度氷見市介護保険特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/giketsukekka_20230920.pdf"
+    },
+    {
+      "name": "財産の減額譲渡について",
+      "number": "議案第79号",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/giketsukekka_02212.pdf"
+    },
+    {
+      "name": "令和4年度氷見市一般会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/giketsukekka_02212.pdf"
+    },
+    {
+      "name": "令和4年度氷見市水道事業会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/giketsukekka_02212.pdf"
+    },
+    {
+      "name": "令和4年度氷見市下水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/giketsukekka_02212.pdf"
+    },
+    {
+      "name": "令和4年度氷見市国民健康保険特別会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/giketsukekka_02212.pdf"
+    },
+    {
+      "name": "令和4年度氷見市介護保険特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/giketsukekka_02212.pdf"
+    },
+    {
+      "name": "令和4年度氷見市一般会計補正予算(第5号)",
+      "number": "",
+      "source": "https://www.city.himi.toyama.jp/material/files/group/36/giketsukekka_02212.pdf"
+    }
+  ]
+}

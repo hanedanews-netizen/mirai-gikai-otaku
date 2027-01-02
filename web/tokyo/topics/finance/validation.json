@@ -1,0 +1,33 @@
+{
+  "verifiedAt": "2026-12-30T05:37:49+09:00",
+  "years": [
+    "2023",
+    "2024"
+  ],
+  "councils": 1788,
+  "counts": {
+    "都道府県": 47,
+    "市": 792,
+    "特別区": 23,
+    "町": 743,
+    "村": 183
+  },
+  "sourceCount": 12,
+  "retrievedAtCount": 12,
+  "matchedExpenseSums": 3576,
+  "prefectureTotalsCrossChecked": 94,
+  "units": {
+    "fee": "千円",
+    "total": "千円",
+    "population": "人"
+  },
+  "missingPopulationPerYear": {
+    "2023": 47,
+    "2024": 47
+  },
+  "populationNote": "都道府県は概況の対象外。人口と人口セルはnull。",
+  "sha256": {
+    "finance.json": "ce7c4ef982abfbb731b0304a9619a360bda1419f3d160f4def85ab145959d094",
+    "sources.json": "71646812ed9525f1267aa49337b0e29e51577ef42c1d81374c6c13286e881a2e"
+  }
+}

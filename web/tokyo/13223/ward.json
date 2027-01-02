@@ -1,0 +1,4471 @@
+{
+  "code": "13223",
+  "name": "武蔵村山市",
+  "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年第4回定例会議決結果",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第3回定例会議決結果",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022506.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第2回定例会議決結果",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022228.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回定例会議決結果",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "令和8年議会だより",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/dayori/1021905.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第4回定例会議決結果",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第3回定例会議決結果",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021569.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回定例会議決結果",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021367.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回定例会議決結果",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回臨時会議決結果",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020985.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年議会だより",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/dayori/1020901.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第4回定例会議決結果",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020654.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第3回定例会議決結果",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020550.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第2回定例会議決結果",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020107.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回定例会議決結果",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年議会だより",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/dayori/1019928.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第4回定例会議決結果",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第3回定例会議決結果",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019040.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第2回定例会議決結果",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1018655.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回定例会議決結果",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回臨時会議決結果",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1018566.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年議会だより",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/dayori/1017369.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会議決結果",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017015.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第3回定例会議決結果",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1016311.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第2回定例会議決結果",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014860.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回定例会議決結果",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年議会だより",
+      "url": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/dayori/1014511.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    }
+  ],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "第98号",
+      "name": "主要市道第6号線雨水管布設工事の請負契約の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "第97号",
+      "name": "市道路線の廃止について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "第96号",
+      "name": "市道路線の一部廃止について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "第95号",
+      "name": "武蔵村山市民総合センター精神障害者地域活動支援センターの指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "第94号",
+      "name": "令和8年度武蔵村山市下水道事業会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "第93号",
+      "name": "令和8年度武蔵村山市後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "第92号",
+      "name": "令和8年度武蔵村山市都市核地区土地区画整理事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "第91号",
+      "name": "令和8年度武蔵村山市介護保険特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "第90号",
+      "name": "令和8年度武蔵村山市国民健康保険事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "第89号",
+      "name": "令和8年度武蔵村山市一般会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "第88号",
+      "name": "武蔵村山市下水道条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "第87号",
+      "name": "武蔵村山市児童遊園条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "第86号",
+      "name": "武蔵村山市家庭的保育事業等及び乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "第85号",
+      "name": "武蔵村山市都市計画税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "第84号",
+      "name": "武蔵村山市議会議員の議員報酬、費用弁償等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "第83号",
+      "name": "武蔵村山市常勤の特別職の職員の給与及び旅費に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "第82号",
+      "name": "武蔵村山市職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "第81号",
+      "name": "武蔵村山市印鑑条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "第80号",
+      "name": "武蔵村山市指定管理施設管理基金条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "第79号",
+      "name": "武蔵村山市職員の公益的法人等への派遣等に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "議提第11号",
+      "name": "米国産生食用ジャガイモの輸入解禁中止を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "議提第10号",
+      "name": "非核三原則の堅持と見直しの中止を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "議提第9号",
+      "name": "衆議院の比例定数削減に反対する意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "議提第8号",
+      "name": "国民健康保険税の負担軽減を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "委提第5号",
+      "name": "武蔵村山市議会会議規則の一部を改正する規則",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議決結果",
+      "number": "委提第4号",
+      "name": "武蔵村山市議会の個人情報の保護に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022797.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "第76号",
+      "name": "武蔵村山市立学校給食センター解体工事の請負契約について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022506.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "第75号",
+      "name": "武蔵村山市立中久保図書館空調設備室外機盗難被害に関する和解について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022506.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "第74号",
+      "name": "市道路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022506.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "第73号",
+      "name": "令和8年度武蔵村山市下水道事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022506.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "第72号",
+      "name": "令和8年度武蔵村山市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022506.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "第71号",
+      "name": "令和8年度武蔵村山市介護保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022506.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "第70号",
+      "name": "令和8年度武蔵村山市国民健康保険事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022506.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "第69号",
+      "name": "令和8年度武蔵村山市一般会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022506.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "第68号",
+      "name": "武蔵村山市下水道事業の設置等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022506.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "第67号",
+      "name": "武蔵村山市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022506.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "第66号",
+      "name": "武蔵村山市長等の損害賠償責任の一部免責に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022506.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "議提第7号",
+      "name": "東京アプリ生活応援事業の改善を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022506.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "議提第6号",
+      "name": "2027年度介護保険制度改正に関する意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022506.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "議提第5号",
+      "name": "ICC赤根所長らへの米国制裁に抗議・撤回を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022506.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議決結果",
+      "number": "委提第3号",
+      "name": "決算特別委員会の設置について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022506.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "第46号",
+      "name": "主要市道第6号線雨水管布設工事の請負契約について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022228.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "第45号",
+      "name": "市道路線の一部廃止について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022228.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "第44号",
+      "name": "市道路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022228.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "第43号",
+      "name": "市道路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022228.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "第42号",
+      "name": "令和8年度武蔵村山市下水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022228.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "第41号",
+      "name": "令和8年度武蔵村山市一般会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022228.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "第40号",
+      "name": "武蔵村山市家庭的保育事業等及び乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022228.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "第39号",
+      "name": "武蔵村山市特定教育・保育施設、特定地域型保育事業及び特定乳児等通園支援事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022228.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "第38号",
+      "name": "武蔵村山市税賦課徴収条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022228.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "第37号",
+      "name": "武蔵村山市非常勤の特別職の職員の報酬及び費用弁償に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022228.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "議提第4号",
+      "name": "武器輸出の全面解禁について憲法の平和主義に基づく厳格な運用を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022228.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "議提第3号",
+      "name": "物価高騰・資材不足から暮らしと営業を守るための緊急対策を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022228.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議決結果",
+      "number": "議提第2号",
+      "name": "皇室の伝統に基づく安定的皇位継承の国会論議促進を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1022228.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第32号",
+      "name": "令和8年度武蔵村山市一般会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第31号",
+      "name": "令和7年度武蔵村山市一般会計補正予算(第9号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第30号",
+      "name": "村山学園第二中学校校舎外装改修工事の請負契約の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第29号",
+      "name": "東京都後期高齢者医療広域連合規約の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第28号",
+      "name": "温泉施設設備等改修工事の請負契約の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第27号",
+      "name": "令和7年度武蔵村山市下水道事業会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第26号",
+      "name": "令和7年度武蔵村山市後期高齢者医療特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第25号",
+      "name": "令和7年度武蔵村山市都市核地区土地区画整理事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第24号",
+      "name": "令和7年度武蔵村山市介護保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第23号",
+      "name": "令和7年度武蔵村山市国民健康保険事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第22号",
+      "name": "令和7年度武蔵村山市一般会計補正予算(第8号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第21号",
+      "name": "武蔵村山市介護保険条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第20号",
+      "name": "武蔵村山市国民健康保険税賦課徴収条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第19号",
+      "name": "武蔵村山市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第18号",
+      "name": "武蔵村山市体育施設設置条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第17号",
+      "name": "武蔵村山市財政事情の作成および公表に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第16号",
+      "name": "武蔵村山市税賦課徴収条例及び武蔵村山市後期高齢者医療に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第15号",
+      "name": "武蔵村山市多摩都市モノレール基金条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第14号",
+      "name": "武蔵村山市職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第13号",
+      "name": "武蔵村山市非常勤の特別職の職員の報酬及び費用弁償に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第12号",
+      "name": "武蔵村山市職員の旅費に関する条例等の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第11号",
+      "name": "武蔵村山市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第10号",
+      "name": "武蔵村山市職員定数条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第9号",
+      "name": "武蔵村山市国民保護協議会条例等の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第8号",
+      "name": "武蔵村山市行政手続条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第7号",
+      "name": "令和8年度武蔵村山市下水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第6号",
+      "name": "令和8年度武蔵村山市後期高齢者医療特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第5号",
+      "name": "令和8年度武蔵村山市都市核地区土地区画整理事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第4号",
+      "name": "令和8年度武蔵村山市介護保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第3号",
+      "name": "令和8年度武蔵村山市国民健康保険事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第2号",
+      "name": "令和8年度武蔵村山市一般会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第2号",
+      "name": "予算特別委員会の設置について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第1号",
+      "name": "武蔵村山市議会委員会条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議決結果",
+      "number": "第1号",
+      "name": "非核三原則の堅持を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021877.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "第93号",
+      "name": "温泉施設設備等改修工事の請負契約の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "第92号",
+      "name": "令和7年度武蔵村山市一般会計補正予算(第6号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "第91号",
+      "name": "市道路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "第90号",
+      "name": "武蔵村山市立のぞみ福祉園の指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "第89号",
+      "name": "令和7年度武蔵村山市後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "第88号",
+      "name": "令和7年度武蔵村山市都市核地区土地区画整理事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "第87号",
+      "name": "令和7年度武蔵村山市介護保険特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "第86号",
+      "name": "令和7年度武蔵村山市国民健康保険事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "第85号",
+      "name": "令和7年度武蔵村山市一般会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "第84号",
+      "name": "武蔵村山市児童遊園条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "第83号",
+      "name": "武蔵村山市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "第82号",
+      "name": "武蔵村山市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "第81号",
+      "name": "武蔵村山市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "第80号",
+      "name": "武蔵村山市地域運動場等設置条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "第79号",
+      "name": "武蔵村山市議会議員の議員報酬、費用弁償等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "第78号",
+      "name": "武蔵村山市常勤の特別職の職員の給与及び旅費に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "第77号",
+      "name": "武蔵村山市職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "第76号",
+      "name": "武蔵村山市議会議員及び武蔵村山市長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "第75号",
+      "name": "武蔵村山市行政手続における特定の個人を識別するための番号の利用等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "第74号",
+      "name": "武蔵村山市組織条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "第8号",
+      "name": "OTC類似薬の保険適用除外について慎重に審議することを求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "第7号",
+      "name": "速やかな生活保護費減額分の支給及び利用者への謝罪を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議決結果",
+      "number": "第5号",
+      "name": "交通対策特別委員会の名称及び調査事項の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021719.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "第70号",
+      "name": "市道路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021569.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "第69号",
+      "name": "書かない窓口用パーソナルコンピュータ等の買入れについて",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021569.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "第68号",
+      "name": "令和7年度武蔵村山市下水道事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021569.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "第67号",
+      "name": "令和7年度武蔵村山市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021569.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "第66号",
+      "name": "令和7年度武蔵村山市介護保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021569.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "第65号",
+      "name": "令和7年度武蔵村山市一般会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021569.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "第64号",
+      "name": "武蔵村山市下水道条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021569.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "第63号",
+      "name": "武蔵村山市子どもの医療費の助成に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021569.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "第62号",
+      "name": "武蔵村山市ひとり親家庭等医療費助成に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021569.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "第61号",
+      "name": "武蔵村山市立のぞみ福祉園設置条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021569.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "第60号",
+      "name": "武蔵村山市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021569.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "第59号",
+      "name": "武蔵村山市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021569.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "第58号",
+      "name": "武蔵村山市民総合センター設置条例及び武蔵村山市立緑が丘高齢者サービスセンター設置条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021569.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "第57号",
+      "name": "武蔵村山市職員の育児休業等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021569.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "第56号",
+      "name": "武蔵村山市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021569.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "第6号",
+      "name": "「東京都高齢者聞こえのコミュニケーション事業」のさらなる充実を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021569.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "第5号",
+      "name": "国民健康保険税に対する国庫負担の増額を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021569.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "第4号",
+      "name": "決算特別委員会の設置について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021569.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議決結果",
+      "number": "第4号",
+      "name": "低所得世帯のエアコン購入補助拡充や電気代補助等を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021569.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議決結果",
+      "number": "第47号",
+      "name": "温泉施設設備等改修工事の請負契約の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021367.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議決結果",
+      "number": "第46号",
+      "name": "令和7年度武蔵村山市下水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021367.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議決結果",
+      "number": "第45号",
+      "name": "令和7年度武蔵村山市一般会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021367.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議決結果",
+      "number": "第44号",
+      "name": "武蔵村山市地区計画区域内の建築物の制限に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021367.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議決結果",
+      "number": "第43号",
+      "name": "武蔵村山市児童遊園条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021367.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議決結果",
+      "number": "第42号",
+      "name": "武蔵村山市子ども・子育て会議条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021367.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議決結果",
+      "number": "第41号",
+      "name": "武蔵村山市子どものための教育・保育給付に係る利用者負担金に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021367.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議決結果",
+      "number": "第40号",
+      "name": "武蔵村山市税賦課徴収条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021367.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議決結果",
+      "number": "第39号",
+      "name": "武蔵村山市行政手続における特定の個人を識別するための番号の利用等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021367.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議決結果",
+      "number": "第38号",
+      "name": "武蔵村山市防災食育センター備品整備基金条例を廃止する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1021367.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回臨時会議決結果",
+      "number": "第36号",
+      "name": "令和7年度武蔵村山市一般会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020985.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回臨時会議決結果",
+      "number": "第35号",
+      "name": "武蔵村山市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020985.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第31号",
+      "name": "立川都市計画事業武蔵村山都市核土地区画整理事業の委託契約の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第30号",
+      "name": "令和7年度武蔵村山市一般会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第29号",
+      "name": "令和6年度武蔵村山市一般会計補正予算(第9号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第27号",
+      "name": "武蔵村山市税賦課徴収条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第26号",
+      "name": "市道路線の一部廃止について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第25号",
+      "name": "温泉施設設備等改修工事の請負契約について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第24号",
+      "name": "令和6年度武蔵村山市下水道事業会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第23号",
+      "name": "令和6年度武蔵村山市後期高齢者医療特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第22号",
+      "name": "令和6年度武蔵村山市都市核地区土地区画整理事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第21号",
+      "name": "令和6年度武蔵村山市介護保険特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第20号",
+      "name": "令和6年度武蔵村山市国民健康保険事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第19号",
+      "name": "令和6年度武蔵村山市一般会計補正予算(第8号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第18号",
+      "name": "武蔵村山市国民健康保険税賦課徴収条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第17号",
+      "name": "武蔵村山市児童遊園条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第16号",
+      "name": "武蔵村山市立学習等供用施設設置条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第15号",
+      "name": "武蔵村山市税賦課徴収条例及び武蔵村山市行政手続における特定の個人を識別するための番号の利用等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第14号",
+      "name": "武蔵村山市職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第13号",
+      "name": "武蔵村山市職員の旅費に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第12号",
+      "name": "武蔵村山市常勤の特別職の職員の給与及び旅費に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第11号",
+      "name": "武蔵村山市職員の育児休業等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第10号",
+      "name": "武蔵村山市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第9号",
+      "name": "武蔵村山市行政改革推進委員会条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第8号",
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第7号",
+      "name": "令和7年度武蔵村山市下水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第6号",
+      "name": "令和7年度武蔵村山市後期高齢者医療特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第5号",
+      "name": "令和7年度武蔵村山市都市核地区土地区画整理事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第4号",
+      "name": "令和7年度武蔵村山市介護保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第3号",
+      "name": "令和7年度武蔵村山市国民健康保険事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第3号",
+      "name": "予算特別委員会の設置について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第3号",
+      "name": "選択的夫婦別姓制度の早期実現を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第2号",
+      "name": "令和7年度武蔵村山市一般会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第2号",
+      "name": "武蔵村山市議会会議規則の一部を改正する規則",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第2号",
+      "name": "受験生を狙った痴漢の加害防止と被害救済の強化を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第1号",
+      "name": "武蔵村山市議会の個人情報の保護に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議決結果",
+      "number": "第1号",
+      "name": "地域公共交通への財政支援強化等を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020795.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "第84号",
+      "name": "武蔵村山市立温泉施設の指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020654.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "第83号",
+      "name": "令和6年度武蔵村山市一般会計補正予算(第6号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020654.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "第82号",
+      "name": "令和6年度武蔵村山市下水道事業会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020654.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "第81号",
+      "name": "令和6年度武蔵村山市後期高齢者医療特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020654.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "第80号",
+      "name": "令和6年度武蔵村山市都市核地区土地区画整理事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020654.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "第79号",
+      "name": "令和6年度武蔵村山市介護保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020654.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "第78号",
+      "name": "令和6年度武蔵村山市国民健康保険事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020654.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "第77号",
+      "name": "令和6年度武蔵村山市一般会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020654.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "第76号",
+      "name": "武蔵村山市地域包括支援センターにおける包括的支援事業の実施に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020654.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "第75号",
+      "name": "武蔵村山市議会議員の議員報酬、費用弁償等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020654.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "第74号",
+      "name": "武蔵村山市常勤の特別職の職員の給与及び旅費に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020654.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "第73号",
+      "name": "武蔵村山市職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020654.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "第72号",
+      "name": "武蔵村山市行政手続における特定の個人を識別するための番号の利用等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020654.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "第14号",
+      "name": "女性差別撤廃条約選択議定の速やかな批准を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020654.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議決結果",
+      "number": "第13号",
+      "name": "教職員定数増と教職員の長時間労働の改善を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020654.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "第69号",
+      "name": "令和6年度武蔵村山市下水道事業会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020550.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "第68号",
+      "name": "令和6年度武蔵村山市後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020550.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "第67号",
+      "name": "令和6年度武蔵村山市介護保険特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020550.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "第66号",
+      "name": "令和6年度武蔵村山市一般会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020550.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "第65号",
+      "name": "武蔵村山市下水道条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020550.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "第64号",
+      "name": "武蔵村山市まちづくり条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020550.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "第63号",
+      "name": "武蔵村山市国民健康保険条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020550.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "第62号",
+      "name": "武蔵村山市立温泉施設設置条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020550.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "第61号",
+      "name": "武蔵村山市行政手続における特定の個人を識別するための番号の利用等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020550.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "第60号",
+      "name": "武蔵村山市防災食育センター設置条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020550.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "第12号",
+      "name": "在日米兵による性犯罪の根絶を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020550.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "第11号",
+      "name": "米不足への対応を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020550.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "第10号",
+      "name": "多摩都市モノレールのシルバーパス適用を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020550.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "第9号",
+      "name": "訪問介護の基本報酬引き下げの早急な見直し等を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020550.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議決結果",
+      "number": "第3号",
+      "name": "決算特別委員会の設置について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020550.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "第52号",
+      "name": "(仮称)武蔵村山市防災食育センター給食用食器・食缶等の買入れについて",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020107.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "第51号",
+      "name": "令和6年度武蔵村山市下水道事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020107.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "第50号",
+      "name": "令和6年度武蔵村山市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020107.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "第49号",
+      "name": "令和6年度武蔵村山市介護保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020107.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "第48号",
+      "name": "令和6年度武蔵村山市一般会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020107.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "第47号",
+      "name": "武蔵村山市児童遊園条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020107.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "第46号",
+      "name": "武蔵村山市都市計画税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020107.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "第45号",
+      "name": "武蔵村山市税賦課徴収条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020107.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "第44号",
+      "name": "武蔵村山市地域公共交通協議会条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020107.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "第8号",
+      "name": "現行の健康保険証とマイナ保険証の両立を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020107.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "第7号",
+      "name": "機能性表示食品の見直しを求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020107.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "第6号",
+      "name": "大阪・関西万博に関する意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020107.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議決結果",
+      "number": "第5号",
+      "name": "国連憲章と国際人道法の遵守を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1020107.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第36号",
+      "name": "令和6年度武蔵村山市下水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第35号",
+      "name": "令和6年度武蔵村山市一般会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第34号",
+      "name": "令和5年度武蔵村山市下水道事業会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第33号",
+      "name": "令和5年度武蔵村山市一般会計補正予算(第11号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第32号",
+      "name": "東京都後期高齢者医療広域連合規約の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第31号",
+      "name": "附帯控訴の提起について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第30号",
+      "name": "市道路線の廃止について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第29号",
+      "name": "市道路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第28号",
+      "name": "市道路線の廃止について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第27号",
+      "name": "市道路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第26号",
+      "name": "令和5年度武蔵村山市下水道事業会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第25号",
+      "name": "令和5年度武蔵村山市後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第24号",
+      "name": "令和5年度武蔵村山市都市核地区土地区画整理事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第23号",
+      "name": "令和5年度武蔵村山市介護保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第22号",
+      "name": "令和5年度武蔵村山市国民健康保険事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第21号",
+      "name": "令和5年度武蔵村山市一般会計補正予算(第10号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第20号",
+      "name": "武蔵村山市地区計画区域内の建築物の制限に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第19号",
+      "name": "指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令の施行に伴う関係条例の整理に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第18号",
+      "name": "武蔵村山市介護保険条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第17号",
+      "name": "武蔵村山市国民健康保険税賦課徴収条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第16号",
+      "name": "武蔵村山市子どもの医療費の助成に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第15号",
+      "name": "武蔵村山市敬老金支給に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第14号",
+      "name": "武蔵村山市児童遊園条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第13号",
+      "name": "武蔵村山市子ども・子育て会議条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第12号",
+      "name": "武蔵村山市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第11号",
+      "name": "武蔵村山市事務手数料条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第10号",
+      "name": "武蔵村山市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第9号",
+      "name": "武蔵村山市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第8号",
+      "name": "令和6年度武蔵村山市下水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第7号",
+      "name": "令和6年度武蔵村山市後期高齢者医療特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第6号",
+      "name": "令和6年度武蔵村山市都市核地区土地区画整理事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第5号",
+      "name": "令和6年度武蔵村山市介護保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第4号",
+      "name": "令和6年度武蔵村山市国民健康保険事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第4号",
+      "name": "CV-22オスプレイの墜落事故原因及び配備撤回を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第3号",
+      "name": "令和6年度武蔵村山市一般会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第3号",
+      "name": "裏金事件の解明と企業・団体献金の禁止を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第2号",
+      "name": "学校給食費の無償化に全額公費負担を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第2号",
+      "name": "PFASによる汚染の原因究明と対策等を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第1号",
+      "name": "予算特別委員会の設置について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議決結果",
+      "number": "第1号",
+      "name": "ラファへの総攻撃の中止と恒久的停戦を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019871.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第95号",
+      "name": "令和5年度武蔵村山市一般会計補正予算(第8号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第94号",
+      "name": "武蔵村山市国民健康保険税賦課徴収条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第93号",
+      "name": "令和5年度武蔵村山市一般会計補正予算(第7号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第92号",
+      "name": "市道路線の廃止について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第91号",
+      "name": "武蔵村山市立緑が丘高齢者サービスセンター地域包括支援センターの指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第90号",
+      "name": "武蔵村山市立緑が丘高齢者サービスセンター高齢者在宅サービスセンターの指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第89号",
+      "name": "武蔵村山市立緑が丘ふれあいセンターの指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第88号",
+      "name": "武蔵村山市民総合センターボランティア・市民活動センターの指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第87号",
+      "name": "武蔵村山市民総合センター障害者地域自立生活支援センターの指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第86号",
+      "name": "武蔵村山市民総合センター身体障害者福祉センターの指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第85号",
+      "name": "武蔵村山市民総合センター地域包括支援センターの指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第84号",
+      "name": "(仮称)武蔵村山市防災食育センター整備工事(電気設備工事)の請負契約の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第83号",
+      "name": "(仮称)武蔵村山市防災食育センター整備工事(機械設備工事)の請負契約の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第82号",
+      "name": "(仮称)武蔵村山市防災食育センター整備工事(建築・昇降機・解体工事)の請負契約の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第81号",
+      "name": "令和5年度武蔵村山市下水道事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第80号",
+      "name": "令和5年度武蔵村山市介護保険特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第79号",
+      "name": "令和5年度武蔵村山市国民健康保険事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第78号",
+      "name": "令和5年度武蔵村山市一般会計補正予算(第6号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第77号",
+      "name": "武蔵村山市民総合センター設置条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第76号",
+      "name": "武蔵村山市都市計画税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第75号",
+      "name": "武蔵村山市職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第74号",
+      "name": "武蔵村山市常勤の特別職の職員の給与及び旅費に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第13号",
+      "name": "企業・団体献金制度の見直しを求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議決結果",
+      "number": "第5号",
+      "name": "武力紛争が起きている地域の平和の実現を早期に求める決議",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019408.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "第72号",
+      "name": "市道路線の廃止について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019040.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "第71号",
+      "name": "市道路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019040.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "第70号",
+      "name": "(仮称)武蔵村山市防災食育センター給食配送用車両の買入れについて",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019040.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "第69号",
+      "name": "(仮称)武蔵村山市防災食育センター給食調理器具等の買入れについて",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019040.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "第68号",
+      "name": "令和5年度武蔵村山市下水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019040.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "第67号",
+      "name": "令和5年度武蔵村山市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019040.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "第66号",
+      "name": "令和5年度武蔵村山市都市核地区土地区画整理事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019040.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "第65号",
+      "name": "令和5年度武蔵村山市介護保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019040.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "第64号",
+      "name": "令和5年度武蔵村山市一般会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019040.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "第63号",
+      "name": "武蔵村山市児童遊園条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019040.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "第62号",
+      "name": "武蔵村山市子どものための教育・保育給付に係る利用者負担金に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019040.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "第61号",
+      "name": "武蔵村山市印鑑条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019040.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "第60号",
+      "name": "武蔵村山市奨学資金条例を廃止する等の条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019040.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "第12号",
+      "name": "学校給食費の無償化を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019040.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "第11号",
+      "name": "大阪・関西万博の中止を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019040.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "第10号",
+      "name": "改正マイナンバー法を見直し、健康保険証の継続を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019040.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議決結果",
+      "number": "第4号",
+      "name": "決算特別委員会の設置について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1019040.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "第39号",
+      "name": "(仮称)武蔵村山市防災食育センター整備工事(厨房設備工事)の請負契約について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1018655.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "第38号",
+      "name": "第十小学校校舎窓枠等建具・外装及び防水改修工事(第一期工事)の請負契約について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1018655.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "第37号",
+      "name": "令和5年度武蔵村山市一般会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1018655.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "第36号",
+      "name": "武蔵村山市税賦課徴収条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1018655.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "第35号",
+      "name": "武蔵村山市非常勤の特別職の職員の報酬及び費用弁償に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1018655.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "議提第9号",
+      "name": "加齢性難聴者の補聴器購入に対する公的支援制度の創設を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1018655.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "議提第8号",
+      "name": "東京都の子どもの医療費助成制度における多摩格差をなくすことを求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1018655.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "議提第7号",
+      "name": "有機フッ素化合物(PFAS)による地下水汚染から国民の健康を守る取組を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1018655.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "議提第6号",
+      "name": "保育士の配置基準の見直しを求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1018655.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議決結果",
+      "number": "委提第3号",
+      "name": "級地区分及び地域手当の見直しを求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1018655.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回臨時会議決結果",
+      "number": "第33号",
+      "name": "(仮称)武蔵村山市防災食育センター整備工事(電気設備工事)の請負契約の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1018566.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回臨時会議決結果",
+      "number": "第32号",
+      "name": "(仮称)武蔵村山市防災食育センター整備工事(機械設備工事)の請負契約の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1018566.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回臨時会議決結果",
+      "number": "第31号",
+      "name": "令和5年度武蔵村山市一般会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1018566.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第25号",
+      "name": "立川都市計画事業武蔵村山都市核土地区画整理事業の委託契約の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第24号",
+      "name": "令和5年度武蔵村山市一般会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第23号",
+      "name": "令和4年度武蔵村山市一般会計補正予算(第10号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第22号",
+      "name": "市道路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第21号",
+      "name": "令和4年度武蔵村山市下水道事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第20号",
+      "name": "令和4年度武蔵村山市後期高齢者医療特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第19号",
+      "name": "令和4年度武蔵村山市都市核地区土地区画整理事業特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第18号",
+      "name": "令和4年度武蔵村山市介護保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第17号",
+      "name": "令和4年度武蔵村山市国民健康保険事業特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第16号",
+      "name": "令和4年度武蔵村山市一般会計補正予算(第9号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第15号",
+      "name": "武蔵村山市消防団条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第14号",
+      "name": "武蔵村山市国民健康保険税賦課徴収条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第13号",
+      "name": "武蔵村山市国民健康保険条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第12号",
+      "name": "武蔵村山市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第11号",
+      "name": "武蔵村山市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第10号",
+      "name": "武蔵村山市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第9号",
+      "name": "武蔵村山市行政改革推進委員会条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第8号",
+      "name": "こども家庭庁設置法の施行に伴う関係法律の整備に関する法律の施行に伴う関係条例の整理に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第7号",
+      "name": "令和5年度武蔵村山市下水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第6号",
+      "name": "令和5年度武蔵村山市後期高齢者医療特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第5号",
+      "name": "令和5年度武蔵村山市都市核地区土地区画整理事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回臨時会議決結果",
+      "number": "第5号",
+      "name": "横田基地の民間機利用促進等に関する調査特別委員会の設置について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1018566.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第4号",
+      "name": "令和5年度武蔵村山市介護保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回臨時会議決結果",
+      "number": "第4号",
+      "name": "交通対策特別委員会の設置について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1018566.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第3号",
+      "name": "令和5年度武蔵村山市国民健康保険事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回臨時会議決結果",
+      "number": "第3号",
+      "name": "武蔵村山市議会委員会条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1018566.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第2号",
+      "name": "令和5年度武蔵村山市一般会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第2号",
+      "name": "予算特別委員会の設置について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第2号",
+      "name": "学校給食の無償化を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第1号",
+      "name": "武蔵村山市議会委員会条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議決結果",
+      "number": "第1号",
+      "name": "敵基地攻撃能力保有の撤回と対話の外交を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017303.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "第83号",
+      "name": "令和4年度武蔵村山市一般会計補正予算(第8号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017015.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "第82号",
+      "name": "(仮称)武蔵村山市防災食育センター整備工事(電気設備工事)の請負契約について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017015.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "第81号",
+      "name": "(仮称)武蔵村山市防災食育センター整備工事(機械設備工事)の請負契約について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017015.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "第80号",
+      "name": "(仮称)武蔵村山市防災食育センター整備工事(建築・昇降機・解体工事)の請負契約について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017015.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "第79号",
+      "name": "武蔵村山市民会館の指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017015.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "第78号",
+      "name": "武蔵村山市総合体育館外8施設の指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017015.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "第77号",
+      "name": "令和4年度武蔵村山市下水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017015.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "第76号",
+      "name": "令和4年度武蔵村山市後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017015.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "第75号",
+      "name": "令和4年度武蔵村山市都市核地区土地区画整理事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017015.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "第74号",
+      "name": "令和4年度武蔵村山市介護保険特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017015.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "第73号",
+      "name": "令和4年度武蔵村山市国民健康保険事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017015.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "第72号",
+      "name": "令和4年度武蔵村山市一般会計補正予算(第7号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017015.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "第71号",
+      "name": "武蔵村山市企業誘致条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017015.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "第70号",
+      "name": "武蔵村山市事務手数料条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017015.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "第69号",
+      "name": "武蔵村山市職員の給与に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017015.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "第68号",
+      "name": "武蔵村山市常勤の特別職の職員の給与及び旅費に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017015.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "第67号",
+      "name": "武蔵村山市行政手続における特定の個人を識別するための番号の利用等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017015.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "第66号",
+      "name": "武蔵村山市組織条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017015.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "第65号",
+      "name": "武蔵村山市個人情報の保護に関する法律施行条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017015.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "第11号",
+      "name": "都立高校入試への英語スピーキングテスト(ESAT-J)導入中止を東京都に求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017015.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議決結果",
+      "number": "第3号",
+      "name": "武蔵村山市議会の個人情報の保護に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1017015.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "第60号",
+      "name": "令和4年度武蔵村山市一般会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1016311.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "第59号",
+      "name": "湖南衛生組合を組織する地方公共団体の数の増加及び湖南衛生組合規約の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1016311.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "第58号",
+      "name": "市道路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1016311.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "第57号",
+      "name": "令和4年度武蔵村山市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1016311.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "第56号",
+      "name": "令和4年度武蔵村山市都市核地区土地区画整理事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1016311.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "第55号",
+      "name": "令和4年度武蔵村山市介護保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1016311.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "第54号",
+      "name": "令和4年度国民健康保険事業特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1016311.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "第53号",
+      "name": "令和4年度武蔵村山市一般会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1016311.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "第52号",
+      "name": "武蔵村山市子どもの医療費の助成に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1016311.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "第51号",
+      "name": "武蔵村山市職員の育児休業等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1016311.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "第50号",
+      "name": "武蔵村山市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1016311.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "第49号",
+      "name": "武蔵村山市議会議員及び武蔵村山市長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1016311.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "第48号",
+      "name": "武蔵村山市職員の定年引上げに伴う関係条例の整備に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1016311.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "第47号",
+      "name": "武蔵村山市職員の定年等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1016311.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "第46号",
+      "name": "武蔵村山市職員の高齢者部分休業に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1016311.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "第10号",
+      "name": "教員の給与に関する「給特法」の廃止と教員の定数増を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1016311.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "第9号",
+      "name": "旧統一協会問題の真相究明を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1016311.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "第8号",
+      "name": "18歳までの子どもの医療費無料化を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1016311.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議決結果",
+      "number": "第2号",
+      "name": "決算特別委員会の設置について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1016311.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議決結果",
+      "number": "第38号",
+      "name": "大南地区学習等供用施設空調設備及び照明改修工事の請負契約について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014860.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議決結果",
+      "number": "第37号",
+      "name": "市道路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014860.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議決結果",
+      "number": "第36号",
+      "name": "令和4年度武蔵村山市一般会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014860.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議決結果",
+      "number": "第35号",
+      "name": "武蔵村山市税賦課徴収条例等の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014860.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議決結果",
+      "number": "第34号",
+      "name": "武蔵村山市職員の育児休業等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014860.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議決結果",
+      "number": "第33号",
+      "name": "武蔵村山市学校司書配置基金条例を廃止する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014860.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議決結果",
+      "number": "第7号",
+      "name": "ロシアのウクライナ侵略に対する国連憲章に基づいた解決を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014860.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議決結果",
+      "number": "第6号",
+      "name": "ヤングケアラーに対する支援の充実を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014860.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議決結果",
+      "number": "第5号",
+      "name": "都立高入試への英語スピーキングテスト導入の延期・見直しを求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014860.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議決結果",
+      "number": "第4号",
+      "name": "子ども医療費助成の拡充を求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014860.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第28号",
+      "name": "令和4年度武蔵村山市一般会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第27号",
+      "name": "令和3年度武蔵村山市一般会計補正予算(第12号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第26号",
+      "name": "東京都後期高齢者医療広域連合規約の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第25号",
+      "name": "市道路線の廃止について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第24号",
+      "name": "令和3年度武蔵村山市下水道事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第23号",
+      "name": "令和3年度武蔵村山市後期高齢者医療特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第22号",
+      "name": "令和3年度武蔵村山市都市核地区土地区画整理事業特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第21号",
+      "name": "令和3年度武蔵村山市介護保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第20号",
+      "name": "令和3年度武蔵村山市国民健康保険事業特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第19号",
+      "name": "令和3年度武蔵村山市一般会計補正予算(第11号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第18号",
+      "name": "武蔵村山市地区計画区域内の建築物の制限に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第17号",
+      "name": "武蔵村山市国民健康保険税賦課徴収条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第16号",
+      "name": "武蔵村山市国民健康保険条例及び武蔵村山市まちづくり条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第15号",
+      "name": "武蔵村山市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第14号",
+      "name": "武蔵村山市公共施設建設基金条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第13号",
+      "name": "武蔵村山市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第12号",
+      "name": "武蔵村山市個人情報保護条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第11号",
+      "name": "武蔵村山市生涯学習審議会条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第10号",
+      "name": "武蔵村山市減債基金条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第9号",
+      "name": "武蔵村山市庁舎建設基金条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第8号",
+      "name": "令和4年度武蔵村山市下水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第7号",
+      "name": "令和4年度武蔵村山市後期高齢者医療特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第6号",
+      "name": "令和4年度武蔵村山市都市核地区土地区画整理事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第5号",
+      "name": "令和4年度武蔵村山市介護保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第4号",
+      "name": "令和4年度武蔵村山市国民健康保険事業特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第3号",
+      "name": "令和4年度武蔵村山市一般会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第3号",
+      "name": "沖縄戦戦没者の遺骨を含む土砂を埋め立てに使用しないことを求める意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第2号",
+      "name": "消費税の引き下げとインボイス制度の中止に関する意見書",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第1号",
+      "name": "予算特別委員会の設置について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議決結果",
+      "number": "第1号",
+      "name": "緊急事態に関する国会審議を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.musashimurayama.lg.jp/shisei/shigikai/1022404/kaigi/1014206.html",
+      "tags": []
+    }
+  ],
+  "checked": "2026-12-26"
+}

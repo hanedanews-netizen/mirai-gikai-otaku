@@ -1,0 +1,1874 @@
+{
+  "code": "10211",
+  "name": "安中市",
+  "url": "https://www.city.annaka.lg.jp/site/gikai/",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年第4回定例会議案一覧",
+      "url": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第3回定例会議案一覧",
+      "url": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第2回定例会議案一覧",
+      "url": "https://www.city.annaka.lg.jp/site/gikai/28571.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回臨時会議案一覧",
+      "url": "https://www.city.annaka.lg.jp/site/gikai/27735.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回定例会議案一覧",
+      "url": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回臨時会 第1回臨時会議案に対する議員ごとの賛否結果一覧表",
+      "url": "https://www.city.annaka.lg.jp/uploaded/attachment/21876.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第4回定例会議案一覧",
+      "url": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第3回定例会議案一覧",
+      "url": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回定例会議案一覧",
+      "url": "https://www.city.annaka.lg.jp/site/gikai/21064.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回臨時会議案一覧",
+      "url": "https://www.city.annaka.lg.jp/site/gikai/23283.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回臨時会議案一覧",
+      "url": "https://www.city.annaka.lg.jp/site/gikai/20636.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回定例会議案一覧",
+      "url": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第4回定例会議案一覧",
+      "url": "https://www.city.annaka.lg.jp/site/gikai/17459.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第3回定例会議案一覧",
+      "url": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第2回定例会議案一覧",
+      "url": "https://www.city.annaka.lg.jp/site/gikai/14600.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回定例会議案一覧",
+      "url": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回臨時会議案一覧",
+      "url": "https://www.city.annaka.lg.jp/site/gikai/15775.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第4回定例会議案一覧",
+      "url": "https://www.city.annaka.lg.jp/site/gikai/10671.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回定例会 第1回定例会議案に対する議員ごとの賛否結果一覧表",
+      "url": "https://www.city.annaka.lg.jp/uploaded/attachment/5843.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "2022年 第4回定例会議案に対する議員ごとの賛否結果一覧表",
+      "url": "https://www.city.annaka.lg.jp/uploaded/attachment/5842.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "2022年 第3回定例会議案に対する議員ごとの賛否結果一覧表",
+      "url": "https://www.city.annaka.lg.jp/uploaded/attachment/5840.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "2022年 第3回臨時会議案に対する議員ごとの賛否結果一覧表",
+      "url": "https://www.city.annaka.lg.jp/uploaded/attachment/5841.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "2022年 第2回臨時会議案に対する議員ごとの賛否結果一覧表",
+      "url": "https://www.city.annaka.lg.jp/uploaded/attachment/5838.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "2022年 第2回定例会議案に対する議員ごとの賛否結果一覧表",
+      "url": "https://www.city.annaka.lg.jp/uploaded/attachment/5839.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回臨時会 第1回臨時会議案に対する議員ごとの賛否結果一覧表",
+      "url": "https://www.city.annaka.lg.jp/uploaded/attachment/5836.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "2022年 第1回定例会議案に対する議員ごとの賛否結果一覧表",
+      "url": "https://www.city.annaka.lg.jp/uploaded/attachment/5837.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    }
+  ],
+  "bills": [],
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "令和8年度安中市介護保険特別会計補正予算(第2号)",
+      "number": "議案第99号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "令和8年度安中市国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第98号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "令和8年度安中市一般会計補正予算(第4号)",
+      "number": "議案第97号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "市道路線の認定について",
+      "number": "議案第96号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "市道路線の廃止について",
+      "number": "議案第95号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "権利の放棄について",
+      "number": "議案第94号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "碓氷峠鉄道文化むら公の施設の指定管理者の指定について",
+      "number": "議案第93号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "安中市在宅重度心身障害者等デイサービスふれあいの家公の施設の指定管理者の指定について",
+      "number": "議案第92号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "安中市障害児者生活サポートセンター公の施設の指定管理者の指定について",
+      "number": "議案第91号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "安中市磯部学童クラブ公の施設の指定管理者の指定について",
+      "number": "議案第90号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "安中市ごうばら学童クラブ公の施設の指定管理者の指定について",
+      "number": "議案第89号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "安中市原市第二学童クラブ公の施設の指定管理者の指定について",
+      "number": "議案第88号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "安中市原市第一学童クラブ公の施設の指定管理者の指定について",
+      "number": "議案第87号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "安中市あんなか第一学童クラブ公の施設の指定管理者の指定について",
+      "number": "議案第86号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "安中市地域公共交通会議条例の一部を改正する条例について",
+      "number": "議案第85号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "安中市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第84号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "安中市財政事情の作成及び公表に関する条例等の一部を改正する条例について",
+      "number": "議案第83号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "安中市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
+      "number": "議案第82号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "安中市職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案第81号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "安中市長等の給与に関する条例の一部を改正する条例について",
+      "number": "議案第80号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について",
+      "number": "議案第79号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "安中市行政手続条例の一部を改正する条例について",
+      "number": "議案第78号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "教育委員会委員の任命について",
+      "number": "議案第77号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/31816.html",
+      "name": "安中市議会の個人情報の保護に関する条例の一部を改正する条例について",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "name": "令和8年度安中市介護保険特別会計補正予算(第1号)",
+      "number": "議案第76号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "name": "令和8年度安中市一般会計補正予算(第3号)",
+      "number": "議案第75号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "name": "令和7年度安中市介護サービス事業会計決算認定について",
+      "number": "議案第74号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "name": "令和7年度安中市病院事業会計決算認定について",
+      "number": "議案第73号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "name": "令和7年度安中市下水道事業会計剰余金処分及び決算認定について",
+      "number": "議案第72号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "name": "令和7年度安中市水道事業会計剰余金処分及び決算認定について",
+      "number": "議案第71号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "name": "令和7年度安中市介護保険特別会計歳入歳出決算認定について",
+      "number": "議案第70号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "name": "令和7年度安中市後期高齢者医療特別会計歳入歳出決算認定について",
+      "number": "議案第69号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "name": "令和7年度安中市国民健康保険特別会計歳入歳出決算認定について",
+      "number": "議案第68号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "name": "令和7年度安中市一般会計歳入歳出決算認定について",
+      "number": "議案第67号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "name": "財産の取得について",
+      "number": "議案第62号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "name": "群馬県市町村公平委員会共同設置規約の変更に関する協議について",
+      "number": "議案第61号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "name": "安中市立碓氷病院使用料及び手数料条例の一部を改正する条例について",
+      "number": "議案第60号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "name": "安中市市営住宅等設置条例の一部を改正する条例について",
+      "number": "議案第59号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "name": "安中市印鑑条例の一部を改正する条例について",
+      "number": "議案第58号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "name": "安中市福祉医療費の支給に関する条例の一部を改正する条例について",
+      "number": "議案第57号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "name": "安中市地方活力向上地域における固定資産税の課税の特例に関する条例の一部を改正する条例について",
+      "number": "議案第56号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "name": "安中市都市計画税条例の一部を改正する条例について",
+      "number": "議案第55号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "name": "安中市市税条例の一部を改正する条例について",
+      "number": "議案第54号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "name": "安中市事務分掌条例の一部を改正する条例について",
+      "number": "議案第53号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "name": "安中市監査委員条例等の一部を改正する条例について",
+      "number": "議案第52号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "name": "人権擁護委員の推薦につき意見を求めることについて",
+      "number": "議案第50号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/30016.html",
+      "name": "安中市議会の議員の定数を定める条例の一部を改正する条例について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/28571.html",
+      "name": "令和8年度安中市一般会計補正予算(第2号)",
+      "number": "議案第49号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/28571.html",
+      "name": "西毛総合運動公園陸上競技場改修工事に係る工事請負契約の変更契約締結について",
+      "number": "議案第46号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/28571.html",
+      "name": "安中市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第45号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/28571.html",
+      "name": "安中市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第44号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/28571.html",
+      "name": "安中市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第43号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/28571.html",
+      "name": "安中市防災行政無線施設条例の一部を改正する条例について",
+      "number": "議案第42号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/27735.html",
+      "name": "令和8年度安中市一般会計補正予算(第1号)",
+      "number": "議案第41号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/27735.html",
+      "name": "損害賠償の決定及び和解について",
+      "number": "議案第40号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/27735.html",
+      "name": "監査委員の選任について",
+      "number": "議案第37号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/27735.html",
+      "name": "副市長の選任について",
+      "number": "議案第36号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "令和8年度安中市介護サービス事業会計予算",
+      "number": "議案第35号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "令和8年度安中市病院事業会計予算",
+      "number": "議案第34号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "令和8年度安中市下水道事業会計予算",
+      "number": "議案第33号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "令和8年度安中市水道事業会計予算",
+      "number": "議案第32号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "令和8年度安中市介護保険特別会計予算",
+      "number": "議案第31号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "令和8年度安中市後期高齢者医療特別会計予算",
+      "number": "議案第30号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "令和8年度安中市国民健康保険特別会計予算",
+      "number": "議案第29号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "令和8年度安中市一般会計予算",
+      "number": "議案第28号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "令和7年度安中市下水道事業会計補正予算(第1号)",
+      "number": "議案第27号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "令和7年度安中市水道事業会計補正予算(第2号)",
+      "number": "議案第26号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "令和7年度安中市介護保険特別会計補正予算(第3号)",
+      "number": "議案第25号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "令和7年度安中市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第24号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "令和7年度安中市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第23号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "令和7年度安中市一般会計補正予算(第7号)",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "安中市道路構造条例の一部を改正する条例について",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "安中市小口資金融資促進条例の一部を改正する条例について",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "安中市介護保険条例の一部を改正する条例について",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "安中市国民健康保険税条例の一部を改正する条例について",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "西毛総合運動公園条例の一部を改正する条例について",
+      "number": "議案第10号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "安中市体育施設条例の一部を改正する条例について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "安中市地域経済牽引事業の促進による地域の成長発展の基盤強化のための固定資産税の課税の特例に関する条例の一部を改正する条例について",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "安中市職員定数条例の一部を改正する条例について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "令和7年度安中市水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "令和7年度安中市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/25587.html",
+      "name": "令和7年度安中市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/21876.pdf",
+      "name": "令和7年度安中市一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "令和7年度安中市病院事業会計補正予算(第2号)",
+      "number": "議案第137号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "令和7年度安中市一般会計補正予算(第4号)",
+      "number": "議案第136号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "令和7年度安中市病院事業会計補正予算(第1号)",
+      "number": "議案第135号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "令和7年度安中市介護保険特別会計補正予算(第2号)",
+      "number": "議案第134号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "令和7年度安中市一般会計補正予算(第3号)",
+      "number": "議案第133号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "訴えの提起について",
+      "number": "議案第132号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "財産の取得について",
+      "number": "議案第131号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "安中市健康増進施設恵みの湯公の施設の指定管理者の指定について",
+      "number": "議案第130号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "あんなかスマイルパーク公の施設の指定管理者の指定について",
+      "number": "議案第129号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "安中市たいとう学童クラブ公の施設の指定管理者の指定について",
+      "number": "議案第128号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "安中市あんなか第三学童クラブ公の施設の指定管理者の指定について",
+      "number": "議案第127号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "安中市あんなか第二学童クラブ公の施設の指定管理者の指定について",
+      "number": "議案第126号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "群馬県市町村公平委員会共同設置規約の変更に関する協議について",
+      "number": "議案第125号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "群馬県市町村総合事務組合の災害弔慰金の支給等に関する事務に係る共同処理の取り止めに伴う財産処分に関する協議について",
+      "number": "議案第124号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "群馬県市町村総合事務組合の規約変更に関する協議について",
+      "number": "議案第123号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "安中市病院事業の設置等に関する条例の一部を改正する条例について",
+      "number": "議案第122号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "安中市移動等の円滑化のために必要な特定公園施設の設置に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第121号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "安中市建築基準法関係手数料条例の一部を改正する条例について",
+      "number": "議案第120号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "安中市火入れに関する条例の一部を改正する条例について",
+      "number": "議案第119号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "安中市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第118号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "安中市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第117号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "安中市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び安中市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第116号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "安中市防災行政無線施設条例等の一部を改正する条例について",
+      "number": "議案第115号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "安中市の議会の議員及び長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について",
+      "number": "議案第114号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "安中市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "number": "議案第113号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/24028.html",
+      "name": "安中市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "令和7年度安中市介護保険特別会計補正予算(第1号)",
+      "number": "議案第111号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "令和7年度安中市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第110号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "令和7年度安中市一般会計補正予算(第2号)",
+      "number": "議案第109号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "令和6年度安中市介護サービス事業会計決算認定について",
+      "number": "議案第108号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "令和6年度安中市病院事業会計決算認定について",
+      "number": "議案第107号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "令和6年度安中市下水道事業会計剰余金処分及び決算認定について",
+      "number": "議案第106号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "令和6年度安中市水道事業会計剰余金処分及び決算認定について",
+      "number": "議案第105号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "令和6年度安中市介護保険特別会計歳入歳出決算認定について",
+      "number": "議案第104号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "令和6年度安中市後期高齢者医療特別会計歳入歳出決算認定について",
+      "number": "議案第103号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "令和6年度安中市国民健康保険特別会計歳入歳出決算認定について",
+      "number": "議案第102号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "令和6年度安中市一般会計歳入出決算認定について",
+      "number": "議案第101号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "市道路線の認定について",
+      "number": "議案第100号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "市道路線の廃止について",
+      "number": "議案第99号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "指定管理者に管理を行わせる公の施設の名称の変更について",
+      "number": "議案第92号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "碓氷峠の森公園条例の一部を改正する条例について",
+      "number": "議案第91号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "安中市土砂等による埋立て等の規制に関する条例の一部を改正する条例について",
+      "number": "議案第90号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "安中市地域振興基金条例の一部を改正する条例について",
+      "number": "議案第89号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "安中市市税条例の一部を改正する条例について",
+      "number": "議案第88号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "安中市職員の育児休業等に関する条例の一部を改正する条例について",
+      "number": "議案第87号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "安中市職員の勤務時間、休暇等に関する条例の一部を改正する条例について",
+      "number": "議案第86号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "安中市役所位置条例の一部を改正する条例について",
+      "number": "議案第85号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "安中市旅費支給条例の制定について",
+      "number": "議案第84号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "安中市乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について",
+      "number": "議案第83号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/22527.html",
+      "name": "人権擁護委員の推薦につき意見を求めることについて",
+      "number": "議案第82号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/23283.html",
+      "name": "安中市新庁舎建設工事に係る工事請負契約の変更契約締結について",
+      "number": "議案第112号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/21064.html",
+      "name": "令和7年度安中市国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第81号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/21064.html",
+      "name": "令和7年度安中市一般会計補正予算(第1号)",
+      "number": "議案第80号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/21064.html",
+      "name": "​​安中市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び安中市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第76号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/21064.html",
+      "name": "​​安中市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例について",
+      "number": "議案第75号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/21064.html",
+      "name": "安中市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/20636.html",
+      "name": "固定資産評価員の選任について",
+      "number": "議案第74号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/20636.html",
+      "name": "監査委員の選任について",
+      "number": "議案第73号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "令和7年度安中市介護サービス事業会計予算",
+      "number": "議案第72号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "令和7年度安中市病院事業会計予算",
+      "number": "議案第71号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "令和7年度安中市下水道事業会計予算",
+      "number": "議案第70号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "令和7年度安中市水道事業会計予算",
+      "number": "議案第69号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "令和7年度安中市介護保険特別会計予算",
+      "number": "議案第68号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "令和7年度安中市後期高齢者医療特別会計予算",
+      "number": "議案第67号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "令和7年度安中市国民健康保険特別会計予算",
+      "number": "議案第66号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "令和7年度安中市一般会計予算",
+      "number": "議案第65号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "令和6年度安中市病院事業会計補正予算(第2号)",
+      "number": "議案第64号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "令和6年度安中市下水道事業会計補正予算(第1号)",
+      "number": "議案第63号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "令和6年度安中市水道事業会計補正予算(第1号)",
+      "number": "議案第62号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "令和6年度安中市介護保険特別会計補正予算(第2号)",
+      "number": "議案第61号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "令和6年度安中市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第60号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "令和6年度安中市国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第59号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "令和6年度安中市一般会計補正予算(第7号)",
+      "number": "議案第58号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "権利の放棄について",
+      "number": "議案第53号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "280MHz帯デジタル同報無線システム整備工事に係る工事請負契約の締結について",
+      "number": "議案第52号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市障害者支援センター公の施設の指定管理者の指定について",
+      "number": "議案第51号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市秋間学童クラブ公の施設の指定管理者の指定について",
+      "number": "議案第50号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市東横野学童クラブ公の施設の指定管理者の指定について",
+      "number": "議案第49号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市あんなか第三学童クラブ公の施設の指定管理者に指定する期間の変更について",
+      "number": "議案第47号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市あんなか第二学童クラブ公の施設の指定管理者に指定する期間の変更について",
+      "number": "議案第45号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市あんなか第一学童クラブ公の施設の指定管理者の指定について",
+      "number": "議案第44号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市あんなか第一学童クラブ公の施設の指定管理者に指定する期間の変更について",
+      "number": "議案第43号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市消防団員の定員、任免及び給与に関する条例の一部を改正する条例について",
+      "number": "議案第42号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市水道事業布設工事監督者の配置基準及び資格基準並びに水道技術管理者の資格基準に関する条例の一部を改正する条例について",
+      "number": "議案第41号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市公共下水道条例の一部を改正する条例について",
+      "number": "議案第40号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市市営住宅等設置条例の一部を改正する条例について",
+      "number": "議案第39号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市建築物のエネルギー消費性能の向上等に関する法律関係手数料条例の一部を改正する条例について",
+      "number": "議案第38号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市都市の低炭素化の促進に関する法律関係手数料条例の一部を改正する条例について",
+      "number": "議案第37号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市小口資金融資促進条例の一部を改正する条例について",
+      "number": "議案第34号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市営すみれケ丘霊園条例の一部を改正する条例について",
+      "number": "議案第33号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市子ども・子育て会議条例の一部を改正する条例について",
+      "number": "議案第32号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市放課後児童クラブ条例の一部を改正する条例について",
+      "number": "議案第31号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市義務教育施設整備基金条例の一部を改正する条例について",
+      "number": "議案第29号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市手数料条例の一部を改正する条例について",
+      "number": "議案第28号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市市税条例等の一部を改正する条例について",
+      "number": "議案第27号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
+      "number": "議案第26号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市職員の退職手当に関する条例の一部を改正する条例について",
+      "number": "議案第25号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市職員の給与に関する条例等の一部を改正する条例について",
+      "number": "議案第24号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市長等の給与に関する条例の一部を改正する条例について",
+      "number": "議案第23号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市職員の勤務時間、休暇等に関する条例及び安中市職員の育児休業等に関する条例の一部を改正する条例について",
+      "number": "議案第21号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について",
+      "number": "議案第20号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "農業委員会委員の任命について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "教育委員会委員の任命について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "安中市議会の個人情報の保護に関する条例の一部を改正する条例について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/18770.html",
+      "name": "令和6年度安中市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/17459.html",
+      "name": "令和6年度安中市病院事業会計補正予算(第1号)",
+      "number": "議案第99号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/17459.html",
+      "name": "令和6年度安中市一般会計補正予算(第5号)",
+      "number": "議案第98号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/17459.html",
+      "name": "あんなかスマイルパーク条例の一部を改正する条例について",
+      "number": "議案第97号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/17459.html",
+      "name": "安中市福祉医療費の支給に関する条例の一部を改正する条例について",
+      "number": "議案第96号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/17459.html",
+      "name": "令和6年度安中市一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "西毛総合運動公園陸上競技場改修工事に係る工事請負契約の締結について",
+      "number": "議案第95号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "令和6年度安中市介護保険特別会計補正予算(第1号)",
+      "number": "議案第94号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "令和6年度安中市一般会計補正予算(第3号)",
+      "number": "議案第93号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "令和5年度安中市介護サービス事業会計決算認定について",
+      "number": "議案第92号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "令和5年度安中市病院事業会計決算認定について",
+      "number": "議案第91号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "令和5年度安中市下水道事業会計決算認定について",
+      "number": "議案第90号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "令和5年度安中市水道事業会計剰余金処分及び決算認定について",
+      "number": "議案第89号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "令和5年度安中市介護保険特別会計歳入歳出決算認定について",
+      "number": "議案第88号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "令和5年度安中市後期高齢者医療特別会計歳入歳出決算認定について",
+      "number": "議案第87号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "令和5年度安中市国民健康保険特別会計歳入歳出決算認定について",
+      "number": "議案第86号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "令和5年度安中市一般会計歳入歳出決算認定について",
+      "number": "議案第85号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "市道路線の認定について",
+      "number": "議案第84号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "市道路線の廃止について",
+      "number": "議案第83号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "財産の取得について",
+      "number": "議案第82号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "辺地に係る公共的施設の総合整備計画の策定について",
+      "number": "議案第81号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "安中市国民健康保険条例の一部を改正する条例について",
+      "number": "議案第80号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "安中市ふるさと創生基金条例の一部を改正する条例について",
+      "number": "議案第79号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "安中市都市計画税条例の一部を改正する条例について",
+      "number": "議案第78号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "安中市地方活力向上地域における固定資産税の課税の特例に関する条例の一部を改正する条例について",
+      "number": "議案第77号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "安中市市税条例の一部を改正する条例について",
+      "number": "議案第76号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "安中市職員の退職手当に関する条例の一部を改正する条例について",
+      "number": "議案第75号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "安中市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例について",
+      "number": "議案第74号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "安中市動物の愛護及び管理に関する条例の制定について",
+      "number": "議案第73号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15866.html",
+      "name": "人権擁護委員の推薦につき意見を求めることについて",
+      "number": "議案第71号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/14600.html",
+      "name": "令和6年度安中市一般会計補正予算(第1号)",
+      "number": "議案第69号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/14600.html",
+      "name": "旧群馬県立安中高等学校校舎等解体工事に係る工事請負契約の変更契約締結について",
+      "number": "議案第68号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/14600.html",
+      "name": "群馬県後期高齢者医療広域連合の規則変更に関する協議について",
+      "number": "議案第67号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/14600.html",
+      "name": "安中市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第66号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/14600.html",
+      "name": "安中市体育施設条例の一部を改正する条例について",
+      "number": "議案第65号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/15775.html",
+      "name": "安中市新庁舎建設工事に係る工事請負契約の締結について",
+      "number": "議案第70号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市指定地域密着型サービスの事業の人員、設備及び運営に関する基準を定める条例等の一部を改正する条例について",
+      "number": "議案第64号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "令和6年度安中市介護サービス事業会計予算",
+      "number": "議案第62号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "令和6年度安中市病院事業会計予算",
+      "number": "議案第61号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "令和6年度安中市下水道事業会計予算",
+      "number": "議案第60号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "令和6年度安中市水道事業会計予算",
+      "number": "議案第59号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "令和6年度安中市介護保険特別会計予算",
+      "number": "議案第58号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "令和6年度安中市後期高齢者医療特別会計予算",
+      "number": "議案第57号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "令和6年度安中市国民健康保険特別会計予算",
+      "number": "議案第56号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "令和6年度安中市一般会計予算",
+      "number": "議案第55号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "令和5年度安中市病院事業会計補正予算(第3号)",
+      "number": "議案第54号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "令和5年度安中市下水道事業会計補正予算(第1号)",
+      "number": "議案第53号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "令和5年度安中市水道事業会計補正予算(第3号)",
+      "number": "議案第52号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "令和5年度安中市介護保険特別会計補正予算(第3号)",
+      "number": "議案第51号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "令和5年度安中市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第50号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "令和5年度安中市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第49号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "令和5年度安中市一般会計補正予算(第9号)",
+      "number": "議案第48号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "第2期安中市まち・ひと・しごと創生総合戦略の廃止について",
+      "number": "議案第44号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "第3次安中市総合計画基本構想の策定について",
+      "number": "議案第43号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "松井田庁舎空調設備改修工事請負契約の変更契約締結について",
+      "number": "議案第42号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "八風平キャンプ場公の施設の指定管理者の指定について",
+      "number": "議案第41号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "碓氷峠鉄道文化むら公の施設の指定管理者の指定について",
+      "number": "議案第40号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "碓氷峠の森公園ほか公の施設の指定管理者の指定について",
+      "number": "議案第39号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市農産物直売所公の施設の指定管理者の指定について",
+      "number": "議案第38号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市舞茸等生産施設公の施設の指定管理者の指定について",
+      "number": "議案第37号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市在宅重度心身障害者等デイサービスふれあいの家公の施設の指定管理者の指定について",
+      "number": "議案第36号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市障害児者生活サポートセンター公の施設の指定管理者の指定について",
+      "number": "議案第35号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市磯部学童クラブ公の施設の指定管理者の指定について",
+      "number": "議案第34号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市ごうばら学童クラブ公の施設の指定管理者の指定について",
+      "number": "議案第33号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市原市第二学童クラブ公の施設の指定管理者の指定について",
+      "number": "議案第32号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市原市第一学童クラブ公の施設の指定管理者の指定について",
+      "number": "議案第31号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市あんなか第一学童クラブ公の施設の指定管理者の指定について",
+      "number": "議案第30号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "群馬県市町村公平委員会共同設置規約の変更に関する協議について",
+      "number": "議案第29号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市高額療養費貸付基金条例の廃止について",
+      "number": "議案第28号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市ふれあい友好基金条例の廃止について",
+      "number": "議案第27号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市訪問看護ステーション条例の一部を改正する条例について",
+      "number": "議案第26号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市水道事業給水条例及び安中市水道事業布設工事監督者の配置基準及び資格基準並びに水道技術管理者の資格基準に関する条例の一部を改正する条例について",
+      "number": "議案第25号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市市営自転車等駐輪場条例の一部を改正する条例について",
+      "number": "議案第24号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市市営住宅等設置条例の一部を改正する条例について",
+      "number": "議案第23号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市建築物のエネルギー消費性能の向上に関する法律関係手数料条例の一部を改正する条例について",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市建築基準法関係手数料条例の一部を改正する条例について",
+      "number": "議案第21号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市道路占用料徴収条例の一部を改正する条例について",
+      "number": "議案第20号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市小口資金融資促進条例の一部を改正する条例について",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市介護保険条例の一部を改正する条例について",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市立学校設置条例の一部を改正する条例について",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市義務教育施設整備基金条例の一部を改正する条例について",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
+      "number": "議案第13号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市職員の特殊勤務手当に関する条例の一部を改正する条例について",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市ヤングケアラー支援条例の制定について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市名誉市民条例の制定について",
+      "number": "議案第8号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市手数料条例の一部を改正する条例について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "農業委員会員の任命について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "固定資産評価審査委員会委員の選任について",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "教育委員会委員の任命について",
+      "number": "議案第2号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "教育長の任命について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "安中市議会議員政治倫理条例の一部を改正する条例について",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/12318.html",
+      "name": "令和5年度安中市一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/10671.html",
+      "name": "令和5年度安中市水道事業会計補正予算(第2号)",
+      "number": "議案第95号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/10671.html",
+      "name": "令和5年度安中市一般会計補正予算(第7号)",
+      "number": "議案第94号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/10671.html",
+      "name": "令和5年度安中市介護サービス事業会計補正予算(第1号)",
+      "number": "議案第93号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/10671.html",
+      "name": "令和5年度安中市病院事業会計補正予算(第2号)",
+      "number": "議案第92号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/10671.html",
+      "name": "令和5年度安中市介護保険特別会計補正予算(第2号)",
+      "number": "議案第91号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/10671.html",
+      "name": "令和5年度安中市国民健康保険特別会計補正予算(第1号)",
+      "number": "議案第90号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/10671.html",
+      "name": "令和5年度安中市一般会計補正予算(第6号)",
+      "number": "議案第89号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/10671.html",
+      "name": "安中市空家等の適切な管理及び活用の促進に関する条例の一部を改正する条例について",
+      "number": "議案第88号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/10671.html",
+      "name": "安中市国民健康保険税条例の一部を改正する条例について",
+      "number": "議案第87号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/10671.html",
+      "name": "安中市健康増進施設恵みの湯条例の一部を改正する条例について",
+      "number": "議案第86号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/10671.html",
+      "name": "安中市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
+      "number": "議案第85号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/10671.html",
+      "name": "安中市職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案第84号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/10671.html",
+      "name": "安中市長等の給与に関する条例の一部を改正する条例について",
+      "number": "議案第83号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/10671.html",
+      "name": "議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について",
+      "number": "議案第82号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/10671.html",
+      "name": "安中市監査委員条例等の一部を改正する条例について",
+      "number": "議案第81号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/10671.html",
+      "name": "人権擁護委員の推薦につき意見を求めることについて",
+      "number": "議案第78号"
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/site/gikai/10671.html",
+      "name": "令和5年度安中市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5843.pdf",
+      "name": "安中市営すみれケ丘霊園条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5843.pdf",
+      "name": "安中市地域公共交通会議条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5843.pdf",
+      "name": "安中市総合計画審議会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5843.pdf",
+      "name": "安中市職員定数条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5843.pdf",
+      "name": "安中市体育施設条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5843.pdf",
+      "name": "安中市国民健康保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5843.pdf",
+      "name": "令和4年度安中市一般会計補正予算(第9号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5843.pdf",
+      "name": "令和4年度安中市水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5843.pdf",
+      "name": "令和4年度安中市病院事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5843.pdf",
+      "name": "令和5年度安中市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5843.pdf",
+      "name": "令和5年度安中市国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5843.pdf",
+      "name": "令和5年度安中市後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5843.pdf",
+      "name": "令和5年度安中市介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5843.pdf",
+      "name": "令和5年度安中市水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5843.pdf",
+      "name": "令和5年度安中市下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5843.pdf",
+      "name": "令和5年度安中市病院事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5843.pdf",
+      "name": "令和5年度安中市介護サービス事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5843.pdf",
+      "name": "安中市議会委員会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5842.pdf",
+      "name": "安中市個人情報保護法施行条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5840.pdf",
+      "name": "安中市斎場条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5841.pdf",
+      "name": "令和4年度安中市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5841.pdf",
+      "name": "令和4年度安中市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5841.pdf",
+      "name": "令和4年度安中市水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5838.pdf",
+      "name": "令和3年度安中市一般会計補正予算(第12号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5838.pdf",
+      "name": "令和3年度安中市国民健康保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5838.pdf",
+      "name": "令和3年度安中市下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5838.pdf",
+      "name": "安中市市税条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5838.pdf",
+      "name": "安中市国民健康保険税条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5838.pdf",
+      "name": "安中市介護保険条例の一部を改正する条例について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5838.pdf",
+      "name": "令和4年度安中市一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5839.pdf",
+      "name": "安中市立学校設置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5839.pdf",
+      "name": "令和4年度安中市一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.annaka.lg.jp/uploaded/attachment/5836.pdf",
+      "name": "令和3年度安中市一般会計補正予算(第10号)",
+      "number": ""
+    }
+  ]
+}

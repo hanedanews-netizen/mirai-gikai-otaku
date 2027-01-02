@@ -1,0 +1,526 @@
+{
+  "code": "04505",
+  "name": "美里町",
+  "url": "https://www.town.misato.miyagi.jp/15tyogikai/",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年度美里町議会12月会議(審議結果)",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/2026-1210-1527-2.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年度美里町議会9月会議(審議結果)",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/2026-0916-1159-2.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年度美里町議会7月会議(審議結果)",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/2026-0710-0934-2.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 70
+    },
+    {
+      "year": 2026,
+      "title": "令和8年度美里町議会6月会議(審議結果)",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/2026-0611-1628-2.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "2026年 議会資料 議案の賛否一覧",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/sannpiichiran260710.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 議会資料 議決事項",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuichiran260611.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 議会資料 議案の賛否一覧",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/sannpiichirann260916.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 議会資料 議決事項",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketujikou260916.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 議会資料 議案の賛否一覧",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/sannpiichirann261209.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 議会資料 議決事項",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketujikou261209.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年度美里町議会3月会議(審議結果)",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/2026-0318-1541-2.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年度美里町議会3月会議(審議結果)",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/2026-0306-1858-2.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年度美里町議会2月会議(審議結果)",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/2026-0210-1607-2.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2025,
+      "title": "2025年 議会資料 議案の賛否一覧",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giannosanpi260210.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "2025年 議会資料 議決事項",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou260318.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "2025年 議会資料 議決事項",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou251226.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年度美里町議会3月会議(審議結果)",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/2025-0310-1646-2.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年度美里町議会1月会議(審議結果)",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/2025-0124-1136-2.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 10
+    },
+    {
+      "year": 2024,
+      "title": "2024年 議会資料 議決事項",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250319.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "2024年 議会資料 議決事項",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250123.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年度美里町議会3月会議(審議結果)",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/2024-0322-0955-2.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年度美里町議会1月会議(審議結果)",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/2024-0124-1049-2.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 10
+    },
+    {
+      "year": 2023,
+      "title": "2023年 議会資料 議決事項",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou240123.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年度美里町議会3月会議(審議結果)",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/2023-0322-1702-2.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年度美里町議会1月会議(審議結果)",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/2023-0127-1016-2.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 10
+    },
+    {
+      "year": 2022,
+      "title": "2022年 議会資料 議案の賛否一覧",
+      "url": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/230126giannosanpi.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    }
+  ],
+  "bills": [],
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/sannpiichiran260710.pdf",
+      "name": "令和8年度美里町一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuichiran260611.pdf",
+      "name": "令和8年度美里町一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuichiran260611.pdf",
+      "name": "令和8年度美里町介護保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuichiran260611.pdf",
+      "name": "令和8年度美里町病院事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/sannpiichirann260916.pdf",
+      "name": "令和8年度美里町一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/sannpiichirann260916.pdf",
+      "name": "令和8年度美里町一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketujikou260916.pdf",
+      "name": "令和8年度美里町介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketujikou260916.pdf",
+      "name": "令和8年度美里町下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/sannpiichirann261209.pdf",
+      "name": "美里町下水道条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/sannpiichirann261209.pdf",
+      "name": "教育委員会委員の任命について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/sannpiichirann261209.pdf",
+      "name": "令和8年度美里町一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/sannpiichirann261209.pdf",
+      "name": "令和8年度美里町水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/sannpiichirann261209.pdf",
+      "name": "令和8年度美里町病院事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/sannpiichirann261209.pdf",
+      "name": "美里町文化会館の指定管理者の指定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketujikou261209.pdf",
+      "name": "令和8年度美里町国民健康保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketujikou261209.pdf",
+      "name": "令和8年度美里町後期高齢者医療特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketujikou261209.pdf",
+      "name": "令和8年度美里町介護保険特別会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketujikou261209.pdf",
+      "name": "令和8年度美里町下水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giannosanpi260210.pdf",
+      "name": "監査委員の選任について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou260318.pdf",
+      "name": "美里町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou260318.pdf",
+      "name": "教育委員会委員の任命について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou260318.pdf",
+      "name": "令和7年度美里町一般会計補正予算(第9号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou260318.pdf",
+      "name": "令和7年度美里町後期高齢者医療特別会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou260318.pdf",
+      "name": "令和7年度美里町水道事業会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou260318.pdf",
+      "name": "令和7年度美里町下水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou260318.pdf",
+      "name": "令和8年度美里町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou260318.pdf",
+      "name": "令和8年度美里町国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou260318.pdf",
+      "name": "令和8年度美里町後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou260318.pdf",
+      "name": "令和8年度美里町介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou260318.pdf",
+      "name": "令和8年度美里町水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou260318.pdf",
+      "name": "令和8年度美里町病院事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou260318.pdf",
+      "name": "令和8年度美里町下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou251226.pdf",
+      "name": "令和7年度美里町一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou251226.pdf",
+      "name": "令和7年度美里町介護保険特別会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou251226.pdf",
+      "name": "令和7年度美里町水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou251226.pdf",
+      "name": "令和7年度美里町病院事業会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou251226.pdf",
+      "name": "令和7年度美里町下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou251226.pdf",
+      "name": "美里町職員の給与に関する条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250319.pdf",
+      "name": "美里町母子健康包括支援センター条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250319.pdf",
+      "name": "美里町老人福祉施設条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250319.pdf",
+      "name": "美里町交流の森・交流館条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250319.pdf",
+      "name": "美里町スポーツ施設条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250319.pdf",
+      "name": "美里町学校給食費に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250319.pdf",
+      "name": "令和6年度美里町一般会計補正予算(第9号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250319.pdf",
+      "name": "令和6年度美里町後期高齢者医療特別会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250319.pdf",
+      "name": "令和6年度美里町水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250319.pdf",
+      "name": "令和6年度美里町下水道事業会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250319.pdf",
+      "name": "令和7年度美里町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250319.pdf",
+      "name": "令和7年度美里町国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250319.pdf",
+      "name": "令和7年度美里町後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250319.pdf",
+      "name": "令和7年度美里町介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250319.pdf",
+      "name": "令和7年度美里町水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250319.pdf",
+      "name": "令和7年度美里町病院事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250319.pdf",
+      "name": "令和7年度美里町下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250319.pdf",
+      "name": "令和7年度美里町一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250319.pdf",
+      "name": "美里町税条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250123.pdf",
+      "name": "令和6年度美里町一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250123.pdf",
+      "name": "令和6年度美里町水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250123.pdf",
+      "name": "令和6年度美里町病院事業会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou250123.pdf",
+      "name": "令和6年度美里町下水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou240123.pdf",
+      "name": "美里町手数料条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou240123.pdf",
+      "name": "令和5年度美里町一般会計補正予算(第9号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/giketuzikou240123.pdf",
+      "name": "令和5年度美里町下水道事業会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.misato.miyagi.jp/15tyogikai/153singi/pdf/230126giannosanpi.pdf",
+      "name": "令和4年度美里町一般会計補正予算(第14号)",
+      "number": ""
+    }
+  ]
+}

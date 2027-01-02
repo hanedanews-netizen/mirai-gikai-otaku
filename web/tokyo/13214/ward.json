@@ -1,0 +1,4764 @@
+{
+  "code": "13214",
+  "name": "国分寺市",
+  "url": "https://www.city.kokubunji.tokyo.jp/shigikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年第4回定例会審議結果",
+      "url": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1038764.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年11月1日号市議会だより",
+      "url": "https://www.city.kokubunji.tokyo.jp/shigikai/tayori/1038625.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第3回定例会審議結果",
+      "url": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1038341.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第2回定例会審議結果",
+      "url": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037777.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回定例会審議結果",
+      "url": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第4回定例会審議結果",
+      "url": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第3回定例会審議結果",
+      "url": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034884.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回定例会審議結果",
+      "url": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034264.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回定例会審議結果",
+      "url": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回臨時会審議結果",
+      "url": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034725.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第4回定例会審議結果",
+      "url": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第3回定例会審議結果",
+      "url": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第2回定例会審議結果",
+      "url": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回定例会審議結果",
+      "url": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第4回定例会審議結果",
+      "url": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第3回定例会審議結果",
+      "url": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030946.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第2回定例会審議結果",
+      "url": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030343.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回定例会審議結果",
+      "url": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回臨時会審議結果",
+      "url": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030241.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会審議結果",
+      "url": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第3回定例会審議結果",
+      "url": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028683.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第2回定例会審議結果",
+      "url": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028214.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回定例会審議結果",
+      "url": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    }
+  ],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第51号",
+      "name": "国分寺市介護保険条例の一部を改正する条例について",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第50号",
+      "name": "国分寺市出張所設置条例の一部を改正する条例について",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第49号",
+      "name": "令和8年度国分寺市一般会計補正予算(第1号)",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第48号",
+      "name": "東京都後期高齢者医療広域連合規約の一部を変更する規約について",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第46号",
+      "name": "工事請負契約について",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第34号",
+      "name": "国分寺市議会議員及び国分寺市長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第33号",
+      "name": "国分寺市立公園条例の一部を改正する条例について",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第32号",
+      "name": "国分寺市下水道条例及び国分寺市水洗便所普及条例の一部を改正する条例について",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第31号",
+      "name": "国分寺市下水道事業の設置等に関する条例の一部を改正する条例について",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第30号",
+      "name": "国分寺市事務手数料条例の一部を改正する条例について",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第29号",
+      "name": "国分寺市行政手続における特定の個人を識別するための番号の利用等に関する条例の一部を改正する条例について",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第28号",
+      "name": "国分寺市ひとり親家庭等の医療費の助成に関する条例の一部を改正する条例について",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第27号",
+      "name": "国分寺市高校生等の医療費の助成に関する条例の一部を改正する条例について",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第26号",
+      "name": "国分寺市義務教育就学児の医療費の助成に関する条例の一部を改正する条例について",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第25号",
+      "name": "国分寺市乳幼児医療費助成条例の一部を改正する条例について",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第24号",
+      "name": "国分寺市乳児等通園支援事業の設備及び運営の基準に関する条例の一部を改正する条例について",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第23号",
+      "name": "国分寺市介護保険条例の一部を改正する条例について",
+      "result": "3月23日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第22号",
+      "name": "国分寺市障害者センター条例の一部を改正する条例について",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第21号",
+      "name": "国分寺市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例について",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第20号",
+      "name": "国分寺市国民健康保険条例の一部を改正する条例について",
+      "result": "3月23日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第18号",
+      "name": "国分寺市印鑑条例の一部を改正する条例について",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第17号",
+      "name": "国分寺市長等の損害賠償責任の一部免責に関する条例の一部を改正する条例について",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第16号",
+      "name": "職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例について",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第15号",
+      "name": "職員の給与に関する条例の一部を改正する条例について",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第14号",
+      "name": "国分寺市職員定数条例の一部を改正する条例について",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第13号",
+      "name": "国分寺市営住宅条例の一部を改正する条例について",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第12号",
+      "name": "令和7年度国分寺市下水道事業会計補正予算(第3号)",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第11号",
+      "name": "令和7年度国分寺市後期高齢者医療特別会計補正予算(第3号)",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第10号",
+      "name": "令和7年度国分寺市介護保険特別会計補正予算(第4号)",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第9号",
+      "name": "令和7年度国分寺市国民健康保険特別会計補正予算(第3号)",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第8号",
+      "name": "令和7年度国分寺市一般会計補正予算(第15号)",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第5号",
+      "name": "令和8年度国分寺市下水道事業会計予算",
+      "result": "3月23日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第4号",
+      "name": "令和8年度国分寺市後期高齢者医療特別会計予算",
+      "result": "3月23日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第3号",
+      "name": "令和8年度国分寺市介護保険特別会計予算",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第2号",
+      "name": "令和8年度国分寺市国民健康保険特別会計予算",
+      "result": "3月23日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "委員会提出議案第1号",
+      "name": "国分寺市政治倫理条例の一部を改正する条例について",
+      "result": "3月23日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第1号",
+      "name": "令和8年度国分寺市一般会計予算",
+      "result": "3月23日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "意見書第1号",
+      "name": "国に有機フッ素化合物(PFAS)の汚染原因究明と対策を求める意見書",
+      "result": "3月23日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第47号",
+      "name": "工事請負契約について",
+      "result": "2月20日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会審議結果",
+      "number": "議案第7号",
+      "name": "令和7年度国分寺市一般会計補正予算(第14号)",
+      "result": "2月20日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1037122.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第115号",
+      "name": "令和7年度国分寺市一般会計補正予算(第12号)",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第114号",
+      "name": "国分寺市特定乳児等通園支援事業の運営の基準に関する条例について",
+      "result": "12月18日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第113号",
+      "name": "令和7年度国分寺市下水道事業会計補正予算(第2号)",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第112号",
+      "name": "令和7年度国分寺市後期高齢者医療特別会計補正予算(第2号)",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第111号",
+      "name": "令和7年度国分寺市介護保険特別会計補正予算(第3号)",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第110号",
+      "name": "令和7年度国分寺市国民健康保険特別会計補正予算(第2号)",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第109号",
+      "name": "令和7年度国分寺市一般会計補正予算(第11号)",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第108号",
+      "name": "市長の給与の特例に関する条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第107号",
+      "name": "国分寺市特別職の職員の常勤のものの給与に関する条例の一部を改正する条例について",
+      "result": "12月18日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第106号",
+      "name": "国分寺市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について",
+      "result": "12月18日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第105号",
+      "name": "国分寺市会計年度任用職員の報酬等に関する条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第104号",
+      "name": "職員の給与に関する条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第103号",
+      "name": "動産の買入れについて",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第102号",
+      "name": "東京都四市競艇事業組合規約の一部を改正する規約について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第101号",
+      "name": "指定管理者の指定について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第100号",
+      "name": "指定管理者の指定について",
+      "result": "12月18日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第99号",
+      "name": "指定管理者の指定について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第98号",
+      "name": "工事請負契約の一部変更について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第97号",
+      "name": "工事請負契約の一部変更について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第96号",
+      "name": "工事請負契約について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第95号",
+      "name": "市道路線の一部廃止について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第94号",
+      "name": "令和7年度国分寺市介護保険特別会計補正予算(第2号)",
+      "result": "12月18日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第93号",
+      "name": "令和7年度国分寺市一般会計補正予算(第10号)",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第91号",
+      "name": "国分寺市立教育センター条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第90号",
+      "name": "国分寺市立公園条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第89号",
+      "name": "国分寺市事務手数料条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第88号",
+      "name": "国分寺市立学童保育所条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第87号",
+      "name": "国分寺市家庭的保育事業等の設備及び運営の基準に関する条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第86号",
+      "name": "国分寺市特定教育・保育施設及び特定地域型保育事業の運営の基準に関する条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第85号",
+      "name": "国分寺市後期高齢者医療に関する条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第84号",
+      "name": "国分寺市国民健康保険出産費資金貸付基金条例を廃止する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第83号",
+      "name": "国分寺市国民健康保険高額療養費資金貸付基金条例を廃止する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第82号",
+      "name": "国分寺市市税賦課徴収条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第81号",
+      "name": "国分寺市消防団員の報酬及び費用弁償に関する条例及び国分寺市消防団条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第80号",
+      "name": "国分寺市職員の定年等に関する条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第79号",
+      "name": "国分寺市公共調達条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第78号",
+      "name": "国分寺市行政手続条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第77号",
+      "name": "国分寺市組織条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第76号",
+      "name": "国分寺市行政手続における特定の個人を識別するための番号の利用等に関する条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "委員会提出議案第4号",
+      "name": "国分寺市議会委員会条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会審議結果",
+      "number": "議案第92号",
+      "name": "令和7年度国分寺市一般会計補正予算(第9号)",
+      "result": "12月3日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1035229.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会審議結果",
+      "number": "議案第73号",
+      "name": "令和7年度国分寺市一般会計補正予算(第7号)",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034884.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会審議結果",
+      "number": "議案第67号",
+      "name": "工事請負契約について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034884.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会審議結果",
+      "number": "議案第66号",
+      "name": "市道路線の認定について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034884.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会審議結果",
+      "number": "議案第65号",
+      "name": "市道路線の認定について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034884.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会審議結果",
+      "number": "議案第64号",
+      "name": "市道路線の一部廃止について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034884.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会審議結果",
+      "number": "議案第63号",
+      "name": "令和7年度国分寺市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034884.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会審議結果",
+      "number": "議案第62号",
+      "name": "令和7年度国分寺市介護保険特別会計補正予算(第1号)",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034884.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会審議結果",
+      "number": "議案第61号",
+      "name": "令和7年度国分寺市国民健康保険特別会計補正予算(第1号)",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034884.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会審議結果",
+      "number": "議案第60号",
+      "name": "令和7年度国分寺市一般会計補正予算(第6号)",
+      "result": "9月29日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034884.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会審議結果",
+      "number": "議案第58号",
+      "name": "国分寺市立学童保育所条例の一部を改正する条例について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034884.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会審議結果",
+      "number": "議案第57号",
+      "name": "国分寺市青少年問題協議会条例を廃止する条例について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034884.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会審議結果",
+      "number": "議案第56号",
+      "name": "国分寺市子ども・子育て会議設置条例等の一部を改正する条例について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034884.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会審議結果",
+      "number": "議案第55号",
+      "name": "国分寺市子ども・子育て会議設置条例の一部を改正する条例について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034884.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会審議結果",
+      "number": "議案第54号",
+      "name": "国分寺市乳児等通園支援事業の設備及び運営の基準に関する条例について",
+      "result": "9月29日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034884.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会審議結果",
+      "number": "議案第53号",
+      "name": "国分寺市介護保険条例の一部を改正する条例について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034884.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会審議結果",
+      "number": "議案第52号",
+      "name": "国分寺市市税賦課徴収条例の一部を改正する条例について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034884.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会審議結果",
+      "number": "議案第51号",
+      "name": "国分寺市職員の育児休業等に関する条例の一部を改正する条例について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034884.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会審議結果",
+      "number": "議案第50号",
+      "name": "国分寺市特別職の職員の常勤のものの給与に関する条例の一部を改正する条例について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034884.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会審議結果",
+      "number": "議案第49号",
+      "name": "国分寺市職員の旅費に関する条例の一部を改正する条例について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034884.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会審議結果",
+      "number": "議案第48号",
+      "name": "市長の給与の特例に関する条例について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034884.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会審議結果",
+      "number": "議案第59号",
+      "name": "令和7年度国分寺市一般会計補正予算(第5号)",
+      "result": "9月5日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034884.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会審議結果",
+      "number": "議案第45号",
+      "name": "工事請負契約について",
+      "result": "6月5日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034264.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会審議結果",
+      "number": "議案第44号",
+      "name": "令和7年度国分寺市一般会計補正予算(第3号)",
+      "result": "6月5日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034264.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会審議結果",
+      "number": "議案第43号",
+      "name": "国分寺市立教育センター条例の一部を改正する条例について",
+      "result": "6月5日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034264.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会審議結果",
+      "number": "議案第42号",
+      "name": "国分寺市立男女平等推進センターの管理及び運営に関する条例の一部を改正する条例について",
+      "result": "6月5日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034264.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会審議結果",
+      "number": "議案第41号",
+      "name": "社会福祉法人に対する助成に関する条例の一部を改正する条例について",
+      "result": "6月5日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034264.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会審議結果",
+      "number": "議案第40号",
+      "name": "国分寺市立学童保育所条例の一部を改正する条例について",
+      "result": "6月5日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034264.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会審議結果",
+      "number": "議案第39号",
+      "name": "動産の買入れについて",
+      "result": "6月5日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034264.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会審議結果",
+      "number": "議案第38号",
+      "name": "工事請負契約について",
+      "result": "6月5日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034264.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会審議結果",
+      "number": "議案第37号",
+      "name": "市道路線の認定について",
+      "result": "6月5日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034264.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会審議結果",
+      "number": "議案第36号",
+      "name": "市道路線の一部廃止について",
+      "result": "6月5日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034264.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会審議結果",
+      "number": "議案第35号",
+      "name": "令和7年度国分寺市下水道事業会計補正予算(第1号)",
+      "result": "6月5日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034264.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会審議結果",
+      "number": "議案第34号",
+      "name": "令和7年度国分寺市一般会計補正予算(第2号)",
+      "result": "6月5日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034264.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会審議結果",
+      "number": "議案第33号",
+      "name": "国分寺市特定教育・保育施設及び特定地域型保育事業の利用者負担に関する条例の一部を改正する条例について",
+      "result": "6月5日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034264.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会審議結果",
+      "number": "委員会提出議案第3号",
+      "name": "国分寺駅・西国分寺駅周辺整備特別委員会の設置について",
+      "result": "5月12日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034264.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会審議結果",
+      "number": "委員会提出議案第2号",
+      "name": "新庁舎建設等特別委員会の廃止について",
+      "result": "5月12日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034264.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回臨時会審議結果",
+      "number": "議案第46号",
+      "name": "令和7年度国分寺市一般会計補正予算(第4号)",
+      "result": "7月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1034725.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第27号",
+      "name": "令和7年度国分寺市一般会計補正予算(第1号)",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第26号",
+      "name": "令和6年度国分寺市一般会計補正予算(第12号)",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第24号",
+      "name": "国分寺市立公園条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第23号",
+      "name": "国分寺市事務手数料条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第22号",
+      "name": "国分寺市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第21号",
+      "name": "国分寺市環境基本条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第20号",
+      "name": "国分寺市家庭的保育事業等の設備及び運営の基準に関する条例及び国分寺市特定教育・保育施設及び特定地域型保育事業の運営の基準に関する条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第19号",
+      "name": "国分寺市包括的支援事業の実施に関する基準を定める条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第18号",
+      "name": "国分寺市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第17号",
+      "name": "国分寺市市税賦課徴収条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第16号",
+      "name": "国分寺市特別職の職員の常勤のものの給与に関する条例及び国分寺市職員の旅費に関する条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第15号",
+      "name": "国分寺市職員の退職手当に関する条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第14号",
+      "name": "職員の給与に関する条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第13号",
+      "name": "職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例について)",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第12号",
+      "name": "国分寺市職員定数条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第11号",
+      "name": "国分寺市庁舎建設資金積立基金条例を廃止する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第10号",
+      "name": "令和6年度国分寺市下水道事業会計補正予算(第2号)",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第9号",
+      "name": "令和6年度国分寺市介護保険特別会計補正予算(第4号)",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第8号",
+      "name": "令和6年度国分寺市国民健康保険特別会計補正予算(第3号)",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第7号",
+      "name": "令和6年度国分寺市一般会計補正予算(第11号)",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第5号",
+      "name": "令和7年度国分寺市下水道事業会計予算",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第4号",
+      "name": "令和7年度国分寺市後期高齢者医療特別会計予算",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第3号",
+      "name": "令和7年度国分寺市介護保険特別会計予算",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第2号",
+      "name": "令和7年度国分寺市国民健康保険特別会計予算",
+      "result": "3月25日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "議案第1号",
+      "name": "令和7年度国分寺市一般会計予算",
+      "result": "3月25日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会審議結果",
+      "number": "委員会提出議案第1号",
+      "name": "国分寺市議会の個人情報の保護に関する条例の一部を改正する条例について",
+      "result": "2月21日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033626.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "議案第158号",
+      "name": "令和6年度国分寺市下水道事業会計補正予算(第1号)",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "議案第157号",
+      "name": "令和6年度国分寺市後期高齢者医療特別会計補正予算(第4号)",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "議案第156号",
+      "name": "令和6年度国分寺市介護保険特別会計補正予算(第3号)",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "議案第155号",
+      "name": "令和6年度国分寺市一般会計補正予算(第9号)",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "議案第154号",
+      "name": "国分寺市特別職の職員の常勤のものの給与に関する条例の一部を改正する条例について",
+      "result": "12月18日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "議案第153号",
+      "name": "国分寺市会計年度任用職員の報酬等に関する条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "議案第152号",
+      "name": "職員の給与に関する条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "議案第151号",
+      "name": "指定管理者の指定について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "議案第150号",
+      "name": "工事請負契約の一部変更について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "議案第149号",
+      "name": "市道路線の認定について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "議案第148号",
+      "name": "市道路線の認定について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "議案第147号",
+      "name": "令和6年度国分寺市後期高齢者医療特別会計補正予算(第3号)",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "議案第146号",
+      "name": "令和6年度国分寺市介護保険特別会計補正予算(第2号)",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "議案第145号",
+      "name": "令和6年度国分寺市国民健康保険特別会計補正予算(第2号)",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "議案第144号",
+      "name": "令和6年度国分寺市一般会計補正予算(第8号)",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "議案第143号",
+      "name": "国分寺市立公園条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "議案第142号",
+      "name": "国分寺市道路占用料等徴収条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "議案第141号",
+      "name": "国分寺市まちづくり条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "議案第140号",
+      "name": "国分寺市国民健康保険条例の一部を改正する条例について",
+      "result": "12月18日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "議案第139号",
+      "name": "国分寺市出張所設置条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "議案第138号",
+      "name": "国分寺市消防団条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "議案第136号",
+      "name": "国分寺市職員の分限に関する条例等の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "委員会提出議案第4号",
+      "name": "国分寺市議会の個人情報の保護に関する条例の一部を改正する条例について",
+      "result": "12月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会審議結果",
+      "number": "議案第137号",
+      "name": "国分寺市議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について",
+      "result": "12月3日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1033330.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第123号",
+      "name": "動産の買入れについて",
+      "result": "10月2日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第122号",
+      "name": "国分寺市ビジョンの策定について",
+      "result": "10月2日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第120号",
+      "name": "工事請負契約について",
+      "result": "10月2日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第119号",
+      "name": "工事請負契約について",
+      "result": "10月2日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第118号",
+      "name": "工事請負契約の一部変更について",
+      "result": "10月2日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第117号",
+      "name": "工事請負契約の一部変更について",
+      "result": "10月2日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第113号",
+      "name": "市道路線の一部廃止について",
+      "result": "10月2日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第112号",
+      "name": "市道路線の一部廃止について",
+      "result": "10月2日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第111号",
+      "name": "令和6年度国分寺市後期高齢者医療特別会計補正予算(第2号)",
+      "result": "10月2日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第110号",
+      "name": "令和6年度国分寺市介護保険特別会計補正予算(第1号)",
+      "result": "10月2日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第109号",
+      "name": "国分寺市国民健康保険特別会計補正予算(第1号)",
+      "result": "10月2日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第108号",
+      "name": "国分寺市一般会計補正予算(第5号)",
+      "result": "10月2日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第107号",
+      "name": "国分寺市立こども家庭センター条例について",
+      "result": "10月2日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第106号",
+      "name": "国分寺市行政手続における特定の個人を識別するための番号の利用等に関する条例の一部を改正する条例について",
+      "result": "10月2日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第105号",
+      "name": "国分寺市いずみ保健センター条例の一部を改正する条例について",
+      "result": "10月2日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第104号",
+      "name": "国分寺市国民健康保険条例の一部を改正する条例について",
+      "result": "10月2日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第103号",
+      "name": "国分寺市体育施設条例の一部を改正する条例について",
+      "result": "10月2日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第102号",
+      "name": "国分寺市立cocobunjiプラザ条例の一部を改正する条例について",
+      "result": "10月2日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第101号",
+      "name": "国分寺市印鑑条例の一部を改正する条例について",
+      "result": "10月2日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第100号",
+      "name": "国分寺市市税賦課徴収条例の一部を改正する条例について",
+      "result": "10月2日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第99号",
+      "name": "国分寺市職員の公務災害等に伴う見舞金支給条例の一部を改正する条例について",
+      "result": "10月2日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第98号",
+      "name": "国分寺市役所駐車場条例を廃止する条例について",
+      "result": "10月2日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第97号",
+      "name": "国分寺市現庁舎用地利活用事業事業者選定審査委員会設置条例について",
+      "result": "10月2日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第96号",
+      "name": "国分寺市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例について",
+      "result": "10月2日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "委員会提出議案第3号",
+      "name": "第2次国分寺市総合ビジョン審査特別委員会の廃止について",
+      "result": "10月2日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "意見書第1号",
+      "name": "多様な人材の地方議会への参画促進を求める意見書",
+      "result": "10月2日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第129号",
+      "name": "令和6年度国分寺市一般会計補正予算(第6号)",
+      "result": "9月6日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会審議結果",
+      "number": "議案第121号",
+      "name": "工事請負契約について",
+      "result": "9月6日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032914.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会審議結果",
+      "number": "議案第89号",
+      "name": "令和6年度国分寺市一般会計捕正予算(第4号)",
+      "result": "6月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会審議結果",
+      "number": "議案第88号",
+      "name": "和解について",
+      "result": "6月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会審議結果",
+      "number": "議案第87号",
+      "name": "損害賠償の額の決定について",
+      "result": "6月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会審議結果",
+      "number": "議案第86号",
+      "name": "損害賠償の額の決定について",
+      "result": "6月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会審議結果",
+      "number": "議案第85号",
+      "name": "動産の買入れについて",
+      "result": "6月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会審議結果",
+      "number": "議案第84号",
+      "name": "動産の買入れについて",
+      "result": "6月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会審議結果",
+      "number": "議案第83号",
+      "name": "動産の買入れについて",
+      "result": "6月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会審議結果",
+      "number": "議案第82号",
+      "name": "動産の買入れについて",
+      "result": "6月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会審議結果",
+      "number": "議案第81号",
+      "name": "動産の買入れについて",
+      "result": "6月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会審議結果",
+      "number": "議案第80号",
+      "name": "動産の買入れについて",
+      "result": "6月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会審議結果",
+      "number": "議案第79号",
+      "name": "動産の買入れについて",
+      "result": "6月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会審議結果",
+      "number": "議案第78号",
+      "name": "動産の買入れについて",
+      "result": "6月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会審議結果",
+      "number": "議案第77号",
+      "name": "動産の買入れについて",
+      "result": "6月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会審議結果",
+      "number": "議案第76号",
+      "name": "動産の買入れについて",
+      "result": "6月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会審議結果",
+      "number": "議案第75号",
+      "name": "動産の買入れについて",
+      "result": "6月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会審議結果",
+      "number": "議案第74号",
+      "name": "動産の買入れについて",
+      "result": "6月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会審議結果",
+      "number": "議案第73号",
+      "name": "令和6年度国分寺市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "6月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会審議結果",
+      "number": "議案第72号",
+      "name": "令和6年度国分寺市一般会計補正予算(第3号)",
+      "result": "6月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会審議結果",
+      "number": "議案第71号",
+      "name": "国分寺市立こどもの発達センターつくしんぼ条例の一部を改正する条例について",
+      "result": "6月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会審議結果",
+      "number": "議案第70号",
+      "name": "国分寺市家庭的保育事業等の設備及び運営の基準に関する条例の一部を改正する条例について",
+      "result": "6月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会審議結果",
+      "number": "議案第69号",
+      "name": "国分寺市高齢者在宅サービスセンター条例を廃止する条例について",
+      "result": "6月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会審議結果",
+      "number": "議案第68号",
+      "name": "国分寺市認定農業者審査会設置条例の一部を改正する条例について",
+      "result": "6月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会審議結果",
+      "number": "委員会提出議案第2号",
+      "name": "第2次国分寺市総合ビジョン審査特別委員会の設置について",
+      "result": "6月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032574.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第64号",
+      "name": "損害賠償の額の決定について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第63号",
+      "name": "工事請負契約の一部変更について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第62号",
+      "name": "令和5年度国分寺市下水道事業会計補正予算(第4号)",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第61号",
+      "name": "令和6年度国分寺市一般会計補正予算(第1号)",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第60号",
+      "name": "国分寺市市税賦課徴収条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第57号",
+      "name": "東京都後期高齢者医療広域連合規約の一部を変更する規約について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第56号",
+      "name": "動産の買入れについて",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第55号",
+      "name": "指定管理者の指定について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第54号",
+      "name": "市道路線の廃止について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第53号",
+      "name": "市道路線の廃止について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第52号",
+      "name": "市道路線の一部廃止について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第51号",
+      "name": "市道路線の一部廃止について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第50号",
+      "name": "市道路線の一部廃止について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第38号",
+      "name": "国分寺市立図書館条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第37号",
+      "name": "国分寺市下水道条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第36号",
+      "name": "国分寺市下水道事業の設置等に関する条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第35号",
+      "name": "国分寺市事務手数料条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第34号",
+      "name": "国分寺市特定教育・保育施設及び特定地域型保育事業の利用者負担に関する条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第33号",
+      "name": "国分寺市特定教育・保育施設及び特定地域型保育事業の運営の基準に関する条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第32号",
+      "name": "国分寺市指定居宅介護支援等の事業の人員及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第31号",
+      "name": "国分寺市指定介護予防支援等の事業の人員及び運営並びに指定介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準等を定める条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第30号",
+      "name": "国分寺市指定地域密着型サービスの事業の人員、設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第29号",
+      "name": "国分寺市指定地域密着型介護予防サービスの事業の人員、設備及び運営並びに指定地域密着型介護予防サービスに係る介護予防のための効果的な支援の方法に関する基準を定める条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第28号",
+      "name": "国分寺市介護保険条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第27号",
+      "name": "国分寺市立こどもの発達センターつくしんぼ条例及び国分寺市障害者センター条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第26号",
+      "name": "国分寺市福祉事務所設置条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第25号",
+      "name": "国分寺市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第24号",
+      "name": "国分寺市災害弔慰金等支給審議会設置条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第23号",
+      "name": "国分寺市立市民農園条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第21号",
+      "name": "国分寺市市税賦課徴収条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第20号",
+      "name": "国分寺市会計年度任用職員の報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第19号",
+      "name": "国分寺市長等の損害賠償責任の一部免責に関する条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第18号",
+      "name": "昭和天皇の崩御に伴う職員の懲戒免除及び職員の賠償責任に基づく債務の免除に関する条例を廃止する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第17号",
+      "name": "国分寺市営住宅条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第16号",
+      "name": "国分寺市役所位置変更に関する条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第15号",
+      "name": "国分寺市行政手続における特定の個人を識別するための番号の利用等に関する条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第14号",
+      "name": "国分寺市情報公開条例の一部を改正する条例について",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第13号",
+      "name": "令和5年度国分寺市下水道事業会計補正予算(第3号)",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第12号",
+      "name": "令和5年度国分寺市後期高齢者医療特別会計補正予算(第3号)",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第11号",
+      "name": "令和5年度国分寺市介護保険特別会計補正予算(第4号)",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第10号",
+      "name": "令和5年度国分寺市国民健康保険特別会計補正予算(第2号)",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第9号",
+      "name": "令和5年度国分寺市一般会計補正予算(第15号)",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第5号",
+      "name": "令和6年度国分寺市下水道事業会計予算",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第4号",
+      "name": "令和6年度国分寺市後期高齢者医療特別会計予算",
+      "result": "3月25日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第3号",
+      "name": "令和6年度国分寺市介護保険特別会計予算",
+      "result": "3月25日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第2号",
+      "name": "令和6年度国分寺市国民健康保険特別会計予算",
+      "result": "3月25日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第1号",
+      "name": "令和6年度国分寺市一般会計予算",
+      "result": "3月25日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第22号",
+      "name": "国分寺市事務手数料条例の一部を改正する条例について",
+      "result": "2月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "議案第8号",
+      "name": "令和5年度国分寺市一般会計補正予算(第14号)",
+      "result": "2月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会審議結果",
+      "number": "委員会提出議案第1号",
+      "name": "国分寺市議会会議規則の読点の表記を改める規則について",
+      "result": "2月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1032013.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第129号",
+      "name": "令和5年度国分寺市一般会計補正予算(第11号)",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第128号",
+      "name": "国分寺市特別職の職員の常勤のものの給与に関する条例の一部を改正する条例について",
+      "result": "12月19日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第127号",
+      "name": "令和5年度国分寺市一般会計補正予算(第12号)",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第126号",
+      "name": "令和5年度国分寺市下水道事業会計補正予算(第1号)",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第125号",
+      "name": "令和5年度国分寺市介護保険特別会計補正予算(第3号)",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第124号",
+      "name": "令和5年度国分寺市一般会計補正予算(第10号)",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第122号",
+      "name": "職員の給与に関する条例の一部を改正する条例について",
+      "result": "12月19日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第121号",
+      "name": "損害賠償の額の決定について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第120号",
+      "name": "動産の買入れについて",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第119号",
+      "name": "動産の買入れについて",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第118号",
+      "name": "東京都市公平委員会を共同設置する地方公共団体の数の増加及び東京都市公平委員会共同設置規約の変更について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第117号",
+      "name": "指定管理者の指定について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第116号",
+      "name": "指定管理者の指定について",
+      "result": "12月19日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第115号",
+      "name": "指定管理者の指定について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第114号",
+      "name": "指定管理者の指定について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第113号",
+      "name": "指定管理者の指定について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第112号",
+      "name": "指定管理者の指定について",
+      "result": "12月19日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第111号",
+      "name": "工事請負契約の一部変更について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第110号",
+      "name": "工事請負契約の一部変更について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第109号",
+      "name": "市道路線の認定について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第108号",
+      "name": "市道路線の一部廃止について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第107号",
+      "name": "市道路線の廃止について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第106号",
+      "name": "市道路線の一部廃止について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第105号",
+      "name": "市道路線の廃止について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第104号",
+      "name": "令和5年度国分寺市後期高齢者医療特別会計補正予算(第2号)",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第103号",
+      "name": "令和5年度国分寺市介護保険特別会計補正予算(第2号)",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第102号",
+      "name": "令和5年度国分寺市一般会計補正予算(第9号)",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第101号",
+      "name": "国分寺市廃棄物の処理及び減量並びに再利用に関する条例の一部を改正する条例について",
+      "result": "12月19日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第100号",
+      "name": "国分寺市立公園条例の一部を改正する条例について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第99号",
+      "name": "国分寺市特定教育・保育施設及び特定地域型保育事業の運営の基準に関する条例の一部を改正する条例について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第98号",
+      "name": "国分寺市人間ドック及び脳ドックの実施に関する条例の一部を改正する条例について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第97号",
+      "name": "国分寺市国民健康保険条例の一部を改正する条例について",
+      "result": "12月19日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会審議結果",
+      "number": "議案第96号",
+      "name": "国分寺市条例の読点の表記を改める条例について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1031323.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会審議結果",
+      "number": "議案第89号",
+      "name": "令和4年度国分寺市下水道事業会計決算の認定について",
+      "result": "9月28日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030946.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会審議結果",
+      "number": "議案第88号",
+      "name": "令和4年度国分寺市後期高齢者医療特別会計歳入歳出決算の認定について",
+      "result": "9月28日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030946.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会審議結果",
+      "number": "議案第87号",
+      "name": "令和4年度国分寺市介護保険特別会計歳入歳出決算の認定について",
+      "result": "9月28日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030946.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会審議結果",
+      "number": "議案第86号",
+      "name": "令和4年度国分寺市国民健康保険特別会計歳入歳出決算の認定について",
+      "result": "9月28日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030946.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会審議結果",
+      "number": "議案第85号",
+      "name": "令和4年度国分寺市一般会計歳入歳出決算の認定について",
+      "result": "9月28日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030946.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会審議結果",
+      "number": "議案第84号",
+      "name": "市道路線の認定について",
+      "result": "9月28日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030946.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会審議結果",
+      "number": "議案第83号",
+      "name": "市道路線の認定について",
+      "result": "9月28日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030946.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会審議結果",
+      "number": "議案第82号",
+      "name": "令和5年度国分寺市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "9月28日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030946.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会審議結果",
+      "number": "議案第81号",
+      "name": "令和5年度国分寺市介護保険特別会計補正予算(第1号)",
+      "result": "9月28日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030946.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会審議結果",
+      "number": "議案第80号",
+      "name": "令和5年度国分寺市国民健康保険特別会計補正予算(第1号)",
+      "result": "9月28日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030946.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会審議結果",
+      "number": "議案第79号",
+      "name": "令和5年度国分寺市一般会計補正予算(第8号)",
+      "result": "9月28日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030946.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会審議結果",
+      "number": "議案第77号",
+      "name": "国分寺市空き家等及び空き地の適正な管理等に関する条例の一部を改正する条例について",
+      "result": "9月28日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030946.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会審議結果",
+      "number": "議案第76号",
+      "name": "国分寺市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例について",
+      "result": "9月28日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030946.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会審議結果",
+      "number": "議案第74号",
+      "name": "国分寺市特定教育・保育施設及び特定地域型保育事業の運営の基準に関する条例の一部を改正する条例について",
+      "result": "9月28日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030946.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会審議結果",
+      "number": "議案第73号",
+      "name": "国分寺市家庭的保育事業等の設備及び運営の基準に関する条例の一部を改正する条例について",
+      "result": "9月28日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030946.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会審議結果",
+      "number": "議案第72号",
+      "name": "国分寺市行政手続における特定の個人を識別するための番号の利用等に関する条例の一部を改正する条例について",
+      "result": "9月28日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030946.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会審議結果",
+      "number": "議案第71号",
+      "name": "国分寺市市税賦課徴収条例の一部を改正する条例について",
+      "result": "9月28日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030946.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会審議結果",
+      "number": "意見書第1号",
+      "name": "有機フッ素化合物(PFAS)の汚染原因究明と対策を求める意見書",
+      "result": "9月28日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030946.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会審議結果",
+      "number": "議案第78号",
+      "name": "令和5年度国分寺市一般会計補正予算(第7号)",
+      "result": "9月7日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030946.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会審議結果",
+      "number": "議案第75号",
+      "name": "国分寺市特定教育・保育施設及び特定地域型保育事業の利用者負担に関する条例の一部を改正する条例について",
+      "result": "9月7日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030946.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会審議結果",
+      "number": "議案第67号",
+      "name": "令和5年度国分寺市一般会計捕正予算(第6号)",
+      "result": "7月3日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030343.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会審議結果",
+      "number": "議案第66号",
+      "name": "工事請負契約について",
+      "result": "7月3日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030343.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会審議結果",
+      "number": "議案第65号",
+      "name": "工事請負契約について",
+      "result": "7月3日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030343.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会審議結果",
+      "number": "議案第64号",
+      "name": "国分寺市立学童保育所条例の一部を改正する条例について",
+      "result": "7月3日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030343.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会審議結果",
+      "number": "議案第63号",
+      "name": "令和5年度国分寺市一般会計補正予算(第5号)",
+      "result": "7月3日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030343.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会審議結果",
+      "number": "議案第62号",
+      "name": "工事請負契約について",
+      "result": "7月3日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030343.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会審議結果",
+      "number": "議案第61号",
+      "name": "市道路線の認定について",
+      "result": "7月3日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030343.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会審議結果",
+      "number": "議案第60号",
+      "name": "市道路線の認定について",
+      "result": "7月3日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030343.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会審議結果",
+      "number": "議案第59号",
+      "name": "令和5年度国分寺市一般会計補正予算(第4号)",
+      "result": "7月3日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030343.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会審議結果",
+      "number": "議案第58号",
+      "name": "国分寺市事務手数料条例の一部を改正する条例について",
+      "result": "7月3日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030343.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会審議結果",
+      "number": "議案第57号",
+      "name": "国分寺市プレイステーション条例の一部を改正する条例について",
+      "result": "7月3日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030343.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会審議結果",
+      "number": "議案第56号",
+      "name": "国分寺市家庭的保育事業等の設備及び運営の基準に関する条例及び国分寺市特定教育・保育施設及び特定地域型保育事業の運営の基準に関する条例の一部を改正する条例について",
+      "result": "7月3日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030343.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会審議結果",
+      "number": "議案第55号",
+      "name": "国分寺市印鑑条例の一部を改正する条例について",
+      "result": "7月3日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030343.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会審議結果",
+      "number": "議案第54号",
+      "name": "国分寺市市税賦課徴収条例の一部を改正する条例について",
+      "result": "6月16日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030343.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回臨時会審議結果",
+      "number": "議案第38号",
+      "name": "令和5年度国分寺市一般会計補正予算(第3号)",
+      "result": "5月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030241.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回臨時会審議結果",
+      "number": "議員提出議案第2号",
+      "name": "新庁舎建設等特別委員会の設置について",
+      "result": "5月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030241.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回臨時会審議結果",
+      "number": "議員提出議案第1号",
+      "name": "公共施設等総合管理特別委員会の設置について",
+      "result": "5月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1030241.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第33号",
+      "name": "令和5年度国分寺市一般会計補正予算(第1号)",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第32号",
+      "name": "令和4年度国分寺市一般会計補正予算(第16号)",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第31号",
+      "name": "工事請負契約の一部変更について",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第26号",
+      "name": "国分寺市立公園条例の一部を改正する条例について",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第25号",
+      "name": "国分寺市自転車等の放置防止に関する条例の一部を改正する条例について",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第24号",
+      "name": "国分寺市事務手数料条例の一部を改正する条例について",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第23号",
+      "name": "国分寺市子どもいじめ虐待防止条例の一部を改正する条例について",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第22号",
+      "name": "国分寺市家庭的保育事業等の設備及び運営の基準に関する条例及び国分寺市特定教育・保育施設及び特定地域型保育事業の運営の基準に関する条例の一部を改正する条例について",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第21号",
+      "name": "国分寺市放課後児童健全育成事業の設備及び運営の基準に関する条例の一部を改正する条例について",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第20号",
+      "name": "国分寺市家庭的保育事業等の設備及び運営の基準に関する条例の一部を改正する条例について",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第19号",
+      "name": "こども家庭庁設置法及びこども家庭庁設置法の施行に伴う関係法律の整備に関する法律の施行に伴う関係条例の整理に関する条例について",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第18号",
+      "name": "国分寺市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例について",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第17号",
+      "name": "国分寺市国民健康保険条例の一部を改正する条例について",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第16号",
+      "name": "国分寺市防犯カメラの設置及び運用に関する条例の一部を改正する条例について",
+      "result": "3月24日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第15号",
+      "name": "国分寺市職員定数条例の一部を改正する条例について",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第14号",
+      "name": "国分寺市情報公開・個人情報保護審議会設置条例の一部を改正する条例について",
+      "result": "3月24日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第13号",
+      "name": "国分寺市情報公開条例の一部を改正する条例について",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第12号",
+      "name": "国分寺市自治基本条例等の一部を改正する条例について",
+      "result": "3月24日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第11号",
+      "name": "国分寺市個人情報の保護に関する法律の運用に関する条例について",
+      "result": "3月24日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第10号",
+      "name": "令和4年度国分寺市下水道事業会計補正予算(第3号)",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第9号",
+      "name": "令和4年度国分寺市後期高齢者医療特別会計補正予算(第4号)",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第8号",
+      "name": "令和4年度国分寺市介護保険特別会計補正予算(第4号)",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第7号",
+      "name": "令和4年度国分寺市国民健康保険特別会計補正予算(第4号)",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第6号",
+      "name": "令和4年度国分寺市一般会計補正予算(第14号)",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第5号",
+      "name": "令和5年度国分寺市下水道事業会計予算",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第4号",
+      "name": "令和5年度国分寺市後期高齢者医療特別会計予算",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第3号",
+      "name": "令和5年度国分寺市介護保険特別会計予算",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第2号",
+      "name": "令和5年度国分寺市国民健康保険特別会計予算",
+      "result": "3月24日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "委員会提出議案第1号",
+      "name": "国分寺市議会の個人情報の保護に関する条例について",
+      "result": "3月24日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第1号",
+      "name": "令和5年度国分寺市一般会計予算",
+      "result": "3月24日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "決議第1号",
+      "name": "野川流域河川整備計画早期実施に向けた気運醸成と取組を求める決議",
+      "result": "3月24日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会審議結果",
+      "number": "議案第30号",
+      "name": "令和4年度国分寺市一般会計補正予算(第15号)",
+      "result": "3月9日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029782.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第122号",
+      "name": "令和4年度国分寺市一般会計補正予算(第13号)",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第121号",
+      "name": "令和4年度国分寺市下水道事業会計補正予算(第2号)",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第120号",
+      "name": "令和4年度国分寺市後期高齢者医療特別会計補正予算(第3号)",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第119号",
+      "name": "令和4年度国分寺市介護保険特別会計補正予算(第3号)",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第118号",
+      "name": "令和4年度国分寺市国民健康保険特別会計補正予算(第3号)",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第117号",
+      "name": "令和4年度国分寺市一般会計補正予算(第12号)",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第116号",
+      "name": "国分寺市特別職の職員の常勤のものの給与に関する条例の一部を改正する条例について",
+      "result": "12月19日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第115号",
+      "name": "職員の給与に関する条例の一部を改正する条例について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第114号",
+      "name": "指定管理者の指定について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第113号",
+      "name": "指定管理者の指定について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第112号",
+      "name": "指定管理者の指定について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第111号",
+      "name": "指定管理者の指定について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第110号",
+      "name": "指定管理者の指定について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第109号",
+      "name": "指定管理者の指定について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第108号",
+      "name": "指定管理者の指定について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第107号",
+      "name": "市道路線の認定について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第106号",
+      "name": "市道路線の認定について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第105号",
+      "name": "市道路線の廃止について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第104号",
+      "name": "令和4年度国分寺市下水道事業会計補正予算(第1号)",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第103号",
+      "name": "令和4年度国分寺市後期高齢者医療特別会計補正予算(第2号)",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第102号",
+      "name": "令和4年度国分寺市介護保険特別会計補正予算(第2号)",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第101号",
+      "name": "令和4年度国分寺市国民健康保険特別会計補正予算(第2号)",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第100号",
+      "name": "令和4年度国分寺市一般会計補正予算(第11号)",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第98号",
+      "name": "国分寺市の緑の保護と推進に関する条例及び国分寺市湧水及び地下水の保全に関する条例の一部を改正する条例について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第97号",
+      "name": "国分寺市立公園条例の一部を改正する条例について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第96号",
+      "name": "国分寺市行政手続における特定の個人を識別するための番号の利用等に関する条例の一部を改正する条例について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第95号",
+      "name": "国分寺市高校生等の医療費の助成に関する条例について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第94号",
+      "name": "国分寺市国民健康保険条例の一部を改正する条例について",
+      "result": "12月19日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第93号",
+      "name": "国分寺市長等の損害賠償責任の一部免責に関する条例について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第92号",
+      "name": "職員の給与に関する条例の一部を改正する条例について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第91号",
+      "name": "国分寺市職員の退職手当に関する条例の一部を改正する条例について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第90号",
+      "name": "外国の地方公共団体の機関等に派遣される職員の処遇等に関する条例等の一部を改正する条例について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第89号",
+      "name": "職員の給与に関する条例の一部を改正する条例について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第88号",
+      "name": "国分寺市職員の退職手当に関する条例の一部を改正する条例について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第87号",
+      "name": "国分寺市職員の定年等に関する条例の一部を改正する条例について",
+      "result": "12月19日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会審議結果",
+      "number": "議案第99号",
+      "name": "令和4年度国分寺市一般会計補正予算(第10号)",
+      "result": "11月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1029391.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会審議結果",
+      "number": "議案第80号",
+      "name": "令和4年度国分寺市一般会計補正予算(第9号)",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028683.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会審議結果",
+      "number": "議案第74号",
+      "name": "湖南衛生組合への加入について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028683.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会審議結果",
+      "number": "議案第73号",
+      "name": "動産の買入れについて",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028683.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会審議結果",
+      "number": "議案第72号",
+      "name": "工事請負契約について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028683.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会審議結果",
+      "number": "議案第71号",
+      "name": "市道路線の廃止について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028683.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会審議結果",
+      "number": "議案第70号",
+      "name": "令和4年度国分寺市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028683.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会審議結果",
+      "number": "議案第69号",
+      "name": "令和4年度国分寺市介護保険特別会計補正予算(第1号)",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028683.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会審議結果",
+      "number": "議案第68号",
+      "name": "令和4年度国分寺市国民健康保険特別会計補正予算(第1号)",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028683.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会審議結果",
+      "number": "議案第67号",
+      "name": "令和4年度国分寺市一般会計補正予算(第8号)",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028683.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会審議結果",
+      "number": "議案第65号",
+      "name": "国分寺市議会議員及び国分寺市長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028683.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会審議結果",
+      "number": "議案第64号",
+      "name": "国分寺市立公園条例の一部を改正する条例について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028683.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会審議結果",
+      "number": "議案第63号",
+      "name": "国分寺市事務手数料条例の一部を改正する条例について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028683.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会審議結果",
+      "number": "議案第62号",
+      "name": "国分寺市まちづくり条例の一部を改正する条例について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028683.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会審議結果",
+      "number": "議案第61号",
+      "name": "国分寺市市税賦課徴収条例等の一部を改正する条例について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028683.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会審議結果",
+      "number": "議案第60号",
+      "name": "国分寺市職員の育児休業等に関する条例の一部を改正する条例について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028683.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会審議結果",
+      "number": "議案第59号",
+      "name": "国分寺市情報通信技術を活用した行政の手続等の推進に関する条例について",
+      "result": "9月29日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028683.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会審議結果",
+      "number": "議案第66号",
+      "name": "令和4年度国分寺市一般会計補正予算(第7号)",
+      "result": "9月7日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028683.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会審議結果",
+      "number": "議案第52号",
+      "name": "令和4年度国分寺市一般会計補正予算(第5号)",
+      "result": "6月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028214.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会審議結果",
+      "number": "議案第50号",
+      "name": "市道路線の認定について",
+      "result": "6月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028214.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会審議結果",
+      "number": "議案第49号",
+      "name": "市道路線の認定について",
+      "result": "6月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028214.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会審議結果",
+      "number": "議案第48号",
+      "name": "令和4年度国分寺市一般会計補正予算(第3号)",
+      "result": "6月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028214.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会審議結果",
+      "number": "議案第47号",
+      "name": "国分寺市立公園条例の一部を改正する条例について",
+      "result": "6月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028214.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会審議結果",
+      "number": "議案第46号",
+      "name": "国分寺市介護老人保健施設条例の一部を改正する条例について",
+      "result": "6月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028214.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会審議結果",
+      "number": "議案第45号",
+      "name": "国分寺市公共調達条例の一部を改正する条例について",
+      "result": "6月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028214.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会審議結果",
+      "number": "議案第51号",
+      "name": "令和4年度国分寺市一般会計補正予算(第4号)",
+      "result": "6月7日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1028214.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第41号",
+      "name": "令和4年度国分寺市一般会計補正予算(第1号)",
+      "result": "3月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第40号",
+      "name": "令和3年度国分寺市一般会計補正予算(第18号)",
+      "result": "3月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第39号",
+      "name": "東京都後期高齢者医療広域連合規約の一部を変更する規約について",
+      "result": "3月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第38号",
+      "name": "市道路線の廃止について",
+      "result": "3月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第37号",
+      "name": "市道路線の一部廃止について",
+      "result": "3月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第36号",
+      "name": "市道路線の一部廃止について",
+      "result": "3月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第20号",
+      "name": "国分寺市立公園条例の一部を改正する条例について",
+      "result": "3月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第19号",
+      "name": "国分寺市事務手数料条例の一部を改正する条例について",
+      "result": "3月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第18号",
+      "name": "国分寺市義務教育就学児の医療費の助成に関する条例の一部を改正する条例について",
+      "result": "3月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第17号",
+      "name": "国分寺市国民健康保険条例の一部を改正する条例について",
+      "result": "3月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第16号",
+      "name": "国分寺市個人情報保護条例の一部を改正する条例について",
+      "result": "3月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第15号",
+      "name": "国分寺市職員の退職手当に関する条例の一部を改正する条例について",
+      "result": "3月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第14号",
+      "name": "国分寺市職員の育児休業等に関する条例の一部を改正する条例について",
+      "result": "3月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第13号",
+      "name": "国分寺市公益的法人等への職員の派遣等に関する条例の一部を改正する条例について",
+      "result": "3月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第12号",
+      "name": "令和3年度国分寺市下水道事業会計補正予算(第1号)",
+      "result": "3月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第11号",
+      "name": "令和3年度国分寺市後期高齢者医療特別会計補正予算(第3号)",
+      "result": "3月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第10号",
+      "name": "令和3年度国分寺市介護保険特別会計補正予算(第3号)",
+      "result": "3月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第9号",
+      "name": "令和3年度国分寺市国民健康保険特別会計補正予算(第3号)",
+      "result": "3月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第8号",
+      "name": "令和3年度国分寺市一般会計補正予算(第17号)",
+      "result": "3月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第5号",
+      "name": "令和4年度国分寺市下水道事業会計予算",
+      "result": "3月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第4号",
+      "name": "令和4年度国分寺市後期高齢者医療特別会計予算",
+      "result": "3月22日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第3号",
+      "name": "令和4年度国分寺市介護保険特別会計予算",
+      "result": "3月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第2号",
+      "name": "令和4年度国分寺市国民健康保険特別会計予算",
+      "result": "3月22日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第1号",
+      "name": "令和4年度国分寺市一般会計予算",
+      "result": "3月22日賛成多数・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会審議結果",
+      "number": "議案第7号",
+      "name": "令和3年度国分寺市一般会計補正予算(第16号)",
+      "result": "2月18日全員賛成・可決",
+      "status": "enacted",
+      "source": "https://www.city.kokubunji.tokyo.jp/shigikai/gikai_info_katsudou/honkaigi/1027597.html",
+      "tags": []
+    }
+  ],
+  "checked": "2026-12-26"
+}

@@ -1,0 +1,3190 @@
+{
+  "code": "14301",
+  "name": "葉山町",
+  "url": "https://www.town.hayama.lg.jp/gikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年12月定例会議/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16428.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "葉山町議会令和8年12月定例会議議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/08-december-sanpi.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年9月定例会議/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16427.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "葉山町議会令和8年9月定例会議議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/sanpir8sept.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年8月臨時会議/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/17085.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 80
+    },
+    {
+      "year": 2026,
+      "title": "葉山町議会令和8年8月臨時会議議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/08-rin8sanpi.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 80
+    },
+    {
+      "year": 2026,
+      "title": "令和8年6月定例会議/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16426.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "葉山町議会令和8年6月定例会議議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/08-june-sanpi.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年4月臨時会議/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16701.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 40
+    },
+    {
+      "year": 2026,
+      "title": "葉山町議会令和8年4月臨時会議議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/08-rin4sanpi.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 40
+    },
+    {
+      "year": 2026,
+      "title": "令和8年2月定例会議/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16424.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2026,
+      "title": "葉山町議会令和8年2月定例会議議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/08-feb-sanpi.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2026,
+      "title": "令和8年1月臨時会議/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16429.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 10
+    },
+    {
+      "year": 2026,
+      "title": "葉山町議会令和8年1月臨時会議議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/08-rin1sanpi.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 10
+    },
+    {
+      "year": 2026,
+      "title": "令和8年定例会招集会議/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16425.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "葉山町議会令和8年定例会招集会議議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/08-syosyusanpi.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回定例会12月定例会議/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15565.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回定例会12月定例会議議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/7-12sanpi.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回定例会9月定例会議/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15564.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回定例会9月定例会議議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/7-9sanpi.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回定例会招集会議/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15563.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回定例会招集会議議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/7-2-shoshusanpi.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回定例会6月定例会議/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15562.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回定例会6月定例会議議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/7-6sanpi.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回定例会/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15561.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回定例会議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/7-1sanpi.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第4回定例会/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14815.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第4回定例会議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/6-4sanpi.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第3回定例会/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14814.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第3回定例会議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/6-3sanpi.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第2回定例会/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14813.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第2回定例会議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/6-2sanpi.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回臨時会/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14812.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回臨時会議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/6-1rinjisanpu.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回定例会/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回定例会議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/6-1sanpi.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第4回定例会/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13865.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第4回定例会議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/5-4sanpi.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第3回定例会/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13864.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第3回定例会議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/5-3sanpi.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第2回定例会/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13863.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第2回定例会議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/5-2sanpi.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回臨時会/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13861.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回臨時会議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/sanpi5-1rin.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回定例会/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回定例会議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/5-1sanpi.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年定例会・臨時会日程/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/6/teireirinjinittei/13891.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12794.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/sanpi4-4.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第3回定例会/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12793.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第3回定例会議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/4-3sanpi.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第2回定例会/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12792.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第2回定例会議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/sanpi4-2.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回定例会/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12790.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回定例会議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/sanpi4-1tei.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回臨時会/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12791.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回臨時会議員別賛否結果",
+      "url": "https://www.town.hayama.lg.jp/material/files/group/27/sanpi4-1rin.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年定例会・臨時会日程/葉山町",
+      "url": "https://www.town.hayama.lg.jp/gikai/6/teireirinjinittei/r3_teireikai_rinjikai_1/index.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    }
+  ],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議/葉山町",
+      "number": "第71号",
+      "name": "葉山町下水道条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議/葉山町",
+      "number": "第70号",
+      "name": "葉山町火災予防条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議/葉山町",
+      "number": "第69号",
+      "name": "葉山町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議/葉山町",
+      "number": "第68号",
+      "name": "葉山町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議/葉山町",
+      "number": "第67号",
+      "name": "葉山町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議/葉山町",
+      "number": "第66号",
+      "name": "葉山町一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議/葉山町",
+      "number": "第65号",
+      "name": "葉山町特別職の職員の給与等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議/葉山町",
+      "number": "第64号",
+      "name": "葉山町一般職の職員の給与等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議/葉山町",
+      "number": "第63号",
+      "name": "令和8年度葉山町下水道事業会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議/葉山町",
+      "number": "第62号",
+      "name": "令和8年度葉山町介護保険特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議/葉山町",
+      "number": "第61号",
+      "name": "令和8年度葉山町後期高齢者医療特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議/葉山町",
+      "number": "第60号",
+      "name": "令和8年度葉山町国民健康保険特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月定例会議/葉山町",
+      "number": "第59号",
+      "name": "令和8年度葉山町一般会計補正予算(第4号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月定例会議/葉山町",
+      "number": "第58号",
+      "name": "工事請負契約の締結について(みそぎ橋橋梁補修工事(第二期))",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16427.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月定例会議/葉山町",
+      "number": "第56号",
+      "name": "公共施設等運営権の設定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16427.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月定例会議/葉山町",
+      "number": "第55号",
+      "name": "葉山町デマンド型乗合タクシーの実証運行に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16427.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月定例会議/葉山町",
+      "number": "第54号",
+      "name": "葉山町行政組織の見直しのための関係条例の整備に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16427.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月定例会議/葉山町",
+      "number": "第48号",
+      "name": "令和8年度葉山町介護保険特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16427.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月定例会議/葉山町",
+      "number": "第47号",
+      "name": "令和8年度葉山町後期高齢者医療特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16427.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月定例会議/葉山町",
+      "number": "第46号",
+      "name": "令和8年度葉山町国民健康保険特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16427.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月定例会議/葉山町",
+      "number": "第45号",
+      "name": "令和8年度葉山町一般会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16427.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年8月臨時会議/葉山町",
+      "number": "第44号",
+      "name": "控訴の提起について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/17085.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年6月定例会議/葉山町",
+      "number": "第43号",
+      "name": "工事請負契約の締結について(長柄小学校トイレ改修工事)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16426.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年6月定例会議/葉山町",
+      "number": "第33号",
+      "name": "財産の取得について(塵芥収集車2台)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16426.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年6月定例会議/葉山町",
+      "number": "第32号",
+      "name": "財産の取得について(モニター一体型除細動器2台)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16426.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年6月定例会議/葉山町",
+      "number": "第31号",
+      "name": "財産の取得について(高規格救急車資機材一式)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16426.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年6月定例会議/葉山町",
+      "number": "第30号",
+      "name": "財産の取得について(高規格救急自動車1台)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16426.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年6月定例会議/葉山町",
+      "number": "第29号",
+      "name": "工事請負契約の締結について(臨御橋橋梁補修補強工事)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16426.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年6月定例会議/葉山町",
+      "number": "第28号",
+      "name": "葉山町税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16426.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年6月定例会議/葉山町",
+      "number": "第27号",
+      "name": "令和8年度葉山町一般会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16426.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年4月臨時会議/葉山町",
+      "number": "第25号",
+      "name": "令和8年度葉山町一般会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16701.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月定例会議/葉山町",
+      "number": "第24号",
+      "name": "葉山町介護保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16424.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月定例会議/葉山町",
+      "number": "第23号",
+      "name": "葉山町国民健康保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16424.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月定例会議/葉山町",
+      "number": "第21号",
+      "name": "指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16424.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月定例会議/葉山町",
+      "number": "第20号",
+      "name": "指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16424.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月定例会議/葉山町",
+      "number": "第19号",
+      "name": "指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16424.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月定例会議/葉山町",
+      "number": "第18号",
+      "name": "工事請負契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16424.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月定例会議/葉山町",
+      "number": "第17号",
+      "name": "葉山町汚水処理場の設置及び管理に関する条例及び葉山町汚水処理施設管理基金の設置、管理及び処分に関する条例を廃止する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16424.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月定例会議/葉山町",
+      "number": "第16号",
+      "name": "葉山町火災予防条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16424.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月定例会議/葉山町",
+      "number": "第15号",
+      "name": "葉山町手数料条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16424.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月定例会議/葉山町",
+      "number": "第14号",
+      "name": "葉山町行政手続条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16424.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月定例会議/葉山町",
+      "number": "第13号",
+      "name": "葉山町特定乳児等通園支援事業の運営に関する基準を定める条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16424.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月定例会議/葉山町",
+      "number": "第12号",
+      "name": "葉山町乳児等通園支援事業の設備及び運営に関する基準を定める条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16424.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月定例会議/葉山町",
+      "number": "第11号",
+      "name": "葉山町犯罪被害者等支援条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16424.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月定例会議/葉山町",
+      "number": "第10号",
+      "name": "令和8年度葉山町下水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16424.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月定例会議/葉山町",
+      "number": "第9号",
+      "name": "令和8年度葉山町介護保険特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16424.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月定例会議/葉山町",
+      "number": "第8号",
+      "name": "令和8年度葉山町後期高齢者医療特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16424.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月定例会議/葉山町",
+      "number": "第7号",
+      "name": "令和8年度葉山町国民健康保険特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16424.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月定例会議/葉山町",
+      "number": "第6号",
+      "name": "令和8年度葉山町一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16424.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月定例会議/葉山町",
+      "number": "第5号",
+      "name": "令和7年度葉山町介護保険特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16424.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月定例会議/葉山町",
+      "number": "第4号",
+      "name": "令和7年度葉山町後期高齢者医療特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16424.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月定例会議/葉山町",
+      "number": "第3号",
+      "name": "令和7年度葉山町国民健康保険特別会計補正予算(第4号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16424.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年2月定例会議/葉山町",
+      "number": "第2号",
+      "name": "令和7年度葉山町一般会計補正予算(第9号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_6/16424.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会12月定例会議/葉山町",
+      "number": "第62号",
+      "name": "葉山町火災予防条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15565.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会12月定例会議/葉山町",
+      "number": "第61号",
+      "name": "放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15565.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会12月定例会議/葉山町",
+      "number": "第60号",
+      "name": "葉山町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15565.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会12月定例会議/葉山町",
+      "number": "第59号",
+      "name": "葉山町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15565.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会12月定例会議/葉山町",
+      "number": "第58号",
+      "name": "葉山町一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15565.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会12月定例会議/葉山町",
+      "number": "第57号",
+      "name": "葉山町特別職の職員の給与等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15565.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会12月定例会議/葉山町",
+      "number": "第56号",
+      "name": "葉山町一般職の職員の給与等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15565.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会12月定例会議/葉山町",
+      "number": "第55号",
+      "name": "葉山町職員定数条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15565.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会12月定例会議/葉山町",
+      "number": "第54号",
+      "name": "令和7年度葉山町下水道事業会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15565.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会12月定例会議/葉山町",
+      "number": "第53号",
+      "name": "令和7年度葉山町介護保険特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15565.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会12月定例会議/葉山町",
+      "number": "第52号",
+      "name": "令和7年度葉山町後期高齢者医療特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15565.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会12月定例会議/葉山町",
+      "number": "第51号",
+      "name": "令和7年度葉山町国民健康保険特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15565.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会12月定例会議/葉山町",
+      "number": "第50号",
+      "name": "令和7年度葉山町一般会計補正予算(第6号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15565.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会9月定例会議/葉山町",
+      "number": "第49号",
+      "name": "令和7年度葉山町一般会計補正予算(第5号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15564.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会9月定例会議/葉山町",
+      "number": "第48号",
+      "name": "葉山町真名瀬駐車場条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15564.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会9月定例会議/葉山町",
+      "number": "第47号",
+      "name": "葉山町職員の育児休業等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15564.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会9月定例会議/葉山町",
+      "number": "第46号",
+      "name": "葉山町個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15564.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会9月定例会議/葉山町",
+      "number": "第45号",
+      "name": "葉山町の議会の議員及び長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15564.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会9月定例会議/葉山町",
+      "number": "第44号",
+      "name": "葉山町下水道条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15564.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会9月定例会議/葉山町",
+      "number": "第43号",
+      "name": "葉山町公共下水道施設の公共施設等運営権に係る実施方針に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15564.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会9月定例会議/葉山町",
+      "number": "第37号",
+      "name": "令和7年度葉山町下水道事業会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15564.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会9月定例会議/葉山町",
+      "number": "第36号",
+      "name": "令和7年度葉山町介護保険特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15564.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会9月定例会議/葉山町",
+      "number": "第35号",
+      "name": "令和7年度葉山町後期高齢者医療特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15564.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会9月定例会議/葉山町",
+      "number": "第34号",
+      "name": "令和7年度葉山町国民健康保険特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15564.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会9月定例会議/葉山町",
+      "number": "第33号",
+      "name": "令和7年度葉山町一般会計補正予算(第4号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15564.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会6月定例会議/葉山町",
+      "number": "第32号",
+      "name": "令和7年度葉山町一般会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15562.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会6月定例会議/葉山町",
+      "number": "第30号",
+      "name": "財産の取得について(中学校学習用コンピュータ等)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15562.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会6月定例会議/葉山町",
+      "number": "第29号",
+      "name": "財産の取得について(小学校学習用コンピュータ等)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15562.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会6月定例会議/葉山町",
+      "number": "第28号",
+      "name": "財産の取得について(塵芥収集車2台)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15562.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会6月定例会議/葉山町",
+      "number": "第27号",
+      "name": "財産の取得について(第6分団ポンプ自動車1台)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15562.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会6月定例会議/葉山町",
+      "number": "第26号",
+      "name": "工事請負契約の締結について(役場庁舎空調設備等改修工事)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15562.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会6月定例会議/葉山町",
+      "number": "第25号",
+      "name": "工事請負契約の締結について(みそぎ橋橋梁補修工事(第一期))",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15562.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会6月定例会議/葉山町",
+      "number": "第24号",
+      "name": "葉山町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15562.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会6月定例会議/葉山町",
+      "number": "第23号",
+      "name": "葉山町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15562.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会6月定例会議/葉山町",
+      "number": "第22号",
+      "name": "葉山町税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15562.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会6月定例会議/葉山町",
+      "number": "第21号",
+      "name": "令和7年度葉山町国民健康保険特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15562.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会6月定例会議/葉山町",
+      "number": "第20号",
+      "name": "令和7年度葉山町一般会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15562.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会/葉山町",
+      "number": "第17号",
+      "name": "令和7年度葉山町一般会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15561.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会/葉山町",
+      "number": "第16号",
+      "name": "葉山町職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15561.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会/葉山町",
+      "number": "第15号",
+      "name": "葉山町国民健康保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15561.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会/葉山町",
+      "number": "第14号",
+      "name": "令和6年度葉山町一般会計補正予算(第10号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15561.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会/葉山町",
+      "number": "第13号",
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15561.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会/葉山町",
+      "number": "第12号",
+      "name": "葉山町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15561.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会/葉山町",
+      "number": "第11号",
+      "name": "葉山町特別職の職員の給与等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15561.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会/葉山町",
+      "number": "第10号",
+      "name": "葉山町一般職の職員の給与等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15561.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会/葉山町",
+      "number": "第9号",
+      "name": "令和7年度下水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15561.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会/葉山町",
+      "number": "第8号",
+      "name": "令和7年度葉山町介護保険特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15561.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会/葉山町",
+      "number": "第7号",
+      "name": "令和7年度葉山町後期高齢者医療特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15561.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会/葉山町",
+      "number": "第6号",
+      "name": "令和7年度葉山町国民健康保険特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15561.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会/葉山町",
+      "number": "第5号",
+      "name": "令和7年度葉山町一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15561.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会/葉山町",
+      "number": "第4号",
+      "name": "令和6年度葉山町介護保険特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15561.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会/葉山町",
+      "number": "第3号",
+      "name": "令和6年度葉山町後期高齢者医療特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15561.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会/葉山町",
+      "number": "第2号",
+      "name": "令和6年度葉山町国民健康保険特別会計補正予算(第4号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15561.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会/葉山町",
+      "number": "第1号",
+      "name": "令和6年度葉山町一般会計補正予算(第9号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_5/15561.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会/葉山町",
+      "number": "第77号",
+      "name": "令和6年度葉山町一般補正予算(第8号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14815.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会/葉山町",
+      "number": "第72号",
+      "name": "第五次葉山町総合計画基本構想及び第1期基本計画の策定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14815.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会/葉山町",
+      "number": "第71号",
+      "name": "葉山町消防団条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14815.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会/葉山町",
+      "number": "第70号",
+      "name": "葉山町介護保険給付費支払基金条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14815.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会/葉山町",
+      "number": "第69号",
+      "name": "葉山町一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14815.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会/葉山町",
+      "number": "第68号",
+      "name": "葉山町特別職の職員の給与等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14815.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会/葉山町",
+      "number": "第67号",
+      "name": "葉山町一般職の職員の給与等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14815.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会/葉山町",
+      "number": "第66号",
+      "name": "令和6年度葉山町下水道事業会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14815.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会/葉山町",
+      "number": "第65号",
+      "name": "令和6年度葉山町介護保険特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14815.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会/葉山町",
+      "number": "第64号",
+      "name": "令和6年度葉山町後期高齢者医療特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14815.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会/葉山町",
+      "number": "第63号",
+      "name": "令和6年度葉山町国民健康保険特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14815.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会/葉山町",
+      "number": "第62号",
+      "name": "令和6年度葉山町一般補正予算(第7号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14815.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会/葉山町",
+      "number": "第61号",
+      "name": "令和6年度葉山町一般会計補正予算(第6号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14814.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会/葉山町",
+      "number": "第60号",
+      "name": "令和6年度葉山町一般会計補正予算(第5号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14814.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会/葉山町",
+      "number": "第57号",
+      "name": "財産の取得について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14814.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会/葉山町",
+      "number": "第56号",
+      "name": "葉山町下水道条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14814.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会/葉山町",
+      "number": "第55号",
+      "name": "葉山町下水道事業の設置等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14814.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会/葉山町",
+      "number": "第54号",
+      "name": "葉山町国民健康保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14814.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会/葉山町",
+      "number": "第53号",
+      "name": "葉山町個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14814.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会/葉山町",
+      "number": "第52号",
+      "name": "葉山町デマンド型乗合タクシーの実証運行に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14814.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会/葉山町",
+      "number": "第46号",
+      "name": "令和6年度葉山町下水道事業会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14814.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会/葉山町",
+      "number": "第45号",
+      "name": "令和6年度葉山町介護保険特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14814.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会/葉山町",
+      "number": "第44号",
+      "name": "令和6年度葉山町後期高齢者医療特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14814.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会/葉山町",
+      "number": "第43号",
+      "name": "令和6年度葉山国民健康保険特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14814.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会/葉山町",
+      "number": "第42号",
+      "name": "令和6年度葉山町一般会計補正予算(第4号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14814.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会/葉山町",
+      "number": "第40号",
+      "name": "工事請負契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14813.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会/葉山町",
+      "number": "第39号",
+      "name": "令和6年度葉山町一般補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14813.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会/葉山町",
+      "number": "第38号",
+      "name": "控訴の提起について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14813.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会/葉山町",
+      "number": "第37号",
+      "name": "財産の取得について(油圧ショベル1台)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14813.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会/葉山町",
+      "number": "第36号",
+      "name": "財産の取得について(ホイールローダ1台)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14813.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会/葉山町",
+      "number": "第35号",
+      "name": "財産の取得について(塵芥収集車2台)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14813.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会/葉山町",
+      "number": "第34号",
+      "name": "財産の取得について(第3分団ポンプ自動車1台)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14813.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会/葉山町",
+      "number": "第33号",
+      "name": "工事請負契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14813.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会/葉山町",
+      "number": "第32号",
+      "name": "葉山町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14813.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会/葉山町",
+      "number": "第31号",
+      "name": "葉山町職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14813.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会/葉山町",
+      "number": "第30号",
+      "name": "令和6年度葉山町国民健康保険特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14813.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会/葉山町",
+      "number": "第29号",
+      "name": "令和6年度葉山町一般補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14813.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回臨時会/葉山町",
+      "number": "第41号",
+      "name": "令和6年度葉山町一般会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14812.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第25号",
+      "name": "葉山町都市公園条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第24号",
+      "name": "葉山町国民健康保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第23号",
+      "name": "葉山町一般職の職員の給与等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第22号",
+      "name": "葉山町個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第21号",
+      "name": "令和5年度葉山町一般会計補正予算(第10号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第20号",
+      "name": "財産の取得について(小学校教師用指導書等の購入)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第18号",
+      "name": "葉山町真名瀬漁港管理条例及び葉山町風致地区条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第17号",
+      "name": "葉山町営住宅条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第16号",
+      "name": "葉山町介護保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第15号",
+      "name": "葉山町子ども・子育て会議条例等の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第14号",
+      "name": "葉山町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第13号",
+      "name": "葉山町手数料条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第12号",
+      "name": "葉山町一般職の職員の給与等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第11号",
+      "name": "葉山町附属機関の設置に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第10号",
+      "name": "令和6年度葉山町下水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第9号",
+      "name": "令和6年度葉山町介護保険特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第8号",
+      "name": "令和6年度葉山町後期高齢者医療特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第7号",
+      "name": "令和6年度葉山町国民健康保険特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第6号",
+      "name": "令和6年度葉山町一般会計予算",
+      "result": "修正可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第5号",
+      "name": "令和5年度葉山町下水道事業会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第4号",
+      "name": "令和5年度葉山町介護保険特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第3号",
+      "name": "令和5年度葉山町後期高齢者医療特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第2号",
+      "name": "令和5年度葉山町国民健康保険特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会/葉山町",
+      "number": "第1号",
+      "name": "令和5年度葉山町一般会計補正予算(第9号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_4/14811.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会/葉山町",
+      "number": "第72号",
+      "name": "葉山町国民健康保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13865.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会/葉山町",
+      "number": "第71号",
+      "name": "令和5年度葉山町一般会計補正予算(第8号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13865.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会/葉山町",
+      "number": "第69号",
+      "name": "指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13865.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会/葉山町",
+      "number": "第68号",
+      "name": "葉山町下水道事業の設置等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13865.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会/葉山町",
+      "number": "第67号",
+      "name": "葉山町火災予防条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13865.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会/葉山町",
+      "number": "第66号",
+      "name": "葉山町印鑑条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13865.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会/葉山町",
+      "number": "第65号",
+      "name": "葉山町一般職の任期付職員の採用等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13865.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会/葉山町",
+      "number": "第64号",
+      "name": "葉山町特別職の職員の給与等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13865.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会/葉山町",
+      "number": "第63号",
+      "name": "葉山町一般職の職員の給与等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13865.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会/葉山町",
+      "number": "第62号",
+      "name": "令和5年度葉山町介護保険特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13865.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会/葉山町",
+      "number": "第61号",
+      "name": "令和5年度葉山町後期高齢者医療特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13865.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会/葉山町",
+      "number": "第60号",
+      "name": "令和5年度葉山町国民健康保険特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13865.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会/葉山町",
+      "number": "第59号",
+      "name": "令和5年度葉山町一般会計補正予算(第7号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13865.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会/葉山町",
+      "number": "第58号",
+      "name": "令和5年度葉山町一般会計補正予算(第6号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13864.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会/葉山町",
+      "number": "第55号",
+      "name": "葉山町税条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13864.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会/葉山町",
+      "number": "第49号",
+      "name": "令和5年度葉山町下水道事業会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13864.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会/葉山町",
+      "number": "第48号",
+      "name": "令和5年度葉山町介護保険特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13864.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会/葉山町",
+      "number": "第47号",
+      "name": "令和5年度葉山町後期高齢者医療特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13864.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会/葉山町",
+      "number": "第46号",
+      "name": "令和5年度葉山町国民健康保険特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13864.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会/葉山町",
+      "number": "第45号",
+      "name": "令和5年度葉山町一般会計補正予算(第5号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13864.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会/葉山町",
+      "number": "第44号",
+      "name": "令和5年度葉山町一般会計補正予算(第4号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13863.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会/葉山町",
+      "number": "第34号",
+      "name": "財産の取得について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13863.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会/葉山町",
+      "number": "第32号",
+      "name": "葉山町火災予防条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13863.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会/葉山町",
+      "number": "第31号",
+      "name": "令和5年度葉山町下水道事業会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13863.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会/葉山町",
+      "number": "第30号",
+      "name": "令和5年度葉山町一般会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13863.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回臨時会/葉山町",
+      "number": "第28号",
+      "name": "葉山町職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13861.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回臨時会/葉山町",
+      "number": "第27号",
+      "name": "令和5年度葉山町一般会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13861.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第24号",
+      "name": "葉山町国民健康保険条例の一部を改正する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第23号",
+      "name": "葉山町国民健康保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第22号",
+      "name": "令和4年度葉山町一般会計補正予算(第9号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第21号",
+      "name": "人権擁護委員の推薦について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第20号",
+      "name": "指定管理者の指定について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第19号",
+      "name": "葉山町附属機関の設置に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第18号",
+      "name": "葉山町職員定数条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第17号",
+      "name": "葉山町一般職の職員の給与等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第16号",
+      "name": "地方公務員法の一部を改正する法律の施行に伴う関係条例の整備に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第15号",
+      "name": "放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第14号",
+      "name": "葉山町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第13号",
+      "name": "葉山町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第12号",
+      "name": "葉山町小児の医療費の助成に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第11号",
+      "name": "葉山町個人情報保護法施行条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第10号",
+      "name": "令和5年度葉山町下水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第9号",
+      "name": "令和5年度葉山町介護保険特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第8号",
+      "name": "令和5年度葉山町後期高齢者医療特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第7号",
+      "name": "令和5年度葉山町国民健康保険特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第6号",
+      "name": "令和5年度葉山町一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第5号",
+      "name": "令和4年度葉山町下水道事業会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第4号",
+      "name": "令和4年度葉山町介護保険特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第3号",
+      "name": "令和4年度葉山町後期高齢者医療特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第2号",
+      "name": "令和4年度葉山町国民健康保険特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会/葉山町",
+      "number": "第1号",
+      "name": "令和4年度葉山町一般会計補正予算(第8号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_3/13862.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会/葉山町",
+      "number": "第65号",
+      "name": "令和4年度葉山町一般会計補正予算(第7号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12794.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会/葉山町",
+      "number": "第64号",
+      "name": "葉山町国民健康保険条例の一部を改正する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12794.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会/葉山町",
+      "number": "第63号",
+      "name": "令和4年度葉山町一般会計補正予算(第6号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12794.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会/葉山町",
+      "number": "第59号",
+      "name": "葉山町特別職の職員の給与等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12794.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会/葉山町",
+      "number": "第58号",
+      "name": "葉山町一般職の職員の給与等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12794.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会/葉山町",
+      "number": "第57号",
+      "name": "葉山町の議会の議員及び長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12794.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会/葉山町",
+      "number": "第56号",
+      "name": "葉山町職員の配偶者同行休業に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12794.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会/葉山町",
+      "number": "第55号",
+      "name": "令和4年度葉山町下水道事業会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12794.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会/葉山町",
+      "number": "第54号",
+      "name": "令和4年度葉山町介護保険特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12794.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会/葉山町",
+      "number": "第53号",
+      "name": "令和4年度葉山町後期高齢者医療特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12794.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会/葉山町",
+      "number": "第52号",
+      "name": "令和4年度葉山町国民健康保険特別会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12794.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会/葉山町",
+      "number": "第51号",
+      "name": "令和4年度葉山町一般会計補正予算(第5号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12794.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会/葉山町",
+      "number": "第50号",
+      "name": "葉山町学校給食費の管理に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12793.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会/葉山町",
+      "number": "第49号",
+      "name": "令和4年度葉山町一般会計補正予算(第4号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12793.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会/葉山町",
+      "number": "第47号",
+      "name": "葉山町職員の育児休業等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12793.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会/葉山町",
+      "number": "第45号",
+      "name": "葉山町国民健康保険条例の一部を改正する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12793.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会/葉山町",
+      "number": "第39号",
+      "name": "令和4年度葉山町介護保険特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12793.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会/葉山町",
+      "number": "第38号",
+      "name": "令和4年度葉山町後期高齢者医療特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12793.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会/葉山町",
+      "number": "第37号",
+      "name": "令和4年度葉山町国民健康保険特別会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12793.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会/葉山町",
+      "number": "第36号",
+      "name": "令和4年度葉山町一般会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12793.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会/葉山町",
+      "number": "第34号",
+      "name": "葉山町附属機関の設置に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12792.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会/葉山町",
+      "number": "第33号",
+      "name": "令和4年度葉山町下水道事業会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12792.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会/葉山町",
+      "number": "第32号",
+      "name": "人権擁護委員の推薦について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12792.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会/葉山町",
+      "number": "第31号",
+      "name": "人権擁護委員の推薦について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12792.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会/葉山町",
+      "number": "第30号",
+      "name": "財産の取得について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12792.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会/葉山町",
+      "number": "第29号",
+      "name": "財産の取得について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12792.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会/葉山町",
+      "number": "第28号",
+      "name": "工事請負契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12792.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会/葉山町",
+      "number": "第27号",
+      "name": "葉山町立の障害者支援施設に関する条例を廃止する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12792.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会/葉山町",
+      "number": "第26号",
+      "name": "葉山町国民健康保険条例の一部を改正する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12792.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会/葉山町",
+      "number": "第25号",
+      "name": "令和4年度葉山町一般会計補正予算(第1号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12792.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会/葉山町",
+      "number": "第23号",
+      "name": "葉山町職員の育児休業等に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12790.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会/葉山町",
+      "number": "第21号",
+      "name": "葉山町消防団員等公務災害補償条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12790.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会/葉山町",
+      "number": "第20号",
+      "name": "葉山町国民健康保険条例の一部を改正する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12790.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会/葉山町",
+      "number": "第19号",
+      "name": "葉山町国民健康保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12790.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会/葉山町",
+      "number": "第18号",
+      "name": "令和3年度葉山町一般会計補正予算(第9号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12790.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会/葉山町",
+      "number": "第17号",
+      "name": "工事請負契約の締結について",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12790.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会/葉山町",
+      "number": "第16号",
+      "name": "葉山町消防団条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12790.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会/葉山町",
+      "number": "第15号",
+      "name": "葉山町真名瀬駐車場条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12790.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会/葉山町",
+      "number": "第14号",
+      "name": "葉山町国民健康保険条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12790.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会/葉山町",
+      "number": "第13号",
+      "name": "葉山町附属機関の設置に関する条例の一部を改正する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12790.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会/葉山町",
+      "number": "第12号",
+      "name": "葉山町学校給食費の管理に関する条例",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12790.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会/葉山町",
+      "number": "第11号",
+      "name": "令和4年度葉山町下水道事業会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12790.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会/葉山町",
+      "number": "第10号",
+      "name": "令和4年度葉山町介護保険特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12790.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会/葉山町",
+      "number": "第9号",
+      "name": "令和4年度葉山町後期高齢者医療特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12790.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会/葉山町",
+      "number": "第8号",
+      "name": "令和4年度葉山町国民健康保険特別会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12790.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会/葉山町",
+      "number": "第7号",
+      "name": "令和4年度葉山町一般会計予算",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12790.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会/葉山町",
+      "number": "第6号",
+      "name": "令和3年度葉山町下水道事業会計補正予算(第2号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12790.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会/葉山町",
+      "number": "第5号",
+      "name": "令和3年度葉山町介護保険特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12790.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会/葉山町",
+      "number": "第4号",
+      "name": "令和3年度葉山町後期高齢者医療特別会計補正予算(第3号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12790.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会/葉山町",
+      "number": "第3号",
+      "name": "令和3年度葉山町国民健康保険特別会計補正予算(第4号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12790.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会/葉山町",
+      "number": "第2号",
+      "name": "令和3年度葉山町一般会計補正予算(第8号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12790.html",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回臨時会/葉山町",
+      "number": "第1号",
+      "name": "令和3年度葉山町一般会計補正予算(第7号)",
+      "result": "可決",
+      "status": "enacted",
+      "source": "https://www.town.hayama.lg.jp/gikai/2_1/r2_2/12791.html",
+      "tags": []
+    }
+  ],
+  "checked": "2026-12-26"
+}

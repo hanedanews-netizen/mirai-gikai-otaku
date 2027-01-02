@@ -1,0 +1,247 @@
+{
+  "code": "09214",
+  "name": "さくら市",
+  "url": "https://www.city.tochigi-sakura.lg.jp/government/000050/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年第3回定例会 議案審議結果(pdf81KB)",
+      "url": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6b1133e5168b3.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "過去の定例会(さくら市議会)令和8年",
+      "url": "https://www.city.tochigi-sakura.lg.jp/government/000050/000298/000460/p005201.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "過去の臨時会[さくら市議会]令和8年",
+      "url": "https://www.city.tochigi-sakura.lg.jp/government/000050/000298/000461/p005282.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第4回定例会 議案審議結果(pdf72KB)",
+      "url": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6940b26b170d1.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "過去の臨時会[さくら市議会]令和7年",
+      "url": "https://www.city.tochigi-sakura.lg.jp/government/000050/000298/000461/p004605.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "過去の定例会(さくら市議会)令和7年",
+      "url": "https://www.city.tochigi-sakura.lg.jp/government/000050/000298/000460/p004639.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第4回定例会 議案審議結果(pdf67KB)",
+      "url": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6760db3cf327f.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "過去の臨時会[さくら市議会]令和6年",
+      "url": "https://www.city.tochigi-sakura.lg.jp/government/000050/000298/000461/p004072.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "過去の定例会(さくら市議会)令和6年",
+      "url": "https://www.city.tochigi-sakura.lg.jp/government/000050/000298/000460/p004076.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第4回定例会 議案審議結果(pdf74KB)",
+      "url": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/657a739a566c0.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "過去の定例会(さくら市議会)令和5年",
+      "url": "https://www.city.tochigi-sakura.lg.jp/government/000050/000298/000460/p003391.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会 議案審議結果(pdf69KB)",
+      "url": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/63ed7572d1420.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "過去の定例会(さくら市議会)令和4年",
+      "url": "https://www.city.tochigi-sakura.lg.jp/government/000050/000298/000460/p002670.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    }
+  ],
+  "bills": [],
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6b1133e5168b3.pdf",
+      "name": "さくら市喜連川保健福祉センター条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6b1133e5168b3.pdf",
+      "name": "さくら市職員の旅費に関する条例等の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6b1133e5168b3.pdf",
+      "name": "さくら市景観条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6b1133e5168b3.pdf",
+      "name": "令和8年度さくら市一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6940b26b170d1.pdf",
+      "name": "さくら市印鑑条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6940b26b170d1.pdf",
+      "name": "さくら市氏家地区農産物直売所条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6940b26b170d1.pdf",
+      "name": "令和7年度さくら市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6940b26b170d1.pdf",
+      "name": "令和7年度さくら市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6760db3cf327f.pdf",
+      "name": "さくら市学校給食センター条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6760db3cf327f.pdf",
+      "name": "さくら市国民健康保険条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6760db3cf327f.pdf",
+      "name": "さくら市図書館条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6760db3cf327f.pdf",
+      "name": "さくら市水道法施行条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6760db3cf327f.pdf",
+      "name": "令和6年度さくら市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/657a739a566c0.pdf",
+      "name": "さくら市温泉浴場条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/657a739a566c0.pdf",
+      "name": "さくら市総合交流ターミナル条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/657a739a566c0.pdf",
+      "name": "さくら市学校整備基金条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/657a739a566c0.pdf",
+      "name": "さくら市職員の給与に関する条例等の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/657a739a566c0.pdf",
+      "name": "さくら市国民健康保険税条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/657a739a566c0.pdf",
+      "name": "令和5年度さくら市一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/657a739a566c0.pdf",
+      "name": "令和5年度さくら市一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/657a739a566c0.pdf",
+      "name": "令和5年度さくら市一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/63ed7572d1420.pdf",
+      "name": "さくら市職員の定年等に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/63ed7572d1420.pdf",
+      "name": "さくら市職員の給与に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/63ed7572d1420.pdf",
+      "name": "令和4年度さくら市一般会計補正予算(第10号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/63ed7572d1420.pdf",
+      "name": "令和4年度さくら市介護保険特別会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/63ed7572d1420.pdf",
+      "name": "令和4年度さくら市水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/63ed7572d1420.pdf",
+      "name": "令和4年度さくら市下水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/63ed7572d1420.pdf",
+      "name": "令和4年度さくら市一般会計補正予算(第11号)",
+      "number": ""
+    }
+  ]
+}

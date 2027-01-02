@@ -1,0 +1,29 @@
+{
+  "code": "01487",
+  "name": "天塩町",
+  "url": "https://www.teshiotown.hokkaido.jp/?page_id=480",
+  "sources": [
+    {
+      "url": "https://www.teshiotown.hokkaido.jp/wp-content/uploads/2026/05/95f80772ab09a1828728d3f98201b03d.pdf",
+      "year": 2026,
+      "title": "議会だより第193号(5月)",
+      "checked": "2026-12-27",
+      "topics": ""
+    }
+  ],
+  "bills": [],
+  "guides": [
+    {
+      "url": "https://www.teshiotown.hokkaido.jp/?page_id=485",
+      "title": "議会だより–北海道天塩町"
+    }
+  ],
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.teshiotown.hokkaido.jp/wp-content/uploads/2026/05/95f80772ab09a1828728d3f98201b03d.pdf",
+      "name": "令和8年度一般会計予算",
+      "number": ""
+    }
+  ]
+}

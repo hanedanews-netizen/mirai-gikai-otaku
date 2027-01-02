@@ -1,0 +1,5295 @@
+{
+  "code": "13224",
+  "name": "多摩市",
+  "url": "https://www.city.tama.lg.jp/shigikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年第4回定例会会議結果",
+      "url": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "市議会だより令和8年11月5日号(251号)",
+      "url": "https://www.city.tama.lg.jp/shigikai/shokai/dayori/1019404/1021601.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第3回定例会会議結果",
+      "url": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第3回定例会 251号15面(審議結果)",
+      "url": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/021/601/251_Part15.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "市議会だより令和8年8月5日号(250号)",
+      "url": "https://www.city.tama.lg.jp/shigikai/shokai/dayori/1019404/1020981.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 80
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第2回定例会会議結果",
+      "url": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1020428.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "市議会だより令和8年5月5日号(249号)",
+      "url": "https://www.city.tama.lg.jp/shigikai/shokai/dayori/1019404/1019947.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 50
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回臨時会会議結果",
+      "url": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019563.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回定例会会議結果",
+      "url": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回定例会提出(予定)議案|多摩市公式ホームページ",
+      "url": "https://www.city.tama.lg.jp/shigikai/kaigi/yotei/1019487/1019604.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "市議会だより令和8年2月5日号(248号)",
+      "url": "https://www.city.tama.lg.jp/shigikai/shokai/dayori/1019404/1019410.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第4回定例会会議結果",
+      "url": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "市議会だより令和7年11月5日号(247号)",
+      "url": "https://www.city.tama.lg.jp/shigikai/shokai/dayori/1016742/1019391.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第3回定例会会議結果",
+      "url": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1018751.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第3回定例会 247号15面(審議結果)",
+      "url": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/019/391/247_Part15.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "市議会だより令和7年8月5日号(246号)",
+      "url": "https://www.city.tama.lg.jp/shigikai/shokai/dayori/1016742/1018160.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 80
+    },
+    {
+      "year": 2025,
+      "title": "市議会だより令和7年6月5日号(臨時号)",
+      "url": "https://www.city.tama.lg.jp/shigikai/shokai/dayori/1016742/1017518.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回定例会会議結果",
+      "url": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回定例会会議結果",
+      "url": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回臨時会会議結果",
+      "url": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017479.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回定例会提出(予定)議案|多摩市公式ホームページ",
+      "url": "https://www.city.tama.lg.jp/shigikai/kaigi/yotei/1016908/1016909.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第4回定例会会議結果",
+      "url": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第3回定例会会議結果",
+      "url": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016046.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第2回定例会会議結果",
+      "url": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1015166.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回定例会会議結果",
+      "url": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回定例会提出(予定)議案|多摩市公式ホームページ",
+      "url": "https://www.city.tama.lg.jp/shigikai/kaigi/yotei/1014316/1014321.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第4回定例会会議結果",
+      "url": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第3回定例会会議結果",
+      "url": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第2回定例会会議結果",
+      "url": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回定例会会議結果",
+      "url": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回臨時会会議結果",
+      "url": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011763.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回定例会提出(予定)議案|多摩市公式ホームページ",
+      "url": "https://www.city.tama.lg.jp/shigikai/kaigi/yotei/1010508/1010509.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会 審議結果（たま市議会だより第236号12面、2023年2月発行）",
+      "url": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "checked": "2026-12-26",
+      "topics": ""
+    }
+  ],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "136",
+      "name": "令和8年度多摩市一般会計補正予算(第7号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "135",
+      "name": "多摩市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "134",
+      "name": "多摩市一般職の職員の給与に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "133",
+      "name": "令和8年度多摩市下水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "132",
+      "name": "令和8年度多摩市後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "131",
+      "name": "令和8年度多摩市介護保険特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "130",
+      "name": "令和8年度多摩市国民健康保険特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "129",
+      "name": "令和8年度多摩市一般会計補正予算(第6号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "128",
+      "name": "多摩市下水道条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "127",
+      "name": "多摩市立公園条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "126",
+      "name": "多摩市道路占用料等徴収条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "125",
+      "name": "多摩市発達支援センター条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "124",
+      "name": "多摩市国民健康保険高額療養費資金貸付条例を廃止する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "123",
+      "name": "多摩市国民健康保険高額療養費貸付基金条例を廃止する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "122",
+      "name": "多摩市国民健康保険出産費資金貸付条例を廃止する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "121",
+      "name": "多摩市国民健康保険出産費資金貸付基金条例を廃止する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "120",
+      "name": "多摩市立児童館条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "119",
+      "name": "多摩市学童クラブ条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "118",
+      "name": "多摩市都市計画税条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "117",
+      "name": "多摩市会計年度任用職員の任用、勤務条件等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "116",
+      "name": "多摩市行政財産の使用及び使用料に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "115",
+      "name": "市道路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "114",
+      "name": "権利の放棄について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "113",
+      "name": "権利の放棄について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "111",
+      "name": "多摩市総合福祉センターの指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "110",
+      "name": "多摩市立温水プールの指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "109",
+      "name": "多摩市立多摩中央公園内駐車場の指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "108",
+      "name": "多摩市立複合文化施設の指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "107",
+      "name": "令和8年度多摩市介護保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "106",
+      "name": "令和8年度多摩市一般会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "19",
+      "name": "特別児童扶養手当の所得制限の撤廃を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "18",
+      "name": "医療的ケア児ならびに重症心身障害児者を社会全体で温かく守るための支援の充実を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "17",
+      "name": "建築物等の解体・改修工事の届出時におけるアスベスト飛散防止対策等の住民周知を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "16",
+      "name": "会計年度任用職員の抜本的な処遇改善を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "15",
+      "name": "長引く物価高騰から命・暮らしを守る対策として、上下水道料金の免除を進めるための措置を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "14",
+      "name": "災害時の避難所等の抜本的な改善を実現するために、防災庁発足を機に、基礎的自治体である市町村への十分な財政支援等を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "13",
+      "name": "火葬場の整備・更新等に対する国の財政支援等を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会会議結果",
+      "number": "12",
+      "name": "多摩市議会個人情報保護条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "105",
+      "name": "システム食器洗浄機等購入契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "104",
+      "name": "多摩市立図書館条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "103",
+      "name": "多摩市公民館条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "102",
+      "name": "旧多摩聖蹟記念館に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "101",
+      "name": "多摩市古民家の管理運営に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "100",
+      "name": "多摩市立学校施設等の開放に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "99",
+      "name": "多摩市立八ケ岳少年自然の家条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "98",
+      "name": "多摩市立資源化センター条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "97",
+      "name": "多摩市連光寺六丁目農業公園条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "96",
+      "name": "多摩市立公園条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "95",
+      "name": "多摩市総合福祉センター条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "94",
+      "name": "多摩市乳児等通園支援事業の設備及び運営の基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "93",
+      "name": "多摩市家庭的保育事業等の設備及び運営の基準に関する条例等の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "92",
+      "name": "多摩市立温水プール条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "91",
+      "name": "多摩市立武道館及び多摩市立陸上競技場の管理運営に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "90",
+      "name": "多摩市立総合体育館条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "89",
+      "name": "多摩市屋外スポーツ施設の管理運営に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "88",
+      "name": "多摩市立TAMA女性センター条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "87",
+      "name": "多摩市立市民活動・交流センター条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "86",
+      "name": "多摩市消費生活センター条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "85",
+      "name": "多摩市立地区市民ホール条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "84",
+      "name": "多摩市立コミュニティセンター及び多摩市立コミュニティ会館の設置及び管理運営に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "83",
+      "name": "損害賠償の和解について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "82",
+      "name": "大松台小学校改修に伴う電気設備工事の請負契約の締結についての議決事項の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "81",
+      "name": "大松台小学校改修工事の請負契約の締結についての議決事項の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "80",
+      "name": "(仮称)連光寺六丁目農業公園整備工事の請負契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "79",
+      "name": "旧南豊ヶ丘小学校校舎等解体工事の請負契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "78",
+      "name": "令和8年度多摩市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "77",
+      "name": "令和8年度多摩市介護保険特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "76",
+      "name": "令和8年度多摩市国民健康保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "75",
+      "name": "令和8年度多摩市一般会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "11",
+      "name": "夏休み中の子どもの貧困対策および緊急セーフティネットの強化を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "10",
+      "name": "化学物質過敏症に関する対策強化を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "9",
+      "name": "アスベストの事前調査の届け出時に、事業者が住民への周知をするように求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "8",
+      "name": "「困難な問題を抱える女性への支援に関する法律」の充実を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "7",
+      "name": "米国に対して制裁措置撤回の働きかけを求め、国際刑事裁判所への支援を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "6",
+      "name": "相次ぐ検察官の不祥事を直視、検証し、検察制度の抜本的改革を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "5",
+      "name": "アメリカ産生食用ジャガイモの輸入について慎重な議論を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会会議結果",
+      "number": "4",
+      "name": "AIのリスクを阻止する国際的な協定の策定に向け、国際社会への働きかけを求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021478.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会会議結果",
+      "number": "69",
+      "name": "令和8年度多摩市一般会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1020428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会会議結果",
+      "number": "68",
+      "name": "消防団ポンプ車両購入契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1020428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会会議結果",
+      "number": "67",
+      "name": "多摩市下水道事業の設置等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1020428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会会議結果",
+      "number": "66",
+      "name": "多摩市都市計画税条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1020428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会会議結果",
+      "number": "65",
+      "name": "多摩市市税条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1020428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会会議結果",
+      "number": "64",
+      "name": "多摩市長等の損害賠償責任の一部の免責に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1020428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会会議結果",
+      "number": "63",
+      "name": "市道路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1020428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会会議結果",
+      "number": "48",
+      "name": "大松台小学校改修に伴う電気設備工事の請負契約の締結についての議決事項の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1020428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会会議結果",
+      "number": "47",
+      "name": "大松台小学校改修工事の請負契約の締結についての議決事項の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1020428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会会議結果",
+      "number": "46",
+      "name": "桜ヶ丘コミュニティセンター改修に伴う電気設備工事(その2)の請負契約の締結についての議決事項の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1020428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会会議結果",
+      "number": "45",
+      "name": "桜ヶ丘コミュニティセンター改修工事(その2)の請負契約の締結についての議決事項の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1020428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会会議結果",
+      "number": "41",
+      "name": "令和8年度多摩市一般会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1020428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会会議結果",
+      "number": "3",
+      "name": "住宅宿泊事業に対する監督体制の強化と住環境保全を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1020428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会会議結果",
+      "number": "2",
+      "name": "東京都におけるバス運転手確保対策の強化を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1020428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会会議結果",
+      "number": "2",
+      "name": "すべてのケアラーに対する包括的な支援と法的枠組みの整備を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1020428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会会議結果",
+      "number": "1",
+      "name": "予算決算特別委員会の委員定数の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1020428.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "40",
+      "name": "令和8年度多摩市介護保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "39",
+      "name": "令和8年度多摩市一般会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "38",
+      "name": "令和7年度多摩市一般会計補正予算(第13号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "37",
+      "name": "多摩市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "36",
+      "name": "令和7年度多摩市一般会計補正予算(第12号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "35",
+      "name": "多摩市下水道事業の設置等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "34",
+      "name": "多摩市下水道条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "33",
+      "name": "多摩市介護保険高額介護サービス費等貸付基金条例を廃止する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "32",
+      "name": "多摩市介護保険条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "31",
+      "name": "多摩市後期高齢者医療に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "30",
+      "name": "多摩市国民健康保険税条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "29",
+      "name": "多摩市放課後児童健全育成事業の設備及び運営の基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "28",
+      "name": "多摩市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "27",
+      "name": "社会福祉法人の保育所に対する補助金の交付に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "26",
+      "name": "多摩市乳児等通園支援事業の設備及び運営の基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "25",
+      "name": "多摩市屋外スポーツ施設の管理運営に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "24",
+      "name": "多摩市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "23",
+      "name": "多摩市会計年度任用職員の任用、勤務条件等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "22",
+      "name": "多摩市公契約条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "21",
+      "name": "多摩市立老人福祉館条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "20",
+      "name": "多摩市立地区市民ホール条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "19",
+      "name": "東京都後期高齢者医療広域連合規約の一部を変更する規約について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "18",
+      "name": "市道路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "17",
+      "name": "市道路線の廃止について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "16",
+      "name": "レイキャビク市との姉妹都市提携について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "15",
+      "name": "権利の放棄について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "13",
+      "name": "損害賠償の和解について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "12",
+      "name": "令和8年度多摩市下水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "11",
+      "name": "令和8年度多摩市後期高齢者医療特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "10",
+      "name": "令和8年度多摩市介護保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "9",
+      "name": "令和8年度多摩市国民健康保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "8",
+      "name": "令和8年度多摩市一般会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "7",
+      "name": "令和7年度多摩市下水道事業会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "6",
+      "name": "令和7年度多摩市後期高齢者医療特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "5",
+      "name": "令和7年度多摩市介護保険特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "4",
+      "name": "令和7年度多摩市国民健康保険特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "3",
+      "name": "令和7年度多摩市一般会計補正予算(第11号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回臨時会会議結果",
+      "number": "2",
+      "name": "令和7年度多摩市一般会計補正予算(第10号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019563.html",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会会議結果",
+      "number": "1",
+      "name": "公衆トイレの維持と災害時トイレ空白解消を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "114",
+      "name": "令和7年度多摩市一般会計補正予算(第8号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "113",
+      "name": "多摩市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "112",
+      "name": "多摩市一般職の職員の給与に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "111",
+      "name": "令和7年度多摩市下水道事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "110",
+      "name": "令和7年度多摩市後期高齢者医療特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "109",
+      "name": "令和7年度多摩市介護保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "108",
+      "name": "令和7年度多摩市国民健康保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "107",
+      "name": "令和7年度多摩市一般会計補正予算(第7号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "106",
+      "name": "多摩市議会議員及び多摩市長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "105",
+      "name": "多摩市立多摩中央公園内駐車場の管理運営に関する条例の一部を改正する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "104",
+      "name": "多摩市立公園条例の一部を改正する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "103",
+      "name": "多摩市国民健康保険税条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "102",
+      "name": "多摩市学童クラブ条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "101",
+      "name": "多摩市乳児等通園支援事業の設備及び運営の基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "100",
+      "name": "多摩市家庭的保育事業等の設備及び運営の基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "99",
+      "name": "多摩市特定教育・保育施設及び特定地域型保育事業の運営の基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "98",
+      "name": "社会福祉法人の保育所に対する補助金の交付に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "97",
+      "name": "多摩市ひとり親家庭等の医療費の助成に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "96",
+      "name": "多摩市子どもの医療費の助成に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "95",
+      "name": "多摩市会計年度任用職員の任用、勤務条件等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "94",
+      "name": "証人等の実費弁償に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "93",
+      "name": "非常勤特別職の職員の報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "92",
+      "name": "議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "91",
+      "name": "常勤特別職の職員の給与及び旅費等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "90",
+      "name": "多摩市一般職の職員の旅費に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "89",
+      "name": "多摩市行政手続における特定の個人を識別するための番号の利用に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "88",
+      "name": "多摩市友好都市検討委員会設置条例を廃止する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "87",
+      "name": "市道路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "86",
+      "name": "権利の放棄について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "85",
+      "name": "多摩市営駐輪場の指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "84",
+      "name": "桜ヶ丘コミュニティセンター改修に伴う電気設備工事(その2)の請負契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "83",
+      "name": "桜ヶ丘コミュニティセンター改修工事(その2)の請負契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "82",
+      "name": "令和7年度多摩市後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "81",
+      "name": "令和7年度多摩市介護保険特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "80",
+      "name": "令和7年度多摩市国民健康保険特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "79",
+      "name": "令和7年度多摩市一般会計補正予算(第6号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "14",
+      "name": "巨大災害発生に対する対応体制整備を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会会議結果",
+      "number": "13",
+      "name": "地方税財源の充実確保を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会会議結果",
+      "number": "78",
+      "name": "令和7年度多摩市一般会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1018751.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会会議結果",
+      "number": "77",
+      "name": "多摩市下水道事業職員の給与の種類及び基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1018751.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会会議結果",
+      "number": "76",
+      "name": "多摩市立総合体育館条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1018751.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会会議結果",
+      "number": "75",
+      "name": "多摩市会計年度任用職員の任用、勤務条件等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1018751.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会会議結果",
+      "number": "74",
+      "name": "多摩市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1018751.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会会議結果",
+      "number": "73",
+      "name": "多摩市職員の育児休業等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1018751.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会会議結果",
+      "number": "68",
+      "name": "令和7年度多摩市下水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1018751.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会会議結果",
+      "number": "67",
+      "name": "令和7年度多摩市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1018751.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会会議結果",
+      "number": "66",
+      "name": "令和7年度多摩市介護保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1018751.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会会議結果",
+      "number": "65",
+      "name": "令和7年度多摩市国民健康保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1018751.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会会議結果",
+      "number": "64",
+      "name": "令和7年度多摩市一般会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1018751.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会会議結果",
+      "number": "12",
+      "name": "定期の予防接種の実施に係る経費について、国の責任において財源を確保するよう求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1018751.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会会議結果",
+      "number": "11",
+      "name": "中学校等における地域連携・地域移行に関する支援事業の補助率について拡充を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1018751.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会会議結果",
+      "number": "10",
+      "name": "学校給食費無償化実施のための東京都公立学校給食費負担軽減事業、市町村総合交付金(政策連携枠)の継続実施を東京都に求めるとともに国への働きかけを求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1018751.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会会議結果",
+      "number": "9",
+      "name": "学校施設の老朽化等に伴う施設整備に係る財政支援について国庫補助である『学校施設環境改善交付金』の更なる充実を図るよう文部科学省への働きかけを求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1018751.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会会議結果",
+      "number": "8",
+      "name": "通学路の安全対策に係る支援を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1018751.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会会議結果",
+      "number": "58",
+      "name": "令和7年度多摩市一般会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会会議結果",
+      "number": "57",
+      "name": "令和7年度更新用GIGA端末(児童・生徒分)購入契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会会議結果",
+      "number": "56",
+      "name": "市営関戸第一住宅改修工事の請負契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会会議結果",
+      "number": "55",
+      "name": "総合体育館第1スポーツホール空気調和設備設置工事の請負契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会会議結果",
+      "number": "54",
+      "name": "多摩市営駐輪場条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会会議結果",
+      "number": "53",
+      "name": "多摩市西永山福祉施設条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会会議結果",
+      "number": "52",
+      "name": "多摩市子ども・子育て会議設置条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会会議結果",
+      "number": "51",
+      "name": "社会福祉法人の保育所に対する補助金の交付に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会会議結果",
+      "number": "50",
+      "name": "多摩市特定教育・保育に係る利用者負担に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会会議結果",
+      "number": "49",
+      "name": "多摩市立保育所条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会会議結果",
+      "number": "48",
+      "name": "多摩市市税条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会会議結果",
+      "number": "45",
+      "name": "損害賠償の和解について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会会議結果",
+      "number": "44",
+      "name": "令和7年度更新用GIGA端末(教員分)購入契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会会議結果",
+      "number": "43",
+      "name": "鶴牧中学校改修に伴う電気設備工事の請負契約の締結についての議決事項の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会会議結果",
+      "number": "42",
+      "name": "鶴牧中学校改修工事の請負契約の締結についての議決事項の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会会議結果",
+      "number": "41",
+      "name": "大松台小学校改修に伴う電気設備工事の請負契約の締結についての議決事項の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会会議結果",
+      "number": "40",
+      "name": "大松台小学校改修工事の請負契約の締結についての議決事項の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会会議結果",
+      "number": "39",
+      "name": "令和7年度多摩市一般会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会会議結果",
+      "number": "7",
+      "name": "米国の関税措置に対応した中小企業等支援策の拡充を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会会議結果",
+      "number": "6",
+      "name": "地方消費者行政に対する恒久的な財源確保等を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会会議結果",
+      "number": "5",
+      "name": "事前復興まちづくり計画の策定支援を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会会議結果",
+      "number": "4",
+      "name": "認可保育所等の借地料への補助を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会会議結果",
+      "number": "3",
+      "name": "「東京都高齢者聞こえのコミュニケーション支援事業」のさらなる充実を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017953.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "34",
+      "name": "令和7年度多摩市一般会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "33",
+      "name": "令和6年度多摩市一般会計補正予算(第11号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "32",
+      "name": "大松台小学校改修に伴う電気設備工事の請負契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "31",
+      "name": "大松台小学校改修工事の請負契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "30",
+      "name": "多摩市下水道事業職員の給与の種類及び基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "29",
+      "name": "多摩市立公園条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "28",
+      "name": "多摩市地域包括支援センターの人員及び運営の基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "27",
+      "name": "多摩市国民健康保険税条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "26",
+      "name": "多摩市特定教育・保育施設及び特定地域型保育事業の運営の基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "25",
+      "name": "多摩市家庭的保育事業等の設備及び運営の基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "24",
+      "name": "社会福祉法人の保育所に対する補助金の交付に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "23",
+      "name": "多摩市乳児等通園支援事業の設備及び運営の基準に関する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "22",
+      "name": "多摩市みんなの文化芸術条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "21",
+      "name": "多摩市企業立地促進条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "20",
+      "name": "多摩市市税条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "19",
+      "name": "多摩市会計年度任用職員の任用、勤務条件等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "18",
+      "name": "多摩市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "17",
+      "name": "多摩市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "16",
+      "name": "多摩市一般職の職員の給与に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "15",
+      "name": "多摩市行政手続における特定の個人を識別するための番号の利用に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "14",
+      "name": "多摩市手数料条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "13",
+      "name": "市道路線の廃止について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "12",
+      "name": "権利の放棄について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "10",
+      "name": "令和7年度多摩市下水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "9",
+      "name": "令和7年度多摩市後期高齢者医療特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "8",
+      "name": "令和7年度多摩市介護保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "7",
+      "name": "令和7年度多摩市国民健康保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "6",
+      "name": "令和7年度多摩市一般会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "5",
+      "name": "令和6年度多摩市後期高齢者医療特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "4",
+      "name": "令和6年度多摩市介護保険特別会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "3",
+      "name": "令和6年度多摩市国民健康保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "2",
+      "name": "令和6年度多摩市一般会計補正予算(第10号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "2",
+      "name": "性犯罪の再犯防止の取組への支援の強化を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回臨時会会議結果",
+      "number": "2",
+      "name": "多摩市役所新庁舎建設等特別委員会の設置について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017479.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "1",
+      "name": "令和6年度多摩市一般会計補正予算(第9号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会会議結果",
+      "number": "1",
+      "name": "多摩市議会個人情報保護条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017140.html",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回臨時会会議結果",
+      "number": "1",
+      "name": "予算決算特別委員会の設置について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017479.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "115",
+      "name": "多摩市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "114",
+      "name": "多摩市一般職の職員の給与に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "113",
+      "name": "令和6年度多摩市下水道事業会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "112",
+      "name": "令和6年度多摩市後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "111",
+      "name": "令和6年度多摩市介護保険特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "110",
+      "name": "令和6年度多摩市国民健康保険特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "109",
+      "name": "令和6年度多摩市一般会計補正予算(第8号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "108",
+      "name": "多摩市下水道条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "107",
+      "name": "多摩市立公園条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "106",
+      "name": "多摩市道路占用料等徴収条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "105",
+      "name": "多摩市手話言語条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "104",
+      "name": "多摩市子ども家庭支援センター条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "103",
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "102",
+      "name": "令和7年1月における市長及び副市長の給料の特例に関する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "101",
+      "name": "多摩市会計年度任用職員の任用、勤務条件等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "100",
+      "name": "多摩市行政財産の使用及び使用料に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "99",
+      "name": "多摩市立多摩中央公園の指定管理者の指定についての議決事項の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "98",
+      "name": "市道路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "96",
+      "name": "消費税等返還に係る和解について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "95",
+      "name": "消費税等返還に係る和解について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "94",
+      "name": "消費税等返還に係る和解について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "93",
+      "name": "多摩市立総合体育館、多摩市屋外スポーツ施設、多摩市立武道館、多摩市立陸上競技場及び多摩市立多摩東公園の指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "92",
+      "name": "多摩市立市民活動・交流センター及び多摩市立多摩ふるさと資料館の指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "91",
+      "name": "令和6年度多摩市介護保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "90",
+      "name": "令和6年度多摩市一般会計補正予算(第7号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "8",
+      "name": "日本医科大学多摩永山病院の建替え存続に特段の配慮を求める要望書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "7",
+      "name": "地域公共交通への財政支援強化等を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "6",
+      "name": "地域公共交通の多摩格差解消を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "5",
+      "name": "多摩市議会個人情報保護条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会会議結果",
+      "number": "4",
+      "name": "刑事訴訟法における再審規定(再審法)の改正を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会会議結果",
+      "number": "88",
+      "name": "多摩市特定疾病者福祉手当条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016046.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会会議結果",
+      "number": "87",
+      "name": "多摩市指定介護予防支援等の事業の人員及び運営、指定介護予防支援等に係る介護予防のための効果的な支援の方法等の基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016046.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会会議結果",
+      "number": "86",
+      "name": "多摩市地域包括支援センターの人員及び運営の基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016046.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会会議結果",
+      "number": "85",
+      "name": "多摩市国民健康保険条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016046.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会会議結果",
+      "number": "84",
+      "name": "多摩市みんなの笑顔が広がる歯と口の健康を推進する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016046.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会会議結果",
+      "number": "83",
+      "name": "多摩市行政手続における特定の個人を識別するための番号の利用に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016046.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会会議結果",
+      "number": "82",
+      "name": "市道路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016046.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会会議結果",
+      "number": "81",
+      "name": "市道路線の廃止について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016046.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会会議結果",
+      "number": "80",
+      "name": "権利の放棄について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016046.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会会議結果",
+      "number": "79",
+      "name": "財産の無償貸付け及び減額貸付けについての議決事項の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016046.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会会議結果",
+      "number": "76",
+      "name": "損害賠償の和解について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016046.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会会議結果",
+      "number": "75",
+      "name": "損害賠償の和解について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016046.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会会議結果",
+      "number": "74",
+      "name": "損害賠償の和解について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016046.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会会議結果",
+      "number": "73",
+      "name": "令和6年度更新用GIGA端末購入契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016046.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会会議結果",
+      "number": "72",
+      "name": "令和6年度多摩市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016046.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会会議結果",
+      "number": "71",
+      "name": "令和6年度多摩市介護保険特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016046.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会会議結果",
+      "number": "70",
+      "name": "令和6年度多摩市国民健康保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016046.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会会議結果",
+      "number": "69",
+      "name": "令和6年度多摩市一般会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016046.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会会議結果",
+      "number": "4",
+      "name": "在日米軍人・軍属による事件・事故の発生時における地元自治体への周知徹底を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016046.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会会議結果",
+      "number": "3",
+      "name": "自動運転移動サービス等の社会実装に向けた環境整備を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016046.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会会議結果",
+      "number": "63",
+      "name": "令和6年度多摩市一般会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1015166.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会会議結果",
+      "number": "62",
+      "name": "損害賠償の和解について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1015166.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会会議結果",
+      "number": "61",
+      "name": "多摩市立温水プール入退場システム機器一式購入契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1015166.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会会議結果",
+      "number": "60",
+      "name": "令和6年度多摩市一般会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1015166.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会会議結果",
+      "number": "59",
+      "name": "多摩市家庭的保育事業等の設備及び運営の基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1015166.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会会議結果",
+      "number": "58",
+      "name": "多摩市アメリカ合衆国軍隊の構成員等の所有する軽自動車等に対する軽自動車税の種別割の賦課徴収の特例に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1015166.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会会議結果",
+      "number": "57",
+      "name": "多摩市都市計画税条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1015166.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会会議結果",
+      "number": "56",
+      "name": "多摩市市税条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1015166.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会会議結果",
+      "number": "55",
+      "name": "多摩市行政手続における特定の個人を識別するための番号の利用に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1015166.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会会議結果",
+      "number": "54",
+      "name": "市道路線の廃止について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1015166.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会会議結果",
+      "number": "52",
+      "name": "鶴牧中学校改修に伴う電気設備工事の請負契約の締結についての議決事項の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1015166.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会会議結果",
+      "number": "51",
+      "name": "鶴牧中学校改修工事の請負契約の締結についての議決事項の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1015166.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会会議結果",
+      "number": "47",
+      "name": "令和6年度多摩市下水道事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1015166.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会会議結果",
+      "number": "46",
+      "name": "令和6年度多摩市介護保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1015166.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会会議結果",
+      "number": "45",
+      "name": "令和6年度多摩市一般会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1015166.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "44",
+      "name": "多摩市市税条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "43",
+      "name": "損害賠償の額の決定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "42",
+      "name": "グリーンライブセンター改修工事の請負契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "41",
+      "name": "令和6年度多摩市下水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "40",
+      "name": "令和6年度多摩市一般会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "39",
+      "name": "令和5年度多摩市一般会計補正予算(第11号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "38",
+      "name": "鶴牧中学校改修に伴う電気設備工事の請負契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "37",
+      "name": "鶴牧中学校改修工事の請負契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "36",
+      "name": "多摩市下水道事業職員の給与の種類及び基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "35",
+      "name": "多摩市廃棄物の処理及び再利用の促進に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "34",
+      "name": "多摩市営住宅条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "33",
+      "name": "多摩市指定介護予防支援等の事業の人員及び運営、指定介護予防支援等に係る介護予防のための効果的な支援の方法等の基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "32",
+      "name": "多摩市指定居宅介護支援等の事業の人員及び運営の基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "31",
+      "name": "多摩市指定地域密着型介護予防サービス基準条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "30",
+      "name": "多摩市指定地域密着型サービス基準条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "29",
+      "name": "多摩市介護保険条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "28",
+      "name": "多摩市国民健康保険税条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "27",
+      "name": "多摩市子ども・子育て会議設置条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "26",
+      "name": "多摩市特定教育・保育施設及び特定地域型保育事業の運営の基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "25",
+      "name": "多摩市企業立地促進条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "24",
+      "name": "多摩市長等の損害賠償責任の一部の免責に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "23",
+      "name": "多摩市会計年度任用職員の任用、勤務条件等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "22",
+      "name": "非常勤特別職の職員の報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "21",
+      "name": "常勤特別職の職員の給与及び旅費等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "20",
+      "name": "議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "19",
+      "name": "多摩市行政手続における特定の個人を識別するための番号の利用に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "18",
+      "name": "多摩市自治基本条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "17",
+      "name": "多摩市総合オンブズマン条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "16",
+      "name": "東京都後期高齢者医療広域連合規約の一部を変更する規約について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "12",
+      "name": "令和6年度多摩市下水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "11",
+      "name": "令和6年度多摩市後期高齢者医療特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "10",
+      "name": "令和6年度多摩市介護保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "9",
+      "name": "令和6年度多摩市国民健康保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "8",
+      "name": "令和6年度多摩市一般会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "7",
+      "name": "令和5年度多摩市下水道事業会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "6",
+      "name": "令和5年度多摩市後期高齢者医療特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "5",
+      "name": "令和5年度多摩市介護保険特別会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "4",
+      "name": "令和5年度多摩市国民健康保険特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "3",
+      "name": "令和5年度多摩市一般会計補正予算(第10号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "3",
+      "name": "多摩市議会個人情報保護条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "2",
+      "name": "令和5年度多摩市一般会計補正予算(第9号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "2",
+      "name": "多摩市議会基本条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "2",
+      "name": "若者のオーバードーズ(薬物の過剰摂取)防止対策の強化を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "1",
+      "name": "多摩市議会委員会条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会会議結果",
+      "number": "1",
+      "name": "地方創生に貢献するサーキュラーエコノミー(循環経済)の一層の推進を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "114",
+      "name": "多摩市国民健康保険税条例の一部を改正する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "113",
+      "name": "多摩市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "112",
+      "name": "多摩市一般職の職員の給与に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "111",
+      "name": "多摩市手数料条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "110",
+      "name": "令和5年度多摩市下水道事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "109",
+      "name": "令和5年度多摩市後期高齢者医療特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "108",
+      "name": "令和5年度多摩市介護保険特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "107",
+      "name": "令和5年度多摩市国民健康保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "106",
+      "name": "令和5年度多摩市一般会計補正予算(第8号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "105",
+      "name": "多摩市下水道事業職員の給与の種類及び基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "104",
+      "name": "多摩市公民館条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "103",
+      "name": "多摩市下水道事業の設置等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "102",
+      "name": "多摩市西永山福祉施設条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "101",
+      "name": "多摩市総合福祉センター条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "100",
+      "name": "多摩市都市計画税条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "99",
+      "name": "多摩市特定空家等の適正管理に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "98",
+      "name": "常勤特別職の職員の給与及び旅費等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "97",
+      "name": "多摩市長等の損害賠償責任の一部の免責に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "96",
+      "name": "多摩市一般職の職員の旅費に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "95",
+      "name": "多摩市職員の育児休業等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "94",
+      "name": "多摩市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "93",
+      "name": "多摩市会計年度任用職員の任用、勤務条件等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "92",
+      "name": "昭和天皇の崩御に伴う職員の懲戒免除及び職員の賠償責任に基づく債務の免除に関する条例を廃止する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "91",
+      "name": "多摩市組織条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "89",
+      "name": "諏訪北公園改修工事の請負契約の締結についての議決事項の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "88",
+      "name": "多摩市営永山複合施設駐車場の指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "87",
+      "name": "令和5年度多摩市介護保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "86",
+      "name": "令和5年度多摩市一般会計補正予算(第7号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "20",
+      "name": "食品ロス削減への国民運動のさらなる推進を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "19",
+      "name": "認知症との共生社会の実現を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "18",
+      "name": "ガザ攻撃の中止と即時停戦を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "17",
+      "name": "宗教法人世界平和統一家庭連合所有地における新たな施設建設の計画について、「当面見合わせ」ではなく、「白紙撤回」することを求める申し入れ",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会会議結果",
+      "number": "16",
+      "name": "女子差別撤廃条約選択議定書の一日も早い批准を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会会議結果",
+      "number": "85",
+      "name": "令和5年度多摩市一般会計補正予算(第6号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会会議結果",
+      "number": "84",
+      "name": "多摩市国民健康保険税条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会会議結果",
+      "number": "83",
+      "name": "多摩市立保育所条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会会議結果",
+      "number": "82",
+      "name": "多摩市特定教育・保育に係る利用者負担に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会会議結果",
+      "number": "81",
+      "name": "多摩市特定教育・保育施設及び特定地域型保育事業の運営の基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会会議結果",
+      "number": "80",
+      "name": "多摩市印鑑条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会会議結果",
+      "number": "79",
+      "name": "多摩市行政手続における特定の個人を識別するための番号の利用に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会会議結果",
+      "number": "78",
+      "name": "多摩市行政財産の使用及び使用料に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会会議結果",
+      "number": "77",
+      "name": "第六次多摩市総合計画基本構想について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会会議結果",
+      "number": "76",
+      "name": "市道路線の廃止について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会会議結果",
+      "number": "75",
+      "name": "市道路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会会議結果",
+      "number": "74",
+      "name": "令和5年度多摩市後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会会議結果",
+      "number": "73",
+      "name": "令和5年度多摩市介護保険特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会会議結果",
+      "number": "72",
+      "name": "令和5年度多摩市国民健康保険特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会会議結果",
+      "number": "71",
+      "name": "令和5年度多摩市一般会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会会議結果",
+      "number": "15",
+      "name": "宗教法人世界平和統一家庭連合所有地に関する申し入れ",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会会議結果",
+      "number": "14",
+      "name": "ふるさと納税制度に伴う地方自治体への平等な財政措置を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会会議結果",
+      "number": "13",
+      "name": "下水サーベイランス事業の実施を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会会議結果",
+      "number": "12",
+      "name": "脱炭素と自然再興に貢献するサーキュラー・エコノミー(循環型経済)の推進を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会会議結果",
+      "number": "11",
+      "name": "高齢者や介護が必要な方々の投票権を守るため、郵便投票制度の対象範囲拡大を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会会議結果",
+      "number": "5",
+      "name": "多摩市役所本庁舎建替基本計画特別委員会の設置について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会会議結果",
+      "number": "4",
+      "name": "「宗教法人世界平和統一家庭連合」に関する意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会会議結果",
+      "number": "3",
+      "name": "都営多摩ニュータウン諏訪団地(4丁目)の建替・移転に関する意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013218.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "65",
+      "name": "諏訪北公園改修工事の請負契約の締結についての議決事項の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "64",
+      "name": "桜橋耐震補強工事の請負契約の締結についての議決事項の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "63",
+      "name": "財産の取得について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "62",
+      "name": "多摩市保育の実施に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "61",
+      "name": "社会福祉法人の保育所に対する補助金の交付に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "60",
+      "name": "多摩市家庭的保育事業等の設備及び運営の基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "59",
+      "name": "多摩市特定教育・保育施設及び特定地域型保育事業の運営の基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "58",
+      "name": "多摩市廃棄物の処理及び再利用の促進に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "57",
+      "name": "多摩市市税条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "56",
+      "name": "市道路線の認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "39",
+      "name": "聖ヶ丘小学校改修に伴う電気設備工事の請負契約の締結についての議決事項の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "38",
+      "name": "聖ヶ丘小学校改修工事の請負契約の締結についての議決事項の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "37",
+      "name": "市道5-35歩線道路改良工事の請負契約の締結についての議決事項の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "36",
+      "name": "旧多摩ニュータウン事業本部用地建物等解体工事の請負契約の締結についての議決事項の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "35",
+      "name": "旧南永山小学校校舎・体育館等解体工事の請負契約の締結についての議決事項の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "34",
+      "name": "令和5年度多摩市下水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "33",
+      "name": "令和5年度多摩市後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "32",
+      "name": "令和5年度多摩市介護保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "31",
+      "name": "令和5年度多摩市国民健康保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "30",
+      "name": "令和5年度多摩市一般会計補正予算(第4号)",
+      "result": "修正可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "29",
+      "name": "令和5年度多摩市一般会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "10",
+      "name": "特別支援学校・学級等への教員等の適切な配置を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "9",
+      "name": "生物多様性の保全・ネイチャーポジティブの対策の強化を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "8",
+      "name": "薬剤耐性菌感染症の蔓延防止への取り組み体制の強化を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "7",
+      "name": "加齢性難聴者の補聴器購入に対する公的補助制度の創設を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "6",
+      "name": "ロシアのウクライナ侵略に強く抗議し、即時撤退を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "2",
+      "name": "第六次多摩市総合計画基本構想特別委員会の設置について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会会議結果",
+      "number": "1",
+      "name": "予算決算特別委員会の設置について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1012083.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回臨時会会議結果",
+      "number": "25",
+      "name": "令和5年度多摩市一般会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011763.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "24",
+      "name": "令和5年度多摩市一般会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "23",
+      "name": "令和4年度多摩市一般会計補正予算(第14号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "22",
+      "name": "多摩市立中央図書館建設工事の請負契約の締結についての議決事項の一部変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "21",
+      "name": "令和4年度多摩市一般会計補正予算(第13号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "20",
+      "name": "令和4年度多摩市一般会計補正予算(第12号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "19",
+      "name": "多摩市街づくり条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "18",
+      "name": "多摩市国民健康保険条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "17",
+      "name": "多摩市放課後児童健全育成事業の設備及び運営の基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "16",
+      "name": "多摩市子ども・子育て会議設置条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "15",
+      "name": "多摩市家庭的保育事業等の設備及び運営の基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "14",
+      "name": "多摩市特定教育・保育施設及び特定地域型保育事業の運営の基準に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "13",
+      "name": "社会福祉法人の保育所に対する補助金の交付に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "12",
+      "name": "多摩市体育施設の管理運営に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "11",
+      "name": "多摩市会計年度任用職員の任用、勤務条件等に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "10",
+      "name": "多摩市情報システムの管理運営に関する条例の一部を改正する条例の制定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "9",
+      "name": "令和5年度多摩市下水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "8",
+      "name": "令和5年度多摩市後期高齢者医療特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "7",
+      "name": "令和5年度多摩市介護保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "6",
+      "name": "令和5年度多摩市国民健康保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "5",
+      "name": "令和5年度多摩市一般会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "5",
+      "name": "東京都の子ども・高校生等の医療費助成制度の所得制限と自己負担をなくすことを求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "4",
+      "name": "令和4年度多摩市下水道事業会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "4",
+      "name": "地域のグリーントランスフォーメーション(GX)の促進を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "3",
+      "name": "令和4年度多摩市後期高齢者医療特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "3",
+      "name": "アスベスト被害を抑える対策の強化を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "2",
+      "name": "令和4年度多摩市介護保険特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "2",
+      "name": "新型コロナウイルス感染症の後遺症の方々の日常を守る取り組みの強化を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "1",
+      "name": "令和4年度多摩市国民健康保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会会議結果",
+      "number": "1",
+      "name": "認知症の人も家族も安心な社会の構築を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011022.html",
+      "tags": []
+    }
+  ],
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "name": "多摩市国民健康保険出産費資金貸付基金条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "name": "多摩市国民健康保険出産費資金貸付条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "name": "多摩市国民健康保険高額療養費貸付基金条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1021869.html",
+      "name": "多摩市国民健康保険高額療養費資金貸付条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/021/601/251_Part15.pdf",
+      "name": "多摩市立資源化センター条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/021/601/251_Part15.pdf",
+      "name": "多摩市立コミュニティセンター及び多摩市立コミュニティ会館の設置及び管理運営に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/021/601/251_Part15.pdf",
+      "name": "多摩市立地区市民ホール条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/021/601/251_Part15.pdf",
+      "name": "多摩市消費生活センター条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/021/601/251_Part15.pdf",
+      "name": "多摩市立市民活動・交流センター条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/021/601/251_Part15.pdf",
+      "name": "多摩市屋外スポーツ施設の管理運営に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/021/601/251_Part15.pdf",
+      "name": "多摩市立総合体育館条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/021/601/251_Part15.pdf",
+      "name": "多摩市立武道館及び多摩市立陸上競技場の管理運営に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/021/601/251_Part15.pdf",
+      "name": "多摩市立温水プール条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/021/601/251_Part15.pdf",
+      "name": "多摩市総合福祉センター条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/021/601/251_Part15.pdf",
+      "name": "多摩市立公園条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/021/601/251_Part15.pdf",
+      "name": "多摩市立八ケ岳少年自然の家条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/021/601/251_Part15.pdf",
+      "name": "多摩市立学校施設等の開放に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/021/601/251_Part15.pdf",
+      "name": "多摩市古民家の管理運営に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/021/601/251_Part15.pdf",
+      "name": "多摩市公民館条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/021/601/251_Part15.pdf",
+      "name": "多摩市立図書館条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1020428.html",
+      "name": "多摩市市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1020428.html",
+      "name": "多摩市都市計画税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1020428.html",
+      "name": "多摩市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019563.html",
+      "name": "令和7年度多摩市一般会計補正予算(第9号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1019561/1019818.html",
+      "name": "多摩市介護保険高額介護サービス費等貸付基金条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/yotei/1019487/1019604.html",
+      "name": "令和8年度一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "name": "多摩市友好都市検討委員会設置条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "name": "多摩市立公園条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1019184.html",
+      "name": "多摩市立多摩中央公園内駐車場の管理運営に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/019/391/247_Part15.pdf",
+      "name": "多摩市立総合体育館条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017479.html",
+      "name": "多摩市市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017479.html",
+      "name": "多摩市都市計画税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1017139/1017479.html",
+      "name": "多摩市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/yotei/1016908/1016909.html",
+      "name": "令和6年度一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/yotei/1016908/1016909.html",
+      "name": "令和7年度一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1016515.html",
+      "name": "令和6年度多摩市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1015166.html",
+      "name": "多摩市市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1015166.html",
+      "name": "多摩市都市計画税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1015166.html",
+      "name": "多摩市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/1014777/1014782.html",
+      "name": "令和5年度多摩市下水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/yotei/1014316/1014321.html",
+      "name": "令和5年度一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/yotei/1014316/1014321.html",
+      "name": "令和6年度一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1013851.html",
+      "name": "多摩市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011763.html",
+      "name": "多摩市市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/kekka/r5/1011763.html",
+      "name": "多摩市都市計画税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/yotei/1010508/1010509.html",
+      "name": "令和5年度一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/shigikai/kaigi/yotei/1010508/1010509.html",
+      "name": "令和5年度特別会計・下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "多摩市一般職の職員の給与に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "令和4年度多摩市一般会計補正予算(第10号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "令和4年度多摩市一般会計補正予算(第9号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "令和4年度多摩市国民健康保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "令和4年度多摩市介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "令和4年度多摩市介護保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "令和4年度多摩市後期高齢者医療特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "令和4年度多摩市後期高齢者医療特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "令和4年度多摩市下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "令和4年度多摩市下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "諏訪北公園整備工事の請負契約の締結",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "令和4年度多摩市一般会計補正予算(第11号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "多摩市個人情報保護条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "多摩市議会個人情報保護条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "多摩市立公園条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "多摩市図書館条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/009/641/236_part12.pdf",
+      "name": "令和4年度多摩市一般会計補正予算(第8号)",
+      "number": ""
+    }
+  ]
+}

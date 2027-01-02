@@ -1,0 +1,4180 @@
+{
+  "code": "13401",
+  "name": "八丈町",
+  "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年会議録",
+      "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/kaigi-kiroku/kairoku/r8-kairoku/",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年審議結果",
+      "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年会議録",
+      "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/kaigi-kiroku/kairoku/r7-kairoku/",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年審議結果",
+      "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年会議録",
+      "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/kaigi-kiroku/kairoku/r6-kairoku/",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年審議結果",
+      "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年会議録",
+      "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/kaigi-kiroku/kairoku/r5-kairoku/",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年審議結果",
+      "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年会議録",
+      "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/kaigi-kiroku/kairoku/r4-kairoku/",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年審議結果",
+      "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "checked": "2026-12-26",
+      "topics": ""
+    }
+  ],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第78号",
+      "name": "八丈町立富士中学校体育館解体工事請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第77号",
+      "name": "東京都市町村職員退職手当組合規約の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第76号",
+      "name": "東京都島嶼町村一部事務組合の共同処理する事務の変更及び東京都島嶼町村一部事務組合規約の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第75号",
+      "name": "八丈町国民健康保険条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第74号",
+      "name": "職員の給与に関する条例等の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第73号",
+      "name": "八丈町議会議員の議員報酬、期末手当及び費用弁償支給条例等の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第72号",
+      "name": "令和8年度八丈町病院事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第71号",
+      "name": "令和8年度八丈町一般旅客自動車運送事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第70号",
+      "name": "令和8年度八丈町水道事業会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第69号",
+      "name": "令和8年度八丈町国民健康保険特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第68号",
+      "name": "令和8年度八丈町後期高齢者医療特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第67号",
+      "name": "令和8年度八丈町介護保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第66号",
+      "name": "令和8年度八丈町一般会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第65号",
+      "name": "八丈町立富士中学校体育館解体工事請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第64号",
+      "name": "高度救命処置用資機材購入契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第63号",
+      "name": "令和8年度ストック総合改善事業桜平団地B棟改修工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第62号",
+      "name": "農地防災事業銚子の口ため池地区改修工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第61号",
+      "name": "令和7年度八丈町水道事業会計利益の処分及び決算認定について",
+      "result": "原案可決及び認定",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第60号",
+      "name": "八丈町人と猫との共生に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第59号",
+      "name": "2杯目は八丈島焼酎にしようを推進する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第58号",
+      "name": "職員の育児休業等に関する条例等の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第57号",
+      "name": "令和8年度八丈町病院事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第56号",
+      "name": "令和8年度八丈町水道事業会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第55号",
+      "name": "令和8年度八丈町国民健康保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第54号",
+      "name": "令和8年度八丈町後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第53号",
+      "name": "令和8年度八丈町介護保険特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第52号",
+      "name": "令和8年度八丈町一般会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第51号",
+      "name": "高規格救急自動車購入契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第50号",
+      "name": "担い手育成研修センター作業棟(管理エリア)建設工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第49号",
+      "name": "町災第20号道路災害復旧工事(中-03)請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第48号",
+      "name": "八丈町火災予防条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第47号",
+      "name": "八丈町議会議員及び八丈町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第46号",
+      "name": "令和8年度八丈町水道事業会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第45号",
+      "name": "令和8年度八丈町後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第44号",
+      "name": "令和8年度八丈町介護保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第43号",
+      "name": "令和8年度八丈町一般会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第42号",
+      "name": "令和8年度八丈町水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第41号",
+      "name": "令和8年度八丈町一般会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第40号",
+      "name": "令和7年度八丈町浄化槽設置管理事業会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第39号",
+      "name": "令和7年度八丈町病院事業会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第38号",
+      "name": "令和7年度八丈町一般旅客自動車運送事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第37号",
+      "name": "令和7年度八丈町水道事業会計補正予算(第6号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第36号",
+      "name": "令和7年度八丈町国民健康保険特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第35号",
+      "name": "令和7年度八丈町後期高齢者医療特別会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第34号",
+      "name": "令和7年度八丈町介護保険特別会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第33号",
+      "name": "令和7年度八丈町一般会計補正予算(第10号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第32号",
+      "name": "八丈町辺地総合整備計画の策定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第31号",
+      "name": "八丈町過疎地域持続的発展計画の策定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第30号",
+      "name": "八丈町国民健康保険税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第29号",
+      "name": "八丈町乳児等通園支援事業の設備及び運営に関する基準を定める条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第28号",
+      "name": "八丈町体育施設条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第27号",
+      "name": "災害派遣手当の支給に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第26号",
+      "name": "八丈町災害復旧・復興特別交付金積立基金条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第25号",
+      "name": "八丈町組織条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第24号",
+      "name": "八丈町土地改良事業計画(大賀郷地区畑地灌漑施設改修工事)の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第23号",
+      "name": "八丈町公民館条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第22号",
+      "name": "八丈町出産祝金支給条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第21号",
+      "name": "八丈町における保育の実施等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第20号",
+      "name": "八丈町こども家庭センター設置条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第19号",
+      "name": "令和8年度八丈町浄化槽設置管理事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第18号",
+      "name": "令和8年度八丈町病院事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第17号",
+      "name": "令和8年度八丈町一般旅客自動車運送事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第16号",
+      "name": "令和8年度八丈町水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第15号",
+      "name": "令和8年度八丈町国民健康保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第14号",
+      "name": "令和8年度八丈町後期高齢者医療特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第13号",
+      "name": "令和8年度八丈町介護保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第12号",
+      "name": "令和8年度八丈町一般会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第11号",
+      "name": "担い手育成研修センター作業棟(管理エリア)建設工事請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第10号",
+      "name": "令和7年度農地防災事業銚子の口ため池地区改修工事請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第9号",
+      "name": "令和7年度農業基盤整備促進事業三根河尻水路改修工事III期請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第8号",
+      "name": "令和7年度ストック総合改善事業末吉団地改修工事請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第7号",
+      "name": "東京都後期高齢者医療広域連合規約の一部を変更する規約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第6号",
+      "name": "八丈町土地開発基金条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第5号",
+      "name": "八丈町議会議員の議員報酬、期末手当及び費用弁償支給条例等の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第4号",
+      "name": "令和7年度八丈町国民健康保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第3号",
+      "name": "令和7年度八丈町後期高齢者医療特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "発議第2号",
+      "name": "八丈町議会の個人情報の保護に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第2号",
+      "name": "令和7年度八丈町介護保険特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年審議結果",
+      "number": "議案第1号",
+      "name": "令和7年度八丈町一般会計補正予算(第9号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第79号",
+      "name": "東京都島嶼町村一部事務組合の共同処理する事務の変更及び東京都島嶼町村一部事務組合規約の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第78号",
+      "name": "八丈町後期高齢者医療に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第77号",
+      "name": "八丈町町税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第76号",
+      "name": "職員の給与に関する条例等の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第75号",
+      "name": "八丈町監査委員条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第74号",
+      "name": "令和7年度八丈町浄化槽設置管理事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第73号",
+      "name": "令和7年度八丈町病院事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第72号",
+      "name": "令和7年度八丈町水道事業会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第71号",
+      "name": "令和7年度八丈町国民健康保険特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第70号",
+      "name": "令和7年度八丈町後期高齢者医療特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第69号",
+      "name": "令和7年度八丈町介護保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第68号",
+      "name": "令和7年度八丈町一般会計補正予算(第7号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第67号",
+      "name": "八丈町立三根小学校屋内運動場屋上防水改修工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第66号",
+      "name": "令和7年度ストック総合改善事業末吉団地改修工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第65号",
+      "name": "家畜運搬車購入契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第64号",
+      "name": "一軸破砕機購入契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第63号",
+      "name": "八丈島歴史民俗資料館外構工事請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第62号",
+      "name": "町道の路線の廃止について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第60号",
+      "name": "令和6年度八丈町一般旅客自動車運送事業会計欠損の処理及び決算認定について",
+      "result": "原案可決及び認定",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第59号",
+      "name": "令和6年度八丈町水道事業会計利益の処分及び決算認定について",
+      "result": "原案可決及び認定",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第58号",
+      "name": "八丈町墓地設置条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第57号",
+      "name": "八丈町営住宅条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第56号",
+      "name": "八丈町高校生等の医療費の助成に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第55号",
+      "name": "八丈町義務教育就学児の医療費の助成に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第54号",
+      "name": "八丈町ひとり親家庭等の医療費の助成に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第53号",
+      "name": "八丈町乳幼児の医療費の助成に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第52号",
+      "name": "令和7年度八丈町水道事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第51号",
+      "name": "令和7年度八丈町国民健康保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第50号",
+      "name": "令和7年度八丈町後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第49号",
+      "name": "令和7年度八丈町介護保険特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第48号",
+      "name": "令和7年度八丈町一般会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第47号",
+      "name": "担い手育成研修センター作業棟(管理エリア)建設工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第46号",
+      "name": "令和7年度農地防災事業銚子の口ため池地区改修工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第45号",
+      "name": "令和7年度農業基盤整備促進事業三根河尻水路改修工事III期請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第44号",
+      "name": "消防ポンプ自動車購入契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第43号",
+      "name": "神湊漁港漁港区域内の公有水面埋立てについて",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第42号",
+      "name": "特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第41号",
+      "name": "令和7年度八丈町水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第40号",
+      "name": "令和7年度八丈町後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第39号",
+      "name": "令和7年度八丈町介護保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第38号",
+      "name": "令和7年度八丈町一般会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第37号",
+      "name": "八丈島歴史民俗資料館外構工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第36号",
+      "name": "令和7年度八丈町一般会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第35号",
+      "name": "八丈町辺地総合整備計画の策定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第34号",
+      "name": "令和6年度八丈町浄化槽設置管理事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第33号",
+      "name": "令和6年度八丈町病院事業会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第32号",
+      "name": "令和6年度八丈町一般旅客自動車運送事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第31号",
+      "name": "令和6年度八丈町水道事業会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第30号",
+      "name": "令和6年度八丈町国民健康保険特別会計補正予算(第5号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第29号",
+      "name": "令和6年度八丈町後期高齢者医療特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第28号",
+      "name": "令和6年度八丈町介護保険特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第27号",
+      "name": "令和6年度八丈町一般会計補正予算(第9号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第26号",
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理等に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第25号",
+      "name": "八丈町牧野施設設置条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第24号",
+      "name": "八丈町文化財保護条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第23号",
+      "name": "八丈町歴史民俗資料館設置条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第22号",
+      "name": "職員の勤務時間、休暇等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第21号",
+      "name": "八丈町職員定数条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第20号",
+      "name": "八丈町行政手続における特定の個人を識別するための番号の利用等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第19号",
+      "name": "八丈町印鑑条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第18号",
+      "name": "八丈島の海・山・暮らし館設置条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第17号",
+      "name": "令和7年度八丈町浄化槽設置管理事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第16号",
+      "name": "令和7年度八丈町病院事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第15号",
+      "name": "令和7年度八丈町一般旅客自動車運送事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第14号",
+      "name": "令和7年度八丈町水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第13号",
+      "name": "令和7年度八丈町国民健康保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第12号",
+      "name": "令和7年度八丈町後期高齢者医療特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第11号",
+      "name": "令和7年度八丈町介護保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第9号",
+      "name": "中道伊郷名線道路改良工事(坂下工区)請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "発議第8号",
+      "name": "有人国境離島地域の保全及び特定有人国境離島地域に係る地域社会の維持に関する特別措置法(平成28年法律第33号)において災害対応施策の具体化を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第8号",
+      "name": "令和6年度農業基盤整備促進事業三根河尻水路改修工事II期請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第7号",
+      "name": "令和5年度公営住宅整備事業粥倉団地建築工事請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "発議第6号",
+      "name": "東京都後期高齢者医療広域連合議会議員の選挙における候補者の推薦について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第6号",
+      "name": "八丈町議会議員の議員報酬、期末手当及び費用弁償支給条例等の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "発議第6号",
+      "name": "八丈町議会会議規則に係る情報通信技術の活用に関する規程",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第5号",
+      "name": "令和6年度八丈町水道事業会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "発議第5号",
+      "name": "八丈町議会傍聴規則の一部を改正する規則",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第4号",
+      "name": "令和6年度八丈町国民健康保険特別会計補正予算(第4号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "発議第4号",
+      "name": "八丈町議会会議規則の一部を改正する規則",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第3号",
+      "name": "令和6年度八丈町後期高齢者医療特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "発議第3号",
+      "name": "八丈町議会の個人情報の保護に関する条例の一部を改正する等の条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第2号",
+      "name": "令和6年度八丈町介護保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "発議第2号",
+      "name": "八丈町議会の個人情報の保護に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "議案第1号",
+      "name": "令和6年度八丈町一般会計補正予算(第8号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年審議結果",
+      "number": "発議第1号",
+      "name": "八丈町議会委員会条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第77号",
+      "name": "八丈町立大賀郷中学校高尺フェンス・バックネット改修工事請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第76号",
+      "name": "八丈島歴史民俗資料館及び付属施設機械設備工事請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第75号",
+      "name": "八丈島歴史民俗資料館及び付属施設電気設備工事請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第74号",
+      "name": "八丈島歴史民俗資料館耐震改修及び付属施設建築工事請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第73号",
+      "name": "東京都島嶼町村一部事務組合の共同処理する事務の変更及び東京都島嶼町村一部事務組合規約の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第72号",
+      "name": "八丈町国民健康保険条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第71号",
+      "name": "令和6年度八丈町病院事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第70号",
+      "name": "令和6年度八丈町国民健康保険特別会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第69号",
+      "name": "令和6年度八丈町後期高齢者医療特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第68号",
+      "name": "令和6年度八丈町介護保険特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第67号",
+      "name": "令和6年度八丈町一般会計補正予算(第6号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第66号",
+      "name": "令和6年度ストック総合改善事業寺山団地3号棟改修工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第65号",
+      "name": "令和5年度八丈町一般旅客自動車運送事業会計欠損の処理及び決算認定について",
+      "result": "原案可決及び認定",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第64号",
+      "name": "令和5年度八丈町水道事業会計利益の処分及び決算認定について",
+      "result": "原案可決及び認定",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第63号",
+      "name": "八丈町営住宅条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第62号",
+      "name": "八丈町議会議員の議員報酬、期末手当及び費用弁償支給条例等の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第61号",
+      "name": "八丈町行政手続における特定の個人を識別するための番号の利用等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第60号",
+      "name": "令和6年度八丈町浄化槽設置管理事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第59号",
+      "name": "令和6年度八丈町水道事業会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第58号",
+      "name": "令和6年度八丈町国民健康保険特別会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第57号",
+      "name": "令和6年度八丈町後期高齢者医療特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第56号",
+      "name": "令和6年度八丈町介護保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第55号",
+      "name": "令和6年度八丈町一般会計補正予算(第3号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第54号",
+      "name": "八丈町立大賀郷中学校高尺フェンス・バックネット改修工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第53号",
+      "name": "中道伊郷名線道路改良工事(坂下工区)請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第52号",
+      "name": "令和6年度農業基盤整備促進事業三根河尻水路改修工事II期請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第51号",
+      "name": "消防ポンプ自動車購入契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第50号",
+      "name": "し尿収集車購入契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第49号",
+      "name": "津波救命艇購入契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第48号",
+      "name": "八丈町給水条例等の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第47号",
+      "name": "八丈町指定介護予防支援等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第46号",
+      "name": "八丈町指定居宅介護支援等の事業の人員及び運営の基準に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第45号",
+      "name": "八丈町指定地域密着型介護予防サービスの事業の人員、設備及び運営並びに指定地域密着型介護予防サービスに係る介護予防のための効果的な支援の方法に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第44号",
+      "name": "八丈町指定地域密着型サービスの事業の人員、設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第43号",
+      "name": "令和6年度八丈町病院事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第42号",
+      "name": "令和6年度八丈町水道事業会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第41号",
+      "name": "令和6年度八丈町国民健康保険特別会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第40号",
+      "name": "令和6年度八丈町一般会計補正予算(第2号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第39号",
+      "name": "八丈町立三根小学校給水・消火設備及びトイレ洋式化改修工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第38号",
+      "name": "令和6年度八丈町一般会計補正予算(第1号)",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第37号",
+      "name": "八丈町辺地総合整備計画の策定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第36号",
+      "name": "八丈町消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第35号",
+      "name": "八丈町廃棄物の処理及び清掃に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第34号",
+      "name": "八丈町会計年度任用職員の給与及び費用弁償に関する条例等の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第33号",
+      "name": "教育委員会教育長の給与及び旅費並びに勤務時間、休日、休暇等に関する条例等の一部を改正する条例",
+      "result": "否決",
+      "status": "rejected",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第32号",
+      "name": "令和5年度八丈町浄化槽設置管理事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第31号",
+      "name": "令和5年度八丈町病院事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第30号",
+      "name": "令和5年度八丈町一般旅客自動車運送事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第29号",
+      "name": "令和5年度八丈町水道事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第28号",
+      "name": "令和5年度八丈町国民健康保険特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第27号",
+      "name": "令和5年度八丈町後期高齢者医療特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第26号",
+      "name": "令和5年度八丈町介護保険特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第25号",
+      "name": "令和5年度八丈町一般会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第24号",
+      "name": "八丈町介護保険条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第23号",
+      "name": "八丈町清掃施設設置条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第22号",
+      "name": "八丈町手数料条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第21号",
+      "name": "令和6年度八丈町浄化槽設置管理事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第20号",
+      "name": "令和6年度八丈町病院事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第19号",
+      "name": "令和6年度八丈町一般旅客自動車運送事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第18号",
+      "name": "令和6年度八丈町水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第17号",
+      "name": "令和6年度八丈町国民健康保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第16号",
+      "name": "令和6年度八丈町後期高齢者医療特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第15号",
+      "name": "令和6年度八丈町介護保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第14号",
+      "name": "令和6年度八丈町一般会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第13号",
+      "name": "八丈島歴史民俗資料館耐震改修及び付属施設建築工事請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第12号",
+      "name": "八丈富士山線舗装補修工事(その2)工事請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第11号",
+      "name": "中道伊郷名線道路改良工事(坂下工区)請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第10号",
+      "name": "令和5年度農業基盤整備促進事業三根河尻水路改修工事I期工事請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第9号",
+      "name": "令和5年度農地防災事業銚子の口ため池地区改修工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第8号",
+      "name": "令和5年度公営住宅整備事業粥倉団地建築工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第7号",
+      "name": "東京都後期高齢者医療広域連合規約の一部を変更する規約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第6号",
+      "name": "令和5年度八丈町一般旅客自動車運送事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第5号",
+      "name": "令和5年度八丈町水道事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第4号",
+      "name": "令和5年度八丈町国民健康保険特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第3号",
+      "name": "令和5年度八丈町後期高齢者医療特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "発議第2号",
+      "name": "議会改革特別委員会の設置について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第2号",
+      "name": "令和5年度八丈町介護保険特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "発議第1号",
+      "name": "八丈町議会議員の議員報酬、期末手当及び費用弁償支給条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2024,
+      "session": "令和6年審議結果",
+      "number": "議案第1号",
+      "name": "令和5年度八丈町一般会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r6-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第72号",
+      "name": "令和5年度八丈町一般会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第71号",
+      "name": "八丈富士山線舗装補修工事(その2)工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第70号",
+      "name": "東京都島嶼町村一部事務組合の共同処理する事務の変更及び東京都島嶼町村一部事務組合規約の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第69号",
+      "name": "町道の路線の廃止及び認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第68号",
+      "name": "八丈町国民健康保険税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第67号",
+      "name": "職員の給与に関する条例等の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第66号",
+      "name": "特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第65号",
+      "name": "令和5年度八丈町浄化槽設置管理事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第64号",
+      "name": "令和5年度八丈町病院事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第63号",
+      "name": "令和5年度八丈町一般旅客自動車運送事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第62号",
+      "name": "令和5年度八丈町水道事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第61号",
+      "name": "令和5年度八丈町国民健康保険特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第60号",
+      "name": "令和5年度八丈町後期高齢者医療特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第59号",
+      "name": "令和5年度八丈町介護保険特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第58号",
+      "name": "令和5年度八丈町一般会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第57号",
+      "name": "消防ポンプ自動車購入契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第56号",
+      "name": "令和4年度八丈町一般旅客自動車運送事業会計利益の処分及び決算認定について",
+      "result": "原案可決及び認定",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第55号",
+      "name": "令和4年度八丈町水道事業会計利益の処分及び決算認定について",
+      "result": "原案可決及び認定",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第54号",
+      "name": "令和5年度八丈町浄化槽設置管理事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第53号",
+      "name": "令和5年度八丈町国民健康保険特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第52号",
+      "name": "令和5年度八丈町後期高齢者医療特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第51号",
+      "name": "令和5年度八丈町介護保険特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第50号",
+      "name": "令和5年度八丈町一般会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案49号",
+      "name": "八丈島歴史民俗資料館及び付属施設電気設備工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第48号",
+      "name": "令和5年度農業基盤整備促進事業三根河尻水路改修工事I期工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第47号",
+      "name": "中道伊郷名線道路改良工事(坂下工区)請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第46号",
+      "name": "八丈町給水条例の一部を改正する条例の一部改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第45号",
+      "name": "令和5年度八丈町浄化槽設置管理事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第44号",
+      "name": "令和5年度八丈町病院事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第43号",
+      "name": "令和5年度八丈町一般旅客自動車運送事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第42号",
+      "name": "令和5年度八丈町水道事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第41号",
+      "name": "令和5年度八丈町一般会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第40号",
+      "name": "八丈町辺地総合整備計画の策定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第39号",
+      "name": "令和4年度八丈町病院事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第38号",
+      "name": "令和4年度八丈町水道事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第37号",
+      "name": "令和4年度八丈町国民健康保険特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第36号",
+      "name": "令和4年度八丈町後期高齢者医療特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第35号",
+      "name": "令和4年度八丈町介護保険特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第34号",
+      "name": "令和4年度八丈町一般会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第33号",
+      "name": "損害賠償の額の決定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第32号",
+      "name": "損害賠償の額の決定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第31号",
+      "name": "損害賠償の額の決定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第30号",
+      "name": "富士見地区公会堂の指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第29号",
+      "name": "八丈町火葬場の指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第28号",
+      "name": "八丈町消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第27号",
+      "name": "八丈町浄化槽設置管理事業条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第26号",
+      "name": "八丈町給水条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第25号",
+      "name": "八丈町水道事業分担金条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第24号",
+      "name": "八丈町立公園条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第23号",
+      "name": "八丈町国民健康保険条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第22号",
+      "name": "八丈町公衆便所条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第21号",
+      "name": "八丈町営住宅条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第20号",
+      "name": "令和5年度八丈町浄化槽設置管理事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第19号",
+      "name": "令和5年度八丈町病院事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第18号",
+      "name": "令和5年度八丈町一般旅客自動車運送事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第17号",
+      "name": "令和5年度八丈町水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第16号",
+      "name": "令和5年度八丈町国民健康保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第15号",
+      "name": "令和5年度八丈町後期高齢者医療特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第14号",
+      "name": "令和5年度八丈町介護保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第13号",
+      "name": "令和5年度八丈町一般会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第12号",
+      "name": "八丈町立富士中学校特別教室等空調設置工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第11号",
+      "name": "八丈町立大賀郷中学校特別教室等空調設置工事請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第10号",
+      "name": "ねぎばな水壷線道路改良工事請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第9号",
+      "name": "中道伊郷名線道路改良工事(坂下工区)請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第8号",
+      "name": "令和4年度八丈町浄化槽設置管理事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第7号",
+      "name": "令和4年度八丈町病院事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第6号",
+      "name": "令和4年度八丈町一般旅客自動車運送事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第5号",
+      "name": "令和4年度八丈町水道事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第4号",
+      "name": "令和4年度八丈町国民健康保険特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "発議第3号",
+      "name": "健康保険証を当面廃止しないよう求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第3号",
+      "name": "令和4年度八丈町後期高齢者医療特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "発議第2号",
+      "name": "健康保険証を廃止しないよう求める意見書",
+      "result": "原案否決",
+      "status": "rejected",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第2号",
+      "name": "令和4年度八丈町介護保険特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "発議第1号",
+      "name": "八丈町議会議員の請負の状況の公表に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2023,
+      "session": "令和5年審議結果",
+      "number": "議案第1号",
+      "name": "令和4年度八丈町一般会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r5-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第89号",
+      "name": "八丈島歴史民俗資料館及び付属施設機械設備工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第88号",
+      "name": "八丈島歴史民俗資料館耐震改修及び付属施設建築工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第87号",
+      "name": "八丈町コミュニティセンターA棟外壁・防水改修工事請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第86号",
+      "name": "損害賠償の額の決定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第85号",
+      "name": "東京都と八丈町との間における旅券の申請受理及び交付等に係る事務委託に関する規約の一部を変更する規約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第84号",
+      "name": "八丈町火災予防条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第83号",
+      "name": "八丈町火葬場条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第82号",
+      "name": "八丈町営住宅条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第81号",
+      "name": "八丈町行政手続における特定の個人を識別するための番号の利用等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第80号",
+      "name": "八丈町高校生等の医療費の助成に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第79号",
+      "name": "職員の給与に関する条例等の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第78号",
+      "name": "地方公務員法の一部を改正する法律の施行に伴う関係条例の整備に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第77号",
+      "name": "職員の定年等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第76号",
+      "name": "八丈町公の施設に係る指定管理者の指定手続等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第75号",
+      "name": "八丈町情報公開・個人情報保護審査会条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第74号",
+      "name": "八丈町個人情報保護法施行条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第73号",
+      "name": "令和4年度八丈町浄化槽設置管理事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第72号",
+      "name": "令和4年度八丈町病院事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第71号",
+      "name": "令和4年度八丈町一般旅客自動車運送事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第70号",
+      "name": "令和4年度八丈町水道事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第69号",
+      "name": "令和4年度八丈町国民健康保険特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第68号",
+      "name": "令和4年度八丈町後期高齢者医療特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第67号",
+      "name": "令和4年度八丈町介護保険特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第66号",
+      "name": "令和4年度八丈町一般会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第65号",
+      "name": "令和4年度八丈町一般会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第64号",
+      "name": "令和3年度八丈町水道事業会計利益の処分及び決算認定について",
+      "result": "原案可決及び認定",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第63号",
+      "name": "八丈町コミュニティセンターA棟外壁・防水改修工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第62号",
+      "name": "八丈町立大賀郷中学校特別教室等空調設置工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第61号",
+      "name": "町道の路線の廃止及び認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第60号",
+      "name": "八丈町給水条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第59号",
+      "name": "八丈町法定外公共物管理条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第58号",
+      "name": "八丈町廃棄物の処理及び清掃に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第57号",
+      "name": "八丈町義務教育就学児の医療費の助成に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第56号",
+      "name": "八丈町乳幼児の医療費の助成に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第55号",
+      "name": "八丈町「財政事情」の作成及び公表に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第54号",
+      "name": "職員の育児休業等に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第53号",
+      "name": "令和4年度八丈町病院事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第52号",
+      "name": "令和4年度八丈町一般旅客自動車運送事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第51号",
+      "name": "令和4年度八丈町水道事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第50号",
+      "name": "令和4年度八丈町国民健康保険特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第49号",
+      "name": "令和4年度八丈町後期高齢者医療特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第48号",
+      "name": "令和4年度八丈町介護保険特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第47号",
+      "name": "令和4年度八丈町一般会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第46号",
+      "name": "損害賠償の額の決定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第45号",
+      "name": "損害賠償の額の決定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第44号",
+      "name": "町道の路線の廃止及び認定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第43号",
+      "name": "ねぎばな水壷線道路改良工事請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第42号",
+      "name": "中道伊郷名線道路改良工事(坂下工区)請負契約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第41号",
+      "name": "八丈町長等の給料等に関する条例等の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第40号",
+      "name": "八丈町議会議員及び八丈町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第39号",
+      "name": "令和4年度八丈町水道事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第38号",
+      "name": "令和4年度八丈町一般会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第37号",
+      "name": "八丈町辺地総合整備計画の策定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第36号",
+      "name": "令和3年度八丈町病院事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第35号",
+      "name": "令和3年度八丈町一般旅客自動車運送事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第34号",
+      "name": "令和3年度八丈町水道事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第33号",
+      "name": "令和3年度八丈町国民健康保険特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第32号",
+      "name": "令和3年度八丈町後期高齢者医療特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第31号",
+      "name": "令和3年度八丈町介護保険特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第30号",
+      "name": "令和3年度八丈町一般会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第29号",
+      "name": "八丈町過疎地域持続的発展計画の策定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第28号",
+      "name": "末吉地域公会堂の指定管理者の指定について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第27号",
+      "name": "八丈町浄化槽設置管理事業条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第26号",
+      "name": "八丈町再生利用資材置場設置条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第25号",
+      "name": "八丈町国民健康保険税条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第24号",
+      "name": "八丈町廃棄物の処理及び清掃に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第23号",
+      "name": "八丈町営住宅条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第22号",
+      "name": "職員の旅費に関する条例の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第21号",
+      "name": "職員の給与に関する条例等の一部を改正する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第20号",
+      "name": "令和4年度八丈町浄化槽設置管理事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第19号",
+      "name": "令和4年度八丈町病院事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第18号",
+      "name": "令和4年度八丈町一般旅客自動車運送事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第17号",
+      "name": "令和4年度八丈町水道事業会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第16号",
+      "name": "令和4年度八丈町国民健康保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第15号",
+      "name": "令和4年度八丈町後期高齢者医療特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第14号",
+      "name": "令和4年度八丈町介護保険特別会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第13号",
+      "name": "令和4年度八丈町一般会計予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第12号",
+      "name": "東京都後期高齢者医療広域連合規約の一部を変更する規約",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第11号",
+      "name": "中道伊郷名線道路改良工事(坂下工区)請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第10号",
+      "name": "樫立中之郷線道路改良工事請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第9号",
+      "name": "新八丈町クリーンセンター敷地造成工事請負契約の変更",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第8号",
+      "name": "令和3年度八丈町浄化槽設置管理事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第7号",
+      "name": "令和3年度八丈町病院事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第6号",
+      "name": "令和3年度八丈町一般旅客自動車運送事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第5号",
+      "name": "令和3年度八丈町水道事業会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "発議第4号",
+      "name": "八丈町議会の個人情報の保護に関する条例",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第4号",
+      "name": "令和3年度八丈町国民健康保険特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第3号",
+      "name": "令和3年度八丈町後期高齢者医療特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "発議第2号",
+      "name": "八丈町議会会議規則の一部を改正する規則",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第2号",
+      "name": "令和3年度八丈町介護保険特別会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "議案第1号",
+      "name": "令和3年度八丈町一般会計補正予算",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    },
+    {
+      "year": 2022,
+      "session": "令和4年審議結果",
+      "number": "発議第1号",
+      "name": "ロシアによるウクライナへの侵略に断固抗議する決議について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r4-shingikekka/",
+      "tags": []
+    }
+  ],
+  "checked": "2026-12-26"
+}

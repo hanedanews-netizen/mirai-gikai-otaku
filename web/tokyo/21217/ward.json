@@ -1,0 +1,539 @@
+{
+  "code": "21217",
+  "name": "飛騨市",
+  "url": "https://www.city.hida.gifu.jp/site/gikai/",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年第4回定例会提出議案-飛騨市公式ウェブサイト",
+      "url": "https://www.city.hida.gifu.jp/soshiki/3/86550.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第4回飛騨市議会定例会日程-飛騨市公式ウェブサイト",
+      "url": "https://www.city.hida.gifu.jp/site/gikai/86683.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第3回定例会提出議案-飛騨市公式ウェブサイト",
+      "url": "https://www.city.hida.gifu.jp/soshiki/3/84042.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第2回定例会提出議案-飛騨市公式ウェブサイト",
+      "url": "https://www.city.hida.gifu.jp/soshiki/3/80776.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第5回飛騨市議会定例会日程-飛騨市公式ウェブサイト",
+      "url": "https://www.city.hida.gifu.jp/site/gikai/89346.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第5回定例会委員会日程-飛騨市公式ウェブサイト",
+      "url": "https://www.city.hida.gifu.jp/site/gikai/89412.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第5回定例会提出議案-飛騨市公式ウェブサイト",
+      "url": "https://www.city.hida.gifu.jp/soshiki/3/89085.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回臨時会提出議案-飛騨市公式ウェブサイト",
+      "url": "https://www.city.hida.gifu.jp/soshiki/3/79582.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年の定例会・臨時会情報-飛騨市公式ウェブサイト",
+      "url": "https://www.city.hida.gifu.jp/site/gikai/79398.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8年度飛騨市国民健康保険病院事業会計補正予算(補正第2号)",
+      "number": "議案68",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/86550.html"
+    },
+    {
+      "name": "令和8年度飛騨市介護保険特別会計補正予算(補正第1号)",
+      "number": "議案67",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/86550.html"
+    },
+    {
+      "name": "令和8年度飛騨市国民健康保険特別会計補正予算(補正第1号)",
+      "number": "議案66",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/86550.html"
+    },
+    {
+      "name": "令和8年度飛騨市一般会計補正予算(補正第2号)",
+      "number": "議案64",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/86550.html"
+    },
+    {
+      "name": "飛騨市集落有集会施設整備支援基金条例について",
+      "number": "議案63",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/86550.html"
+    },
+    {
+      "name": "山之村辺地に係る公共的施設の総合整備計画の変更について",
+      "number": "議案62",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/86550.html"
+    },
+    {
+      "name": "稲越辺地に係る公共的施設の総合整備計画の変更について",
+      "number": "議案61",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/86550.html"
+    },
+    {
+      "name": "飛騨市地域公共交通事業に関する条例の一部を改正する条例について",
+      "number": "議案60",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/86550.html"
+    },
+    {
+      "name": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "number": "議案59",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/86550.html"
+    },
+    {
+      "name": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "number": "議案58",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/86550.html"
+    },
+    {
+      "name": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "number": "議案57",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/86550.html"
+    },
+    {
+      "name": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "number": "議案56",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/86550.html"
+    },
+    {
+      "name": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "number": "議案55",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/86550.html"
+    },
+    {
+      "name": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "number": "議案54",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/86550.html"
+    },
+    {
+      "name": "令和8年度飛騨市国民健康保険病院事業会計補正予算(補正第1号)",
+      "number": "議案53",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/84042.html"
+    },
+    {
+      "name": "令和8年度飛騨市一般会計補正予算(補正第1号)",
+      "number": "議案52",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/84042.html"
+    },
+    {
+      "name": "飛騨市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例について",
+      "number": "議案51",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/84042.html"
+    },
+    {
+      "name": "飛騨市スポーツ施設条例及び飛騨市使用料徴収条例の一部を改正する条例について",
+      "number": "議案50",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/84042.html"
+    },
+    {
+      "name": "地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例について",
+      "number": "議案49",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/84042.html"
+    },
+    {
+      "name": "飛騨市消防団員等公務災害補償条例の一部を改正する条例について",
+      "number": "議案48",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/84042.html"
+    },
+    {
+      "name": "飛騨市税条例の一部を改正する条例について",
+      "number": "議案46",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/84042.html"
+    },
+    {
+      "name": "令和8年度飛騨市国民健康保険病院事業会計予算",
+      "number": "議案43",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "令和8年度飛騨市下水道事業会計予算",
+      "number": "議案42",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "令和8年度飛騨市水道事業会計予算",
+      "number": "議案41",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "令和8年度飛騨市給食費特別会計予算",
+      "number": "議案40",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "令和8年度飛騨市駐車場事業特別会計予算",
+      "number": "議案39",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "令和8年度飛騨市下水道汚泥処理事業特別会計予算",
+      "number": "議案38",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "令和8年度飛騨市介護保険特別会計予算",
+      "number": "議案37",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "令和8年度飛騨市後期高齢者医療特別会計予算",
+      "number": "議案36",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "令和8年度飛騨市国民健康保険特別会計予算",
+      "number": "議案35",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "令和8年度飛騨市一般会計予算",
+      "number": "議案34",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "令和7年度飛騨市介護保険特別会計補正予算(補正第3号)",
+      "number": "議案33",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "令和7年度飛騨市後期高齢者医療特別会計補正予算(補正第2号)",
+      "number": "議案32",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "令和7年度飛騨市国民健康保険特別会計補正予算(補正第3号)",
+      "number": "議案31",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "令和7年度飛騨市一般会計補正予算(補正第5号)",
+      "number": "議案30",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "飛騨市観光施設条例の一部を改正する条例について",
+      "number": "議案29",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "市道路線の廃止について",
+      "number": "議案28",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "飛騨市家畜診療所設置条例の一部を改正する条例について",
+      "number": "議案27",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "飛騨市廃棄物の処理及び清掃に関する条例の一部を改正する条例について",
+      "number": "議案25",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "飛騨市火災予防条例の一部を改正する条例について",
+      "number": "議案24",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "飛騨市消防団員等公務災害補償条例の一部を改正する条例について",
+      "number": "議案23",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "飛騨市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案22",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "飛騨市国民健康保険病院事業及び飛騨市国民健康保険直営診療所の使用料並びに手数料条例の一部を改正する条例について",
+      "number": "議案21",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "飛騨市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案20",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "飛騨市特定教育・保育施設及び特定地域型保育事業並びに特定子ども・子育て支援施設等の運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案19",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "飛騨市特定乳児等通園支援事業の運営に関する基準を定める条例について",
+      "number": "議案18",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "飛騨市国民健康保険条例の一部を改正する条例について",
+      "number": "議案17",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "飛騨市印鑑条例の一部を改正する条例について",
+      "number": "議案16",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "飛騨市過疎地域持続的発展計画について",
+      "number": "議案15",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "商工業生産設備等に対する飛騨市税の特例に関する条例の一部を改正する条例について",
+      "number": "議案14",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "飛騨市手数料徴収条例の一部を改正する条例について",
+      "number": "議案13",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "飛騨市積立基金条例の一部を改正する条例について",
+      "number": "議案12",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "飛騨市内部組織設置条例の一部を改正する条例について",
+      "number": "議案11",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "飛騨市非常勤の特別職職員の報酬及び費用弁償に関する条例の一部を改正する条例について",
+      "number": "議案10",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "飛騨市職員等の旅費に関する条例の全部を改正する条例について",
+      "number": "議案9",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "飛騨市職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案8",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "飛騨市公契約条例の一部を改正する条例について",
+      "number": "議案7",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "飛騨市デジタル防災行政無線整備工事の請負契約の変更について",
+      "number": "議案6",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "飛騨市教育委員会委員の任命につき同意を求めることについて",
+      "number": "議案5",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "飛騨市公平委員会委員の選任につき同意を求めることについて",
+      "number": "議案4",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/80776.html"
+    },
+    {
+      "name": "令和8年度飛騨市一般会計補正予算(補正第5号)",
+      "number": "議案100",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "令和8年度飛騨市国民健康保険病院事業会計補正予算(補正第3号)",
+      "number": "議案99",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "令和8年度飛騨市介護保険特別会計補正予算(補正第2号)",
+      "number": "議案98",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "令和8年度飛騨市国民健康保険特別会計補正予算(補正第2号)",
+      "number": "議案97",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "令和8年度飛騨市一般会計補正予算(補正第4号)",
+      "number": "議案96",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議案95",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "飛騨市地域産業振興施設条例の一部を改正する条例について",
+      "number": "議案94",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "飛騨市林業総合センター条例の一部を改正する条例について",
+      "number": "議案92",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "飛騨市水道事業給水条例の一部を改正する条例について",
+      "number": "議案91",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "飛騨市手数料徴収条例の一部を改正する条例について",
+      "number": "議案90",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "飛騨市火災予防条例の一部を改正する条例について",
+      "number": "議案89",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "飛騨市文化交流施設条例の一部を改正する条例について",
+      "number": "議案88",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "飛騨市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案87",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "飛騨市使用料徴収条例の一部を改正する条例について",
+      "number": "議案86",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "飛騨市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案85",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "飛騨市宮川町老人福祉センター条例の一部を改正する条例について",
+      "number": "議案84",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "飛騨市老人福祉センター割石温泉条例及び飛騨市老人福祉センター割石温泉条例の一部を改正する条例の一部を改正する条例について",
+      "number": "議案83",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "飛騨市種蔵山里の暮らし体験施設条例の一部を改正する条例について",
+      "number": "議案81",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "指定管理者の指定について(山之村キャンプ場)の変更について",
+      "number": "議案80",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "飛騨市健康増進施設条例の一部を改正する条例について",
+      "number": "議案78",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "飛騨市観光施設条例の一部を改正する条例について",
+      "number": "議案77",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "飛騨市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
+      "number": "議案76",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "飛騨市教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例について",
+      "number": "議案75",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "飛騨市常勤の特別職職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案74",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "飛騨市一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
+      "number": "議案73",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "飛騨市職員の給与に関する条例の一部を改正する条例について",
+      "number": "議案72",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "飛騨市職員等の旅費に関する条例の全部改正等に伴う関係条例の整備に関する条例について",
+      "number": "議案71",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "飛騨市ふるさとエントランス施設条例の一部を改正する条例について",
+      "number": "議案70",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "飛騨市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について",
+      "number": "議案69",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/89085.html"
+    },
+    {
+      "name": "令和7年度飛騨市水道事業会計補正予算(補正第2号)",
+      "number": "議案3",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/79582.html"
+    },
+    {
+      "name": "令和7年度飛騨市一般会計補正予算(補正第4号)",
+      "number": "議案2",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/79582.html"
+    },
+    {
+      "name": "損害賠償の額の決定について",
+      "number": "議案1",
+      "source": "https://www.city.hida.gifu.jp/soshiki/3/79582.html"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "index": {
+    "url": "https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/archive/",
+    "sha256": "d362ce038dea8d2c203afb5bd7f1bd7336d49367515adb43a1254f0f148c8fa0",
+    "retrievedAt": "2026-12-30T09:48:33+09:00"
+  },
+  "receipt": {
+    "url": "https://www.soumu.go.jp/main_content/001084989.xlsx",
+    "sha256": "e6299d05a172f00472971f1684f250cb38da4fd596408f03f333a0c1bc5452e2",
+    "retrievedAt": "2026-12-30T09:48:35+09:00",
+    "sheet": "Sheet1",
+    "columns": {
+      "code": "A",
+      "received": "E",
+      "cost": "R",
+      "portal": "Y",
+      "proxy": "K"
+    },
+    "fiscalYear": 2025,
+    "start": "2025-04-01",
+    "end": "2026-03-31",
+    "unit": "円",
+    "basis": "決算見込"
+  },
+  "tax": {
+    "url": "https://www.soumu.go.jp/main_content/001085012.xlsx",
+    "sha256": "157ec580017313a607c34bd46899b77c9136485865548ded2ee7a3b6bed90b5b",
+    "retrievedAt": "2026-12-30T09:48:37+09:00",
+    "sheet": "集計表",
+    "columns": {
+      "code": "A",
+      "deduction": "BE"
+    },
+    "fiscalYear": 2026,
+    "asOf": "2026-06-01",
+    "unit": "円",
+    "basis": "市町村民税控除額（推計値含む）",
+    "codeSheet": "全国地方公共団体コード"
+  }
+}

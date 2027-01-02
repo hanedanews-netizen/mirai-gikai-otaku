@@ -1,0 +1,407 @@
+{
+  "code": "35210",
+  "name": "光市",
+  "url": "https://www.city.hikari.lg.jp/soshiki/shigikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年12月議会議決結果(令和8年12月22日)(PDFファイル:67.9KB)",
+      "url": "https://www.city.hikari.lg.jp/material/files/group/126/R81222giketukekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年12月議会議決結果(令和7年12月22日)(PDFファイル:66.6KB)",
+      "url": "https://www.city.hikari.lg.jp/material/files/group/126/R71222giketukekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年12月議会議決結果(令和6年12月20日)(PDFファイル:39.7KB)",
+      "url": "https://www.city.hikari.lg.jp/material/files/group/127/R6-12-20giketukekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年12月議会議決結果(令和5年12月22日)(PDFファイル:74.0KB)",
+      "url": "https://www.city.hikari.lg.jp/material/files/group/126/R51222giketukekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年12月議会議決結果(令和4年12月23日)(PDFファイル:32.0KB)",
+      "url": "https://www.city.hikari.lg.jp/material/files/group/126/R41223giketukekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "第5次光市男女共同参画基本計画の策定について",
+      "number": "議案第81号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R81222giketukekka.pdf"
+    },
+    {
+      "name": "第4次光市生涯学習推進プランの策定について",
+      "number": "議案第80号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R81222giketukekka.pdf"
+    },
+    {
+      "name": "第5期光市地域福祉計画の策定について",
+      "number": "議案第79号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R81222giketukekka.pdf"
+    },
+    {
+      "name": "第4次光市総合計画の策定について",
+      "number": "議案第78号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R81222giketukekka.pdf"
+    },
+    {
+      "name": "光市三島温泉健康交流施設の指定管理者の指定について",
+      "number": "議案第77号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R81222giketukekka.pdf"
+    },
+    {
+      "name": "光ふるさと郷土館の指定管理者の指定について",
+      "number": "議案第76号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R81222giketukekka.pdf"
+    },
+    {
+      "name": "光市文化センターの指定管理者の指定について",
+      "number": "議案第75号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R81222giketukekka.pdf"
+    },
+    {
+      "name": "光市下水道条例の一部を改正する条例",
+      "number": "議案第74号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R81222giketukekka.pdf"
+    },
+    {
+      "name": "光市景観法による届出行為等に関する条例の一部を改正する条例",
+      "number": "議案第73号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R81222giketukekka.pdf"
+    },
+    {
+      "name": "光市憩いの家条例の一部を改正する条例",
+      "number": "議案第72号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R81222giketukekka.pdf"
+    },
+    {
+      "name": "光市一般職の職員の給与に関する条例等の一部を改正する条例",
+      "number": "議案第71号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R81222giketukekka.pdf"
+    },
+    {
+      "name": "光市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例",
+      "number": "議案第70号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R81222giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度光市下水道事業会計補正予算(第1号)",
+      "number": "議案第69号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R81222giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度光市水道事業会計補正予算(第1号)",
+      "number": "議案第68号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R81222giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度光市介護保険特別会計補正予算(第3号)",
+      "number": "議案第67号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R81222giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度光市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第66号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R81222giketukekka.pdf"
+    },
+    {
+      "name": "令和8年度光市一般会計補正予算(第5号)",
+      "number": "議案第65号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R81222giketukekka.pdf"
+    },
+    {
+      "name": "第3次光市健康づくり推進計画の策定について",
+      "number": "議案第77号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R71222giketukekka.pdf"
+    },
+    {
+      "name": "損害賠償の額を定め、和解を行うことについて",
+      "number": "議案第76号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R71222giketukekka.pdf"
+    },
+    {
+      "name": "光市特定乳児等通園支援事業の運営に関する基準を定める条例",
+      "number": "議案第75号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R71222giketukekka.pdf"
+    },
+    {
+      "name": "光市乳児等通園支援事業の設備及び運営に関する基準を定める条例",
+      "number": "議案第74号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R71222giketukekka.pdf"
+    },
+    {
+      "name": "光市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議案第73号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R71222giketukekka.pdf"
+    },
+    {
+      "name": "光市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議案第72号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R71222giketukekka.pdf"
+    },
+    {
+      "name": "光市手数料条例の一部を改正する条例",
+      "number": "議案第71号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R71222giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度光市介護保険特別会計補正予算(第2号)",
+      "number": "議案第70号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R71222giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度光市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第69号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R71222giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度光市一般会計補正予算(第4号)",
+      "number": "議案第68号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R71222giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度光市一般会計補正予算(第5号)",
+      "number": "",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R71222giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度光市介護保険特別会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R71222giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度光市水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R71222giketukekka.pdf"
+    },
+    {
+      "name": "令和7年度光市下水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R71222giketukekka.pdf"
+    },
+    {
+      "name": "光市農業振興拠点施設の指定管理者の指定について",
+      "number": "議案第84号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/127/R6-12-20giketukekka.pdf"
+    },
+    {
+      "name": "光市民ホールの指定管理者の指定について",
+      "number": "議案第83号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/127/R6-12-20giketukekka.pdf"
+    },
+    {
+      "name": "光市下水道条例の一部を改正する条例",
+      "number": "議案第82号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/127/R6-12-20giketukekka.pdf"
+    },
+    {
+      "name": "光市鳥獣被害対策実施隊設置条例",
+      "number": "議案第81号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/127/R6-12-20giketukekka.pdf"
+    },
+    {
+      "name": "光市子ども・子育て審議会条例の一部を改正する条例",
+      "number": "議案第79号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/127/R6-12-20giketukekka.pdf"
+    },
+    {
+      "name": "令和6年度光市下水道事業会計補正予算(第1号)",
+      "number": "議案第76号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/127/R6-12-20giketukekka.pdf"
+    },
+    {
+      "name": "令和6年度光市介護保険特別会計補正予算(第3号)",
+      "number": "議案第75号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/127/R6-12-20giketukekka.pdf"
+    },
+    {
+      "name": "令和6年度光市一般会計補正予算(第5号)",
+      "number": "議案第73号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/127/R6-12-20giketukekka.pdf"
+    },
+    {
+      "name": "令和6年度光市一般会計補正予算(第6号)",
+      "number": "",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/127/R6-12-20giketukekka.pdf"
+    },
+    {
+      "name": "令和6年度光市介護保険特別会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/127/R6-12-20giketukekka.pdf"
+    },
+    {
+      "name": "令和6年度光市下水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/127/R6-12-20giketukekka.pdf"
+    },
+    {
+      "name": "契約の締結について",
+      "number": "第82号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R51222giketukekka.pdf"
+    },
+    {
+      "name": "フィッシングパーク光の指定管理者の指定について",
+      "number": "議案第79号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R51222giketukekka.pdf"
+    },
+    {
+      "name": "光市身体障害者デイサービスセンターの指定管理者の指定について",
+      "number": "議案第78号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R51222giketukekka.pdf"
+    },
+    {
+      "name": "光市東部憩いの家の指定管理者の指定について",
+      "number": "議案第77号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R51222giketukekka.pdf"
+    },
+    {
+      "name": "光市西部憩いの家の指定管理者の指定について",
+      "number": "議案第76号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R51222giketukekka.pdf"
+    },
+    {
+      "name": "光市身体障害者体育施設の指定管理者の指定について",
+      "number": "議案第75号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R51222giketukekka.pdf"
+    },
+    {
+      "name": "光市勤労者体育センターの指定管理者の指定について",
+      "number": "議案第74号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R51222giketukekka.pdf"
+    },
+    {
+      "name": "光市総合体育館、光スポーツ公園及び大和総合運動公園の指定管理者の指定について",
+      "number": "議案第73号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R51222giketukekka.pdf"
+    },
+    {
+      "name": "光ふるさと郷土館の指定管理者の指定について",
+      "number": "議案第72号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R51222giketukekka.pdf"
+    },
+    {
+      "name": "光市文化センターの指定管理者の指定について",
+      "number": "議案第71号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R51222giketukekka.pdf"
+    },
+    {
+      "name": "光市大和老人憩いの家設置条例の一部を改正する条例",
+      "number": "議案第69号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R51222giketukekka.pdf"
+    },
+    {
+      "name": "光市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議案第68号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R51222giketukekka.pdf"
+    },
+    {
+      "name": "光市立学校設置条例の一部を改正する条例",
+      "number": "議案第67号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R51222giketukekka.pdf"
+    },
+    {
+      "name": "光市手数料条例の一部を改正する条例",
+      "number": "議案第66号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R51222giketukekka.pdf"
+    },
+    {
+      "name": "光市一般職の職員の給与に関する条例等の一部を改正する条例",
+      "number": "議案第65号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R51222giketukekka.pdf"
+    },
+    {
+      "name": "光市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例",
+      "number": "議案第64号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R51222giketukekka.pdf"
+    },
+    {
+      "name": "令和5年度光市下水道事業会計補正予算(第1号)",
+      "number": "議案第63号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R51222giketukekka.pdf"
+    },
+    {
+      "name": "令和5年度光市介護老人保健施設事業会計補正予算(第1号)",
+      "number": "議案第62号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R51222giketukekka.pdf"
+    },
+    {
+      "name": "令和5年度光市介護保険特別会計補正予算(第3号)",
+      "number": "議案第61号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R51222giketukekka.pdf"
+    },
+    {
+      "name": "令和5年度光市国民健康保険特別会計補正予算(第3号)",
+      "number": "議案第60号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R51222giketukekka.pdf"
+    },
+    {
+      "name": "令和5年度光市一般会計補正予算(第9号)",
+      "number": "議案第59号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R51222giketukekka.pdf"
+    },
+    {
+      "name": "令和5年度光市一般会計補正予算(第10号)",
+      "number": "",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R51222giketukekka.pdf"
+    },
+    {
+      "name": "光市個人情報保護審査会条例",
+      "number": "議案第64号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R41223giketukekka.pdf"
+    },
+    {
+      "name": "光市個人情報保護法施行条例",
+      "number": "議案第63号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R41223giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度光市下水道事業会計補正予算(第1号)",
+      "number": "議案第62号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R41223giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度光市水道事業会計補正予算(第1号)",
+      "number": "議案第61号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R41223giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度光市介護保険特別会計補正予算(第2号)",
+      "number": "議案第59号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R41223giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度光市一般会計補正予算(第7号)",
+      "number": "議案第57号",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R41223giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度光市一般会計補正予算(第8号)",
+      "number": "",
+      "source": "https://www.city.hikari.lg.jp/material/files/group/126/R41223giketukekka.pdf"
+    }
+  ]
+}

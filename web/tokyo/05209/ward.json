@@ -1,0 +1,1291 @@
+{
+  "code": "05209",
+  "name": "鹿角市",
+  "url": "https://www.city.kazuno.lg.jp/shisei_machizukuri/gikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年第6回定例会 賛否一覧表",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/dai6kaiteirreikaisannpiitira.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 180
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第6回鹿角市議会定例会 議決結果表",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/dai6kaiteireikaisinngikekka.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 180
+    },
+    {
+      "year": 2026,
+      "title": "令和8年本会議審議状況一覧/鹿角市",
+      "url": "https://www.city.kazuno.lg.jp/shisei_machizukuri/gikai/6/14024.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第4回鹿角市議会臨時会 議会資料",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/0704_singiketkka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第3回鹿角市議会臨時会 議会資料",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/07-03_giansinngiketka2.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回鹿角市議会臨時会 議会資料",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/0701shingikekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "教育民生常任委員会会議録(令和7年12月11日)",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/r071211kyomin.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "産業建設常任委員会会議録(令和7年12月11日)",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/r071211sanken.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年本会議審議状況一覧/鹿角市",
+      "url": "https://www.city.kazuno.lg.jp/shisei_machizukuri/gikai/6/12889.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "2025年 鹿角市議会資料（PDF）",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/giketukekkaitirannhyou1219.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "2025年 鹿角市議会資料（PDF）",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/0705singikekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "2025年 鹿角市議会資料（PDF）",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/09019singikekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第3回鹿角市議会臨時会 議会資料",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/giketukekka0603.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回鹿角市議会臨時会 議会資料",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/R6-2-kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "産業建設常任委員会会議録(令和6年12月13日)",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213sanken_2.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "総務財政常任委員会会議録(令和6年12月13日)",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213souzai_2.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "教育民生常任委員会会議録(令和6年12月13日)",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213kyomin_2.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年本会議審議状況一覧/鹿角市",
+      "url": "https://www.city.kazuno.lg.jp/shisei_machizukuri/gikai/6/11018.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "2024年 鹿角市議会資料（PDF）",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/R06-2kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "2024年 鹿角市議会資料（PDF）",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/singikekka0606.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "2024年 鹿角市議会資料（PDF）",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/shingikekka0605.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "2024年 鹿角市議会資料（PDF）",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/0606singikekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回鹿角市議会臨時会 議会資料",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/R050130kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "総務財政常任委員会会議録(令和5年12月15日)",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/sozai1215.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "教育民生常任委員会会議録(令和5年12月15日)",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/kyomin1215.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年本会議審議状況一覧/鹿角市",
+      "url": "https://www.city.kazuno.lg.jp/shisei_machizukuri/gikai/6/9895.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "2023年 鹿角市議会資料（PDF）",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/kekka0506.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "2023年 鹿角市議会資料（PDF）",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/R051222kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "2023年 鹿角市議会資料（PDF）",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "2023年 鹿角市議会資料（PDF）",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/kekkaR050925.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第8回鹿角市議会定例会 議決結果表",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/4-8kekka.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 240
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第7回鹿角市議会臨時会 議決結果表",
+      "url": "https://www.city.kazuno.lg.jp/material/files/group/18/0407kekka.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 210
+    },
+    {
+      "year": 2022,
+      "title": "令和4年本会議審議状況一覧/鹿角市",
+      "url": "https://www.city.kazuno.lg.jp/shisei_machizukuri/gikai/6/8523.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    }
+  ],
+  "bills": [],
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/dai6kaiteireikaisinngikekka.pdf",
+      "name": "鹿角市手数料条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/dai6kaiteireikaisinngikekka.pdf",
+      "name": "鹿角市福祉保健センター条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/dai6kaiteireikaisinngikekka.pdf",
+      "name": "鹿角市水道事業給水条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/dai6kaiteireikaisinngikekka.pdf",
+      "name": "鹿角市公共下水道条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/dai6kaiteireikaisinngikekka.pdf",
+      "name": "鹿角市農業集落排水施設に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/dai6kaiteireikaisinngikekka.pdf",
+      "name": "令和8年度鹿角市一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/dai6kaiteireikaisinngikekka.pdf",
+      "name": "令和8年度鹿角市国民健康保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/dai6kaiteireikaisinngikekka.pdf",
+      "name": "令和8年度鹿角市後期高齢者医療特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/dai6kaiteireikaisinngikekka.pdf",
+      "name": "令和8年度鹿角市介護保険事業特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/dai6kaiteireikaisinngikekka.pdf",
+      "name": "令和8年度鹿角市上水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/dai6kaiteireikaisinngikekka.pdf",
+      "name": "令和8年度鹿角市下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/dai6kaiteireikaisinngikekka.pdf",
+      "name": "令和8年度鹿角市一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/dai6kaiteireikaisinngikekka.pdf",
+      "name": "鹿角市議会議員政治倫理条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/dai6kaiteireikaisinngikekka.pdf",
+      "name": "鹿角市議会の個人情報の保護に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/0704_singiketkka.pdf",
+      "name": "監査委員の選任について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/0704_singiketkka.pdf",
+      "name": "教育委員会委員の任命について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/0704_singiketkka.pdf",
+      "name": "令和6年度鹿角市一般会計補正予算(第13号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/0704_singiketkka.pdf",
+      "name": "令和6年度鹿角市国民健康保険事業特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/0704_singiketkka.pdf",
+      "name": "令和6年度鹿角市後期高齢者医療特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/0704_singiketkka.pdf",
+      "name": "令和6年度鹿角市下水道事業会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/0704_singiketkka.pdf",
+      "name": "令和7年度鹿角市一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/0704_singiketkka.pdf",
+      "name": "鹿角市市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/0704_singiketkka.pdf",
+      "name": "鹿角市スキー場条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/0704_singiketkka.pdf",
+      "name": "鹿角市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/07-03_giansinngiketka2.pdf",
+      "name": "市道路線の廃止について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/07-03_giansinngiketka2.pdf",
+      "name": "鹿角市職員の分限に関する手続及び効果に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/07-03_giansinngiketka2.pdf",
+      "name": "職員の育児休業等に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/07-03_giansinngiketka2.pdf",
+      "name": "鹿角市高額療養費貸付基金条例の廃止について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/07-03_giansinngiketka2.pdf",
+      "name": "鹿角市立図書館条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/07-03_giansinngiketka2.pdf",
+      "name": "鹿角市水道事業給水条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/07-03_giansinngiketka2.pdf",
+      "name": "鹿角市議会の個人情報の保護に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/07-03_giansinngiketka2.pdf",
+      "name": "令和6年度鹿角市一般会計補正予算(第11号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/07-03_giansinngiketka2.pdf",
+      "name": "令和6年度鹿角市国民健康保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/07-03_giansinngiketka2.pdf",
+      "name": "令和6年度鹿角市介護保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/07-03_giansinngiketka2.pdf",
+      "name": "令和6年度鹿角市下水道事業会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/07-03_giansinngiketka2.pdf",
+      "name": "令和6年度鹿角市一般会計補正予算(第12号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/07-03_giansinngiketka2.pdf",
+      "name": "令和7年度鹿角市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/07-03_giansinngiketka2.pdf",
+      "name": "令和7年度鹿角市国民健康保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/07-03_giansinngiketka2.pdf",
+      "name": "令和7年度鹿角市後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/07-03_giansinngiketka2.pdf",
+      "name": "令和7年度鹿角市介護保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/07-03_giansinngiketka2.pdf",
+      "name": "令和7年度鹿角市下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/0701shingikekka.pdf",
+      "name": "令和6年度鹿角市一般会計補正予算(第10号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/r071211kyomin.pdf",
+      "name": "令和7年度鹿角市後期高齢者医療特別会計補正予算(第1号)について",
+      "number": "議案第82号"
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/r071211kyomin.pdf",
+      "name": "令和7年度鹿角市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/r071211kyomin.pdf",
+      "name": "令和7年度鹿角市国民健康保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/r071211kyomin.pdf",
+      "name": "令和7年度鹿角市介護保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/r071211kyomin.pdf",
+      "name": "鹿角市子ども・子育て会議条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/r071211kyomin.pdf",
+      "name": "鹿角市子ども・子育て会議条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/r071211kyomin.pdf",
+      "name": "鹿角市放課後児童健全育成事業の設備及び運営に関する基準を定める条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/r071211kyomin.pdf",
+      "name": "鹿角市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/r071211kyomin.pdf",
+      "name": "鹿角市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/r071211kyomin.pdf",
+      "name": "鹿角市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/r071211kyomin.pdf",
+      "name": "鹿角市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/r071211kyomin.pdf",
+      "name": "鹿角市乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/r071211sanken.pdf",
+      "name": "令和7年度鹿角市下水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/giketukekkaitirannhyou1219.pdf",
+      "name": "市道路線の認定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/giketukekkaitirannhyou1219.pdf",
+      "name": "議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/giketukekkaitirannhyou1219.pdf",
+      "name": "特別職の職員で常勤の者の給与及び旅費に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/giketukekkaitirannhyou1219.pdf",
+      "name": "一般職の職員の給与に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/giketukekkaitirannhyou1219.pdf",
+      "name": "令和7年度鹿角市一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/giketukekkaitirannhyou1219.pdf",
+      "name": "鹿角市乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/0705singikekka.pdf",
+      "name": "鹿角市後期高齢者医療に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/0705singikekka.pdf",
+      "name": "特別職の職員で非常勤の者の報酬及び費用弁償に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/0705singikekka.pdf",
+      "name": "令和7年度鹿角市一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/0705singikekka.pdf",
+      "name": "令和7年度鹿角市下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/0705singikekka.pdf",
+      "name": "令和7年度鹿角市一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/09019singikekka.pdf",
+      "name": "鹿角市児童クラブ条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/09019singikekka.pdf",
+      "name": "令和7年度鹿角市一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/09019singikekka.pdf",
+      "name": "令和7年度鹿角市国民健康保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/09019singikekka.pdf",
+      "name": "令和7年度鹿角市下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/09019singikekka.pdf",
+      "name": "令和7年度鹿角市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/giketukekka0603.pdf",
+      "name": "令和5年度鹿角市一般会計補正予算(第15号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/giketukekka0603.pdf",
+      "name": "令和5年度鹿角市国民健康保険事業特別会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/giketukekka0603.pdf",
+      "name": "令和5年度鹿角市下水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/giketukekka0603.pdf",
+      "name": "令和6年度鹿角市一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/giketukekka0603.pdf",
+      "name": "令和6年度鹿角市一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/giketukekka0603.pdf",
+      "name": "鹿角市市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/giketukekka0603.pdf",
+      "name": "鹿角市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R6-2-kekka.pdf",
+      "name": "令和5年度鹿角市一般会計補正予算(第11号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213sanken_2.pdf",
+      "name": "令和6年度鹿角市一般会計補正予算(第9号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213sanken_2.pdf",
+      "name": "令和6年度鹿角市下水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213souzai_2.pdf",
+      "name": "鹿角市職員の高齢者部分休業に関する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213souzai_2.pdf",
+      "name": "鹿角市個人情報の保護に関する法律施行条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213souzai_2.pdf",
+      "name": "鹿角市議会の個人情報の保護に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213souzai_2.pdf",
+      "name": "鹿角市債権管理条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213souzai_2.pdf",
+      "name": "鹿角市市税条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213souzai_2.pdf",
+      "name": "鹿角市道路占用料徴収条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213souzai_2.pdf",
+      "name": "鹿角市公共下水道条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213souzai_2.pdf",
+      "name": "鹿角市都市計画下水道事業受益者負担に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213souzai_2.pdf",
+      "name": "鹿角市介護保険条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213souzai_2.pdf",
+      "name": "鹿角市農業集落排水施設に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213souzai_2.pdf",
+      "name": "鹿角市公共下水道区域外流入受益者分担金徴収条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213souzai_2.pdf",
+      "name": "鹿角市後期高齢者医療に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213souzai_2.pdf",
+      "name": "鹿角市大湯地区温泉条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213souzai_2.pdf",
+      "name": "鹿角市ハラスメント防止に関する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213souzai_2.pdf",
+      "name": "議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213souzai_2.pdf",
+      "name": "特別職の職員で常勤の者の給与及び旅費に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213souzai_2.pdf",
+      "name": "一般職の職員の給与に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213souzai_2.pdf",
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理等に関する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213souzai_2.pdf",
+      "name": "督促手数料の廃止に伴う関係条例の整備に関する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213kyomin_2.pdf",
+      "name": "令和6年度鹿角市一般会計補正予算第9号",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213kyomin_2.pdf",
+      "name": "令和6年度鹿角市国民健康保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213kyomin_2.pdf",
+      "name": "令和6年度鹿角市後期高齢者医療特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213kyomin_2.pdf",
+      "name": "令和6年度鹿角市介護保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R061213kyomin_2.pdf",
+      "name": "指定管理者の指定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R06-2kekka.pdf",
+      "name": "鹿角市監査委員に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R06-2kekka.pdf",
+      "name": "鹿角市甘蕗緑地休養施設設置条例の廃止について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R06-2kekka.pdf",
+      "name": "鹿角市水道事業給水条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R06-2kekka.pdf",
+      "name": "令和5年度鹿角市一般会計補正予算(第12号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R06-2kekka.pdf",
+      "name": "令和5年度鹿角市国民健康保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R06-2kekka.pdf",
+      "name": "令和5年度鹿角市一般会計補正予算(第13号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R06-2kekka.pdf",
+      "name": "令和5年度鹿角市国民健康保険事業特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R06-2kekka.pdf",
+      "name": "令和5年度鹿角市介護保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R06-2kekka.pdf",
+      "name": "令和5年度鹿角市下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R06-2kekka.pdf",
+      "name": "令和6年度鹿角市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R06-2kekka.pdf",
+      "name": "令和6年度鹿角市国民健康保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R06-2kekka.pdf",
+      "name": "令和6年度鹿角市後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R06-2kekka.pdf",
+      "name": "令和6年度鹿角市介護保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R06-2kekka.pdf",
+      "name": "令和6年度鹿角市下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R06-2kekka.pdf",
+      "name": "令和5年度鹿角市一般会計補正予算(第14号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R06-2kekka.pdf",
+      "name": "令和6年度鹿角市一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/singikekka0606.pdf",
+      "name": "教育委員会委員の任命について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/singikekka0606.pdf",
+      "name": "市道路線の廃止について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/singikekka0606.pdf",
+      "name": "鹿角市教育施設整備基金条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/singikekka0606.pdf",
+      "name": "鹿角市災害弔慰金の支給等に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/singikekka0606.pdf",
+      "name": "令和6年度鹿角市一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/singikekka0606.pdf",
+      "name": "令和6年度鹿角市下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/singikekka0606.pdf",
+      "name": "令和6年度鹿角市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/singikekka0606.pdf",
+      "name": "鹿角市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/shingikekka0605.pdf",
+      "name": "秋田県後期高齢者医療広域連合規約の一部変更について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/shingikekka0605.pdf",
+      "name": "鹿角市国民健康保険条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/shingikekka0605.pdf",
+      "name": "令和6年度鹿角市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/shingikekka0605.pdf",
+      "name": "令和6年度鹿角市下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/shingikekka0605.pdf",
+      "name": "令和6年度鹿角市一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/0606singikekka.pdf",
+      "name": "市道路線の認定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/0606singikekka.pdf",
+      "name": "鹿角市議会議員政治倫理条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/0606singikekka.pdf",
+      "name": "鹿角市議会議員の請負の状況の公表に関する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/0606singikekka.pdf",
+      "name": "鹿角市議会委員会条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/0606singikekka.pdf",
+      "name": "令和6年度鹿角市一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R050130kekka.pdf",
+      "name": "令和4年度鹿角市一般会計補正予算(第14号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/sozai1215.pdf",
+      "name": "令和5年度鹿角市一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/sozai1215.pdf",
+      "name": "令和5年度鹿角市一般会計補正予算(第9号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/sozai1215.pdf",
+      "name": "鹿角市企業職員の給与の種類及び基準に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/sozai1215.pdf",
+      "name": "鹿角市会計年度任用職員の給与及び費用弁償に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/sozai1215.pdf",
+      "name": "鹿角市空き公共施設等利活用促進条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/kyomin1215.pdf",
+      "name": "令和5年度鹿角市国民健康保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/kyomin1215.pdf",
+      "name": "令和5年度鹿角市後期高齢者医療特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/kyomin1215.pdf",
+      "name": "令和5年度鹿角市介護保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/kyomin1215.pdf",
+      "name": "鹿角市の施設の指定管理者の指定",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/kyomin1215.pdf",
+      "name": "鹿角市福祉プラザ条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/kyomin1215.pdf",
+      "name": "鹿角市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/kyomin1215.pdf",
+      "name": "鹿角市国民健康保険税条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/kyomin1215.pdf",
+      "name": "鹿角市空き家等の適正管理に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/kyomin1215.pdf",
+      "name": "鹿角市手数料条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/kyomin1215.pdf",
+      "name": "指定管理者の指定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/kekka0506.pdf",
+      "name": "農業委員会委員の任命について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/kekka0506.pdf",
+      "name": "特別職の職員で非常勤の者の報酬及び費用弁償に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/kekka0506.pdf",
+      "name": "職員の特殊勤務手当に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/kekka0506.pdf",
+      "name": "鹿角市まちなかオフィス条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/kekka0506.pdf",
+      "name": "令和5年度鹿角市一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/kekka0506.pdf",
+      "name": "令和5年度鹿角市一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/kekka0506.pdf",
+      "name": "令和5年度鹿角市一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R051222kekka.pdf",
+      "name": "市道路線の認定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R051222kekka.pdf",
+      "name": "議会の議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R051222kekka.pdf",
+      "name": "特別職の職員で常勤の者の給与及び旅費に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R051222kekka.pdf",
+      "name": "一般職の職員の給与に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R051222kekka.pdf",
+      "name": "鹿角市有害鳥獣被害防止対策基金条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R051222kekka.pdf",
+      "name": "監査委員の選任について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R051222kekka.pdf",
+      "name": "令和5年度鹿角市下水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R051222kekka.pdf",
+      "name": "令和5年度鹿角市一般会計補正予算(第10号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "鹿角市個人情報の保護に関する法律施行条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "鹿角市職員等の旅費に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "鹿角市百歳長寿祝金等支給条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "鹿角市国民健康保険条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "鹿角市介護保険条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "鹿角市印鑑条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "鹿角市企業立地促進条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "鹿角市中滝ふるさと学舎条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "鹿角市道路占用料徴収条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "鹿角市営住宅条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "鹿角市公共下水道条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "鹿角市農業集落排水施設に関する条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "鹿角市議会の個人情報の保護に関する条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "令和4年度鹿角市一般会計補正予算(第15号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "令和4年度鹿角市一般会計補正予算(第16号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "令和4年度鹿角市国民健康保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "令和4年度鹿角市後期高齢者医療特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "令和4年度鹿角市介護保険事業特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "令和4年度鹿角市下水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "令和5年度鹿角市一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "令和5年度鹿角市国民健康保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "令和5年度鹿角市後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "令和5年度鹿角市介護保険事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "令和5年度鹿角市下水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "令和4年度鹿角市一般会計補正予算(第17号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "令和5年度鹿角市一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "鹿角市情報公開・個人情報保護審査会条例の制定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/R0503giketukekka.pdf",
+      "name": "鹿角市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/kekkaR050925.pdf",
+      "name": "令和5年度鹿角市一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/kekkaR050925.pdf",
+      "name": "令和5年度鹿角市一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/4-8kekka.pdf",
+      "name": "鹿角市交流プラザ条例の一部改正について",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/4-8kekka.pdf",
+      "name": "令和4年度鹿角市一般会計補正予算(第12号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/4-8kekka.pdf",
+      "name": "令和4年度鹿角市国民健康保険事業特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/4-8kekka.pdf",
+      "name": "令和4年度鹿角市後期高齢者医療特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/4-8kekka.pdf",
+      "name": "令和4年度鹿角市介護保険事業特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/4-8kekka.pdf",
+      "name": "令和4年度鹿角市上水道事業会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/4-8kekka.pdf",
+      "name": "令和4年度鹿角市下水道事業会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/4-8kekka.pdf",
+      "name": "令和4年度鹿角市一般会計補正予算(第13号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.kazuno.lg.jp/material/files/group/18/0407kekka.pdf",
+      "name": "令和4年度鹿角市一般会計補正予算(第11号)",
+      "number": ""
+    }
+  ]
+}

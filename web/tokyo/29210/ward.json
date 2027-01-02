@@ -1,0 +1,822 @@
+{
+  "code": "29210",
+  "name": "香芝市",
+  "url": "https://www.city.kashiba.lg.jp/site/shigikai/",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年12月第6回定例会 12月定例会[PDFファイル/91KB]",
+      "url": "https://www.city.kashiba.lg.jp/uploaded/attachment/34425.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年3月第2回定例会 3月定例会(3月23日追加)[PDFファイル/35KB]",
+      "url": "https://www.city.kashiba.lg.jp/uploaded/attachment/30756.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "令和8年3月第2回定例会 3月定例会[PDFファイル/91KB]",
+      "url": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年12月第6回定例会 12月定例会[PDFファイル/63KB]",
+      "url": "https://www.city.kashiba.lg.jp/uploaded/attachment/29116.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年3月第1回定例会 3月定例会(3月7日追加)[PDFファイル/49KB]",
+      "url": "https://www.city.kashiba.lg.jp/uploaded/attachment/24982.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年3月第1回定例会 3月定例会(2月25日追加)[PDFファイル/36KB]",
+      "url": "https://www.city.kashiba.lg.jp/uploaded/attachment/24842.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年3月第1回定例会 3月定例会[PDFファイル/101KB]",
+      "url": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "2024年 12月定例会(12月16日追加)[PDFファイル/39KB]",
+      "url": "https://www.city.kashiba.lg.jp/uploaded/attachment/24064.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "2024年 12月定例会[PDFファイル/92KB]",
+      "url": "https://www.city.kashiba.lg.jp/uploaded/attachment/23786.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "2023年 12月定例会(12月19日追加)[PDFファイル/31KB]",
+      "url": "https://www.city.kashiba.lg.jp/uploaded/attachment/18762.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "2023年 12月定例会(12月7日追加)[PDFファイル/40KB]",
+      "url": "https://www.city.kashiba.lg.jp/uploaded/attachment/18645.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "2023年 12月定例会[PDFファイル/73KB]",
+      "url": "https://www.city.kashiba.lg.jp/uploaded/attachment/18556.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "2022年 12月定例会(12月22日追加)[PDFファイル/39KB]",
+      "url": "https://www.city.kashiba.lg.jp/uploaded/attachment/14379.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "2022年 12月定例会[PDFファイル/82KB]",
+      "url": "https://www.city.kashiba.lg.jp/uploaded/attachment/14169.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "2022年 9月定例会(9月29日追加)[PDFファイル/53KB]",
+      "url": "https://www.city.kashiba.lg.jp/uploaded/attachment/13515.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "計画の変更について",
+      "number": "議第59号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/34425.pdf"
+    },
+    {
+      "name": "香芝市道路線の認定について",
+      "number": "議第58号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/34425.pdf"
+    },
+    {
+      "name": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の一部を変更することについて",
+      "number": "議第57号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/34425.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議第56号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/34425.pdf"
+    },
+    {
+      "name": "令和8年度香芝市下水道事業会計補正予算(第1号)について",
+      "number": "議第55号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/34425.pdf"
+    },
+    {
+      "name": "令和8年度香芝市介護保険特別会計補正予算(第2号)について",
+      "number": "議第54号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/34425.pdf"
+    },
+    {
+      "name": "令和8年度香芝市国民健康保険特別会計補正予算(第1号)について",
+      "number": "議第53号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/34425.pdf"
+    },
+    {
+      "name": "令和8年度香芝市一般会計補正予算(第5号)について",
+      "number": "議第52号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/34425.pdf"
+    },
+    {
+      "name": "香芝市道路占用料に関する条例及び香芝市都市公園条例の一部を改正することについて",
+      "number": "議第51号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/34425.pdf"
+    },
+    {
+      "name": "香芝市子ども医療費助成条例等の一部を改正することについて",
+      "number": "議第50号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/34425.pdf"
+    },
+    {
+      "name": "香芝市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正することについて",
+      "number": "議第49号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/34425.pdf"
+    },
+    {
+      "name": "香芝市の特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正することについて",
+      "number": "議第48号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/34425.pdf"
+    },
+    {
+      "name": "香芝市の一般職の職員の給与に関する条例等の一部を改正することについて",
+      "number": "議第47号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/34425.pdf"
+    },
+    {
+      "name": "香芝市特定教育・保育施設等重大事故検証委員会条例を制定することについて",
+      "number": "議第46号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/34425.pdf"
+    },
+    {
+      "name": "香芝市特定乳児等通園支援事業の運営に関する基準を定める条例を制定することについて",
+      "number": "議第45号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/34425.pdf"
+    },
+    {
+      "name": "香芝市こどもの権利に関する条例を制定することについて",
+      "number": "議第44号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/34425.pdf"
+    },
+    {
+      "name": "令和7年度香芝市一般会計補正予算(第13号)について",
+      "number": "議第25号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30756.pdf"
+    },
+    {
+      "name": "財産の無償譲渡について",
+      "number": "議第24号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "令和8年度香芝市下水道事業会計予算について",
+      "number": "議第23号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "令和8年度香芝市財産区財産特別会計予算について",
+      "number": "議第22号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "令和8年度香芝市土地取得特別会計予算について",
+      "number": "議第21号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "令和8年度香芝市介護保険特別会計予算について",
+      "number": "議第20号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "令和8年度香芝市後期高齢者医療特別会計予算について",
+      "number": "議第19号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "令和8年度香芝市国民健康保険特別会計予算について",
+      "number": "議第18号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "令和8年度香芝市一般会計予算について",
+      "number": "議第17号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "令和7年度香芝市財産区財産特別会計補正予算(第1号)について",
+      "number": "議第16号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "令和7年度香芝市土地取得特別会計補正予算(第1号)について",
+      "number": "議第15号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "令和7年度香芝市介護保険特別会計補正予算(第2号)について",
+      "number": "議第14号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "令和7年度香芝市後期高齢者医療特別会計補正予算(第2号)について",
+      "number": "議第13号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "令和7年度香芝市国民健康保険特別会計補正予算(第1号)について",
+      "number": "議第12号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "令和7年度香芝市一般会計補正予算(第12号)について",
+      "number": "議第11号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "令和7年度香芝市一般会計補正予算(第11号)について",
+      "number": "議第10号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "香芝市消防団員等公務災害補償条例の一部を改正することについて",
+      "number": "議第9号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "香芝市下水道条例の一部を改正することについて",
+      "number": "議第8号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "香芝市都市公園条例等の一部を改正することについて",
+      "number": "議第7号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "香芝市国民健康保険条例の一部を改正することについて",
+      "number": "議第6号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "香芝市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正することについて",
+      "number": "議第5号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "香芝市の一般職の職員の給与に関する条例の一部を改正することについて",
+      "number": "議第4号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "香芝市の特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正することについて",
+      "number": "議第3号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "香芝市乳児等通園支援事業の利用者負担に関する条例を制定することについて",
+      "number": "議第2号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "令和7年度香芝市一般会計補正予算(第10号)",
+      "number": "",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/30413.pdf"
+    },
+    {
+      "name": "香芝市道路線の認定について",
+      "number": "議第77号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/29116.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議第76号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/29116.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議第75号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/29116.pdf"
+    },
+    {
+      "name": "令和7年度香芝市一般会計補正予算(第7号)について",
+      "number": "議第74号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/29116.pdf"
+    },
+    {
+      "name": "香芝市個人番号の利用に関する条例の一部を改正することについて",
+      "number": "議第73号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/29116.pdf"
+    },
+    {
+      "name": "香芝市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部を改正することについて",
+      "number": "議第72号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/29116.pdf"
+    },
+    {
+      "name": "香芝市附属機関設置条例の一部を改正することについて",
+      "number": "議第71号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/29116.pdf"
+    },
+    {
+      "name": "香芝市特別用途地区建築条例を制定することについて",
+      "number": "議第70号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/29116.pdf"
+    },
+    {
+      "name": "香芝市いじめ防止対策委員会及び香芝市いじめに関する重大事態再調査委員会条例を制定することについて",
+      "number": "議第69号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/29116.pdf"
+    },
+    {
+      "name": "令和6年度香芝市一般会計補正予算(第13号)について",
+      "number": "議第38号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24982.pdf"
+    },
+    {
+      "name": "香芝市スポーツ公園整備事業に係るプール施設建築工事請負変更契約の締結について",
+      "number": "議第37号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24982.pdf"
+    },
+    {
+      "name": "香芝市消防団員等公務災害補償条例の一部を改正することについて",
+      "number": "議第36号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24982.pdf"
+    },
+    {
+      "name": "訴えの提起について",
+      "number": "議第35号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24982.pdf"
+    },
+    {
+      "name": "香芝市の職員の定年等に関する条例等の一部を改正する条例の一部を改正することについて",
+      "number": "議第34号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24842.pdf"
+    },
+    {
+      "name": "香芝市の職員の勤務時間、休暇等に関する条例の一部を改正することについて",
+      "number": "議第33号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24842.pdf"
+    },
+    {
+      "name": "計画の策定について",
+      "number": "議第32号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "指定管理者の指定の期間の変更について",
+      "number": "議第31号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "令和7年度香芝市下水道事業会計予算について",
+      "number": "議第30号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "令和7年度香芝市財産区財産特別会計予算について",
+      "number": "議第29号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "令和7年度香芝市土地取得特別会計予算について",
+      "number": "議第28号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "令和7年度香芝市介護保険特別会計予算について",
+      "number": "議第27号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "令和7年度香芝市後期高齢者医療特別会計予算について",
+      "number": "議第26号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "令和7年度香芝市国民健康保険特別会計予算について",
+      "number": "議第25号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "令和7年度香芝市一般会計予算について",
+      "number": "議第24号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "令和6年度香芝市下水道事業会計補正予算(第1号)について",
+      "number": "議第23号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "令和6年度香芝市財産区財産特別会計補正予算(第1号)について",
+      "number": "議第22号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "令和6年度香芝市土地取得特別会計補正予算(第1号)について",
+      "number": "議第21号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "令和6年度香芝市介護保険特別会計補正予算(第3号)について",
+      "number": "議第20号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "令和6年度香芝市後期高齢者医療特別会計補正予算(第1号)について",
+      "number": "議第19号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "令和6年度香芝市国民健康保険特別会計補正予算(第2号)について",
+      "number": "議第18号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "令和6年度香芝市一般会計補正予算(第12号)について",
+      "number": "議第17号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "令和6年度香芝市一般会計補正予算(第11号)について",
+      "number": "議第16号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "奈良県広域水道企業団への水道事業の統合に伴う関係条例の整備に関する条例の一部を改正することについて",
+      "number": "議第15号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "香芝市非常勤消防団員に係る退職報償金の支給に関する条例の一部を改正することについて",
+      "number": "議第14号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "香芝市消防団条例の一部を改正することについて",
+      "number": "議第13号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "香芝市都市公園条例の一部を改正することについて",
+      "number": "議第12号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "香芝市国民健康保険条例の一部を改正することについて",
+      "number": "議第11号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "香芝市立学童保育所条例の一部を改正することについて",
+      "number": "議第10号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "香芝市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正することについて",
+      "number": "議第9号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "香芝市体育施設条例の一部を改正することについて",
+      "number": "議第8号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "香芝市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正することについて",
+      "number": "議第7号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "香芝市職員の退職手当に関する条例の一部を改正することについて",
+      "number": "議第6号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "香芝市職員の特殊勤務手当に関する条例の一部を改正することについて",
+      "number": "議第5号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "香芝市の一般職の職員の給与に関する条例の一部を改正することについて",
+      "number": "議第4号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "香芝市の特別職の職員で常勤のものの給与及び旅費に関する条例及び香芝市の一般職の職員の旅費支給条例の一部を改正することについて",
+      "number": "議第3号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "香芝市議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正することについて",
+      "number": "議第2号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "香芝市情報公開条例の一部を改正することについて",
+      "number": "議第1号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24675.pdf"
+    },
+    {
+      "name": "令和6年度香芝市一般会計補正予算(第8号)について",
+      "number": "議第73号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/24064.pdf"
+    },
+    {
+      "name": "香芝市道路線の認定について",
+      "number": "議第72号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/23786.pdf"
+    },
+    {
+      "name": "香芝市道路線の廃止について",
+      "number": "議第71号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/23786.pdf"
+    },
+    {
+      "name": "奈良県広域水道企業団設立準備協議会の廃止に関する協議について",
+      "number": "議第70号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/23786.pdf"
+    },
+    {
+      "name": "奈良県葛城地区清掃事務組合規約の一部を変更することについて",
+      "number": "議第69号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/23786.pdf"
+    },
+    {
+      "name": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の一部を変更することについて",
+      "number": "議第68号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/23786.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議第67号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/23786.pdf"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "議第66号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/23786.pdf"
+    },
+    {
+      "name": "令和6年度香芝市一般会計補正予算(第7号)について",
+      "number": "議第65号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/23786.pdf"
+    },
+    {
+      "name": "香芝市印鑑条例の一部を改正することについて",
+      "number": "議第64号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/23786.pdf"
+    },
+    {
+      "name": "香芝市地域包括支援センターの包括的支援事業の実施に関する基準を定める条例の一部を改正することについて",
+      "number": "議第63号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/23786.pdf"
+    },
+    {
+      "name": "香芝市議会の議決すべき事件を定める条例の一部を改正することについて",
+      "number": "議第62号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/23786.pdf"
+    },
+    {
+      "name": "香芝市議会基本条例の一部を改正することについて",
+      "number": "議第61号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/23786.pdf"
+    },
+    {
+      "name": "奈良県広域水道企業団への水道事業の統合に伴う関係条例の整備に関する条例を制定することについて",
+      "number": "議第60号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/23786.pdf"
+    },
+    {
+      "name": "香芝市議会委員会条例の一部を改正することについて",
+      "number": "発議第6号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/23786.pdf"
+    },
+    {
+      "name": "令和5年度香芝市一般会計補正予算(第8号)について",
+      "number": "議第63号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/18762.pdf"
+    },
+    {
+      "name": "香芝市議会の議員の議員報酬、費用弁償及び期末手当に関する条例及び香芝市の特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正することについて",
+      "number": "議第62号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/18645.pdf"
+    },
+    {
+      "name": "令和5年度香芝市一般会計補正予算(第7号)について",
+      "number": "議第61号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/18556.pdf"
+    },
+    {
+      "name": "香芝市の一般職の職員の給与に関する条例等の一部を改正することについて",
+      "number": "議第60号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/18556.pdf"
+    },
+    {
+      "name": "香芝市議会の議員の議員報酬、費用弁償及び期末手当に関する条例及び香芝市の特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正することについて",
+      "number": "議第59号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/18556.pdf"
+    },
+    {
+      "name": "計画の変更について",
+      "number": "議第58号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/18556.pdf"
+    },
+    {
+      "name": "香芝市道路線の認定について",
+      "number": "議第57号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/18556.pdf"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "議第56号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/18556.pdf"
+    },
+    {
+      "name": "令和5年度香芝市下水道事業会計補正予算(第1号)について",
+      "number": "議第55号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/18556.pdf"
+    },
+    {
+      "name": "令和5年度香芝市財産区財産特別会計補正予算(第1号)について",
+      "number": "議第54号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/18556.pdf"
+    },
+    {
+      "name": "令和5年度香芝市介護保険特別会計補正予算(第2号)について",
+      "number": "議第53号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/18556.pdf"
+    },
+    {
+      "name": "令和5年度香芝市一般会計補正予算(第6号)について",
+      "number": "議第52号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/18556.pdf"
+    },
+    {
+      "name": "香芝市営住宅条例の一部を改正することについて",
+      "number": "議第51号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/18556.pdf"
+    },
+    {
+      "name": "香芝市道路占用料に関する条例及び香芝市都市公園条例の一部を改正することについて",
+      "number": "議第50号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/18556.pdf"
+    },
+    {
+      "name": "香芝市企業立地推進条例の一部を改正することについて",
+      "number": "議第49号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/18556.pdf"
+    },
+    {
+      "name": "香芝市国民健康保険財政調整基金条例の一部を改正することについて",
+      "number": "議第48号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/18556.pdf"
+    },
+    {
+      "name": "香芝市手数料条例の一部を改正することについて",
+      "number": "議第47号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/18556.pdf"
+    },
+    {
+      "name": "令和4年度香芝市一般会計補正予算(第7号)について",
+      "number": "議第61号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/14379.pdf"
+    },
+    {
+      "name": "香芝市議会会議規則の一部を改正することについて",
+      "number": "発議第11号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/14379.pdf"
+    },
+    {
+      "name": "香芝市道路線の認定について",
+      "number": "議第60号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/14169.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議第59号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/14169.pdf"
+    },
+    {
+      "name": "令和4年度香芝市一般会計補正予算(第6号)について",
+      "number": "議第58号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/14169.pdf"
+    },
+    {
+      "name": "香芝市特定教育・保育施設及び特定地域型保育事業の利用者負担に関する条例の一部を改正することについて",
+      "number": "議第57号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/14169.pdf"
+    },
+    {
+      "name": "香芝市の一般職の職員の給与に関する条例及び香芝市の一般職の任期付職員の採用等に関する条例の一部を改正することについて",
+      "number": "議第56号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/14169.pdf"
+    },
+    {
+      "name": "香芝市議会の議員の議員報酬、費用弁償及び期末手当に関する条例及び香芝市の特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正することについて",
+      "number": "議第55号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/14169.pdf"
+    },
+    {
+      "name": "香芝市行政組織条例の一部を改正することについて",
+      "number": "議第54号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/14169.pdf"
+    },
+    {
+      "name": "香芝市史編さん委員会条例を制定することについて",
+      "number": "議第53号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/14169.pdf"
+    },
+    {
+      "name": "香芝市財産区財産の管理及び処分に関する条例を制定することについて",
+      "number": "議第52号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/14169.pdf"
+    },
+    {
+      "name": "香芝市情報公開・個人情報保護審査会条例を制定することについて",
+      "number": "議第51号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/14169.pdf"
+    },
+    {
+      "name": "香芝市個人情報の保護に関する法律施行条例を制定することについて",
+      "number": "議第50号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/14169.pdf"
+    },
+    {
+      "name": "香芝市議会の個人情報の保護に関する条例を制定することについて",
+      "number": "発議第10号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/14169.pdf"
+    },
+    {
+      "name": "令和4年度香芝市一般会計補正予算(第5号)について",
+      "number": "議第49号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/13515.pdf"
+    },
+    {
+      "name": "香芝市文化施設条例の一部を改正することについて",
+      "number": "議第48号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/13515.pdf"
+    },
+    {
+      "name": "市長の専決処分事項の指定についての一部を改正することについて",
+      "number": "発議第8号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/13515.pdf"
+    },
+    {
+      "name": "香芝市庁舎等乳幼児等施設利用環境調査特別委員会の設置について",
+      "number": "発議第7号",
+      "source": "https://www.city.kashiba.lg.jp/uploaded/attachment/13515.pdf"
+    }
+  ]
+}

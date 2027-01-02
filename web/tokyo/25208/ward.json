@@ -1,0 +1,2683 @@
+{
+  "code": "25208",
+  "name": "栗東市",
+  "url": "https://www.city.ritto.lg.jp/shigikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年12月議会定例会議決結果/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第4回定例会提出議案及び行政報告について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/18424.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年9月議会定例会議決結果/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18624.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第2回定例会提出議案について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/18423.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年6月議会定例会議決結果/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18418.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年3月議会定例会議決結果/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第6回定例会提出議案及び行政報告について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/18929.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第5回定例会提出議案及び行政報告について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/18632.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年1月議会臨時会議決結果/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17521.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 10
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回臨時会提出議案及び行政報告について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/17562.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第4回定例会提出議案及び行政報告について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/16866.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年12月議会定例会議決結果/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年9月議会定例会議決結果/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17097.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年6月議会定例会議決結果/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16837.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回定例会提出議案及び行政報告について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/16324.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年3月議会定例会議決結果/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第6回定例会提出議案及び行政報告について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/17434.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年1月議会臨時会議決結果/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16034.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 10
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第5回定例会提出議案及び行政報告について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/17192.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回臨時会提出議案について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/16323.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年12月議会定例会議決結果/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年9月議会定例会議決結果/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15671.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第2回定例会提出議案及び行政報告について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/14589.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年3月議会定例会議決結果/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第7回定例会提出議案及び行政報告について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/16322.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第6回定例会提出議案及び行政報告について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/15739.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第5回定例会提出議案及び行政報告について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/15294.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第3回臨時会提出議案について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/15132.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回臨時会提出議案について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/14444.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年12月議会定例会議決結果/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年9月議会定例会議決結果/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13950.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年6月議会定例会議決結果/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13577.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "令和5年5月議会臨時会議決結果/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13465.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 50
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回定例会提出議案及び行政報告について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/12929.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年3月議会定例会議決結果/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第7回定例会提出議案及び行政報告について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/14276.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第6回定例会提出議案及び行政報告について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/14184.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第5回定例会提出議案及び行政報告について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/14183.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第3回臨時会提出議案について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/14182.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年本会議/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/index.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会提出議案及び行政報告について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/12373.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年12月議会定例会議決結果/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12671.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年10月議会臨時会議決結果/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/9436.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 100
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第3回定例会提出議案及び行政報告について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/11995.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年9月議会定例会議決結果/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12348.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年6月議会定例会議決結果/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12043.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回定例会提出議案及び行政報告について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/11527.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年3月議会定例会議決結果/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第6回定例会提出議案及び行政報告について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/12660.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第5回臨時会提出議案について/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/tesyutugian/12494.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年本会議/栗東市",
+      "url": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/index.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    }
+  ],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年12月議会定例会議決結果/栗東市",
+      "name": "指定管理者の指定について",
+      "number": "117",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月議会定例会議決結果/栗東市",
+      "name": "指定管理者の指定について",
+      "number": "116",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月議会定例会議決結果/栗東市",
+      "name": "栗東市道路線の認定について",
+      "number": "115",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月議会定例会議決結果/栗東市",
+      "name": "栗東市道路線の変更について",
+      "number": "114",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月議会定例会議決結果/栗東市",
+      "name": "栗東市道路線の廃止について",
+      "number": "113",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月議会定例会議決結果/栗東市",
+      "name": "財産の取得につき議会の議決を求めることについて",
+      "number": "112",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月議会定例会議決結果/栗東市",
+      "name": "栗東市公共下水道条例の一部を改正する条例の制定について",
+      "number": "111",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月議会定例会議決結果/栗東市",
+      "name": "栗東市道路占用料条例の一部を改正する条例の制定について",
+      "number": "110",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月議会定例会議決結果/栗東市",
+      "name": "栗東健康運動公園(栗東ホースパーク)事業者選定等審議会設置条例の制定について",
+      "number": "109",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月議会定例会議決結果/栗東市",
+      "name": "栗東市障害児地域活動施設の設置及び管理に関する条例を廃止する条例の制定について",
+      "number": "108",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月議会定例会議決結果/栗東市",
+      "name": "栗東市手数料徴収条例の一部を改正する条例の制定について",
+      "number": "106",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月議会定例会議決結果/栗東市",
+      "name": "栗東市市長、副市長の給与等に関する条例及び栗東市教育委員会教育長の給与等、勤務時間その他の勤務条件に関する条例の一部を改正する条例の制定について",
+      "number": "105",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月議会定例会議決結果/栗東市",
+      "name": "栗東市職員の給与に関する条例等の一部を改正する条例の制定について",
+      "number": "104",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月議会定例会議決結果/栗東市",
+      "name": "令和8年度栗東市農業集落排水事業特別会計補正予算(第1号)について",
+      "number": "102",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月議会定例会議決結果/栗東市",
+      "name": "令和8年度栗東市公共下水道事業会計補正予算(第1号)について",
+      "number": "101",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月議会定例会議決結果/栗東市",
+      "name": "令和8年度栗東市水道事業会計補正予算(第1号)について",
+      "number": "100",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月議会定例会議決結果/栗東市",
+      "name": "令和8年度大津湖南都市計画事業栗東新都心土地区画整理事業特別会計補正予算(第1号)について",
+      "number": "99",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月議会定例会議決結果/栗東市",
+      "name": "令和8年度栗東市介護保険特別会計補正予算(第1号)について",
+      "number": "98",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月議会定例会議決結果/栗東市",
+      "name": "令和8年度栗東市後期高齢者医療特別会計補正予算(第1号)について",
+      "number": "97",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月議会定例会議決結果/栗東市",
+      "name": "令和8年度栗東市国民健康保険特別会計補正予算(第2号)について",
+      "number": "96",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年12月議会定例会議決結果/栗東市",
+      "name": "令和8年度栗東市一般会計補正予算(第5号)について",
+      "number": "95",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18964.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月議会定例会議決結果/栗東市",
+      "name": "指定管理者の指定について",
+      "number": "94",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18624.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18624.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月議会定例会議決結果/栗東市",
+      "name": "栗東市道路線の認定について",
+      "number": "93",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18624.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18624.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月議会定例会議決結果/栗東市",
+      "name": "財産の取得につき議会の議決を求めることについて",
+      "number": "92",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18624.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18624.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月議会定例会議決結果/栗東市",
+      "name": "契約の締結につき議会の議決を求めることについて",
+      "number": "91",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18624.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18624.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月議会定例会議決結果/栗東市",
+      "name": "契約の締結につき議会の議決を求めることについて",
+      "number": "90",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18624.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18624.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月議会定例会議決結果/栗東市",
+      "name": "栗東市屋外体育施設の設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "89",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18624.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18624.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月議会定例会議決結果/栗東市",
+      "name": "栗東市営住宅管理条例の一部を改正する条例の制定について",
+      "number": "88",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18624.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18624.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月議会定例会議決結果/栗東市",
+      "name": "栗東市認可地縁団体印鑑条例の一部を改正する条例の制定について",
+      "number": "87",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18624.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18624.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月議会定例会議決結果/栗東市",
+      "name": "栗東市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "86",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18624.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18624.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月議会定例会議決結果/栗東市",
+      "name": "栗東市家庭的保育事業等の設備及び運営に関する基準を定める条例及び栗東市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の一部を改正する条例の制定について",
+      "number": "85",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18624.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18624.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年9月議会定例会議決結果/栗東市",
+      "name": "栗東市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "84",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18624.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18624.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月議会定例会議決結果/栗東市",
+      "name": "栗東市道路線の認定について",
+      "number": "34",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月議会定例会議決結果/栗東市",
+      "name": "栗東市道路線の変更について",
+      "number": "33",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年3月議会定例会議決結果/栗東市",
+      "name": "栗東市道路線の廃止について",
+      "number": "32",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年12月議会定例会議決結果/栗東市",
+      "name": "指定管理者の指定について",
+      "number": "107",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年12月議会定例会議決結果/栗東市",
+      "name": "指定管理者の指定について",
+      "number": "106",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年12月議会定例会議決結果/栗東市",
+      "name": "指定管理者の指定について",
+      "number": "105",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年12月議会定例会議決結果/栗東市",
+      "name": "栗東市道路線の認定について",
+      "number": "104",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年12月議会定例会議決結果/栗東市",
+      "name": "栗東市道路線の変更について",
+      "number": "103",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年12月議会定例会議決結果/栗東市",
+      "name": "財産の無償譲渡につき議会の議決を求めることについて",
+      "number": "102",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年9月議会定例会議決結果/栗東市",
+      "name": "栗東市道路線の認定について",
+      "number": "85",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17097.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17097.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年9月議会定例会議決結果/栗東市",
+      "name": "栗東市道路線の変更について",
+      "number": "84",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17097.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17097.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年3月議会定例会議決結果/栗東市",
+      "name": "栗東市道路線の認定について",
+      "number": "39",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年3月議会定例会議決結果/栗東市",
+      "name": "栗東市道路線の変更について",
+      "number": "38",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年3月議会定例会議決結果/栗東市",
+      "name": "栗東市道路線の廃止について",
+      "number": "37",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年3月議会定例会議決結果/栗東市",
+      "name": "第六次栗東市総合計画基本構想の変更及び後期基本計画の策定につき議会の議決を求めることについて",
+      "number": "36",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年12月議会定例会議決結果/栗東市",
+      "name": "指定管理者の指定について",
+      "number": "95",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年12月議会定例会議決結果/栗東市",
+      "name": "指定管理者の指定について",
+      "number": "94",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年12月議会定例会議決結果/栗東市",
+      "name": "指定管理者の指定について",
+      "number": "93",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年12月議会定例会議決結果/栗東市",
+      "name": "指定管理者の指定について",
+      "number": "92",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年12月議会定例会議決結果/栗東市",
+      "name": "栗東市道路線の認定について",
+      "number": "91",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年9月議会定例会議決結果/栗東市",
+      "name": "栗東市道路線の認定について",
+      "number": "81",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15671.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15671.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年9月議会定例会議決結果/栗東市",
+      "name": "栗東市道路線の廃止について",
+      "number": "80",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15671.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15671.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年9月議会定例会議決結果/栗東市",
+      "name": "財産の処分につき議会の議決を求めることについて",
+      "number": "79",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15671.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15671.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年9月議会定例会議決結果/栗東市",
+      "name": "契約の締結につき議会の議決を求めることについて",
+      "number": "78",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15671.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15671.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年3月議会定例会議決結果/栗東市",
+      "name": "栗東市道路線の認定について",
+      "number": "33",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html",
+      "verified": "2026-12-27"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年3月議会定例会議決結果/栗東市",
+      "name": "契約の締結につき議会の議決を求めることについて",
+      "number": "32",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html",
+      "result": "可決",
+      "status": "enacted",
+      "tags": [],
+      "evidence": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html",
+      "verified": "2026-12-27"
+    }
+  ],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "草津市道路線の変更の承諾について",
+      "number": "65",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18418.html"
+    },
+    {
+      "name": "栗東市道路線の認定について",
+      "number": "64",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18418.html"
+    },
+    {
+      "name": "栗東市立自然体験学習センターの設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "63",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18418.html"
+    },
+    {
+      "name": "栗東市消防団員等公務災害補償条例の一部を改正する条例の制定について",
+      "number": "62",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18418.html"
+    },
+    {
+      "name": "栗東市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例の制定について",
+      "number": "61",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18418.html"
+    },
+    {
+      "name": "栗東市立森林体験交流センターの設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "60",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18418.html"
+    },
+    {
+      "name": "栗東市立学童保育所の設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "59",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18418.html"
+    },
+    {
+      "name": "栗東市税条例の一部を改正する条例の制定について",
+      "number": "58",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18418.html"
+    },
+    {
+      "name": "栗東市長等の損害賠償責任の一部免責に関する条例等の一部を改正する条例の制定について",
+      "number": "57",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18418.html"
+    },
+    {
+      "name": "令和8年度栗東市一般会計補正予算(第3号)について",
+      "number": "41",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/18418.html"
+    },
+    {
+      "name": "令和7年度栗東市一般会計補正予算(第11号)について",
+      "number": "36",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "令和8年度栗東市一般会計補正予算(第1号)について",
+      "number": "35",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "栗東市同和教育推進委員会設置条例を廃止する条例の制定について",
+      "number": "31",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "栗東市消防団員等公務災害補償条例の一部を改正する条例の制定について",
+      "number": "30",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "栗東墓地公園条例の全部を改正する条例の制定について",
+      "number": "29",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "栗東市介護保険条例の一部を改正する条例の制定について",
+      "number": "28",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "栗東市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "number": "27",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "栗東市幼保連携型認定こども園の設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "26",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "栗東市総合福祉保健センターの設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "25",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "栗東市手数料徴収条例及び栗東市印鑑条例の一部を改正する条例の制定について",
+      "number": "24",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "栗東市国民健康保険税条例の一部を改正する条例の制定について",
+      "number": "23",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "栗東市行政手続条例の一部を改正する条例の制定について",
+      "number": "22",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "令和7年度栗東市農業集落排水事業特別会計補正予算(第2号)について",
+      "number": "19",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "令和7年度栗東市公共下水道事業会計補正予算(第2号)について",
+      "number": "18",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "令和7年度栗東市水道事業会計補正予算(第3号)について",
+      "number": "17",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "令和7年度栗東市介護保険特別会計補正予算(第3号)について",
+      "number": "16",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "令和7年度栗東市後期高齢者医療特別会計補正予算(第3号)について",
+      "number": "15",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "令和7年度栗東市国民健康保険特別会計補正予算(第3号)について",
+      "number": "14",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "令和7年度栗東市一般会計補正予算(第10号)について",
+      "number": "13",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "令和8年度栗東市農業集落排水事業特別会計予算について",
+      "number": "12",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "令和8年度栗東市公共下水道事業会計予算について",
+      "number": "11",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "令和8年度栗東市水道事業会計予算について",
+      "number": "10",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "令和8年度大津湖南都市計画事業栗東新都心土地区画整理事業特別会計予算について",
+      "number": "9",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "令和8年度栗東墓地公園特別会計予算について",
+      "number": "8",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "令和8年度栗東市介護保険特別会計予算について",
+      "number": "7",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "令和8年度栗東市後期高齢者医療特別会計予算について",
+      "number": "6",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "令和8年度栗東市国民健康保険特別会計予算について",
+      "number": "5",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "令和8年度栗東市土地取得特別会計予算について",
+      "number": "4",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "令和8年度栗東市一般会計予算について",
+      "number": "3",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17654.html"
+    },
+    {
+      "name": "令和7年度栗東市一般会計補正予算(第9号)について",
+      "number": "2",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17521.html"
+    },
+    {
+      "name": "栗東市一般会計補正予算(第7号)",
+      "number": "108",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html"
+    },
+    {
+      "name": "栗東シルバーワークプラザの設置及び管理に関する条例を廃止する条例の制定について",
+      "number": "101",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html"
+    },
+    {
+      "name": "栗東市立農林業技術センターの設置及び管理に関する条例を廃止する条例の制定について",
+      "number": "100",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html"
+    },
+    {
+      "name": "栗東市危機管理センターの設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "99",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html"
+    },
+    {
+      "name": "栗東市乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について",
+      "number": "98",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html"
+    },
+    {
+      "name": "栗東市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例等の一部を改正する条例の制定について",
+      "number": "97",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html"
+    },
+    {
+      "name": "栗東市職員等の旅費に関する条例等の一部を改正する条例の制定について",
+      "number": "96",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html"
+    },
+    {
+      "name": "栗東市市長、副市長の給与等に関する条例及び栗東市教育委員会教育長の給与等、勤務時間その他の勤務条件に関する条例の一部を改正する条例の制定について",
+      "number": "95",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html"
+    },
+    {
+      "name": "栗東市職員の給与に関する条例等の一部を改正する条例の制定について",
+      "number": "94",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html"
+    },
+    {
+      "name": "令和7年度栗東市農業集落排水事業特別会計補正予算(第1号)について",
+      "number": "93",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html"
+    },
+    {
+      "name": "令和7年度栗東市公共下水道事業会計補正予算(第1号)について",
+      "number": "92",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html"
+    },
+    {
+      "name": "令和7年度栗東市水道事業会計補正予算(第2号)について",
+      "number": "91",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html"
+    },
+    {
+      "name": "令和7年度大津湖南都市計画事業栗東新都心土地区画整理事業特別会計補正予算(第1号)について",
+      "number": "90",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html"
+    },
+    {
+      "name": "令和7年度栗東市介護保険特別会計補正予算(第2号)について",
+      "number": "89",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html"
+    },
+    {
+      "name": "令和7年度栗東市後期高齢者医療特別会計補正予算(第2号)について",
+      "number": "88",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html"
+    },
+    {
+      "name": "令和7年度栗東市国民健康保険特別会計補正予算(第2号)について",
+      "number": "87",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html"
+    },
+    {
+      "name": "令和7年度栗東市一般会計補正予算(第6号)について",
+      "number": "86",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17384.html"
+    },
+    {
+      "name": "栗東市屋外体育施設の設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "83",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17097.html"
+    },
+    {
+      "name": "栗東市体育館の設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "82",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17097.html"
+    },
+    {
+      "name": "東市青少年問題協議会設置条例を廃止する条例の制定について",
+      "number": "81",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17097.html"
+    },
+    {
+      "name": "栗東芸術文化会館の設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "80",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17097.html"
+    },
+    {
+      "name": "栗東市都市公園条例の一部を改正する条例の制定について",
+      "number": "79",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17097.html"
+    },
+    {
+      "name": "栗東市水道事業給水条例等の一部を改正する条例の制定について",
+      "number": "78",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17097.html"
+    },
+    {
+      "name": "栗東市立地域子育て支援センターの設置及び管理に関する条例の制定について",
+      "number": "77",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17097.html"
+    },
+    {
+      "name": "栗東市立幼保連携型認定こども園の設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "76",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17097.html"
+    },
+    {
+      "name": "栗東市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例の制定について",
+      "number": "75",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17097.html"
+    },
+    {
+      "name": "栗東市議会議員及び栗東市長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例の制定について",
+      "number": "74",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17097.html"
+    },
+    {
+      "name": "栗東市議会議員及び栗東市長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例の制定について",
+      "number": "73",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17097.html"
+    },
+    {
+      "name": "令和7年度栗東市介護保険特別会計補正予算(第1号)について",
+      "number": "69",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17097.html"
+    },
+    {
+      "name": "令和7年度栗東市後期高齢者医療特別会計補正予算(第1号)について",
+      "number": "68",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17097.html"
+    },
+    {
+      "name": "令和7年度栗東市国民健康保険特別会計補正予算(第1号)について",
+      "number": "67",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17097.html"
+    },
+    {
+      "name": "令和7年度栗東市一般会計補正予算(第5号)について",
+      "number": "66",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/17097.html"
+    },
+    {
+      "name": "栗東市道路線の認定について",
+      "number": "53",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16837.html"
+    },
+    {
+      "name": "損害賠償の額を定めることにつき議会の議決を求めることについて",
+      "number": "52",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16837.html"
+    },
+    {
+      "name": "栗東市印鑑条例の一部を改正する条例の制定について",
+      "number": "51",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16837.html"
+    },
+    {
+      "name": "栗東市手数料徴収条例の一部を改正する条例の制定について",
+      "number": "50",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16837.html"
+    },
+    {
+      "name": "栗東市税条例の一部を改正する条例の制定について",
+      "number": "49",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16837.html"
+    },
+    {
+      "name": "栗東市職員の育児休業等に関する条例及び栗東市職員の勤務時間、休暇等に関する条例の一部を改正する条例の制定について",
+      "number": "48",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16837.html"
+    },
+    {
+      "name": "令和7年度栗東市水道事業会計補正予算(第1号)について",
+      "number": "47",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16837.html"
+    },
+    {
+      "name": "令和7年度栗東市一般会計補正予算(第3号)について",
+      "number": "46",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16837.html"
+    },
+    {
+      "name": "令和6年度栗東市一般会計補正予算(第9号)について",
+      "number": "41",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "令和7年度栗東市一般会計補正予算(第1号)について",
+      "number": "40",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "栗東市消防団員等公務災害補償条例の一部を改正する条例の制定について",
+      "number": "35",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "栗東市非常勤消防団員に係る退職報償金の支給に関する条例の一部を改正する条例の制定について",
+      "number": "34",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "栗東市布設工事監督者の配置基準及び資格基準並びに水道技術管理者の資格基準に関する条例の一部を改正する条例の一部を改正する条例の制定について",
+      "number": "33",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "栗東市空家等対策条例の一部を改正する条例の制定について",
+      "number": "32",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "栗東市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例の制定について",
+      "number": "31",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "栗東市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び栗東市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "30",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "栗東墓地公園等整備基金条例の一部を改正する条例の制定について",
+      "number": "29",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "栗東市国民健康保険税条例の一部を改正する条例の制定について",
+      "number": "28",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "栗東市税条例の一部を改正する条例の制定について",
+      "number": "27",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "栗東市職員の育児休業等に関する条例及び栗東市職員の勤務時間、休暇等に関する条例の一部を改正する条例の制定について",
+      "number": "26",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "栗東市職員の給与に関する条例等の一部を改正する条例の制定について",
+      "number": "25",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "栗東市公文書の管理に関する条例の制定について",
+      "number": "24",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "栗東市部設置条例の一部を改正する条例の制定について",
+      "number": "23",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について",
+      "number": "22",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "令和6年度栗東市公共下水道事業会計補正予算(第3号)について",
+      "number": "18",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "令和6年度栗東市水道事業会計補正予算(第4号)について",
+      "number": "17",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "令和6年度栗東市介護保険特別会計補正予算(第5号)について",
+      "number": "16",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "令和6年度栗東市後期高齢者医療特別会計補正予算(第3号)について",
+      "number": "15",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "令和6年度栗東市国民健康保険特別会計補正予算(第4号)について",
+      "number": "14",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "令和6年度栗東市一般会計補正予算(第8号)について",
+      "number": "13",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "令和7年度栗東市農業集落排水事業特別会計予算について",
+      "number": "12",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "令和7年度栗東市公共下水道事業会計予算について",
+      "number": "11",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "令和7年度栗東市水道事業会計予算について",
+      "number": "10",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "令和7年度大津湖南都市計画事業栗東新都心土地区画整理事業特別会計予算について",
+      "number": "9",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "令和7年度栗東墓地公園特別会計予算について",
+      "number": "8",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "令和7年度栗東市介護保険特別会計予算について",
+      "number": "7",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "令和7年度栗東市後期高齢者医療特別会計予算について",
+      "number": "6",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "令和7年度栗東市国民健康保険特別会計予算について",
+      "number": "5",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "令和7年度栗東市土地取得特別会計予算について",
+      "number": "4",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "令和7年度栗東市一般会計予算について",
+      "number": "3",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16309.html"
+    },
+    {
+      "name": "令和6年度栗東市一般会計補正予算(第7号)について",
+      "number": "1",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/16034.html"
+    },
+    {
+      "name": "栗東市職員の給与に関する条例等の一部を改正する条例の制定について",
+      "number": "105",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html"
+    },
+    {
+      "name": "栗東市市長、副市長の給与等に関する条例及び栗東市教育委員会教育長の給与等、勤務時間その他の勤務条件に関する条例の一部を改正する条例の制定について",
+      "number": "104",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html"
+    },
+    {
+      "name": "令和6年度栗東市農業集落排水事業特別会計補正予算(第1号)について",
+      "number": "103",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html"
+    },
+    {
+      "name": "令和6年度栗東市公共下水道事業会計補正予算(第2号)について",
+      "number": "102",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html"
+    },
+    {
+      "name": "令和6年度栗東市水道事業会計補正予算(第3号)について",
+      "number": "101",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html"
+    },
+    {
+      "name": "令和6年度大津湖南都市計画事業栗東新都心土地区画整理事業特別会計補正予算(第1号)について",
+      "number": "100",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html"
+    },
+    {
+      "name": "令和6年度栗東市介護保険特別会計補正予算(第4号)について",
+      "number": "99",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html"
+    },
+    {
+      "name": "令和6年度栗東市後期高齢者医療特別会計補正予算(第2号)について",
+      "number": "98",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html"
+    },
+    {
+      "name": "令和6年度栗東市国民健康保険特別会計補正予算(第3号)について",
+      "number": "97",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html"
+    },
+    {
+      "name": "令和6年度栗東市一般会計補正予算(第6号)について",
+      "number": "96",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html"
+    },
+    {
+      "name": "栗東市営住宅管理条例の一部を改正する条例の制定について",
+      "number": "90",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html"
+    },
+    {
+      "name": "令和6年度栗東市公共下水道事業会計補正予算(第1号)について",
+      "number": "88",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html"
+    },
+    {
+      "name": "令和6年度栗東市水道事業会計補正予算(第2号)について",
+      "number": "87",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html"
+    },
+    {
+      "name": "令和6年度栗東市介護保険特別会計補正予算(第3号)について",
+      "number": "86",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html"
+    },
+    {
+      "name": "令和6年度栗東市後期高齢者医療特別会計補正予算(第1号)について",
+      "number": "85",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html"
+    },
+    {
+      "name": "令和6年度栗東市国民健康保険特別会計補正予算(第2号)について",
+      "number": "84",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html"
+    },
+    {
+      "name": "令和6年度栗東市一般会計補正予算(第5号)について",
+      "number": "83",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15965.html"
+    },
+    {
+      "name": "栗東市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例の制定について",
+      "number": "77",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15671.html"
+    },
+    {
+      "name": "栗東市国民健康保険条例の一部を改正する条例の制定について",
+      "number": "76",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15671.html"
+    },
+    {
+      "name": "栗東市総合福祉保健センターの設置及び管理に関する条例及び栗東市障害児地域活動施設の設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "75",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15671.html"
+    },
+    {
+      "name": "条件付採用期間中の職員及び臨時的任用期間中の職員の分限に関する条例の一部を改正する条例の制定について",
+      "number": "74",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15671.html"
+    },
+    {
+      "name": "栗東市職員の分限に関する手続及び効果に関する条例の一部を改正する条例の制定について",
+      "number": "73",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15671.html"
+    },
+    {
+      "name": "令和6年度栗東市介護保険特別会計補正予算(第2号)について",
+      "number": "70",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15671.html"
+    },
+    {
+      "name": "令和6年度栗東市国民健康保険特別会計補正予算(第1号)について",
+      "number": "69",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15671.html"
+    },
+    {
+      "name": "令和6年度栗東市一般会計補正予算(第3号)について",
+      "number": "68",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/15671.html"
+    },
+    {
+      "name": "栗東市体育館の設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "38",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "栗東市消防団員等公務災害補償条例の一部を改正する条例の制定について",
+      "number": "37",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "栗東市税条例の一部を改正する条例の制定について",
+      "number": "36",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "令和5年度栗東市一般会計補正予算(第10号)について",
+      "number": "35",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "令和6年度栗東市一般会計補正予算(第1号)について",
+      "number": "34",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "栗東市水道事業給水条例の一部を改正する条例の制定について",
+      "number": "31",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "栗東市営住宅管理条例の一部を改正する条例の制定について",
+      "number": "30",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "栗東市風致地区内における建築等の規制に関する条例の一部を改正する条例の制定について",
+      "number": "29",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "栗東市農業集落排水処理施設設置条例の一部を改正する条例の制定について",
+      "number": "28",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "栗東市福祉医療費助成条例の一部を改正する条例の制定について",
+      "number": "27",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "栗東市介護保険条例の一部を改正する条例の制定について",
+      "number": "26",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "栗東市指定地域密着型サービスの事業の人員、設備及び運営の基準等を定める条例等の一部を改正する条例の制定について",
+      "number": "25",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "栗東市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "24",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "栗東市国民健康保険税条例の一部を改正する条例の制定について",
+      "number": "23",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "栗東市長等の損害賠償責任の一部免責に関する条例等の一部を改正する条例の制定について",
+      "number": "22",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "栗東市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
+      "number": "21",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "栗東市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例の制定について",
+      "number": "20",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "令和5年度栗東市公共下水道事業会計補正予算(第2号)について",
+      "number": "16",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "令和5年度栗東市水道事業会計補正予算(第2号)について",
+      "number": "15",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "令和5年度栗東市介護保険特別会計補正予算(第3号)について",
+      "number": "14",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "令和5年度栗東市後期高齢者医療特別会計補正予算(第3号)について",
+      "number": "13",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "令和5年度栗東市一般会計補正予算(第9号)について",
+      "number": "12",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "令和6年度栗東市農業集落排水事業特別会計予算について",
+      "number": "11",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "令和6年度栗東市公共下水道事業会計予算について",
+      "number": "10",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "令和6年度栗東市水道事業会計予算について",
+      "number": "9",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "令和6年度大津湖南都市計画事業栗東新都心土地区画整理事業特別会計予算について",
+      "number": "8",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "令和6年度栗東墓地公園特別会計予算について",
+      "number": "7",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "令和6年度栗東市介護保険特別会計予算について",
+      "number": "6",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "令和6年度栗東市後期高齢者医療特別会計予算について",
+      "number": "5",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "令和6年度栗東市国民健康保険特別会計予算について",
+      "number": "4",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "令和6年度栗東市土地取得特別会計予算について",
+      "number": "3",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "令和6年度栗東市一般会計予算について",
+      "number": "2",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/14666.html"
+    },
+    {
+      "name": "栗東市手数料徴収条例の一部を改正する条例の制定について",
+      "number": "109",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html"
+    },
+    {
+      "name": "栗東市国民健康保険税条例の一部を改正する条例の制定について",
+      "number": "108",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html"
+    },
+    {
+      "name": "令和5年度栗東市一般会計補正予算(第7号)について",
+      "number": "107",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "106",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html"
+    },
+    {
+      "name": "財産の取得につき議会の議決を求めることについて",
+      "number": "105",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html"
+    },
+    {
+      "name": "栗東市立幼稚園の設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "104",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html"
+    },
+    {
+      "name": "栗東市道路占用料条例の一部を改正する条例の制定について",
+      "number": "103",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html"
+    },
+    {
+      "name": "栗東市栗東駅前広場管理条例及び栗東市手原駅自由通路等の設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "102",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html"
+    },
+    {
+      "name": "栗東市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "number": "101",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html"
+    },
+    {
+      "name": "栗東市立幼保連携型認定こども園の設置及び管理に関する条例の制定について",
+      "number": "100",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html"
+    },
+    {
+      "name": "栗東市福祉医療費助成条例の一部を改正する条例の制定について",
+      "number": "99",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html"
+    },
+    {
+      "name": "栗東市行政財産使用料条例の制定について",
+      "number": "98",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html"
+    },
+    {
+      "name": "栗東市職員の給与に関する条例及び栗東市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
+      "number": "97",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html"
+    },
+    {
+      "name": "栗東市市長、副市長の給与等に関する条例及び栗東市教育委員会教育長の給与等、勤務時間その他の勤務条件に関する条例の一部を改正する条例の制定について",
+      "number": "96",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html"
+    },
+    {
+      "name": "栗東市一般職の任期付職員の採用等に関する条例の制定について",
+      "number": "95",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html"
+    },
+    {
+      "name": "令和5年度栗東市農業集落排水事業特別会計補正予算(第1号)について",
+      "number": "93",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html"
+    },
+    {
+      "name": "令和5年度栗東市公共下水道事業会計補正予算(第1号)について",
+      "number": "92",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html"
+    },
+    {
+      "name": "令和5年度栗東市水道事業会計補正予算(第1号)について",
+      "number": "91",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html"
+    },
+    {
+      "name": "令和5年度大津湖南都市計画事業栗東新都心土地区画整理事業特別会計補正予算(第1号)について",
+      "number": "90",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html"
+    },
+    {
+      "name": "令和5年度栗東市介護保険特別会計補正予算(第2号)について",
+      "number": "89",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html"
+    },
+    {
+      "name": "令和5年度栗東市後期高齢者医療特別会計補正予算(第2号)について",
+      "number": "88",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html"
+    },
+    {
+      "name": "令和5年度栗東市国民健康保険特別会計補正予算(第2号)について",
+      "number": "87",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html"
+    },
+    {
+      "name": "令和5年度栗東市一般会計補正予算(第6号)について",
+      "number": "86",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/14322.html"
+    },
+    {
+      "name": "栗東市福祉医療費助成条例の一部を改正する条例の制定について",
+      "number": "85",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13950.html"
+    },
+    {
+      "name": "令和5年度栗東市一般会計補正予算(第5号)について",
+      "number": "84",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13950.html"
+    },
+    {
+      "name": "栗東市道路線の認定について",
+      "number": "83",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13950.html"
+    },
+    {
+      "name": "栗東市道路線の変更について",
+      "number": "82",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13950.html"
+    },
+    {
+      "name": "栗東市道路線の廃止について",
+      "number": "81",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13950.html"
+    },
+    {
+      "name": "和解を成立させることにつき議会の議決を求めることについて",
+      "number": "80",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13950.html"
+    },
+    {
+      "name": "栗東市水道事業給水条例の一部を改正する条例の制定について",
+      "number": "79",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13950.html"
+    },
+    {
+      "name": "栗東市地区計画の区域内における建築物の制限に関する条例の一部を改正する条例の制定について",
+      "number": "78",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13950.html"
+    },
+    {
+      "name": "栗東市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例の制定について",
+      "number": "77",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13950.html"
+    },
+    {
+      "name": "令和5年度栗東市介護保険特別会計補正予算(第1号)について",
+      "number": "74",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13950.html"
+    },
+    {
+      "name": "令和5年度栗東市後期高齢者医療特別会計補正予算(第1号)について",
+      "number": "73",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13950.html"
+    },
+    {
+      "name": "令和5年度栗東市国民健康保険特別会計補正予算(第1号)について",
+      "number": "72",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13950.html"
+    },
+    {
+      "name": "令和5年度栗東市一般会計補正予算(第4号)について",
+      "number": "71",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13950.html"
+    },
+    {
+      "name": "栗東市手数料徴収条例及び栗東市印鑑条例の一部を改正する条例の制定について",
+      "number": "58",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13577.html"
+    },
+    {
+      "name": "栗東市税条例の一部を改正する条例の制定について",
+      "number": "57",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13577.html"
+    },
+    {
+      "name": "栗東市職員の給与に関する条例及び栗東市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
+      "number": "56",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13577.html"
+    },
+    {
+      "name": "令和5年度栗東市一般会計補正予算(第3号)について",
+      "number": "41",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13577.html"
+    },
+    {
+      "name": "令和5年度栗東市一般会計補正予算(第2号)について",
+      "number": "37",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13465.html"
+    },
+    {
+      "name": "栗東市介護保険条例の一部を改正する条例の制定について",
+      "number": "35",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "栗東市国民健康保険税条例の一部を改正する条例の制定について",
+      "number": "34",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "令和4年度栗東市一般会計補正予算(第12号)について",
+      "number": "33",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "令和5年度栗東市一般会計補正予算(第1号)について",
+      "number": "32",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "栗東市道路線の認定について",
+      "number": "31",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "契約の締結につき議会の議決を求めることについて",
+      "number": "30",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "栗東歴史民俗博物館条例の一部を改正する条例の制定について",
+      "number": "29",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "栗東市消防団条例の一部を改正する条例の制定について",
+      "number": "28",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "栗東市国民健康保険条例の一部を改正する条例の制定について",
+      "number": "27",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "栗東市子ども・子育て会議条例等の一部を改正する条例の制定について",
+      "number": "26",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "栗東市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例等の一部を改正する条例の制定について",
+      "number": "25",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "栗東市企業版ふるさと納税基金条例の制定について",
+      "number": "24",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "栗東市税条例の一部を改正する条例の制定について",
+      "number": "23",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "栗東市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
+      "number": "22",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "栗東市情報公開・個人情報保護審査会の設置及び運営に関する条例の一部を改正する条例の制定について",
+      "number": "21",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "栗東市個人情報保護法施行条例の制定について",
+      "number": "20",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "栗東市情報公開条例の一部を改正する条例の制定について",
+      "number": "19",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "栗東市部設置条例の一部を改正する条例の制定について",
+      "number": "18",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "令和4年度栗東市公共下水道事業会計補正予算(第3号)について",
+      "number": "15",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "令和4年度栗東市水道事業会計補正予算(第3号)について",
+      "number": "14",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "令和4年度栗東市介護保険特別会計補正予算(第3号)について",
+      "number": "13",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "令和4年度栗東市国民健康保険特別会計補正予算(第3号)について",
+      "number": "12",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "令和4年度栗東市一般会計補正予算(第11号)について",
+      "number": "11",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "令和5年度栗東市農業集落排水事業特別会計予算について",
+      "number": "10",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "令和5年度栗東市公共下水道事業会計予算について",
+      "number": "9",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "令和5年度栗東市水道事業会計予算について",
+      "number": "8",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "令和5年度大津湖南都市計画事業栗東新都心土地区画整理事業特別会計予算について",
+      "number": "7",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "令和5年度栗東墓地公園特別会計予算について",
+      "number": "6",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "令和5年度栗東市介護保険特別会計予算について",
+      "number": "5",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "令和5年度栗東市後期高齢者医療特別会計予算について",
+      "number": "4",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "令和5年度栗東市国民健康保険特別会計予算について",
+      "number": "3",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "令和5年度栗東市土地取得特別会計予算について",
+      "number": "2",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "令和5年度栗東市一般会計予算について",
+      "number": "1",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R5/13154.html"
+    },
+    {
+      "name": "令和4年度栗東市一般会計補正予算(第10号)",
+      "number": "98",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12671.html"
+    },
+    {
+      "name": "栗東市道路線の認定について",
+      "number": "97",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12671.html"
+    },
+    {
+      "name": "栗東市道路線の変更について",
+      "number": "96",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12671.html"
+    },
+    {
+      "name": "栗東市職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "95",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12671.html"
+    },
+    {
+      "name": "栗東市市長、副市長の給与等に関する条例及び栗東市教育委員会教育長の給与等、勤務時間その他の勤務条件に関する条例の一部を改正する条例の制定について",
+      "number": "94",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12671.html"
+    },
+    {
+      "name": "栗東市職員の高齢者部分休業に関する条例の制定について",
+      "number": "93",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12671.html"
+    },
+    {
+      "name": "栗東市職員の定年等に関する条例等の一部を改正する等の条例の制定について",
+      "number": "92",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12671.html"
+    },
+    {
+      "name": "令和4年度栗東市農業集落排水事業特別会計補正予算(第2号)について",
+      "number": "91",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12671.html"
+    },
+    {
+      "name": "令和4年度栗東市公共下水道事業会計補正予算(第2号)について",
+      "number": "90",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12671.html"
+    },
+    {
+      "name": "令和4年度栗東市水道事業会計補正予算(第2号)について",
+      "number": "89",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12671.html"
+    },
+    {
+      "name": "令和4年度大津湖南都市計画事業栗東新都心土地区画整理事業特別会計補正予算(第2号)について",
+      "number": "88",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12671.html"
+    },
+    {
+      "name": "令和4年度栗東市介護保険特別会計補正予算(第2号)について",
+      "number": "87",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12671.html"
+    },
+    {
+      "name": "令和4年度栗東市後期高齢者医療特別会計補正予算(第2号)について",
+      "number": "86",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12671.html"
+    },
+    {
+      "name": "令和4年度栗東市国民健康保険特別会計補正予算(第2号)について",
+      "number": "85",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12671.html"
+    },
+    {
+      "name": "令和4年度栗東市一般会計補正予算(第9号)について",
+      "number": "84",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12671.html"
+    },
+    {
+      "name": "令和4年度栗東市一般会計補正予算(第8号)について",
+      "number": "83",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/9436.html"
+    },
+    {
+      "name": "令和4年度栗東市一般会計補正予算(第7号)について",
+      "number": "82",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12348.html"
+    },
+    {
+      "name": "栗東市道路線の認定について",
+      "number": "81",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12348.html"
+    },
+    {
+      "name": "栗東市道路線の変更について",
+      "number": "80",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12348.html"
+    },
+    {
+      "name": "栗東市道路線の廃止について",
+      "number": "79",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12348.html"
+    },
+    {
+      "name": "契約の締結につき議会の議決を求めることについて",
+      "number": "78",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12348.html"
+    },
+    {
+      "name": "栗東市立幼稚園の設置及び管理に関する条例の一部を改正する条例の制定について",
+      "number": "77",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12348.html"
+    },
+    {
+      "name": "栗東市老人福祉医療費助成条例及び栗東市福祉医療費助成条例の一部を改正する条例の制定について",
+      "number": "76",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12348.html"
+    },
+    {
+      "name": "栗東市職員の育児休業等に関する条例の一部を改正する条例の制定について",
+      "number": "75",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12348.html"
+    },
+    {
+      "name": "令和4年度栗東市一般会計補正予算(第6号)について",
+      "number": "67",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12348.html"
+    },
+    {
+      "name": "草津栗東行政事務組合の設立につき関係地方公共団体との協議について",
+      "number": "56",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12043.html"
+    },
+    {
+      "name": "栗東市市長、副市長の給与等に関する条例及び栗東市教育委員会教育長の給与等、勤務時間その他の勤務条件に関する条例の一部を改正する条例の制定について",
+      "number": "55",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12043.html"
+    },
+    {
+      "name": "栗東市道路線の認定について",
+      "number": "50",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12043.html"
+    },
+    {
+      "name": "栗東市道路線の廃止について",
+      "number": "49",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12043.html"
+    },
+    {
+      "name": "栗東市税条例等の一部を改正する条例の制定について",
+      "number": "48",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12043.html"
+    },
+    {
+      "name": "栗東市議会議員および栗東市長の選挙における選挙公報の発行に関する条例の一部を改正する条例の制定について",
+      "number": "47",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12043.html"
+    },
+    {
+      "name": "栗東市議会議員及び栗東市長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例の制定について",
+      "number": "46",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12043.html"
+    },
+    {
+      "name": "専決処分事項の報告について",
+      "number": "44",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12043.html"
+    },
+    {
+      "name": "専決処分事項の報告について",
+      "number": "43",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12043.html"
+    },
+    {
+      "name": "専決処分事項の報告について",
+      "number": "42",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/12043.html"
+    },
+    {
+      "name": "栗東市介護保険条例の一部を改正する条例の制定について",
+      "number": "41",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "栗東市国民健康保険税条例の一部を改正する条例の制定について",
+      "number": "40",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "栗東市職員の給与に関する条例の一部を改正する条例の制定について",
+      "number": "38",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "栗東市市長、副市長の給与等に関する条例及び栗東市教育委員会教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例の制定について",
+      "number": "37",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "栗東市職員の育児休業等に関する条例の一部を改正する条例の制定について",
+      "number": "36",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "令和3年度栗東市一般会計補正予算(第12号)について",
+      "number": "35",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "令和4年度栗東市農業集落排水事業特別会計補正予算(第1号)について",
+      "number": "34",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "令和4年度栗東市公共下水道事業会計補正予算(第1号)について",
+      "number": "33",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "令和4年度栗東市水道事業会計補正予算(第1号)について",
+      "number": "32",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "令和4年度大津湖南都市計画事業栗東新都心土地区画整理事業特別会計補正予算(第1号)について",
+      "number": "31",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "令和4年度栗東市介護保険特別会計補正予算(第1号)について",
+      "number": "30",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "令和4年度栗東市後期高齢者医療特別会計補正予算(第1号)について",
+      "number": "29",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "令和4年度栗東市一般会計補正予算(第1号)について",
+      "number": "28",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "栗東市消防団員等公務災害補償条例の一部を改正する条例の制定について",
+      "number": "27",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "栗東市消防団条例の一部を改正する条例の制定について",
+      "number": "26",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "栗東市水道事業及び公共下水道事業の設置等に関する条例の一部を改正する条例の制定について",
+      "number": "25",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "栗東市都市計画法に基づく開発許可等の基準に関する条例の一部を改正する条例の制定について",
+      "number": "24",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "栗東市福祉医療費助成条例の一部を改正する条例の制定について",
+      "number": "23",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "栗東市手数料徴収条例の一部を改正する条例の制定について",
+      "number": "22",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "栗東市国民健康保険税条例の一部を改正する条例の制定について",
+      "number": "21",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "栗東市市長、副市長の給与等に関する条例及び栗東市教育委員会教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例の制定について",
+      "number": "20",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "栗東市個人情報保護条例の一部を改正する条例の制定について",
+      "number": "19",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "栗東市部設置条例の一部を改正する条例の制定について",
+      "number": "18",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "令和3年度栗東市公共下水道事業会計補正予算(第2号)について",
+      "number": "15",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "令和3年度栗東市水道事業会計補正予算(第3号)について",
+      "number": "14",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "令和3年度栗東市介護保険特別会計補正予算(第3号)について",
+      "number": "13",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "令和3年度栗東市国民健康保険特別会計補正予算(第3号)について",
+      "number": "12",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "令和3年度栗東市一般会計補正予算(第11号)について",
+      "number": "11",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "令和4年度栗東市農業集落排水事業特別会計予算について",
+      "number": "10",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "令和4年度栗東市公共下水道事業会計予算について",
+      "number": "9",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "令和4年度栗東市水道事業会計予算について",
+      "number": "8",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "令和4年度大津湖南都市計画事業栗東新都心土地区画整理事業特別会計予算について",
+      "number": "7",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "令和4年度栗東墓地公園特別会計予算について",
+      "number": "6",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "令和4年度栗東市介護保険特別会計予算について",
+      "number": "5",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "令和4年度栗東市後期高齢者医療特別会計予算について",
+      "number": "4",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "令和4年度栗東市国民健康保険特別会計予算について",
+      "number": "3",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "令和4年度栗東市土地取得特別会計予算について",
+      "number": "2",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    },
+    {
+      "name": "令和4年度栗東市一般会計予算について",
+      "number": "1",
+      "source": "https://www.city.ritto.lg.jp/shigikai/giangiketsu/giketukeka/R4/11573.html"
+    }
+  ]
+}

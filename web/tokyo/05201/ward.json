@@ -1,0 +1,4201 @@
+{
+  "code": "05201",
+  "name": "秋田市",
+  "url": "https://www.city.akita.lg.jp/shigikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年11月秋田市議会定例会追加提出予定案件(12月9日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/053/858/r0811naiji_tsuika.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2026,
+      "title": "令和8年11月秋田市議会定例会提出予定案件(11月24日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/053/858/r0811naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2026,
+      "title": "令和8年11月市議会定例会について",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/index.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2026,
+      "title": "令和8年11月市議会定例会 提出議案",
+      "checked": "2026-12-26",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2026,
+      "title": "令和8年8月秋田市議会定例会追加提出予定案件(決算認定)(9月11日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/053/137/r0808naiji-kessan.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 80
+    },
+    {
+      "year": 2026,
+      "title": "令和8年8月秋田市議会定例会追加提出予定案件(9月8日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/053/137/r080908tuika-naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 80
+    },
+    {
+      "year": 2026,
+      "title": "令和8年8月秋田市議会定例会提出予定案件(8月26日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/053/137/r0808naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 80
+    },
+    {
+      "year": 2026,
+      "title": "令和8年8月市議会定例会について",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053134/index.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 80
+    },
+    {
+      "year": 2026,
+      "title": "令和8年8月市議会定例会 提出議案",
+      "checked": "2026-12-26",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053134/1053137.html",
+      "topics": "",
+      "sequence": 80
+    },
+    {
+      "year": 2026,
+      "title": "令和8年6月秋田市議会定例会追加提出予定案件(6月25日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/051/701/r080625naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年6月秋田市議会定例会提出予定案件(5月29日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/051/701/r080529naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年6月市議会定例会について",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1051698/index.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年6月市議会定例会 提出議案",
+      "checked": "2026-12-26",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1051698/1051701.html",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年2月秋田市議会定例会追加提出予定案件(3月3日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/049/804/r080303tuika-naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2026,
+      "title": "令和8年2月秋田市議会定例会提出予定案件(2月9日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/049/804/r080209naiji-tankouan.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2026,
+      "title": "令和8年2月秋田市議会定例会提出予定案件(2月5日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/049/804/r080205naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2026,
+      "title": "令和8年2月市議会定例会について",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/index.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2026,
+      "title": "令和8年2月市議会定例会 提出議案",
+      "checked": "2026-12-26",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2025,
+      "title": "令和7年11月秋田市議会定例会追加提出予定案件(12月19日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/049/064/r071219naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2025,
+      "title": "令和7年11月秋田市議会定例会追加提出予定案件(12月10日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/049/064/r071210naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2025,
+      "title": "令和7年11月秋田市議会定例会提出予定案件(11月25日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/049/064/r071125naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2025,
+      "title": "令和7年11月市議会定例会について",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/index.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2025,
+      "title": "令和7年11月市議会定例会 提出議案",
+      "checked": "2026-12-26",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2025,
+      "title": "令和7年9月秋田市議会定例会追加提出予定案件(10月7日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/047/496/r071007naiji-tuika.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年9月秋田市議会定例会追加提出予定案件(決算認定)(9月18日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/047/496/r0709naiji-kessan.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年9月秋田市議会定例会提出予定案件(9月1日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/047/496/r070901naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年9月市議会定例会について",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1047493/index.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年9月市議会定例会 提出議案",
+      "checked": "2026-12-26",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1047493/1047496.html",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年6月秋田市議会定例会追加提出予定案件(6月12日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/046/753/r070612naijituika.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年6月秋田市議会定例会提出予定案件(5月30日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/046/753/r070530naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年6月市議会定例会について",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1046750/index.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年6月市議会定例会 提出議案",
+      "checked": "2026-12-26",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1046750/1046753.html",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年2月市議会定例会について",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1045312/index.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2024,
+      "title": "令和6年11月秋田市議会定例会追加提出予定案件(12月20日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/044/593/r0611naiji-tuika-2.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2024,
+      "title": "令和6年11月秋田市議会定例会追加提出予定案件(12月10日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/044/593/r0611naiji-tuika.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2024,
+      "title": "令和6年11月秋田市議会定例会提出予定案件(11月25日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/044/593/r0611naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2024,
+      "title": "令和6年11月市議会定例会について",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/index.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2024,
+      "title": "令和6年11月市議会定例会 提出議案",
+      "checked": "2026-12-26",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2024,
+      "title": "令和6年9月秋田市議会定例会追加提出予定案件(決算認定)(9月13日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/915/r0609naiji-kessan.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年9月秋田市議会定例会追加提出予定案件(9月10日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/915/r060910naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年9月秋田市議会定例会提出予定案件(8月28日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/915/r0609naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年9月市議会定例会について",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043912/index.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年9月市議会定例会 提出議案",
+      "checked": "2026-12-26",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043912/1043915.html",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年6月秋田市議会定例会提出予定案件(6月3日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/117/r0603naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年6月市議会定例会について",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043114/index.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年6月秋田市議会定例会提出案件(議案書)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/117/r0606gian.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年6月市議会定例会 提出議案",
+      "checked": "2026-12-26",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043114/1043117.html",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年2月秋田市議会定例会追加提出予定案件(3月5日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/041/385/r060305naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2024,
+      "title": "令和6年2月秋田市議会定例会提出予定案件(2月8日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/041/385/r060208naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2024,
+      "title": "令和6年2月市議会定例会について",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/index.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2024,
+      "title": "令和6年2月市議会定例会 提出議案",
+      "checked": "2026-12-26",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2023,
+      "title": "令和5年11月秋田市議会定例会追加提出予定案件(12月15日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/040/522/r051215naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2023,
+      "title": "令和5年11月秋田市議会定例会追加提出予定案件(12月6日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/040/522/r051206naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2023,
+      "title": "令和5年11月秋田市議会定例会提出予定案件(11月22日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/040/522/r051122naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2023,
+      "title": "令和5年11月市議会定例会について",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/index.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2023,
+      "title": "令和5年11月市議会定例会 提出議案",
+      "checked": "2026-12-26",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2023,
+      "title": "令和5年9月秋田市議会定例会追加提出予定案件(決算認定)(9月15日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/039/751/r050915naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年9月秋田市議会定例会追加提出予定案件(9月12日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/039/751/r050912naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年9月秋田市議会定例会提出予定案件(8月30日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/039/751/r050830naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年9月市議会定例会について",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/index.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年9月市議会定例会 提出議案",
+      "checked": "2026-12-26",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年6月秋田市議会定例会提出予定案件(6月5日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/038/829/r0506naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "令和5年6月市議会定例会について",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1038826/index.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "令和5年6月秋田市議会定例会提出案件(議案書)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/038/829/r0506gian.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "令和5年6月市議会定例会 提出議案",
+      "checked": "2026-12-26",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1038826/1038829.html",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "令和5年2月秋田市議会定例会追加提出予定案件(3月6日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/037/108/r050306_naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2023,
+      "title": "令和5年2月秋田市議会定例会提出予定案件(2月9日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/037/108/r050209naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2023,
+      "title": "令和5年2月市議会定例会について",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/index.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2023,
+      "title": "令和5年2月市議会定例会 提出議案",
+      "checked": "2026-12-26",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2022,
+      "title": "令和4年11月秋田市議会定例会追加提出予定案件(12月6日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/036/221/r041206_naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2022,
+      "title": "令和4年11月秋田市議会定例会提出予定案件(11月22日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/036/221/r041122_naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2022,
+      "title": "令和4年11月市議会定例会について",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/index.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2022,
+      "title": "令和4年11月市議会定例会 提出議案",
+      "checked": "2026-12-26",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2022,
+      "title": "令和4年9月秋田市議会定例会追加提出予定案件(9月30日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/035/603/r040930naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年9月秋田市議会定例会追加提出予定案件(決算認定)(9月14日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/035/603/r040914naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年9月秋田市議会定例会追加提出予定案件(9月9日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/035/603/r040909naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年9月秋田市議会定例会提出予定案件(8月29日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/035/603/r040829naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年9月市議会定例会について",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1035600/index.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年9月市議会定例会 提出議案",
+      "checked": "2026-12-26",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1035600/1035603.html",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年6月秋田市議会定例会提出予定案件(各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/034/762/r0406naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "令和4年6月秋田市議会定例会追加提出予定案件(各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/034/762/r0406naiji-tuika.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "令和4年6月市議会定例会について",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/index.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "令和4年6月市議会定例会 提出議案",
+      "checked": "2026-12-26",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "令和4年2月秋田市議会定例会追加提出予定案件(3月16日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/033/224/naigi_0316.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2022,
+      "title": "令和4年2月秋田市議会定例会追加提出予定案件(3月4日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/033/224/naiji_0304.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2022,
+      "title": "令和4年2月秋田市議会定例会追加提出予定案件(2月21日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/033/224/naiji_0221.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2022,
+      "title": "令和4年2月秋田市議会定例会追加提出予定案件(2月17日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/033/224/naiji_0217.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2022,
+      "title": "令和4年2月秋田市議会定例会提出予定案件(2月8日各派内示資料)",
+      "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/033/224/naiji.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2022,
+      "title": "令和4年2月市議会定例会について",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/index.html",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2022,
+      "title": "令和4年2月市議会定例会 提出議案",
+      "checked": "2026-12-26",
+      "url": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html",
+      "topics": "",
+      "sequence": 20
+    }
+  ],
+  "bills": [],
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "name": "令和8年度秋田市一般会計補正予算(第5号)の件",
+      "number": "151",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "秋田市議員報酬、報酬等の額およびその支給方法に関する条例の一部を改正する件",
+      "number": "150",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "教育長の給与、勤務時間その他の勤務条件および職務に専念する義務の特例に関する条例の一部を改正する件",
+      "number": "149",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "特別職の職員の給与に関する条例の一部を改正する件",
+      "number": "148",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "秋田市職員給与条例等の一部を改正する件",
+      "number": "147",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "令和8年度秋田市農業集落排水事業会計補正予算(第1号)の件",
+      "number": "146",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "令和8年度秋田市下水道事業会計補正予算(第1号)の件",
+      "number": "145",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "令和8年度秋田市水道事業会計補正予算(第1号)の件",
+      "number": "144",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "令和8年度秋田市後期高齢者医療事業会計補正予算(第1号)の件",
+      "number": "143",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "令和8年度秋田市介護保険事業会計補正予算(第2号)の件",
+      "number": "142",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "令和8年度秋田市母子父子寡婦福祉資金貸付事業会計補正予算(第1号)の件",
+      "number": "141",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "令和8年度秋田市国民健康保険事業会計補正予算(第1号)の件",
+      "number": "140",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "令和8年度秋田市学校給食費会計補正予算(第1号)の件",
+      "number": "139",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "令和8年度秋田市廃棄物発電会計補正予算(第1号)の件",
+      "number": "138",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "令和8年度秋田市大森山動物園会計補正予算(第1号)の件",
+      "number": "137",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "令和8年度秋田市公設地方卸売市場会計補正予算(第2号)の件",
+      "number": "136",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "令和8年度秋田市市営墓地会計補正予算(第1号)の件",
+      "number": "135",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "令和8年度秋田市土地区画整理会計補正予算(第1号)の件",
+      "number": "134",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "令和8年度秋田市一般会計補正予算(第4号)の件",
+      "number": "133",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "秋田南中学校・築山小学校・中通小学校併設校機械設備工事請負契約を締結する件",
+      "number": "132",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "秋田南中学校・築山小学校・中通小学校併設校電気設備工事請負契約を締結する件",
+      "number": "131",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "秋田南中学校・築山小学校・中通小学校併設校建築工事請負契約を締結する件",
+      "number": "130",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "秋田駅西北地区・秋田駅東第三地区土地区画整理事業都市計画道路千秋山崎線アンダーパス擁壁築造工事請負契約を締結する件",
+      "number": "129",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "秋田市公設地方卸売市場の指定管理者を指定する件",
+      "number": "128",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "秋田市老人福祉センターの指定管理者を指定する件",
+      "number": "127",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "あきた芸術劇場の指定管理者を指定する件",
+      "number": "126",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "秋田市にぎわい交流館および秋田市中通一丁目自動車駐車場の指定管理者を指定する件",
+      "number": "125",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "秋田都市計画事業秋田駅東第三地区土地区画整理事業施行条例および秋田都市計画事業秋田駅西北地区土地区画整理事業施行条例の一部を改正する件",
+      "number": "124",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "秋田市景観条例の一部を改正する件",
+      "number": "123",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "秋田市廃棄物の処理および再利用に関する条例の一部を改正する件",
+      "number": "122",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "秋田市ふるさと応援基金条例を設定する件",
+      "number": "121",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053855/1053858.html"
+    },
+    {
+      "name": "令和7年度秋田市一般会計および特別会計歳入歳出決算認定の件",
+      "number": "120",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053134/1053137.html"
+    },
+    {
+      "name": "令和8年度秋田市一般会計補正予算(第3号)の件",
+      "number": "119",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053134/1053137.html"
+    },
+    {
+      "name": "令和7年度秋田市農業集落排水事業会計決算認定の件",
+      "number": "118",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053134/1053137.html"
+    },
+    {
+      "name": "令和7年度秋田市下水道事業会計決算認定の件",
+      "number": "117",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053134/1053137.html"
+    },
+    {
+      "name": "令和7年度秋田市水道事業会計決算認定の件",
+      "number": "116",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053134/1053137.html"
+    },
+    {
+      "name": "令和8年度秋田市介護保険事業会計補正予算(第1号)の件",
+      "number": "115",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053134/1053137.html"
+    },
+    {
+      "name": "令和8年度秋田市公設地方卸売市場会計補正予算(第1号)の件",
+      "number": "114",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053134/1053137.html"
+    },
+    {
+      "name": "令和8年度秋田市一般会計補正予算(第2号)の件",
+      "number": "113",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053134/1053137.html"
+    },
+    {
+      "name": "市道豊岩御野場線秋田南大橋橋梁補修工事請負契約の変更契約を締結する件",
+      "number": "112",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053134/1053137.html"
+    },
+    {
+      "name": "雄和市民サービスセンター大規模改修機械設備工事請負契約を締結する件",
+      "number": "111",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053134/1053137.html"
+    },
+    {
+      "name": "雄和市民サービスセンター大規模改修電気設備工事請負契約を締結する件",
+      "number": "110",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053134/1053137.html"
+    },
+    {
+      "name": "雄和市民サービスセンター大規模改修建築工事請負契約を締結する件",
+      "number": "109",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053134/1053137.html"
+    },
+    {
+      "name": "秋田市下水道条例等の一部を改正する件",
+      "number": "108",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053134/1053137.html"
+    },
+    {
+      "name": "秋田市水道事業給水条例および秋田市小規模水道施設条例の一部を改正する件",
+      "number": "107",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053134/1053137.html"
+    },
+    {
+      "name": "秋田市立学校給食共同調理場設置条例の一部を改正する件",
+      "number": "106",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053134/1053137.html"
+    },
+    {
+      "name": "秋田市保育所設置条例の一部を改正する件",
+      "number": "105",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053134/1053137.html"
+    },
+    {
+      "name": "秋田市児童福祉施設の設備および運営に関する基準を定める条例等の一部を改正する件",
+      "number": "104",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1053134/1053137.html"
+    },
+    {
+      "name": "令和8年度秋田市一般会計補正予算(第1号)の件",
+      "number": "102",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1051698/1051701.html"
+    },
+    {
+      "name": "救急自動車を買い入れる件",
+      "number": "101",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1051698/1051701.html"
+    },
+    {
+      "name": "小型動力ポンプ積載車を買い入れる件",
+      "number": "100",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1051698/1051701.html"
+    },
+    {
+      "name": "水槽付消防ポンプ自動車を買い入れる件",
+      "number": "99",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1051698/1051701.html"
+    },
+    {
+      "name": "化学消防ポンプ自動車を買い入れる件",
+      "number": "98",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1051698/1051701.html"
+    },
+    {
+      "name": "秋田市立日新小学校増改築等に伴うグラウンド等整備工事請負契約を締結する件",
+      "number": "97",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1051698/1051701.html"
+    },
+    {
+      "name": "普通河川古川河川改修工事請負契約を締結する件",
+      "number": "96",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1051698/1051701.html"
+    },
+    {
+      "name": "秋田市ポートタワー空気調和設備および自動制御設備改修工事請負契約を締結する件",
+      "number": "95",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1051698/1051701.html"
+    },
+    {
+      "name": "秋田市過疎地域持続的発展特定市町村計画の一部を変更する件",
+      "number": "94",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1051698/1051701.html"
+    },
+    {
+      "name": "秋田市学校給食費に関する条例の一部を改正する専決処分について承認を求める件",
+      "number": "93",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1051698/1051701.html"
+    },
+    {
+      "name": "秋田市国民健康保険税条例の一部を改正する専決処分について承認を求める件",
+      "number": "92",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1051698/1051701.html"
+    },
+    {
+      "name": "秋田市市税条例の一部を改正する専決処分について承認を求める件",
+      "number": "91",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1051698/1051701.html"
+    },
+    {
+      "name": "秋田市立学校設置条例の一部を改正する件",
+      "number": "90",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1051698/1051701.html"
+    },
+    {
+      "name": "秋田市沿道区域の指定に関する基準等を定める条例を設定する件",
+      "number": "89",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1051698/1051701.html"
+    },
+    {
+      "name": "秋田市児童福祉施設の設備および運営に関する基準を定める条例等の一部を改正する条例の一部を改正する件",
+      "number": "88",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1051698/1051701.html"
+    },
+    {
+      "name": "秋田市幼保連携型認定こども園の設備および運営に関する基準を定める条例および秋田市認定こども園の認定の要件に関する条例の一部を改正する件",
+      "number": "87",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1051698/1051701.html"
+    },
+    {
+      "name": "秋田市児童福祉施設の設備および運営に関する基準を定める条例および秋田市家庭的保育事業等の設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "86",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1051698/1051701.html"
+    },
+    {
+      "name": "秋田市印鑑条例の一部を改正する件",
+      "number": "85",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1051698/1051701.html"
+    },
+    {
+      "name": "あきた芸術劇場条例の一部を改正する件",
+      "number": "84",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1051698/1051701.html"
+    },
+    {
+      "name": "秋田市市税条例の一部を改正する件",
+      "number": "83",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1051698/1051701.html"
+    },
+    {
+      "name": "令和7年度秋田市一般会計補正予算(第13号)の件",
+      "number": "82",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市介護保険条例の一部を改正する件",
+      "number": "81",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和7年度秋田市一般会計補正予算(第10号)に関する専決処分について承認を求める件",
+      "number": "80",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "古川排水機場本体整備工事請負契約の変更契約を締結する件",
+      "number": "79",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市河辺高齢者健康づくりセンターの指定管理者を指定する件",
+      "number": "78",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市旭北地区コミュニティセンターの指定管理者を指定する件",
+      "number": "77",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市中央市民サービスセンターの指定管理者を指定する件",
+      "number": "76",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市桜地区コミュニティセンターの指定管理者を指定する件",
+      "number": "75",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市上北手地区コミュニティセンターの指定管理者を指定する件",
+      "number": "74",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市雄和市民サービスセンターの指定管理者を指定する件",
+      "number": "73",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市河辺岩見温泉交流センターの指定管理者を指定する件",
+      "number": "72",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市河辺市民サービスセンターの指定管理者を指定する件",
+      "number": "71",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市金足地区コミュニティセンターの指定管理者を指定する件",
+      "number": "70",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市寺内地区コミュニティセンターの指定管理者を指定する件",
+      "number": "69",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市北部市民サービスセンターの指定管理者を指定する件",
+      "number": "68",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市河辺ユフォーレ公園施設の指定管理者を指定する件",
+      "number": "67",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "包括外部監査契約を締結する件",
+      "number": "66",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田県市町村総合事務組合規約の一部変更についての協議に関する件",
+      "number": "65",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和7年度秋田市一般会計補正予算(第9号)に関する専決処分について承認を求める件",
+      "number": "64",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和7年度秋田市一般会計補正予算(第8号)に関する専決処分について承認を求める件",
+      "number": "63",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和7年度秋田市一般会計補正予算(第7号)に関する専決処分について承認を求める件",
+      "number": "62",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市農業集落排水施設条例等の一部を改正する件",
+      "number": "61",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市下水道条例の一部を改正する件",
+      "number": "60",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市消防団員の定員および任免に関する条例の一部を改正する件",
+      "number": "58",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市火災予防条例の一部を改正する件",
+      "number": "57",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市都市公園条例の一部を改正する件",
+      "number": "56",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市道路占用等に関する条例の一部を改正する件",
+      "number": "55",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市公設地方卸売市場業務条例の一部を改正する件",
+      "number": "54",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市森林等の火入れに関する条例の一部を改正する件",
+      "number": "53",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市特別会計条例の一部を改正する件",
+      "number": "52",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市商工業振興条例の一部を改正する件",
+      "number": "51",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市新型コロナウイルス感染症対策特別金融支援基金条例を廃止する件",
+      "number": "50",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市子ども・子育て支援法に基づく過料に関する条例の一部を改正する件",
+      "number": "48",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市乳児等通園支援事業の設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "47",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市特定乳児等通園支援事業の運営に関する基準を定める条例を設定する件",
+      "number": "46",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市手数料条例の一部を改正する件",
+      "number": "45",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市個人番号の利用に関する条例の一部を改正する件",
+      "number": "44",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市雄和ふれあいプラザ条例を廃止する件",
+      "number": "43",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市老人いこいの家条例の廃止等に関する条例を設定する件",
+      "number": "42",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市雄和左手子交流センター条例を廃止する件",
+      "number": "41",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市雄和山村交流センター条例を廃止する件",
+      "number": "40",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市雄和農林漁家婦人活動促進施設条例を廃止する件",
+      "number": "39",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市雄和地区北部コミュニティ施設条例を廃止する件",
+      "number": "38",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市雄和ふるさと温泉条例の一部を改正する件",
+      "number": "37",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市職員等の旅費に関する条例および秋田市消防団員の報酬及び費用弁償額並びにその支給方法条例の一部を改正する件",
+      "number": "35",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市職員給与条例の一部を改正する件",
+      "number": "34",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市行政手続条例の一部を改正する件",
+      "number": "33",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "情報通信技術の効果的な活用のための規制の見直しに伴う関係条例の整備に関する条例を設定する件",
+      "number": "32",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和7年度秋田市農業集落排水事業会計補正予算(第2号)の件",
+      "number": "31",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和7年度秋田市下水道事業会計補正予算(第3号)の件",
+      "number": "30",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和7年度秋田市水道事業会計補正予算(第3号)の件",
+      "number": "29",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和7年度秋田市後期高齢者医療事業会計補正予算(第3号)の件",
+      "number": "28",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和7年度秋田市介護保険事業会計補正予算(第3号)の件",
+      "number": "27",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和7年度秋田市国民健康保険事業会計補正予算(第3号)の件",
+      "number": "26",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和7年度秋田市廃棄物発電会計補正予算(第2号)の件",
+      "number": "25",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和7年度秋田市大森山動物園会計補正予算(第2号)の件",
+      "number": "24",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和7年度秋田市市営墓地会計補正予算(第2号)の件",
+      "number": "23",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和7年度秋田市市有林会計補正予算(第2号)の件",
+      "number": "22",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和7年度秋田市土地区画整理会計補正予算(第2号)の件",
+      "number": "21",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和7年度秋田市一般会計補正予算(第12号)の件",
+      "number": "20",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和7年度秋田市一般会計補正予算(第11号)の件",
+      "number": "19",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和8年度秋田市農業集落排水事業会計予算の件",
+      "number": "18",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和8年度秋田市下水道事業会計予算の件",
+      "number": "17",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和8年度秋田市水道事業会計予算の件",
+      "number": "16",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和8年度秋田市後期高齢者医療事業会計予算の件",
+      "number": "15",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和8年度秋田市介護保険事業会計予算の件",
+      "number": "14",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和8年度秋田市母子父子寡婦福祉資金貸付事業会計予算の件",
+      "number": "13",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和8年度秋田市国民健康保険事業会計予算の件",
+      "number": "12",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和8年度秋田市工業団地開発事業会計予算の件",
+      "number": "11",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和8年度秋田市学校給食費会計予算の件",
+      "number": "10",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和8年度秋田市病院事業債管理会計予算の件",
+      "number": "9",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和8年度秋田市廃棄物発電会計予算の件",
+      "number": "8",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和8年度秋田市大森山動物園会計予算の件",
+      "number": "7",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和8年度秋田市公設地方卸売市場会計予算の件",
+      "number": "6",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和8年度秋田市市営墓地会計予算の件",
+      "number": "5",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和8年度秋田市市有林会計予算の件",
+      "number": "4",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和8年度秋田市土地区画整理会計予算の件",
+      "number": "3",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和8年度秋田市一般会計予算の件",
+      "number": "2",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "秋田市行政の基本構想を策定する件",
+      "number": "1",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1049305/1049801/1049804.html"
+    },
+    {
+      "name": "令和7年度秋田市一般会計補正予算(第6号)の件",
+      "number": "149",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "令和7年度秋田市市有林会計補正予算(第1号)の件",
+      "number": "148",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "令和7年度秋田市一般会計補正予算(第5号)の件",
+      "number": "147",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "教育長の給与、勤務時間その他の勤務条件および職務に専念する義務の特例に関する条例の一部を改正する件",
+      "number": "145",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "秋田市職員給与条例等の一部を改正する件",
+      "number": "143",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "令和7年度秋田市農業集落排水事業会計補正予算(第1号)の件",
+      "number": "142",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "令和7年度秋田市下水道事業会計補正予算(第2号)の件",
+      "number": "141",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "令和7年度秋田市水道事業会計補正予算(第2号)の件",
+      "number": "140",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "令和7年度秋田市後期高齢者医療事業会計補正予算(第2号)の件",
+      "number": "139",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "令和7年度秋田市介護保険事業会計補正予算(第2号)の件",
+      "number": "138",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "令和7年度秋田市母子父子寡婦福祉資金貸付事業会計補正予算(第1号)の件",
+      "number": "137",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "令和7年度秋田市国民健康保険事業会計補正予算(第2号)の件",
+      "number": "136",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "令和7年度秋田市学校給食費会計補正予算(第2号)の件",
+      "number": "135",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "令和7年度秋田市廃棄物発電会計補正予算(第1号)の件",
+      "number": "134",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "令和7年度秋田市大森山動物園会計補正予算(第1号)の件",
+      "number": "133",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "令和7年度秋田市公設地方卸売市場会計補正予算(第1号)の件",
+      "number": "132",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "令和7年度秋田市市営墓地会計補正予算(第1号)の件",
+      "number": "131",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "令和7年度秋田市土地区画整理会計補正予算(第1号)の件",
+      "number": "130",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "令和7年度秋田市一般会計補正予算(第4号)の件",
+      "number": "129",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "市道上北手百崎2号線ほか1路線道路災害復旧(6災258号)工事(第2期)請負契約を締結する件",
+      "number": "128",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "市道路線を認定する件",
+      "number": "127",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "秋田市営住宅等の指定管理者を指定する件",
+      "number": "126",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "秋田市まちなか観光案内所の指定管理者を指定する件",
+      "number": "125",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "秋田市雄和観光花き栽培園の指定管理者を指定する件",
+      "number": "124",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "秋田市議員報酬、報酬等の額およびその支給方法に関する条例の一部を改正する件",
+      "number": "123",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "秋田市水道事業等の設置等に関する条例の一部を改正する件",
+      "number": "122",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "秋田市火災予防条例の一部を改正する件",
+      "number": "121",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "秋田市議会議員および秋田市長の選挙における選挙運動の公営に関する条例の一部を改正する件",
+      "number": "120",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "秋田市建築基準法関係手数料条例の一部を改正する件",
+      "number": "119",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "秋田市児童館条例の一部を改正する件",
+      "number": "118",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "秋田市児童福祉施設の設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "117",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "秋田市家庭的保育事業等の設備および運営に関する基準を定める条例および秋田市指定通所支援の事業等の人員、設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "116",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "秋田市特定教育・保育施設および特定地域型保育事業の運営に関する基準を定める条例等の一部を改正する件",
+      "number": "115",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "秋田市大森山動物園条例の一部を改正する件",
+      "number": "114",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "特別職の職員の給与に関する条例の一部を改正する件",
+      "number": "113",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "秋田市部設置条例の一部を改正する件",
+      "number": "112",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1049061/1049064.html"
+    },
+    {
+      "name": "令和6年度秋田市一般会計および特別会計歳入歳出決算認定の件",
+      "number": "111",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1047493/1047496.html"
+    },
+    {
+      "name": "令和6年度秋田市農業集落排水事業会計決算認定の件",
+      "number": "110",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1047493/1047496.html"
+    },
+    {
+      "name": "令和6年度秋田市下水道事業会計決算認定の件",
+      "number": "109",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1047493/1047496.html"
+    },
+    {
+      "name": "令和6年度秋田市水道事業会計決算認定の件",
+      "number": "108",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1047493/1047496.html"
+    },
+    {
+      "name": "令和7年度秋田市下水道事業会計補正予算(第1号)の件",
+      "number": "107",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1047493/1047496.html"
+    },
+    {
+      "name": "令和7年度秋田市水道事業会計補正予算(第1号)の件",
+      "number": "106",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1047493/1047496.html"
+    },
+    {
+      "name": "令和7年度秋田市後期高齢者医療事業会計補正予算(第1号)の件",
+      "number": "105",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1047493/1047496.html"
+    },
+    {
+      "name": "令和7年度秋田市介護保険事業会計補正予算(第1号)の件",
+      "number": "104",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1047493/1047496.html"
+    },
+    {
+      "name": "令和7年度秋田市国民健康保険事業会計補正予算(第1号)の件",
+      "number": "103",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1047493/1047496.html"
+    },
+    {
+      "name": "令和7年度秋田市一般会計補正予算(第3号)の件",
+      "number": "102",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1047493/1047496.html"
+    },
+    {
+      "name": "秋田市公営企業職員の給与に関する条例の一部を改正する件",
+      "number": "100",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1047493/1047496.html"
+    },
+    {
+      "name": "秋田市立学校授業料等徴収条例の一部を改正する件",
+      "number": "99",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1047493/1047496.html"
+    },
+    {
+      "name": "秋田市立学校設置条例の一部を改正する件",
+      "number": "98",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1047493/1047496.html"
+    },
+    {
+      "name": "秋田市職員の勤務時間、休暇等に関する条例の一部を改正する件",
+      "number": "97",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1047493/1047496.html"
+    },
+    {
+      "name": "秋田市職員の育児休業等に関する条例の一部を改正する件",
+      "number": "96",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1047493/1047496.html"
+    },
+    {
+      "name": "令和7年度秋田市一般会計補正予算(第2号)の件",
+      "number": "94",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1046750/1046753.html"
+    },
+    {
+      "name": "令和7年度秋田市学校給食費会計補正予算(第1号)の件",
+      "number": "92",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1046750/1046753.html"
+    },
+    {
+      "name": "令和7年度秋田市一般会計補正予算(第1号)の件",
+      "number": "91",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1046750/1046753.html"
+    },
+    {
+      "name": "救急自動車を買い入れる件",
+      "number": "90",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1046750/1046753.html"
+    },
+    {
+      "name": "小型動力ポンプ積載車を買い入れる件",
+      "number": "89",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1046750/1046753.html"
+    },
+    {
+      "name": "圧雪車を買い入れる件",
+      "number": "88",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1046750/1046753.html"
+    },
+    {
+      "name": "秋田市立日新小学校旧校舎解体工事請負契約を締結する件",
+      "number": "87",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1046750/1046753.html"
+    },
+    {
+      "name": "市道豊岩御野場線秋田南大橋橋梁補修工事請負契約を締結する件",
+      "number": "86",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1046750/1046753.html"
+    },
+    {
+      "name": "秋田市雄和ふるさと温泉大規模改修機械設備工事請負契約を締結する件",
+      "number": "85",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1046750/1046753.html"
+    },
+    {
+      "name": "秋田市雄和ふるさと温泉大規模改修電気設備工事請負契約を締結する件",
+      "number": "84",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1046750/1046753.html"
+    },
+    {
+      "name": "秋田市雄和ふるさと温泉大規模改修建築工事請負契約を締結する件",
+      "number": "83",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1046750/1046753.html"
+    },
+    {
+      "name": "(仮称)秋田市水防センター新築建築工事請負契約を締結する件",
+      "number": "82",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1046750/1046753.html"
+    },
+    {
+      "name": "秋田市地区計画の区域内における建築物の制限に関する条例の一部を改正する件",
+      "number": "80",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1046750/1046753.html"
+    },
+    {
+      "name": "秋田市公衆浴場法施行条例の一部を改正する件",
+      "number": "79",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1046750/1046753.html"
+    },
+    {
+      "name": "秋田市指定通所支援の事業等の人員、設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "78",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1046750/1046753.html"
+    },
+    {
+      "name": "秋田市障害福祉サービス事業の設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "77",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1046750/1046753.html"
+    },
+    {
+      "name": "秋田市指定障害福祉サービスの事業等の人員、設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "76",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1046750/1046753.html"
+    },
+    {
+      "name": "秋田市後期高齢者医療に関する条例の一部を改正する件",
+      "number": "75",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1046750/1046753.html"
+    },
+    {
+      "name": "秋田市市税条例の一部を改正する件",
+      "number": "74",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1044890/1046750/1046753.html"
+    },
+    {
+      "name": "令和6年度秋田市一般会計補正予算(第10号)の件",
+      "number": "173",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "令和6年度秋田市一般会計補正予算(第9号)の件",
+      "number": "172",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "秋田市職員給与条例および秋田市一般職の任期付職員の採用等に関する条例の一部を改正する件",
+      "number": "168",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "令和6年度秋田市農業集落排水事業会計補正予算(第1号)の件",
+      "number": "167",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "令和6年度秋田市下水道事業会計補正予算(第2号)の件",
+      "number": "166",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "令和6年度秋田市水道事業会計補正予算(第1号)の件",
+      "number": "165",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "令和6年度秋田市後期高齢者医療事業会計補正予算(第1号)の件",
+      "number": "164",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "令和6年度秋田市介護保険事業会計補正予算(第2号)の件",
+      "number": "163",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "令和6年度秋田市母子父子寡婦福祉資金貸付事業会計補正予算(第1号)の件",
+      "number": "162",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "令和6年度秋田市国民健康保険事業会計補正予算(第1号)の件",
+      "number": "161",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "令和6年度秋田市学校給食費会計補正予算(第1号)の件",
+      "number": "160",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "令和6年度秋田市廃棄物発電会計補正予算(第1号)の件",
+      "number": "159",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "令和6年度秋田市大森山動物園会計補正予算(第1号)の件",
+      "number": "158",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "令和6年度秋田市公設地方卸売市場会計補正予算(第2号)の件",
+      "number": "157",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "令和6年度秋田市市営墓地会計補正予算(第1号)の件",
+      "number": "156",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "令和6年度秋田市土地区画整理会計補正予算(第1号)の件",
+      "number": "155",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "令和6年度秋田市一般会計補正予算(第8号)の件",
+      "number": "154",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "令和6年度秋田市一般会計補正予算(第7号)の件",
+      "number": "153",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "大型ロータリ除雪車を買い入れる件",
+      "number": "152",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "除雪グレーダを買い入れる件",
+      "number": "151",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "古川排水機場操作棟建築工事請負契約を締結する件",
+      "number": "150",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "明徳地区コミュニティセンター大規模改修建築工事請負契約を締結する件",
+      "number": "149",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "秋田市ポートタワーおよび秋田港振興センターの指定管理者を指定する件",
+      "number": "147",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "地方独立行政法人市立秋田総合病院定款の一部を変更する件",
+      "number": "146",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "公立大学法人秋田公立美術大学第3期中期目標を定める件",
+      "number": "145",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "秋田県市町村総合事務組合規約の一部変更についての協議に関する件",
+      "number": "144",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "令和6年度秋田市一般会計補正予算(第6号)に関する専決処分について承認を求める件",
+      "number": "143",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "秋田市立学校給食共同調理場設置条例の一部を改正する件",
+      "number": "142",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "秋田市空き家等の適正管理に関する条例の全部を改正する件",
+      "number": "140",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "秋田市児童館条例の一部を改正する件",
+      "number": "139",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "秋田市救護施設等の設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "137",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1044590/1044593.html"
+    },
+    {
+      "name": "令和5年度秋田市一般会計および特別会計歳入歳出決算認定の件",
+      "number": "136",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043912/1043915.html"
+    },
+    {
+      "name": "令和5年度秋田市農業集落排水事業会計決算認定の件",
+      "number": "134",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043912/1043915.html"
+    },
+    {
+      "name": "令和5年度秋田市下水道事業会計決算認定の件",
+      "number": "133",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043912/1043915.html"
+    },
+    {
+      "name": "令和5年度秋田市水道事業会計決算認定の件",
+      "number": "132",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043912/1043915.html"
+    },
+    {
+      "name": "令和6年度秋田市下水道事業会計補正予算(第1号)の件",
+      "number": "131",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043912/1043915.html"
+    },
+    {
+      "name": "令和6年度秋田市介護保険事業会計補正予算(第1号)の件",
+      "number": "130",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043912/1043915.html"
+    },
+    {
+      "name": "令和6年度秋田市一般会計補正予算(第5号)の件",
+      "number": "129",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043912/1043915.html"
+    },
+    {
+      "name": "令和6年度秋田市一般会計補正予算(第4号)の件",
+      "number": "128",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043912/1043915.html"
+    },
+    {
+      "name": "立木を売り払う件",
+      "number": "127",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043912/1043915.html"
+    },
+    {
+      "name": "消防通信指令システム等情報システム構築工事請負契約を締結する件",
+      "number": "126",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043912/1043915.html"
+    },
+    {
+      "name": "秋田市立日新小学校増改築建築工事請負契約の変更契約を締結する件",
+      "number": "125",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043912/1043915.html"
+    },
+    {
+      "name": "佐竹史料館建設機械設備工事請負契約の変更契約を締結する件",
+      "number": "124",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043912/1043915.html"
+    },
+    {
+      "name": "佐竹史料館建設電気設備工事請負契約の変更契約を締結する件",
+      "number": "123",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043912/1043915.html"
+    },
+    {
+      "name": "佐竹史料館建設建築工事請負契約の変更契約を締結する件",
+      "number": "122",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043912/1043915.html"
+    },
+    {
+      "name": "市有地斜面崩落事故に伴う移転に係る和解および損害賠償に関する件",
+      "number": "120",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043912/1043915.html"
+    },
+    {
+      "name": "秋田県後期高齢者医療広域連合規約の一部変更についての協議に関する件",
+      "number": "119",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043912/1043915.html"
+    },
+    {
+      "name": "秋田市立学校設置条例の一部を改正する件",
+      "number": "118",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043912/1043915.html"
+    },
+    {
+      "name": "秋田市地区計画の区域内における建築物の制限に関する条例の一部を改正する件",
+      "number": "117",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043912/1043915.html"
+    },
+    {
+      "name": "秋田市雨水貯留浸透施設および保全調整池の標識の設置に関する基準を定める条例を設定する件",
+      "number": "116",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043912/1043915.html"
+    },
+    {
+      "name": "秋田市国民健康保険条例の一部を改正する件",
+      "number": "115",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043912/1043915.html"
+    },
+    {
+      "name": "令和6年度秋田市公設地方卸売市場会計補正予算(第1号)の件",
+      "number": "113",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043114/1043117.html"
+    },
+    {
+      "name": "令和6年度秋田市一般会計補正予算(第3号)の件",
+      "number": "112",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043114/1043117.html"
+    },
+    {
+      "name": "令和6年度秋田市一般会計補正予算(第2号)の件",
+      "number": "111",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043114/1043117.html"
+    },
+    {
+      "name": "救急自動車を買い入れる件",
+      "number": "109",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043114/1043117.html"
+    },
+    {
+      "name": "消防ポンプ自動車を買い入れる件",
+      "number": "108",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043114/1043117.html"
+    },
+    {
+      "name": "小型動力ポンプ積載車を買い入れる件",
+      "number": "107",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043114/1043117.html"
+    },
+    {
+      "name": "厨房機器を買い入れる件",
+      "number": "106",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043114/1043117.html"
+    },
+    {
+      "name": "背面ロッカーほかを買い入れる件",
+      "number": "105",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043114/1043117.html"
+    },
+    {
+      "name": "リサイクルプラザ受入供給設備等改修工事請負契約を締結する件",
+      "number": "104",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043114/1043117.html"
+    },
+    {
+      "name": "旧秋田市文化会館解体工事請負契約を締結する件",
+      "number": "103",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043114/1043117.html"
+    },
+    {
+      "name": "市道路線を認定する件",
+      "number": "102",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043114/1043117.html"
+    },
+    {
+      "name": "市道路線を廃止する件",
+      "number": "101",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043114/1043117.html"
+    },
+    {
+      "name": "令和6年度秋田市一般会計補正予算(第1号)に関する専決処分について承認を求める件",
+      "number": "100",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043114/1043117.html"
+    },
+    {
+      "name": "秋田市国民健康保険税条例の一部を改正する専決処分について承認を求める件",
+      "number": "99",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043114/1043117.html"
+    },
+    {
+      "name": "秋田市過疎地域における固定資産税の課税免除に関する条例の一部を改正する専決処分について承認を求める件",
+      "number": "98",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043114/1043117.html"
+    },
+    {
+      "name": "秋田市市税条例の一部を改正する専決処分について承認を求める件",
+      "number": "97",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043114/1043117.html"
+    },
+    {
+      "name": "秋田市廃棄物の処理および再利用に関する条例の一部を改正する件",
+      "number": "96",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043114/1043117.html"
+    },
+    {
+      "name": "秋田市児童福祉施設の設備および運営に関する基準を定める条例等の一部を改正する件",
+      "number": "95",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043114/1043117.html"
+    },
+    {
+      "name": "秋田市地域包括支援センターにおける包括的支援事業の実施に係る人員等に関する基準を定める条例の一部を改正する件",
+      "number": "94",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043114/1043117.html"
+    },
+    {
+      "name": "秋田市職員給与条例の一部を改正する件",
+      "number": "90",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1043114/1043117.html"
+    },
+    {
+      "source": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/117/r0606gian.pdf",
+      "name": "令和6年度秋田市一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/117/r0606gian.pdf",
+      "name": "令和6年度秋田市一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/117/r0606gian.pdf",
+      "name": "令和6年度秋田市公設地方卸売市場会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/117/r0606gian.pdf",
+      "name": "秋田市職員給与条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/117/r0606gian.pdf",
+      "name": "秋田市市税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/117/r0606gian.pdf",
+      "name": "秋田市個人番号の利用に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/117/r0606gian.pdf",
+      "name": "秋田市認定こども園の認定の要件に関する条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/117/r0606gian.pdf",
+      "name": "秋田市国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/117/r0606gian.pdf",
+      "name": "令和6年度秋田市一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/117/r0606gian.pdf",
+      "name": "令和6年度秋田市の一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "name": "秋田市長穂積志秋田市職員給与条例の一部を改正する条例",
+      "number": "",
+      "source": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/117/r0606gian.pdf"
+    },
+    {
+      "name": "秋田市長穂積志秋田市市税条例の一部を改正する条例",
+      "number": "",
+      "source": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/117/r0606gian.pdf"
+    },
+    {
+      "name": "秋田市長穂積志秋田市個人番号の利用に関する条例の一部を改正する条例",
+      "number": "",
+      "source": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/117/r0606gian.pdf"
+    },
+    {
+      "name": "秋田市地域包括支援センターにおける包括的支援事業の実施に係る人員等に関する基準を定める条例の一部を改正する条例",
+      "number": "",
+      "source": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/117/r0606gian.pdf"
+    },
+    {
+      "name": "秋田市児童福祉施設の設備および運営に関する基準を定める条例の一部改正",
+      "number": "",
+      "source": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/117/r0606gian.pdf"
+    },
+    {
+      "name": "秋田市幼保連携型認定こども園の設備および運営に関する基準を定める条例の一部改正",
+      "number": "",
+      "source": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/117/r0606gian.pdf"
+    },
+    {
+      "name": "秋田市家庭的保育事業等の設備および運営に関する基準を定める条例の一部改正",
+      "number": "",
+      "source": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/117/r0606gian.pdf"
+    },
+    {
+      "name": "秋田市長穂積志秋田市廃棄物の処理および再利用に関する条例の一部を改正する条例",
+      "number": "",
+      "source": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/117/r0606gian.pdf"
+    },
+    {
+      "name": "秋田市長穂積志秋田市過疎地域における固定資産税の課税免除に関する条例の一部を改正する条例",
+      "number": "",
+      "source": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/117/r0606gian.pdf"
+    },
+    {
+      "name": "秋田市長穂積志秋田市国民健康保険税条例の一部を改正する条例",
+      "number": "",
+      "source": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/043/117/r0606gian.pdf"
+    },
+    {
+      "name": "秋田市市税条例の一部を改正する件",
+      "number": "89",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市総合環境センター溶融施設大規模改修工事請負契約の変更契約を締結する件",
+      "number": "88",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "奥羽本線秋田・土崎間302km630m付近こ道橋新設工事の施行に関する協定の変更協定を締結する件",
+      "number": "87",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市旭南地区コミュニティセンターの指定管理者を指定する件",
+      "number": "86",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市旭川地区コミュニティセンターの指定管理者を指定する件",
+      "number": "85",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市飯島地区コミュニティセンターの指定管理者を指定する件",
+      "number": "84",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市南部市民サービスセンターの指定管理者を指定する件",
+      "number": "83",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市西部市民サービスセンターの指定管理者を指定する件",
+      "number": "82",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "包括外部監査契約を締結する件",
+      "number": "81",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市雄和神ケ村辺地に係る総合整備計画を定める件",
+      "number": "80",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "地方独立行政法人市立秋田総合病院第3期中期計画を認可する件",
+      "number": "79",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市水道事業給水条例および秋田市小規模水道施設条例の一部を改正する件",
+      "number": "78",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市農業集落排水施設条例の一部を改正する件",
+      "number": "77",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市水道事業等の設置等に関する条例の一部を改正する件",
+      "number": "76",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市手数料条例の一部を改正する件",
+      "number": "75",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市営住宅条例の一部を改正する件",
+      "number": "74",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市建築物エネルギー消費性能適合性判定等手数料条例の一部を改正する件",
+      "number": "73",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市建築基準法関係手数料条例の一部を改正する件",
+      "number": "72",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市特定教育・保育施設および特定地域型保育事業の運営に関する基準を定める条例の一部を改正する件",
+      "number": "71",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市小児慢性特定疾病審査会条例の一部を改正する件",
+      "number": "70",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市民交流プラザ条例の一部を改正する件",
+      "number": "69",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市児童福祉施設の設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "68",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市指定障害児通所支援事業者の指定等の申請者に関する基準を定める条例の一部を改正する件",
+      "number": "67",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市指定通所支援の事業等の人員、設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "66",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市障害者支援施設の設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "65",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市障害福祉サービス事業の設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "64",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市指定障害者支援施設の人員、設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "63",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市指定障害福祉サービスの事業等の人員、設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "62",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市軽費老人ホームの設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "61",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市養護老人ホームの設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "60",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市特別養護老人ホームの設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "59",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市介護医療院の人員、施設および設備ならびに運営に関する基準を定める条例の一部を改正する件",
+      "number": "58",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市指定居宅介護支援等の事業の人員および運営に関する基準を定める条例の一部を改正する件",
+      "number": "57",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市指定介護予防支援等の事業の人員および運営ならびに指定介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準を定める条例の一部を改正する件",
+      "number": "56",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市指定地域密着型介護予防サービスの事業の人員、設備および運営ならびに指定地域密着型介護予防サービスに係る介護予防のための効果的な支援の方法に関する基準を定める条例の一部を改正する件",
+      "number": "55",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市指定地域密着型サービスの事業の人員、設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "54",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市介護老人保健施設の人員、施設および設備ならびに運営に関する基準を定める条例の一部を改正する件",
+      "number": "53",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市指定介護老人福祉施設の人員、設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "52",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市指定介護予防サービス等の事業の人員、設備および運営ならびに指定介護予防サービス等に係る介護予防のための効果的な支援の方法に関する基準を定める条例等の一部を改正する件",
+      "number": "51",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市指定居宅サービス等の事業の人員、設備および運営に関する基準を定める条例等の一部を改正する件",
+      "number": "50",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市介護保険条例の一部を改正する件",
+      "number": "49",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市無料低額宿泊所の設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "48",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市障がいのある人もない人も共に生きるまちづくり条例の一部を改正する件",
+      "number": "47",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市議員報酬、報酬等の額およびその支給方法に関する条例の一部を改正する件",
+      "number": "46",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市災害弔慰金の支給等に関する条例の一部を改正する件",
+      "number": "45",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市犯罪被害者等見舞金支給条例の一部を改正する件",
+      "number": "44",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市立千秋美術館条例の一部を改正する件",
+      "number": "43",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市個人番号の利用に関する条例の一部を改正する件",
+      "number": "42",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市特別会計条例の一部を改正する件",
+      "number": "41",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市職員の退職手当に関する条例の一部を改正する件",
+      "number": "40",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市会計年度任用職員の給与等に関する条例および秋田市公営企業職員の給与に関する条例の一部を改正する件",
+      "number": "39",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "教育長の給与、勤務時間その他の勤務条件および職務に専念する義務の特例に関する条例の一部を改正する件",
+      "number": "38",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "特別職の職員の給与に関する条例の一部を改正する件",
+      "number": "37",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "秋田市職員退職手当基金条例を設定する件",
+      "number": "36",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和5年度秋田市農業集落排水事業会計補正予算(第2号)の件",
+      "number": "35",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和5年度秋田市下水道事業会計補正予算(第2号)の件",
+      "number": "34",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和5年度秋田市水道事業会計補正予算(第3号)の件",
+      "number": "33",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和5年度秋田市後期高齢者医療事業会計補正予算(第2号)の件",
+      "number": "32",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和5年度秋田市介護保険事業会計補正予算(第3号)の件",
+      "number": "31",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和5年度秋田市国民健康保険事業会計補正予算(第2号)の件",
+      "number": "30",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和5年度秋田市病院事業債管理会計補正予算(第1号)の件",
+      "number": "29",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和5年度秋田市廃棄物発電会計補正予算(第2号)の件",
+      "number": "28",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和5年度秋田市大森山動物園会計補正予算(第2号)の件",
+      "number": "27",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和5年度秋田市中央卸売市場会計補正予算(第2号)の件",
+      "number": "26",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和5年度秋田市市営墓地会計補正予算(第3号)の件",
+      "number": "25",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和5年度秋田市市有林会計補正予算(第1号)の件",
+      "number": "24",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和5年度秋田市土地区画整理会計補正予算(第3号)の件",
+      "number": "23",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和5年度秋田市一般会計補正予算(第14号)の件",
+      "number": "22",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和5年度秋田市一般会計補正予算(第13号)の件",
+      "number": "21",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和6年度秋田市農業集落排水事業会計予算の件",
+      "number": "20",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和6年度秋田市下水道事業会計予算の件",
+      "number": "19",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和6年度秋田市水道事業会計予算の件",
+      "number": "18",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和6年度秋田市後期高齢者医療事業会計予算の件",
+      "number": "17",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和6年度秋田市介護保険事業会計予算の件",
+      "number": "16",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和6年度秋田市母子父子寡婦福祉資金貸付事業会計予算の件",
+      "number": "15",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和6年度秋田市国民健康保険事業会計予算の件",
+      "number": "14",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和6年度秋田市学校給食費会計予算の件",
+      "number": "13",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和6年度秋田市病院事業債管理会計予算の件",
+      "number": "12",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和6年度秋田市廃棄物発電会計予算の件",
+      "number": "11",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和6年度秋田市大森山動物園会計予算の件",
+      "number": "10",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和6年度秋田市公設地方卸売市場会計予算の件",
+      "number": "9",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和6年度秋田市市営墓地会計予算の件",
+      "number": "8",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和6年度秋田市市有林会計予算の件",
+      "number": "7",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和6年度秋田市土地区画整理会計予算の件",
+      "number": "6",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和6年度秋田市一般会計予算の件",
+      "number": "5",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1040803/1041382/1041385.html"
+    },
+    {
+      "name": "令和5年度秋田市一般会計補正予算(第10号)の件",
+      "number": "182",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市議員報酬、報酬等の額およびその支給方法に関する条例の一部を改正する件",
+      "number": "181",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市職員給与条例および秋田市一般職の任期付職員の採用等に関する条例の一部を改正する件",
+      "number": "178",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市国民健康保険税条例の一部を改正する件",
+      "number": "177",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "令和5年度秋田市農業集落排水事業会計補正予算(第1号)の件",
+      "number": "176",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "令和5年度秋田市下水道事業会計補正予算(第1号)の件",
+      "number": "175",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "令和5年度秋田市水道事業会計補正予算(第2号)の件",
+      "number": "174",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "令和5年度秋田市後期高齢者医療事業会計補正予算(第1号)の件",
+      "number": "173",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "令和5年度秋田市介護保険事業会計補正予算(第2号)の件",
+      "number": "172",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "令和5年度秋田市国民健康保険事業会計補正予算(第1号)の件",
+      "number": "171",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "令和5年度秋田市学校給食費会計補正予算(第2号)の件",
+      "number": "170",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "令和5年度秋田市廃棄物発電会計補正予算(第1号)の件",
+      "number": "169",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "令和5年度秋田市大森山動物園会計補正予算(第1号)の件",
+      "number": "168",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "令和5年度秋田市公設地方卸売市場会計補正予算(第2号)の件",
+      "number": "167",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "令和5年度秋田市市営墓地会計補正予算(第2号)の件",
+      "number": "166",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "令和5年度秋田市土地区画整理会計補正予算(第1号)の件",
+      "number": "165",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "令和5年度秋田市一般会計補正予算(第9号)の件",
+      "number": "164",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "令和5年度秋田市一般会計補正予算(第8号)の件",
+      "number": "163",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "救助資機材搭載型消防ポンプ自動車を買い入れる件",
+      "number": "162",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "除雪ドーザ(ローダ兼用)を買い入れる件",
+      "number": "161",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "小型除雪車を買い入れる件",
+      "number": "160",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "佐竹史料館建設展示工事請負契約を締結する件",
+      "number": "158",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "佐竹史料館建設機械設備工事請負契約を締結する件",
+      "number": "157",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "佐竹史料館建設電気設備工事請負契約を締結する件",
+      "number": "156",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "佐竹史料館建設建築工事請負契約を締結する件",
+      "number": "155",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "古川排水機場連絡道路橋梁整備工事(下部工)請負契約の変更契約を締結する件",
+      "number": "154",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市太平山スキー場および太平山リゾート公園の指定管理者を指定する件",
+      "number": "152",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市農山村地域活性化センターの指定管理者を指定する件",
+      "number": "151",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市リフレッシュガーデンの指定管理者を指定する件",
+      "number": "150",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市職業訓練センターの指定管理者を指定する件",
+      "number": "149",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市勤労者総合福祉センター等の指定管理者を指定する件",
+      "number": "148",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市文化創造館の指定管理者を指定する件",
+      "number": "147",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市雄和観光交流館等の指定管理者を指定する件",
+      "number": "146",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "地方独立行政法人市立秋田総合病院第3期中期目標を定める件",
+      "number": "145",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市個人番号の利用に関する条例の一部を改正する件",
+      "number": "144",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市公益的法人等への職員の派遣等に関する条例の一部を改正する件",
+      "number": "143",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市立学校使用料条例および秋田市太平山自然学習センター条例の一部を改正する件",
+      "number": "142",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市都市公園条例の一部を改正する件",
+      "number": "141",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市太平山スキー場条例の一部を改正する件",
+      "number": "140",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市市民農園条例等の一部を改正する件",
+      "number": "139",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市河辺総合福祉交流センター条例の一部を改正する件",
+      "number": "138",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市市民サービスセンター条例の一部を改正する件",
+      "number": "137",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市河辺岩見温泉交流センター条例の一部を改正する件",
+      "number": "136",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市如斯亭庭園条例の一部を改正する件",
+      "number": "135",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市立赤れんが郷土館条例の一部を改正する件",
+      "number": "134",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市立秋田城跡歴史資料館条例の一部を改正する件",
+      "number": "133",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市大森山動物園条例の一部を改正する件",
+      "number": "132",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市民交流プラザ条例の一部を改正する件",
+      "number": "131",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市スポーツ施設条例の一部を改正する件",
+      "number": "130",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "秋田市雄和ふるさと温泉供給施設条例等の一部を改正する件",
+      "number": "129",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1040519/1040522.html"
+    },
+    {
+      "name": "令和4年度秋田市一般会計および特別会計歳入歳出決算認定の件",
+      "number": "128",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "令和5年度秋田市市営墓地会計補正予算(第1号)の件",
+      "number": "127",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "令和5年度秋田市一般会計補正予算(第7号)の件",
+      "number": "126",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "令和4年度秋田市農業集落排水事業会計決算認定の件",
+      "number": "125",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "令和4年度秋田市下水道事業会計決算認定の件",
+      "number": "124",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "令和4年度秋田市水道事業会計決算認定の件",
+      "number": "123",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "令和5年度秋田市水道事業会計補正予算(第1号)の件",
+      "number": "122",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "令和5年度秋田市介護保険事業会計補正予算(第1号)の件",
+      "number": "121",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "令和5年度秋田市一般会計補正予算(第6号)の件",
+      "number": "120",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "古川排水機場機電設備整備工事請負契約を締結する件",
+      "number": "119",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "古川排水機場本体整備工事請負契約を締結する件",
+      "number": "118",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "河辺市民サービスセンター大規模改修機械設備工事請負契約を締結する件",
+      "number": "117",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "河辺市民サービスセンター大規模改修電気設備工事請負契約を締結する件",
+      "number": "116",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "河辺市民サービスセンター大規模改修建築工事請負契約を締結する件",
+      "number": "115",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "秋田市立日新小学校増改築建築工事請負契約の変更契約を締結する件",
+      "number": "114",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "字の区域を変更する件",
+      "number": "113",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "秋田市火災予防条例の一部を改正する件",
+      "number": "112",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "秋田市立学校設置条例の一部を改正する件",
+      "number": "111",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "秋田市公設地方卸売市場業務条例の一部を改正する件",
+      "number": "110",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "秋田市リフレッシュガーデン条例の一部を改正する件",
+      "number": "109",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "秋田市旅館業法施行条例の一部を改正する件",
+      "number": "107",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "秋田市手数料条例の一部を改正する件",
+      "number": "106",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "秋田市印鑑条例の一部を改正する件",
+      "number": "105",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "秋田市コミュニティセンター条例の一部を改正する件",
+      "number": "104",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "秋田市職員給与条例の一部を改正する件",
+      "number": "103",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1039748/1039751.html"
+    },
+    {
+      "name": "令和5年度秋田市公設地方卸売市場会計補正予算(第1号)の件",
+      "number": "100",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1038826/1038829.html"
+    },
+    {
+      "name": "令和5年度秋田市中央卸売市場会計補正予算(第1号)の件",
+      "number": "99",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1038826/1038829.html"
+    },
+    {
+      "name": "令和5年度秋田市一般会計補正予算(第3号)の件",
+      "number": "98",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1038826/1038829.html"
+    },
+    {
+      "name": "救急自動車を買い入れる件",
+      "number": "97",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1038826/1038829.html"
+    },
+    {
+      "name": "小型動力ポンプ積載車を買い入れる件",
+      "number": "96",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1038826/1038829.html"
+    },
+    {
+      "name": "寺内・将軍野統合出張所(仮称)新築建築工事請負契約を締結する件",
+      "number": "95",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1038826/1038829.html"
+    },
+    {
+      "name": "秋田市立外旭川中学校屋内運動場大規模改造建築工事請負契約を締結する件",
+      "number": "94",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1038826/1038829.html"
+    },
+    {
+      "name": "千秋公園整備事業大手門の堀遊歩道整備工事請負契約を締結する件",
+      "number": "93",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1038826/1038829.html"
+    },
+    {
+      "name": "都市計画道路泉外旭川線道路築造に伴う附帯工事請負契約の変更契約を締結する件",
+      "number": "92",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1038826/1038829.html"
+    },
+    {
+      "name": "秋田市臨時診療所条例を廃止する件",
+      "number": "88",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1038826/1038829.html"
+    },
+    {
+      "name": "秋田市介護保険条例の一部を改正する件",
+      "number": "87",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1038826/1038829.html"
+    },
+    {
+      "name": "秋田市指定通所支援の事業等の人員、設備および運営に関する基準を定める条例等の一部を改正する件",
+      "number": "86",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1038826/1038829.html"
+    },
+    {
+      "name": "秋田市指定障害福祉サービスの事業等の人員、設備および運営に関する基準を定める条例等の一部を改正する件",
+      "number": "85",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1038826/1038829.html"
+    },
+    {
+      "name": "秋田市市税条例の一部を改正する件",
+      "number": "83",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1038826/1038829.html"
+    },
+    {
+      "name": "令和5年度秋田市一般会計補正予算(第1号)の件",
+      "number": "78",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和4年度秋田市一般会計補正予算(第11号)の件",
+      "number": "77",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "土地を買い入れる件",
+      "number": "74",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "除雪グレーダを買い入れる件",
+      "number": "73",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市立日新小学校増改築機械設備工事請負契約を締結する件",
+      "number": "72",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市立日新小学校増改築電気設備工事請負契約を締結する件",
+      "number": "71",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市立日新小学校増改築建築工事請負契約を締結する件",
+      "number": "70",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "市道路線を認定する件",
+      "number": "69",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市八橋地区コミュニティセンターの指定管理者を指定する件",
+      "number": "68",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市泉地区コミュニティセンターの指定管理者を指定する件",
+      "number": "67",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市下北手地区コミュニティセンターの指定管理者を指定する件",
+      "number": "66",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市太平地区コミュニティセンターの指定管理者を指定する件",
+      "number": "65",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市明徳地区コミュニティセンターの指定管理者を指定する件",
+      "number": "64",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市大住地区コミュニティセンターの指定管理者を指定する件",
+      "number": "63",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市土崎みなと歴史伝承館の指定管理者を指定する件",
+      "number": "62",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市飯島南地区コミュニティセンターの指定管理者を指定する件",
+      "number": "61",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市下新城地区コミュニティセンターの指定管理者を指定する件",
+      "number": "60",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市港北地区コミュニティセンターの指定管理者を指定する件",
+      "number": "59",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市下浜地区コミュニティセンターの指定管理者を指定する件",
+      "number": "58",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市浜田地区コミュニティセンターの指定管理者を指定する件",
+      "number": "57",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市勝平地区コミュニティセンターの指定管理者を指定する件",
+      "number": "56",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市外旭川地区コミュニティセンターの指定管理者を指定する件",
+      "number": "55",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "包括外部監査契約を締結する件",
+      "number": "54",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "地方独立行政法人市立秋田総合病院第2期中期計画の一部の変更を認可する件",
+      "number": "53",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "公立大学法人秋田公立美術大学が徴収する料金の上限の変更を認可する件",
+      "number": "52",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和4年度秋田市一般会計補正予算(第9号)に関する専決処分について承認を求める件",
+      "number": "51",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市農業集落排水施設条例の一部を改正する件",
+      "number": "50",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市水道事業等の設置等に関する条例の一部を改正する件",
+      "number": "49",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市立学校給食共同調理場設置条例の一部を改正する件",
+      "number": "48",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市低炭素建築物新築等計画認定等手数料条例の一部を改正する件",
+      "number": "47",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市建築物エネルギー消費性能適合性判定等手数料条例の一部を改正する件",
+      "number": "46",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市建築基準法関係手数料条例の一部を改正する件",
+      "number": "45",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市道路占用等に関する条例の一部を改正する件",
+      "number": "44",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市家庭的保育事業等の設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "43",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市幼保連携型認定こども園の設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "42",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市認定こども園の認定の要件に関する条例の一部を改正する件",
+      "number": "41",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市特定教育・保育施設および特定地域型保育事業の運営に関する基準を定める条例の一部を改正する件",
+      "number": "40",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市児童福祉施設の設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "39",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市放課後児童健全育成事業の設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "38",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市指定通所支援の事業等の人員、設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "37",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市社会福祉審議会条例等の一部を改正する件",
+      "number": "36",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市国民健康保険条例の一部を改正する件",
+      "number": "35",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市立千秋美術館条例および秋田市旅館業法施行条例の一部を改正する件",
+      "number": "34",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "教育長の給与、勤務時間その他の勤務条件および職務に専念する義務の特例に関する条例の一部を改正する件",
+      "number": "33",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "特別職の職員の給与に関する条例の一部を改正する件",
+      "number": "32",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市情報公開・個人情報保護審査会条例の一部を改正する条例の一部を改正する件",
+      "number": "31",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和4年度秋田市農業集落排水事業会計補正予算(第2号)の件",
+      "number": "30",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和4年度秋田市下水道事業会計補正予算(第2号)の件",
+      "number": "29",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和4年度秋田市水道事業会計補正予算(第2号)の件",
+      "number": "28",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和4年度秋田市後期高齢者医療事業会計補正予算(第1号)の件",
+      "number": "27",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和4年度秋田市介護保険事業会計補正予算(第3号)の件",
+      "number": "26",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和4年度秋田市国民健康保険事業会計補正予算(第2号)の件",
+      "number": "25",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和4年度秋田市学校給食費会計補正予算(第3号)の件",
+      "number": "24",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和4年度秋田市病院事業債管理会計補正予算(第1号)の件",
+      "number": "23",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和4年度秋田市廃棄物発電会計補正予算(第2号)の件",
+      "number": "22",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和4年度秋田市市営墓地会計補正予算(第2号)の件",
+      "number": "21",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和4年度秋田市市有林会計補正予算(第1号)の件",
+      "number": "20",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和4年度秋田市土地区画整理会計補正予算(第3号)の件",
+      "number": "19",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和4年度秋田市一般会計補正予算(第10号)の件",
+      "number": "18",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和5年度秋田市農業集落排水事業会計予算の件",
+      "number": "17",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和5年度秋田市下水道事業会計予算の件",
+      "number": "16",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和5年度秋田市水道事業会計予算の件",
+      "number": "15",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和5年度秋田市後期高齢者医療事業会計予算の件",
+      "number": "14",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和5年度秋田市介護保険事業会計予算の件",
+      "number": "13",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和5年度秋田市母子父子寡婦福祉資金貸付事業会計予算の件",
+      "number": "12",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和5年度秋田市国民健康保険事業会計予算の件",
+      "number": "11",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和5年度秋田市学校給食費会計予算の件",
+      "number": "10",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和5年度秋田市病院事業債管理会計予算の件",
+      "number": "9",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和5年度秋田市廃棄物発電会計予算の件",
+      "number": "8",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和5年度秋田市大森山動物園会計予算の件",
+      "number": "7",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和5年度秋田市公設地方卸売市場会計予算の件",
+      "number": "6",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和5年度秋田市中央卸売市場会計予算の件",
+      "number": "5",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和5年度秋田市市営墓地会計予算の件",
+      "number": "4",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和5年度秋田市市有林会計予算の件",
+      "number": "3",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和5年度秋田市土地区画整理会計予算の件",
+      "number": "2",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "令和5年度秋田市一般会計予算の件",
+      "number": "1",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1036226/1037105/1037108.html"
+    },
+    {
+      "name": "秋田市議員報酬、報酬等の額およびその支給方法に関する条例の一部を改正する件",
+      "number": "152",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "秋田市職員給与条例および秋田市一般職の任期付職員の採用等に関する条例の一部を改正する件",
+      "number": "149",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "令和4年度秋田市農業集落排水事業会計補正予算(第1号)の件",
+      "number": "148",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "令和4年度秋田市下水道事業会計補正予算(第1号)の件",
+      "number": "147",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "令和4年度秋田市水道事業会計補正予算(第1号)の件",
+      "number": "146",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "令和4年度秋田市介護保険事業会計補正予算(第2号)の件",
+      "number": "145",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "令和4年度秋田市国民健康保険事業会計補正予算(第1号)の件",
+      "number": "144",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "令和4年度秋田市学校給食費会計補正予算(第2号)の件",
+      "number": "143",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "令和4年度秋田市廃棄物発電会計補正予算(第1号)の件",
+      "number": "142",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "令和4年度秋田市大森山動物園会計補正予算(第1号)の件",
+      "number": "141",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "令和4年度秋田市公設地方卸売市場会計補正予算(第2号)の件",
+      "number": "140",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "令和4年度秋田市中央卸売市場会計補正予算(第3号)の件",
+      "number": "139",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "令和4年度秋田市市営墓地会計補正予算(第1号)の件",
+      "number": "138",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "令和4年度秋田市土地区画整理会計補正予算(第2号)の件",
+      "number": "137",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "令和4年度秋田市一般会計補正予算(第8号)の件",
+      "number": "136",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "小型除雪車を買い入れる件",
+      "number": "135",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "秋田市老人いこいの家の指定管理者を指定する件",
+      "number": "133",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "秋田県および秋田市における生活排水処理事業の運営に係る連携協約の締結についての協議に関する件",
+      "number": "132",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "秋田市議会議員および秋田市長の選挙における選挙運動の公営に関する条例の一部を改正する件",
+      "number": "131",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "秋田市児童館条例の一部を改正する件",
+      "number": "130",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "秋田市職員定数条例の一部を改正する件",
+      "number": "129",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "秋田市職員の降給の事由に関する条例を設定する件",
+      "number": "127",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "秋田市職員給与条例等の一部を改正する件",
+      "number": "126",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "外国の地方公共団体の機関等に派遣される職員の処遇等に関する条例等の一部を改正する件",
+      "number": "125",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "秋田市職員の定年等に関する条例の一部を改正する件",
+      "number": "124",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "秋田市公文書管理条例の一部を改正する件",
+      "number": "123",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "秋田市情報公開・個人情報保護審査会条例の一部を改正する件",
+      "number": "122",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "秋田市個人情報の保護に関する法律施行条例を設定する件",
+      "number": "121",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1036218/1036221.html"
+    },
+    {
+      "name": "令和4年度秋田市一般会計補正予算(第7号)の件",
+      "number": "120",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1035600/1035603.html"
+    },
+    {
+      "name": "令和3年度秋田市一般会計および特別会計歳入歳出決算認定の件",
+      "number": "119",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1035600/1035603.html"
+    },
+    {
+      "name": "令和4年度秋田市一般会計補正予算(第6号)の件",
+      "number": "118",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1035600/1035603.html"
+    },
+    {
+      "name": "令和3年度秋田市農業集落排水事業会計決算認定の件",
+      "number": "116",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1035600/1035603.html"
+    },
+    {
+      "name": "令和3年度秋田市下水道事業会計決算認定の件",
+      "number": "115",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1035600/1035603.html"
+    },
+    {
+      "name": "令和3年度秋田市水道事業会計決算認定の件",
+      "number": "114",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1035600/1035603.html"
+    },
+    {
+      "name": "令和4年度秋田市学校給食費会計補正予算(第1号)の件",
+      "number": "113",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1035600/1035603.html"
+    },
+    {
+      "name": "令和4年度秋田市中央卸売市場会計補正予算(第2号)の件",
+      "number": "112",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1035600/1035603.html"
+    },
+    {
+      "name": "立木を売り払う件",
+      "number": "110",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1035600/1035603.html"
+    },
+    {
+      "name": "秋田市LED防犯灯交換および修繕業務委託契約を締結する件",
+      "number": "109",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1035600/1035603.html"
+    },
+    {
+      "name": "上北手地区コミュニティセンター改築工事請負契約を締結する件",
+      "number": "108",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1035600/1035603.html"
+    },
+    {
+      "name": "市道路線を認定する件",
+      "number": "107",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1035600/1035603.html"
+    },
+    {
+      "name": "市道路線を廃止する件",
+      "number": "106",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1035600/1035603.html"
+    },
+    {
+      "name": "秋田市旧松倉家住宅の指定管理者を指定する件",
+      "number": "105",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1035600/1035603.html"
+    },
+    {
+      "name": "字の区域を変更する件",
+      "number": "104",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1035600/1035603.html"
+    },
+    {
+      "name": "秋田市立学校設置条例の一部を改正する件",
+      "number": "103",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1035600/1035603.html"
+    },
+    {
+      "name": "秋田市建築基準法関係手数料条例の一部を改正する件",
+      "number": "102",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1035600/1035603.html"
+    },
+    {
+      "name": "秋田市特別用途地区内における建築物の制限に関する条例の一部を改正する件",
+      "number": "101",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1035600/1035603.html"
+    },
+    {
+      "name": "秋田市職員の退職手当に関する条例の一部を改正する件",
+      "number": "100",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1035600/1035603.html"
+    },
+    {
+      "name": "秋田市職員の育児休業等に関する条例の一部を改正する件",
+      "number": "99",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1035600/1035603.html"
+    },
+    {
+      "name": "令和4年度秋田市一般会計補正予算(第3号)の件",
+      "number": "98",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "令和4年度秋田市介護保険事業会計補正予算(第1号)の件",
+      "number": "97",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "令和4年度秋田市公設地方卸売市場会計補正予算(第1号)の件",
+      "number": "96",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "令和4年度秋田市中央卸売市場会計補正予算(第1号)の件",
+      "number": "95",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "令和4年度秋田市土地区画整理会計補正予算(第1号)の件",
+      "number": "94",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "令和4年度秋田市一般会計補正予算(第2号)の件",
+      "number": "93",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "令和4年度秋田市一般会計補正予算(第1号)の件",
+      "number": "92",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "土地を売り払う件",
+      "number": "91",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "救急自動車を買い入れる件",
+      "number": "90",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "救助資機材搭載型消防ポンプ自動車を買い入れる件",
+      "number": "89",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "資機材搬送車を買い入れる件",
+      "number": "88",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "塵芥車を買い入れる件",
+      "number": "87",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "凍結抑制剤散布車を買い入れる件",
+      "number": "86",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "大型ロータリ除雪車を買い入れる件",
+      "number": "85",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "除雪グレーダを買い入れる件",
+      "number": "84",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "壁面展示ケースを買い入れる件",
+      "number": "83",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "秋田市立旭川小学校管理・普通教室棟大規模改造建築工事請負契約を締結する件",
+      "number": "82",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "都市計画道路泉外旭川線道路築造に伴う附帯工事請負契約を締結する件",
+      "number": "81",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "秋田市立千秋美術館改修工事請負契約を締結する件",
+      "number": "80",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "秋田市総合環境センター溶融施設大規模改修工事請負契約の変更契約を締結する件",
+      "number": "79",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "公有水面埋立に関する意見を提出する件",
+      "number": "78",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "地方独立行政法人市立秋田総合病院第2期中期計画の一部の変更を認可する件",
+      "number": "77",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "秋田市国民健康保険税条例の一部を改正する専決処分について承認を求める件",
+      "number": "76",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "秋田市市税条例の一部を改正する専決処分について承認を求める件",
+      "number": "75",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "秋田市特定公共賃貸住宅条例の一部を改正する件",
+      "number": "74",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "秋田市長期優良住宅建築等計画認定等手数料条例の一部を改正する件",
+      "number": "73",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "秋田市災害危険区域に関する条例の一部を改正する件",
+      "number": "72",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "秋田市個人番号の利用に関する条例の一部を改正する件",
+      "number": "71",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "秋田市介護保険条例の一部を改正する件",
+      "number": "70",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "秋田市国民健康保険税条例の一部を改正する件",
+      "number": "69",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "秋田市旧松倉家住宅条例を設定する件",
+      "number": "68",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "秋田市過疎地域における固定資産税の課税免除に関する条例の一部を改正する件",
+      "number": "67",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "秋田市市税条例等の一部を改正する件",
+      "number": "66",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1034759/1034762.html"
+    },
+    {
+      "name": "令和3年度秋田市一般会計補正予算(第19号)の件",
+      "number": "64",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "泉地区コミュニティセンター大規模改修工事請負契約を締結する件",
+      "number": "59",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "県・市連携文化施設整備事業に係る建築等工事施行協定の変更協定を締結する件",
+      "number": "58",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "秋田市御所野交流センターの指定管理者を指定する件",
+      "number": "56",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "秋田市川尻地区コミュニティセンターの指定管理者を指定する件",
+      "number": "55",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "秋田市保戸野地区コミュニティセンターの指定管理者を指定する件",
+      "number": "54",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "秋田市東地区コミュニティセンターの指定管理者を指定する件",
+      "number": "53",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "秋田市雄和左手子交流センターの指定管理者を指定する件",
+      "number": "52",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "秋田市将軍野地区コミュニティセンターの指定管理者を指定する件",
+      "number": "51",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "包括外部監査契約を締結する件",
+      "number": "50",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "秋田市雄和中の沢、平尾鳥辺地に係る総合整備計画を定める件",
+      "number": "49",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "地方独立行政法人市立秋田総合病院第2期中期目標の一部を変更する件",
+      "number": "48",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和3年度秋田市一般会計補正予算(第16号)に関する専決処分について承認を求める件",
+      "number": "47",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "秋田市農業集落排水施設条例の一部を改正する件",
+      "number": "46",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "秋田市水道事業等の設置等に関する条例の一部を改正する件",
+      "number": "45",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "秋田市消防団員の報酬及び費用弁償額並びにその支給方法条例の一部を改正する件",
+      "number": "44",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "秋田市宅地開発に関する条例の一部を改正する件",
+      "number": "43",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "秋田市特定教育・保育施設および特定地域型保育事業の運営に関する基準を定める条例の一部を改正する件",
+      "number": "42",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "秋田市児童福祉施設の設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "41",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "秋田市指定通所支援の事業等の人員、設備および運営に関する基準を定める条例の一部を改正する件",
+      "number": "40",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "秋田市指定障害者支援施設の人員、設備および運営に関する基準を定める条例の一部を改正する条例の一部を改正する件",
+      "number": "39",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "秋田市文化会館条例を廃止する件",
+      "number": "37",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "教育長の給与、勤務時間その他の勤務条件および職務に専念する義務の特例に関する条例の一部を改正する件",
+      "number": "36",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "特別職の職員の給与に関する条例の一部を改正する件",
+      "number": "35",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "秋田市個人情報保護条例の一部を改正する件",
+      "number": "34",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和3年度秋田市農業集落排水事業会計補正予算(第2号)の件",
+      "number": "33",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和3年度秋田市下水道事業会計補正予算(第2号)の件",
+      "number": "32",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和3年度秋田市水道事業会計補正予算(第3号)の件",
+      "number": "31",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和3年度秋田市後期高齢者医療事業会計補正予算(第1号)の件",
+      "number": "30",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和3年度秋田市介護保険事業会計補正予算(第3号)の件",
+      "number": "29",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和3年度秋田市母子父子寡婦福祉資金貸付事業会計補正予算(第1号)の件",
+      "number": "28",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和3年度秋田市国民健康保険事業会計補正予算(第2号)の件",
+      "number": "27",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和3年度秋田市病院事業債管理会計補正予算(第1号)の件",
+      "number": "26",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和3年度秋田市廃棄物発電会計補正予算(第2号)の件",
+      "number": "25",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和3年度秋田市大森山動物園会計補正予算(第2号)の件",
+      "number": "24",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和3年度秋田市市営墓地会計補正予算(第2号)の件",
+      "number": "23",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和3年度秋田市市有林会計補正予算(第1号)の件",
+      "number": "22",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和3年度秋田市土地区画整理会計補正予算(第2号)の件",
+      "number": "21",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和4年度秋田市農業集落排水事業会計予算の件",
+      "number": "19",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和4年度秋田市下水道事業会計予算の件",
+      "number": "18",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和4年度秋田市水道事業会計予算の件",
+      "number": "17",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和4年度秋田市後期高齢者医療事業会計予算の件",
+      "number": "16",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和4年度秋田市介護保険事業会計予算の件",
+      "number": "15",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和4年度秋田市母子父子寡婦福祉資金貸付事業会計予算の件",
+      "number": "14",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和4年度秋田市国民健康保険事業会計予算の件",
+      "number": "13",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和4年度秋田市学校給食費会計予算の件",
+      "number": "12",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和4年度秋田市病院事業債管理会計予算の件",
+      "number": "11",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和4年度秋田市廃棄物発電会計予算の件",
+      "number": "10",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和4年度秋田市大森山動物園会計予算の件",
+      "number": "9",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和4年度秋田市公設地方卸売市場会計予算の件",
+      "number": "8",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和4年度秋田市中央卸売市場会計予算の件",
+      "number": "7",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和4年度秋田市市営墓地会計予算の件",
+      "number": "6",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和4年度秋田市市有林会計予算の件",
+      "number": "5",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和4年度秋田市土地区画整理会計予算の件",
+      "number": "4",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    },
+    {
+      "name": "令和4年度秋田市一般会計予算の件",
+      "number": "3",
+      "source": "https://www.city.akita.lg.jp/shigikai/nittei/1032845/1033221/1033224.html"
+    }
+  ]
+}

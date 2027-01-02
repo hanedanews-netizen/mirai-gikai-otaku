@@ -1,0 +1,1271 @@
+{
+  "code": "29442",
+  "name": "大淀町",
+  "url": "https://www.town.oyodo.lg.jp/soshiki/3-0-0-0-0_1.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "第4回定例会(令和8年12月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000002070.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "第3回定例会(令和8年9月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000002020.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "第2回定例会(令和8年6月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001991.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "第1回定例会(令和8年3月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001836.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "第1回臨時会(令和8年1月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001798.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 10
+    },
+    {
+      "year": 2025,
+      "title": "第4回定例会(令和7年12月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001789.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "第4回臨時会(令和7年10月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001765.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 100
+    },
+    {
+      "year": 2025,
+      "title": "第3回定例会(令和7年9月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001757.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "第3回臨時会(令和7年8月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001745.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 80
+    },
+    {
+      "year": 2025,
+      "title": "第2回定例会(令和7年6月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001731.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "第1回定例会(令和7年3月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001704.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "第1回臨時会(令和7年2月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001693.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2024,
+      "title": "第4回定例会(令和6年12月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001683.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "第3回定例会(令和6年9月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001658.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "第2回臨時会(令和6年7月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001626.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 70
+    },
+    {
+      "year": 2024,
+      "title": "第2回定例会(令和6年6月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001619.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "第1回定例会(令和6年3月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001591.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "第4回定例会(令和5年12月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001551.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "第3回定例会(令和5年9月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001516.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "第2回定例会(令和5年6月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001495.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "第1回臨時会(令和5年5月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001487.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 50
+    },
+    {
+      "year": 2023,
+      "title": "第1回定例会(令和5年3月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001466.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "第4回定例会(令和4年12月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001409.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "第2回臨時会(令和4年10月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001392.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 100
+    },
+    {
+      "year": 2022,
+      "title": "第3回定例会(令和4年9月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001375.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "第2回定例会(令和4年6月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001334.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "第1回臨時会(令和4年5月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001320.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 50
+    },
+    {
+      "year": 2022,
+      "title": "第1回定例会(令和4年3月)議会だより|大淀町役場",
+      "url": "https://www.town.oyodo.lg.jp/0000001294.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "大淀町議会の個人情報の保護に関する条例の一部を改正する条例",
+      "number": "議第46号",
+      "source": "https://www.town.oyodo.lg.jp/0000002070.html"
+    },
+    {
+      "name": "大淀町議会の議員の定数を定める条例の一部を改正する条例",
+      "number": "議第45号",
+      "source": "https://www.town.oyodo.lg.jp/0000002070.html"
+    },
+    {
+      "name": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
+      "number": "議第44号",
+      "source": "https://www.town.oyodo.lg.jp/0000002070.html"
+    },
+    {
+      "name": "令和8年度大淀町国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議第43号",
+      "source": "https://www.town.oyodo.lg.jp/0000002070.html"
+    },
+    {
+      "name": "令和8年度大淀町一般会計補正予算(第3号)",
+      "number": "議第42号",
+      "source": "https://www.town.oyodo.lg.jp/0000002070.html"
+    },
+    {
+      "name": "大淀町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議第41号",
+      "source": "https://www.town.oyodo.lg.jp/0000002070.html"
+    },
+    {
+      "name": "一般職の職員の給与に関する条例等の一部を改正する条例",
+      "number": "議第40号",
+      "source": "https://www.town.oyodo.lg.jp/0000002070.html"
+    },
+    {
+      "name": "大淀町議会議員の議員報酬等に関する条例の一部を改正する条例",
+      "number": "議第39号",
+      "source": "https://www.town.oyodo.lg.jp/0000002070.html"
+    },
+    {
+      "name": "大淀町人権及び多様性を尊重しともに支え合うまちづくり条例",
+      "number": "議第38号",
+      "source": "https://www.town.oyodo.lg.jp/0000002070.html"
+    },
+    {
+      "name": "南和広域衛生組合の解散に伴う財産処分について",
+      "number": "議第36号",
+      "source": "https://www.town.oyodo.lg.jp/0000002020.html"
+    },
+    {
+      "name": "南和広域衛生組合の解散について",
+      "number": "議第35号",
+      "source": "https://www.town.oyodo.lg.jp/0000002020.html"
+    },
+    {
+      "name": "令和8年度大淀町介護保険特別会計補正予算(第1号)",
+      "number": "議第34号",
+      "source": "https://www.town.oyodo.lg.jp/0000002020.html"
+    },
+    {
+      "name": "令和8年度大淀町一般会計補正予算(第2号)",
+      "number": "議第33号",
+      "source": "https://www.town.oyodo.lg.jp/0000002020.html"
+    },
+    {
+      "name": "大淀町健康づくりセンター条例の一部を改正する条例",
+      "number": "議第32号",
+      "source": "https://www.town.oyodo.lg.jp/0000002020.html"
+    },
+    {
+      "name": "大淀町子ども医療費助成条例等の一部を改正する条例",
+      "number": "議第31号",
+      "source": "https://www.town.oyodo.lg.jp/0000002020.html"
+    },
+    {
+      "name": "大淀町税条例の一部を改正する条例",
+      "number": "議第30号",
+      "source": "https://www.town.oyodo.lg.jp/0000002020.html"
+    },
+    {
+      "name": "大淀町公の施設に係る指定管理者の指定手続等に関する条例",
+      "number": "議第29号",
+      "source": "https://www.town.oyodo.lg.jp/0000002020.html"
+    },
+    {
+      "name": "南和広域衛生組合規約の変更について",
+      "number": "議第28号",
+      "source": "https://www.town.oyodo.lg.jp/0000001991.html"
+    },
+    {
+      "name": "令和8年度大淀町一般会計補正予算(第1号)",
+      "number": "議第23号",
+      "source": "https://www.town.oyodo.lg.jp/0000001991.html"
+    },
+    {
+      "name": "大淀町消防団員等公務災害補償条例の一部を改正する条例",
+      "number": "議第22号",
+      "source": "https://www.town.oyodo.lg.jp/0000001991.html"
+    },
+    {
+      "name": "令和8年度大淀町下水道事業会計予算",
+      "number": "議第20号",
+      "source": "https://www.town.oyodo.lg.jp/0000001836.html"
+    },
+    {
+      "name": "令和8年度大淀町病院事業清算特別会計予算",
+      "number": "議第19号",
+      "source": "https://www.town.oyodo.lg.jp/0000001836.html"
+    },
+    {
+      "name": "令和8年度大淀町公園墓地事業特別会計予算",
+      "number": "議第18号",
+      "source": "https://www.town.oyodo.lg.jp/0000001836.html"
+    },
+    {
+      "name": "令和8年度大淀町介護保険特別会計予算",
+      "number": "議第17号",
+      "source": "https://www.town.oyodo.lg.jp/0000001836.html"
+    },
+    {
+      "name": "令和8年度大淀町後期高齢者医療特別会計予算",
+      "number": "議第16号",
+      "source": "https://www.town.oyodo.lg.jp/0000001836.html"
+    },
+    {
+      "name": "令和8年度大淀町国民健康保険事業特別会計予算",
+      "number": "議第15号",
+      "source": "https://www.town.oyodo.lg.jp/0000001836.html"
+    },
+    {
+      "name": "令和8年度大淀町住宅改修資金等貸付金特別会計予算",
+      "number": "議第14号",
+      "source": "https://www.town.oyodo.lg.jp/0000001836.html"
+    },
+    {
+      "name": "令和8年度大淀町一般会計予算",
+      "number": "議第13号",
+      "source": "https://www.town.oyodo.lg.jp/0000001836.html"
+    },
+    {
+      "name": "令和7年度大淀町下水道事業会計補正予算(第1号)",
+      "number": "議第12号",
+      "source": "https://www.town.oyodo.lg.jp/0000001836.html"
+    },
+    {
+      "name": "令和7年度大淀町国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議第11号",
+      "source": "https://www.town.oyodo.lg.jp/0000001836.html"
+    },
+    {
+      "name": "令和7年度大淀町一般会計補正予算(第9号)",
+      "number": "議第10号",
+      "source": "https://www.town.oyodo.lg.jp/0000001836.html"
+    },
+    {
+      "name": "大淀町火入れに関する条例の一部を改正する条例",
+      "number": "議第9号",
+      "source": "https://www.town.oyodo.lg.jp/0000001836.html"
+    },
+    {
+      "name": "大淀町介護保険条例の一部を改正する条例",
+      "number": "議第8号",
+      "source": "https://www.town.oyodo.lg.jp/0000001836.html"
+    },
+    {
+      "name": "大淀町国民健康保険税条例の一部を改正する条例",
+      "number": "議第7号",
+      "source": "https://www.town.oyodo.lg.jp/0000001836.html"
+    },
+    {
+      "name": "大淀町消防団員等公務災害補償条例の一部を改正する条例",
+      "number": "議第6号",
+      "source": "https://www.town.oyodo.lg.jp/0000001836.html"
+    },
+    {
+      "name": "一般職の職員の給与に関する条例の一部を改正する条例",
+      "number": "議第5号",
+      "source": "https://www.town.oyodo.lg.jp/0000001836.html"
+    },
+    {
+      "name": "令和7年度大淀町一般会計補正予算(第6号)",
+      "number": "議第2号",
+      "source": "https://www.town.oyodo.lg.jp/0000001798.html"
+    },
+    {
+      "name": "大淀町の特別職の職員で常勤のものの給与及び旅費に関する条例及び大淀町議会議員の議員報酬等に関する条例の一部を改正する条例",
+      "number": "議第1号",
+      "source": "https://www.town.oyodo.lg.jp/0000001798.html"
+    },
+    {
+      "name": "大淀町道路線の廃止及び認定について",
+      "number": "議第46号",
+      "source": "https://www.town.oyodo.lg.jp/0000001789.html"
+    },
+    {
+      "name": "令和7年度大淀町一般会計補正予算(第5号)",
+      "number": "議第45号",
+      "source": "https://www.town.oyodo.lg.jp/0000001789.html"
+    },
+    {
+      "name": "一般職の職員の給与に関する条例の一部を改正する条例",
+      "number": "議第44号",
+      "source": "https://www.town.oyodo.lg.jp/0000001789.html"
+    },
+    {
+      "name": "大淀町議会議員及び大淀町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
+      "number": "議第43号",
+      "source": "https://www.town.oyodo.lg.jp/0000001789.html"
+    },
+    {
+      "name": "大淀町乳児等通園支援事業の設備及び運営に関する基準を定める条例",
+      "number": "議第42号",
+      "source": "https://www.town.oyodo.lg.jp/0000001789.html"
+    },
+    {
+      "name": "審議会等の附属機関における委員の構成の適正化を図るための関係条例の整備に関する条例",
+      "number": "議第41号",
+      "source": "https://www.town.oyodo.lg.jp/0000001789.html"
+    },
+    {
+      "name": "訴えの提起について",
+      "number": "議第40号",
+      "source": "https://www.town.oyodo.lg.jp/0000001765.html"
+    },
+    {
+      "name": "動産の買入れに係る財産の取得について",
+      "number": "議第39号",
+      "source": "https://www.town.oyodo.lg.jp/0000001757.html"
+    },
+    {
+      "name": "令和7年度大淀町介護保険特別会計補正予算(第1号)",
+      "number": "議第38号",
+      "source": "https://www.town.oyodo.lg.jp/0000001757.html"
+    },
+    {
+      "name": "令和7年度大淀町一般会計補正予算(第4号)",
+      "number": "議第37号",
+      "source": "https://www.town.oyodo.lg.jp/0000001757.html"
+    },
+    {
+      "name": "大淀町税条例の一部を改正する条例",
+      "number": "議第36号",
+      "source": "https://www.town.oyodo.lg.jp/0000001757.html"
+    },
+    {
+      "name": "大淀町職員の育児休業等に関する条例及び職員の勤務時間、休日及び休暇に関する条例の一部を改正する条例",
+      "number": "議第35号",
+      "source": "https://www.town.oyodo.lg.jp/0000001757.html"
+    },
+    {
+      "name": "令和7年度大淀町一般会計補正予算(第3号)",
+      "number": "議第31号",
+      "source": "https://www.town.oyodo.lg.jp/0000001745.html"
+    },
+    {
+      "name": "動産の買入れに係る財産の取得について",
+      "number": "議第30号",
+      "source": "https://www.town.oyodo.lg.jp/0000001731.html"
+    },
+    {
+      "name": "令和7年度大淀町一般会計補正予算(第1号)",
+      "number": "議第29号",
+      "source": "https://www.town.oyodo.lg.jp/0000001731.html"
+    },
+    {
+      "name": "大淀町健康づくりセンター条例の一部を改正する条例",
+      "number": "議第28号",
+      "source": "https://www.town.oyodo.lg.jp/0000001731.html"
+    },
+    {
+      "name": "大淀町の一般職の職員の旅費に関する条例の一部を改正する条例",
+      "number": "議第27号",
+      "source": "https://www.town.oyodo.lg.jp/0000001731.html"
+    },
+    {
+      "name": "奈良県広域水道企業団設立準備協議会の廃止に関する協議について",
+      "number": "議第26号",
+      "source": "https://www.town.oyodo.lg.jp/0000001704.html"
+    },
+    {
+      "name": "大淀町と奈良県との間の森林法に基づく事務の委託に関する規約の制定について",
+      "number": "議第25号",
+      "source": "https://www.town.oyodo.lg.jp/0000001704.html"
+    },
+    {
+      "name": "令和7年度大淀町下水道事業会計予算",
+      "number": "議第24号",
+      "source": "https://www.town.oyodo.lg.jp/0000001704.html"
+    },
+    {
+      "name": "令和7年度大淀町病院事業清算特別会計予算",
+      "number": "議第23号",
+      "source": "https://www.town.oyodo.lg.jp/0000001704.html"
+    },
+    {
+      "name": "令和7年度大淀町公園墓地事業特別会計予算",
+      "number": "議第22号",
+      "source": "https://www.town.oyodo.lg.jp/0000001704.html"
+    },
+    {
+      "name": "令和7年度大淀町介護保険特別会計予算",
+      "number": "議第21号",
+      "source": "https://www.town.oyodo.lg.jp/0000001704.html"
+    },
+    {
+      "name": "令和7年度大淀町後期高齢者医療特別会計予算",
+      "number": "議第20号",
+      "source": "https://www.town.oyodo.lg.jp/0000001704.html"
+    },
+    {
+      "name": "令和7年度大淀町国民健康保険事業特別会計予算",
+      "number": "議第19号",
+      "source": "https://www.town.oyodo.lg.jp/0000001704.html"
+    },
+    {
+      "name": "令和7年度大淀町住宅改修資金等貸付金特別会計予算",
+      "number": "議第18号",
+      "source": "https://www.town.oyodo.lg.jp/0000001704.html"
+    },
+    {
+      "name": "令和7年度大淀町一般会計予算",
+      "number": "議第17号",
+      "source": "https://www.town.oyodo.lg.jp/0000001704.html"
+    },
+    {
+      "name": "令和6年度大淀町公園墓地事業特別会計補正予算(第1号)",
+      "number": "議第16号",
+      "source": "https://www.town.oyodo.lg.jp/0000001704.html"
+    },
+    {
+      "name": "令和6年度大淀町国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議第14号",
+      "source": "https://www.town.oyodo.lg.jp/0000001704.html"
+    },
+    {
+      "name": "令和6年度大淀町一般会計補正予算(第7号)",
+      "number": "議第13号",
+      "source": "https://www.town.oyodo.lg.jp/0000001704.html"
+    },
+    {
+      "name": "大淀町文化会館条例の一部を改正する条例",
+      "number": "議第12号",
+      "source": "https://www.town.oyodo.lg.jp/0000001704.html"
+    },
+    {
+      "name": "大淀町営住宅管理条例の一部を改正する条例",
+      "number": "議第11号",
+      "source": "https://www.town.oyodo.lg.jp/0000001704.html"
+    },
+    {
+      "name": "大淀町国民健康保険税条例の一部を改正する条例",
+      "number": "議第10号",
+      "source": "https://www.town.oyodo.lg.jp/0000001704.html"
+    },
+    {
+      "name": "大淀町非常勤消防団員に係る退職報償金の支給に関する条例の一部を改正する条例",
+      "number": "議第9号",
+      "source": "https://www.town.oyodo.lg.jp/0000001704.html"
+    },
+    {
+      "name": "大淀町消防団員等公務災害補償条例の一部を改正する条例",
+      "number": "議第8号",
+      "source": "https://www.town.oyodo.lg.jp/0000001704.html"
+    },
+    {
+      "name": "一般職の職員の給与に関する条例等の一部を改正する条例",
+      "number": "議第7号",
+      "source": "https://www.town.oyodo.lg.jp/0000001704.html"
+    },
+    {
+      "name": "職員の勤務時間、休日及び休暇に関する条例等の一部を改正する条例",
+      "number": "議第6号",
+      "source": "https://www.town.oyodo.lg.jp/0000001704.html"
+    },
+    {
+      "name": "奈良県広域水道企業団への水道事業の統合に伴う関係条例の整備に関する条例",
+      "number": "議第5号",
+      "source": "https://www.town.oyodo.lg.jp/0000001704.html"
+    },
+    {
+      "name": "行政手続における特定の個人を識別するための番号の利用等に関する法律の改正に伴う関係条例の整理に関する条例",
+      "number": "議第4号",
+      "source": "https://www.town.oyodo.lg.jp/0000001704.html"
+    },
+    {
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例",
+      "number": "議第3号",
+      "source": "https://www.town.oyodo.lg.jp/0000001704.html"
+    },
+    {
+      "name": "令和6年度大淀町一般会計補正予算(第6号)",
+      "number": "議第2号",
+      "source": "https://www.town.oyodo.lg.jp/0000001693.html"
+    },
+    {
+      "name": "一般職の職員の給与に関する条例等の一部を改正する条例",
+      "number": "議第1号",
+      "source": "https://www.town.oyodo.lg.jp/0000001693.html"
+    },
+    {
+      "name": "奈良県市町村総合事務組合を組織する地方公共団体の数の減少及び奈良県市町村総合事務組合規約の変更について",
+      "number": "議第47号",
+      "source": "https://www.town.oyodo.lg.jp/0000001683.html"
+    },
+    {
+      "name": "南和広域衛生組合規約の変更について",
+      "number": "議第46号",
+      "source": "https://www.town.oyodo.lg.jp/0000001683.html"
+    },
+    {
+      "name": "令和6年度大淀町水道事業会計補正予算(第1号)",
+      "number": "議第44号",
+      "source": "https://www.town.oyodo.lg.jp/0000001683.html"
+    },
+    {
+      "name": "令和6年度大淀町一般会計補正予算(第5号)",
+      "number": "議第43号",
+      "source": "https://www.town.oyodo.lg.jp/0000001683.html"
+    },
+    {
+      "name": "大淀町公民館条例の一部を改正する条例",
+      "number": "議第42号",
+      "source": "https://www.town.oyodo.lg.jp/0000001683.html"
+    },
+    {
+      "name": "中吉野駐車場の設置及び管理に関する条例を廃止する条例",
+      "number": "議第41号",
+      "source": "https://www.town.oyodo.lg.jp/0000001683.html"
+    },
+    {
+      "name": "大淀町ひとり親家庭等医療費助成条例の一部を改正する条例",
+      "number": "議第40号",
+      "source": "https://www.town.oyodo.lg.jp/0000001658.html"
+    },
+    {
+      "name": "奈良広域水質検査センター組合の財産処分について",
+      "number": "議第39号",
+      "source": "https://www.town.oyodo.lg.jp/0000001658.html"
+    },
+    {
+      "name": "奈良広域水質検査センター組合の解散について",
+      "number": "議第38号",
+      "source": "https://www.town.oyodo.lg.jp/0000001658.html"
+    },
+    {
+      "name": "奈良広域水質検査センター組合規約の変更について",
+      "number": "議第37号",
+      "source": "https://www.town.oyodo.lg.jp/0000001658.html"
+    },
+    {
+      "name": "奈良県広域水道企業団の設立に関する協議について",
+      "number": "議第36号",
+      "source": "https://www.town.oyodo.lg.jp/0000001658.html"
+    },
+    {
+      "name": "奈良県後期高齢者医療広域連合規約の変更について",
+      "number": "議第35号",
+      "source": "https://www.town.oyodo.lg.jp/0000001658.html"
+    },
+    {
+      "name": "令和6年度大淀町介護保険特別会計補正予算(第1号)",
+      "number": "議第34号",
+      "source": "https://www.town.oyodo.lg.jp/0000001658.html"
+    },
+    {
+      "name": "令和6年度大淀町一般会計補正予算(第3号)",
+      "number": "議第33号",
+      "source": "https://www.town.oyodo.lg.jp/0000001658.html"
+    },
+    {
+      "name": "大淀町国民健康保険条例の一部を改正する条例",
+      "number": "議第32号",
+      "source": "https://www.town.oyodo.lg.jp/0000001658.html"
+    },
+    {
+      "name": "大淀町税条例の一部を改正する条例",
+      "number": "議第31号",
+      "source": "https://www.town.oyodo.lg.jp/0000001658.html"
+    },
+    {
+      "name": "令和6年度大淀町一般会計補正予算(第2号)",
+      "number": "議第30号",
+      "source": "https://www.town.oyodo.lg.jp/0000001626.html"
+    },
+    {
+      "name": "動産の買入れに係る財産の取得について",
+      "number": "議第29号",
+      "source": "https://www.town.oyodo.lg.jp/0000001619.html"
+    },
+    {
+      "name": "奈良広域水質検査センター組合規約の変更について",
+      "number": "議第28号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "財産の処分について",
+      "number": "議第27号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "負担付贈与の受領について",
+      "number": "議第26号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "令和6年度大淀町下水道事業会計予算",
+      "number": "議第25号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "令和6年度大淀町水道事業会計予算",
+      "number": "議第24号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "令和6年度大淀町病院事業清算特別会計予算",
+      "number": "議第23号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "令和6年度大淀町公園墓地事業特別会計予算",
+      "number": "議第22号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "令和6年度大淀町介護保険特別会計予算",
+      "number": "議第21号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "令和6年度大淀町後期高齢者医療特別会計予算",
+      "number": "議第20号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "令和6年度大淀町国民健康保険事業特別会計予算",
+      "number": "議第19号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "令和6年度大淀町住宅改修資金等貸付金特別会計予算",
+      "number": "議第18号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "令和6年度大淀町一般会計予算",
+      "number": "議第17号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "令和5年度大淀町水道事業会計補正予算(第2号)",
+      "number": "議第16号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "令和5年度大淀町病院事業清算特別会計補正予算(第1号)",
+      "number": "議第15号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "令和5年度大淀町公園墓地事業特別会計補正予算(第1号)",
+      "number": "議第14号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "令和5年度大淀町後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議第13号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "令和5年度大淀町国民健康保険事業特別会計補正予算(第2号)",
+      "number": "議第12号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "令和5年度大淀町一般会計補正予算(第9号)",
+      "number": "議第11号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "町立保育所条例を廃止する条例",
+      "number": "議第10号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "大淀町水道事業給水条例及び大淀町水道事業布設工事監督者の配置基準及び資格基準並びに水道技術管理者の資格基準に関する条例の一部を改正する条例",
+      "number": "議第9号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "大淀町介護保険条例の一部を改正する条例",
+      "number": "議第8号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "大淀町子ども医療費助成条例等の一部を改正する条例",
+      "number": "議第7号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "町立認定こども園設置条例の一部を改正する条例",
+      "number": "議第6号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "大淀町国民健康保険税条例の一部を改正する条例",
+      "number": "議第5号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "大淀町発達支援室設置条例",
+      "number": "議第4号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "大淀町病後児保育室設置条例",
+      "number": "議第3号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "大淀町地域子育て支援センター設置条例",
+      "number": "議第2号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "大淀町子育て支援拠点施設設置条例",
+      "number": "議第1号",
+      "source": "https://www.town.oyodo.lg.jp/0000001591.html"
+    },
+    {
+      "name": "大淀町国民健康保険税条例の一部を改正する条例",
+      "number": "議第41号",
+      "source": "https://www.town.oyodo.lg.jp/0000001551.html"
+    },
+    {
+      "name": "大淀町教育支援センター条例",
+      "number": "議第35号",
+      "source": "https://www.town.oyodo.lg.jp/0000001551.html"
+    },
+    {
+      "name": "さくら広域環境衛生組合規約の変更について",
+      "number": "議第34号",
+      "source": "https://www.town.oyodo.lg.jp/0000001516.html"
+    },
+    {
+      "name": "南和広域衛生組合規約の変更について",
+      "number": "議第33号",
+      "source": "https://www.town.oyodo.lg.jp/0000001516.html"
+    },
+    {
+      "name": "令和5年度大淀町介護保険特別会計補正予算(第1号)",
+      "number": "議第32号",
+      "source": "https://www.town.oyodo.lg.jp/0000001516.html"
+    },
+    {
+      "name": "令和5年度大淀町一般会計補正予算(第6号)",
+      "number": "議第31号",
+      "source": "https://www.town.oyodo.lg.jp/0000001516.html"
+    },
+    {
+      "name": "大淀町税条例の一部を改正する条例",
+      "number": "議第30号",
+      "source": "https://www.town.oyodo.lg.jp/0000001516.html"
+    },
+    {
+      "name": "動産の買入れに係る財産の取得について",
+      "number": "議第29号",
+      "source": "https://www.town.oyodo.lg.jp/0000001495.html"
+    },
+    {
+      "name": "令和5年度大淀町水道事業会計補正予算(第1号)",
+      "number": "議第28号",
+      "source": "https://www.town.oyodo.lg.jp/0000001495.html"
+    },
+    {
+      "name": "令和5年度大淀町一般会計補正予算(第4号)",
+      "number": "議第27号",
+      "source": "https://www.town.oyodo.lg.jp/0000001495.html"
+    },
+    {
+      "name": "大淀町税条例の一部を改正する条例",
+      "number": "議第26号",
+      "source": "https://www.town.oyodo.lg.jp/0000001495.html"
+    },
+    {
+      "name": "大淀町の特別職の職員で常勤のものの給与及び旅費に関する条例及び教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例",
+      "number": "議第25号",
+      "source": "https://www.town.oyodo.lg.jp/0000001495.html"
+    },
+    {
+      "name": "令和5年度大淀町一般会計補正予算(第3号)",
+      "number": "議第24号",
+      "source": "https://www.town.oyodo.lg.jp/0000001487.html"
+    },
+    {
+      "name": "奈良県広域水道企業団設立準備協議会の設置に関する協議について",
+      "number": "議第23号",
+      "source": "https://www.town.oyodo.lg.jp/0000001466.html"
+    },
+    {
+      "name": "令和5年度大淀町下水道事業会計予算",
+      "number": "議第22号",
+      "source": "https://www.town.oyodo.lg.jp/0000001466.html"
+    },
+    {
+      "name": "令和5年度大淀町水道事業会計予算",
+      "number": "議第21号",
+      "source": "https://www.town.oyodo.lg.jp/0000001466.html"
+    },
+    {
+      "name": "令和5年度大淀町病院事業清算特別会計予算",
+      "number": "議第20号",
+      "source": "https://www.town.oyodo.lg.jp/0000001466.html"
+    },
+    {
+      "name": "令和5年度大淀町公園墓地事業特別会計予算",
+      "number": "議第19号",
+      "source": "https://www.town.oyodo.lg.jp/0000001466.html"
+    },
+    {
+      "name": "令和5年度大淀町介護保険特別会計予算",
+      "number": "議第18号",
+      "source": "https://www.town.oyodo.lg.jp/0000001466.html"
+    },
+    {
+      "name": "令和5年度大淀町後期高齢者医療特別会計予算",
+      "number": "議第17号",
+      "source": "https://www.town.oyodo.lg.jp/0000001466.html"
+    },
+    {
+      "name": "令和5年度大淀町国民健康保険事業特別会計予算",
+      "number": "議第16号",
+      "source": "https://www.town.oyodo.lg.jp/0000001466.html"
+    },
+    {
+      "name": "令和5年度大淀町住宅改修資金等貸付金特別会計予算",
+      "number": "議第15号",
+      "source": "https://www.town.oyodo.lg.jp/0000001466.html"
+    },
+    {
+      "name": "令和5年度大淀町一般会計予算",
+      "number": "議第14号",
+      "source": "https://www.town.oyodo.lg.jp/0000001466.html"
+    },
+    {
+      "name": "令和4年度大淀町水道事業会計補正予算(第3号)",
+      "number": "議第13号",
+      "source": "https://www.town.oyodo.lg.jp/0000001466.html"
+    },
+    {
+      "name": "令和4年度大淀町公園墓地事業特別会計補正予算(第1号)",
+      "number": "議第12号",
+      "source": "https://www.town.oyodo.lg.jp/0000001466.html"
+    },
+    {
+      "name": "令和4年度大淀町後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議第11号",
+      "source": "https://www.town.oyodo.lg.jp/0000001466.html"
+    },
+    {
+      "name": "令和4年度大淀町国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議第10号",
+      "source": "https://www.town.oyodo.lg.jp/0000001466.html"
+    },
+    {
+      "name": "令和4年度大淀町住宅改修資金等貸付金特別会計補正予算(第1号)",
+      "number": "議第9号",
+      "source": "https://www.town.oyodo.lg.jp/0000001466.html"
+    },
+    {
+      "name": "令和4年度大淀町一般会計補正予算(第7号)",
+      "number": "議第8号",
+      "source": "https://www.town.oyodo.lg.jp/0000001466.html"
+    },
+    {
+      "name": "大淀町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議第7号",
+      "source": "https://www.town.oyodo.lg.jp/0000001466.html"
+    },
+    {
+      "name": "大淀町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "議第6号",
+      "source": "https://www.town.oyodo.lg.jp/0000001466.html"
+    },
+    {
+      "name": "大淀町国民健康保険条例の一部を改正する条例",
+      "number": "議第5号",
+      "source": "https://www.town.oyodo.lg.jp/0000001466.html"
+    },
+    {
+      "name": "大淀町国民健康保険税条例の一部を改正する条例",
+      "number": "議第4号",
+      "source": "https://www.town.oyodo.lg.jp/0000001466.html"
+    },
+    {
+      "name": "大淀町消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例",
+      "number": "議第3号",
+      "source": "https://www.town.oyodo.lg.jp/0000001466.html"
+    },
+    {
+      "name": "大淀町空家等の適正な管理及び活用の促進に関する条例",
+      "number": "議第2号",
+      "source": "https://www.town.oyodo.lg.jp/0000001466.html"
+    },
+    {
+      "name": "大淀町まち・ひと・しごと創生基金条例",
+      "number": "議第1号",
+      "source": "https://www.town.oyodo.lg.jp/0000001466.html"
+    },
+    {
+      "name": "令和4年度大淀町水道事業会計補正予算(第2号)",
+      "number": "議第46号",
+      "source": "https://www.town.oyodo.lg.jp/0000001409.html"
+    },
+    {
+      "name": "令和4年度大淀町一般会計補正予算(第6号)",
+      "number": "議第45号",
+      "source": "https://www.town.oyodo.lg.jp/0000001409.html"
+    },
+    {
+      "name": "大淀町子ども医療費助成条例の一部を改正する条例",
+      "number": "議第44号",
+      "source": "https://www.town.oyodo.lg.jp/0000001409.html"
+    },
+    {
+      "name": "大淀町職員の特殊勤務手当に関する条例等の一部を改正する条例",
+      "number": "議第43号",
+      "source": "https://www.town.oyodo.lg.jp/0000001409.html"
+    },
+    {
+      "name": "一般職の職員の給与に関する条例等の一部を改正する条例",
+      "number": "議第42号",
+      "source": "https://www.town.oyodo.lg.jp/0000001409.html"
+    },
+    {
+      "name": "教育長の給与、勤務時間その他の勤務条件に関する条例の一部を改正する条例",
+      "number": "議第41号",
+      "source": "https://www.town.oyodo.lg.jp/0000001409.html"
+    },
+    {
+      "name": "大淀町職員の定年等に関する条例等の一部を改正する等の条例",
+      "number": "議第40号",
+      "source": "https://www.town.oyodo.lg.jp/0000001409.html"
+    },
+    {
+      "name": "大淀町個人情報保護条例の一部を改正する条例",
+      "number": "議第39号",
+      "source": "https://www.town.oyodo.lg.jp/0000001409.html"
+    },
+    {
+      "name": "町立認定こども園設置条例",
+      "number": "議第38号",
+      "source": "https://www.town.oyodo.lg.jp/0000001409.html"
+    },
+    {
+      "name": "大淀町議会の個人情報の保護に関する条例",
+      "number": "議第37号",
+      "source": "https://www.town.oyodo.lg.jp/0000001409.html"
+    },
+    {
+      "name": "令和4年度大淀町一般会計補正予算(第5号)",
+      "number": "議第35号",
+      "source": "https://www.town.oyodo.lg.jp/0000001392.html"
+    },
+    {
+      "name": "令和4年度大淀町介護保険特別会計補正予算(第1号)",
+      "number": "議第34号",
+      "source": "https://www.town.oyodo.lg.jp/0000001375.html"
+    },
+    {
+      "name": "令和4年度大淀町一般会計補正予算(第2号)",
+      "number": "議第33号",
+      "source": "https://www.town.oyodo.lg.jp/0000001375.html"
+    },
+    {
+      "name": "大淀町税条例等の一部を改正する条例",
+      "number": "議第32号",
+      "source": "https://www.town.oyodo.lg.jp/0000001375.html"
+    },
+    {
+      "name": "大淀町職員の育児休業等に関する条例の一部を改正する条例",
+      "number": "議第31号",
+      "source": "https://www.town.oyodo.lg.jp/0000001375.html"
+    },
+    {
+      "name": "大淀町議会議員及び大淀町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
+      "number": "議第30号",
+      "source": "https://www.town.oyodo.lg.jp/0000001375.html"
+    },
+    {
+      "name": "動産の買入れに係る財産の取得について",
+      "number": "議第29号",
+      "source": "https://www.town.oyodo.lg.jp/0000001334.html"
+    },
+    {
+      "name": "令和4年度大淀町水道事業会計補正予算(第1号)",
+      "number": "議第28号",
+      "source": "https://www.town.oyodo.lg.jp/0000001334.html"
+    },
+    {
+      "name": "令和4年度大淀町一般会計補正予算(第1号)",
+      "number": "議第27号",
+      "source": "https://www.town.oyodo.lg.jp/0000001334.html"
+    },
+    {
+      "name": "大淀町成人式条例を廃止する条例",
+      "number": "議第26号",
+      "source": "https://www.town.oyodo.lg.jp/0000001334.html"
+    },
+    {
+      "name": "大淀町廃棄物の処理及び清掃に関する条例の一部を改正する条例",
+      "number": "議第25号",
+      "source": "https://www.town.oyodo.lg.jp/0000001334.html"
+    },
+    {
+      "name": "一般職の職員の給与に関する条例等の一部を改正する条例",
+      "number": "議第24号",
+      "source": "https://www.town.oyodo.lg.jp/0000001320.html"
+    },
+    {
+      "name": "奈良県広域消防組合規約の変更について",
+      "number": "議第23号",
+      "source": "https://www.town.oyodo.lg.jp/0000001294.html"
+    },
+    {
+      "name": "令和4年度大淀町下水道事業会計予算",
+      "number": "議第22号",
+      "source": "https://www.town.oyodo.lg.jp/0000001294.html"
+    },
+    {
+      "name": "令和4年度大淀町水道事業会計予算",
+      "number": "議第21号",
+      "source": "https://www.town.oyodo.lg.jp/0000001294.html"
+    },
+    {
+      "name": "令和4年度大淀町病院事業清算特別会計予算",
+      "number": "議第20号",
+      "source": "https://www.town.oyodo.lg.jp/0000001294.html"
+    },
+    {
+      "name": "令和4年度大淀町公園墓地事業特別会計予算",
+      "number": "議第19号",
+      "source": "https://www.town.oyodo.lg.jp/0000001294.html"
+    },
+    {
+      "name": "令和4年度大淀町介護保険特別会計予算",
+      "number": "議第18号",
+      "source": "https://www.town.oyodo.lg.jp/0000001294.html"
+    },
+    {
+      "name": "令和4年度大淀町後期高齢者医療特別会計予算",
+      "number": "議第17号",
+      "source": "https://www.town.oyodo.lg.jp/0000001294.html"
+    },
+    {
+      "name": "令和4年度大淀町国民健康保険事業特別会計予算",
+      "number": "議第16号",
+      "source": "https://www.town.oyodo.lg.jp/0000001294.html"
+    },
+    {
+      "name": "令和4年度大淀町住宅改修資金等貸付金特別会計予算",
+      "number": "議第15号",
+      "source": "https://www.town.oyodo.lg.jp/0000001294.html"
+    },
+    {
+      "name": "令和4年度大淀町一般会計予算",
+      "number": "議第14号",
+      "source": "https://www.town.oyodo.lg.jp/0000001294.html"
+    },
+    {
+      "name": "令和3年度大淀町下水道事業会計補正予算(第1号)",
+      "number": "議第13号",
+      "source": "https://www.town.oyodo.lg.jp/0000001294.html"
+    },
+    {
+      "name": "令和3年度大淀町水道事業会計補正予算(第1号)",
+      "number": "議第12号",
+      "source": "https://www.town.oyodo.lg.jp/0000001294.html"
+    },
+    {
+      "name": "令和3年度大淀町病院事業清算特別会計補正予算(第1号)",
+      "number": "議第11号",
+      "source": "https://www.town.oyodo.lg.jp/0000001294.html"
+    },
+    {
+      "name": "令和3年度大淀町公園墓地事業特別会計補正予算(第1号)",
+      "number": "議第10号",
+      "source": "https://www.town.oyodo.lg.jp/0000001294.html"
+    },
+    {
+      "name": "令和3年度大淀町後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議第9号",
+      "source": "https://www.town.oyodo.lg.jp/0000001294.html"
+    },
+    {
+      "name": "令和3年度大淀町国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議第8号",
+      "source": "https://www.town.oyodo.lg.jp/0000001294.html"
+    },
+    {
+      "name": "令和3年度大淀町一般会計補正予算(第6号)",
+      "number": "議第7号",
+      "source": "https://www.town.oyodo.lg.jp/0000001294.html"
+    },
+    {
+      "name": "大淀町文化会館条例の一部を改正する条例",
+      "number": "議第6号",
+      "source": "https://www.town.oyodo.lg.jp/0000001294.html"
+    },
+    {
+      "name": "大淀町国民健康保険税条例の一部を改正する条例",
+      "number": "議第5号",
+      "source": "https://www.town.oyodo.lg.jp/0000001294.html"
+    },
+    {
+      "name": "大淀町消防団員等公務災害補償条例の一部を改正する条例",
+      "number": "議第4号",
+      "source": "https://www.town.oyodo.lg.jp/0000001294.html"
+    },
+    {
+      "name": "大淀町職員の特殊勤務手当に関する条例の一部を改正する条例",
+      "number": "議第3号",
+      "source": "https://www.town.oyodo.lg.jp/0000001294.html"
+    },
+    {
+      "name": "大淀町職員の育児休業等に関する条例の一部を改正する条例",
+      "number": "議第2号",
+      "source": "https://www.town.oyodo.lg.jp/0000001294.html"
+    },
+    {
+      "name": "大淀町固定資産評価審査委員会条例等の一部を改正する条例",
+      "number": "議第1号",
+      "source": "https://www.town.oyodo.lg.jp/0000001294.html"
+    }
+  ]
+}

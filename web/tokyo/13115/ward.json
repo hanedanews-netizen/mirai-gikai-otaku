@@ -1,0 +1,4447 @@
+{
+  "code": "13115",
+  "name": "杉並区",
+  "url": "https://www.city.suginami.tokyo.jp/kugikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年第4回定例会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第3回定例会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/28862.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第2回臨時会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/s117/kugikai/24767.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第2回定例会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回臨時会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/24566.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回定例会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第4回定例会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第3回臨時会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/20989.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第3回定例会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/22720.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回臨時会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/20085.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回定例会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/21065.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回臨時会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/18187.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回定例会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第4回臨時会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/18144.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第4回定例会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/17183.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第3回臨時会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/4938.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第3回定例会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/4940.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第2回臨時会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/4937.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第2回定例会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/4939.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回臨時会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/4935.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回定例会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第4回定例会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/4933.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第3回定例会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/4932.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第2回臨時会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/4934.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第2回定例会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/4931.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回臨時会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/4930.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回定例会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/4928.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第3回定例会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/4927.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第2回臨時会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/4925.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第2回定例会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/4926.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回臨時会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/4923.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回定例会議案・議決結果の一覧",
+      "url": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html",
+      "checked": "2026-12-26",
+      "topics": ""
+    }
+  ],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議案・議決結果の一覧",
+      "number": "第113号",
+      "name": "令和8年度杉並区一般会計補正予算(第5号)(総務財政委員会付託案件)",
+      "result": "令和8年12月7日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議案・議決結果の一覧",
+      "number": "第112号",
+      "name": "杉並区学校教育職員の給与に関する条例の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和8年12月7日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議案・議決結果の一覧",
+      "number": "第111号",
+      "name": "杉並区幼稚園教育職員の給与に関する条例の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和8年12月7日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議案・議決結果の一覧",
+      "number": "第110号",
+      "name": "杉並区の一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和8年12月7日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議案・議決結果の一覧",
+      "number": "第109号",
+      "name": "杉並区会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和8年12月7日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議案・議決結果の一覧",
+      "number": "第108号",
+      "name": "杉並区職員の給与に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和8年12月7日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議案・議決結果の一覧",
+      "number": "第107号",
+      "name": "杉並区長等の給与等に関する条例等の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和8年12月7日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議案・議決結果の一覧",
+      "number": "第106号",
+      "name": "杉並区立中瀬中学校環境整備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和8年12月7日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議案・議決結果の一覧",
+      "number": "第104号",
+      "name": "杉並区立阿佐谷地域区民センター外3施設の指定管理者の指定について(区民生活委員会付託案件)",
+      "result": "令和8年12月7日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議案・議決結果の一覧",
+      "number": "第103号",
+      "name": "杉並区立高井戸地域区民センター外2施設の指定管理者の指定について(区民生活委員会付託案件)",
+      "result": "令和8年12月7日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議案・議決結果の一覧",
+      "number": "第102号",
+      "name": "令和8年度杉並区一般会計補正予算(第4号)(総務財政委員会付託案件)",
+      "result": "令和8年12月7日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議案・議決結果の一覧",
+      "number": "第101号",
+      "name": "屋外シャワーシステム一式の買入れについて(総務財政委員会付託案件)",
+      "result": "令和8年12月7日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議案・議決結果の一覧",
+      "number": "第100号",
+      "name": "議会の議決を経た契約の一部変更について(総務財政委員会付託案件)",
+      "result": "令和8年12月7日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議案・議決結果の一覧",
+      "number": "第99号",
+      "name": "議会の議決を経た契約の一部変更について(総務財政委員会付託案件)",
+      "result": "令和8年12月7日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議案・議決結果の一覧",
+      "number": "第98号",
+      "name": "議会の議決を経た契約の一部変更について(総務財政委員会付託案件)",
+      "result": "令和8年12月7日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議案・議決結果の一覧",
+      "number": "第97号",
+      "name": "議会の議決を経た契約の一部変更について(総務財政委員会付託案件)",
+      "result": "令和8年12月7日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議案・議決結果の一覧",
+      "number": "第96号",
+      "name": "杉並区廃棄物の処理及び再利用に関する条例の一部を改正する条例(都市環境委員会付託案件)",
+      "result": "令和8年12月7日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議案・議決結果の一覧",
+      "number": "第95号",
+      "name": "杉並区立自転車駐車場条例の一部を改正する条例(都市環境委員会付託案件)",
+      "result": "令和8年12月7日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議案・議決結果の一覧",
+      "number": "第94号",
+      "name": "杉並区立重症心身障害児通所施設条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和8年12月7日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議案・議決結果の一覧",
+      "number": "第93号",
+      "name": "杉並区国民健康保険条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和8年12月7日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議案・議決結果の一覧",
+      "number": "第92号",
+      "name": "杉並区特別区税条例の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和8年12月7日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第4回定例会議案・議決結果の一覧",
+      "number": "議員提出議案第10号",
+      "name": "杉並区議会議員定数条例の一部を改正する条例",
+      "result": "原案否決",
+      "status": "rejected",
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html",
+      "evidence": "https://www.city.suginami.tokyo.jp/kugikai/kaigi/giangiketsu/r08kekka/30056.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議案・議決結果の一覧",
+      "number": "第90号",
+      "name": "杉並区荻窪体育館外2施設の指定管理者の指定について(区民生活委員会付託案件)",
+      "result": "令和8年10月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/28862.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議案・議決結果の一覧",
+      "number": "第89号",
+      "name": "杉並区上井草スポーツセンター外1施設の指定管理者の指定について(区民生活委員会付託案件)",
+      "result": "令和8年10月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/28862.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議案・議決結果の一覧",
+      "number": "第88号",
+      "name": "特別区道の路線の認定について(都市環境委員会付託案件)",
+      "result": "令和8年10月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/28862.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議案・議決結果の一覧",
+      "number": "第86号",
+      "name": "杉並区立すぎのき生活園改修電気設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和8年10月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/28862.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議案・議決結果の一覧",
+      "number": "第85号",
+      "name": "杉並区景観条例の一部を改正する条例(都市環境委員会付託案件)",
+      "result": "令和8年10月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/28862.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議案・議決結果の一覧",
+      "number": "第84号",
+      "name": "杉並区立児童青少年センター及び児童館条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和8年10月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/28862.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議案・議決結果の一覧",
+      "number": "第83号",
+      "name": "杉並区印鑑条例の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和8年10月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/28862.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議案・議決結果の一覧",
+      "number": "第82号",
+      "name": "杉並区個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和8年10月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/28862.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議案・議決結果の一覧",
+      "number": "第87号",
+      "name": "令和8年度杉並区一般会計補正予算(第3号)(総務財政委員会付託案件)",
+      "result": "令和8年9月29日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/28862.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議案・議決結果の一覧",
+      "number": "議員提出議案第8号",
+      "name": "オウム真理教(アレフ・ひかりの輪・山田らの集団)に対する観察処分の期間更新を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/28862.html",
+      "evidence": "https://www.city.suginami.tokyo.jp/kugikai/s117/28862.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第3回定例会議案・議決結果の一覧",
+      "number": "委員会提出議案第1号",
+      "name": "固定資産税及び都市計画税の軽減措置の継続を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/28862.html",
+      "evidence": "https://www.city.suginami.tokyo.jp/kugikai/s117/28862.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回臨時会議案・議決結果の一覧",
+      "number": "第3号",
+      "name": "令和7年度杉並区一般会計補正予算(第7号)(総務財政委員会付託案件)",
+      "result": "令和8年1月23日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/s117/kugikai/24767.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第81号",
+      "name": "杉並区立富士見丘中学校仮移転校舎等解体工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第80号",
+      "name": "杉並区立すぎのき生活園改修給排水衛生空気調和設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第79号",
+      "name": "杉並区立すぎのき生活園改修建築工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第62号",
+      "name": "杉並区松ノ木運動場外5施設の指定管理者の指定について(区民生活委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第61号",
+      "name": "令和8年度杉並区後期高齢者医療事業会計補正予算(第1号)(保健福祉委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第60号",
+      "name": "令和8年度杉並区国民健康保険事業会計補正予算(第1号)(保健福祉委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第59号",
+      "name": "令和8年度杉並区一般会計補正予算(第2号)(総務財政委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第58号",
+      "name": "児童相談所を設置する特別区における措置費共同経理課の共同設置に関する規約の制定について(保健福祉委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第57号",
+      "name": "児童自立支援施設に係る事務の委託について(保健福祉委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第56号",
+      "name": "杉並区南北バス「すぎ丸」用小型電気バスの買入れについて(総務財政委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第55号",
+      "name": "杉並区児童相談所開設に伴う物品の買入れについて(総務財政委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第54号",
+      "name": "災害備蓄用組立式トイレの買入れについて(総務財政委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第53号",
+      "name": "議会の議決を経た契約の一部変更について(総務財政委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第52号",
+      "name": "議会の議決を経た契約の一部変更について(総務財政委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第51号",
+      "name": "杉並区立自転車駐車場条例の一部を改正する条例(都市環境委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第50号",
+      "name": "杉並区家庭的保育事業等の設備及び運営の基準に関する条例等の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第49号",
+      "name": "杉並区幼保連携型認定こども園以外の認定こども園の認定の要件を定める条例(保健福祉委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第48号",
+      "name": "杉並区幼保連携型認定こども園の学級の編制、職員、設備及び運営の基準に関する条例(保健福祉委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第47号",
+      "name": "杉並区一時保護委託者の登録等の基準に関する条例(保健福祉委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第46号",
+      "name": "杉並区一時保護施設の設備及び運営の基準に関する条例(保健福祉委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第45号",
+      "name": "杉並区児童福祉施設の設備及び運営の基準に関する条例(保健福祉委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第44号",
+      "name": "杉並区児童福祉審議会条例(保健福祉委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第43号",
+      "name": "杉並区小児慢性特定疾病審査会条例(保健福祉委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第42号",
+      "name": "杉並区指定障害児入所施設の人員、設備及び運営の基準等に関する条例(保健福祉委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第41号",
+      "name": "杉並区指定障害児通所支援の事業等の人員、設備及び運営の基準等に関する条例(保健福祉委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第40号",
+      "name": "杉並区児童相談所設置条例(保健福祉委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "第39号",
+      "name": "杉並区特別区税条例の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和8年6月12日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "議員提出議案第6号",
+      "name": "東京外かく環状道路工事におけるシールドマシンの安全確保対策を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html",
+      "evidence": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第2回定例会議案・議決結果の一覧",
+      "number": "議員提出議案第5号",
+      "name": "核兵器禁止条約の署名・批准に向けた環境整備と非核三原則の堅持を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html",
+      "evidence": "https://www.city.suginami.tokyo.jp/kugikai/s117/26635.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回臨時会議案・議決結果の一覧",
+      "number": "第2号",
+      "name": "令和7年度杉並区一般会計補正予算(第6号)(総務財政委員会付託案件)",
+      "result": "令和8年1月14日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24566.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回臨時会議案・議決結果の一覧",
+      "number": "第1号",
+      "name": "杉並区長等の給料の特例に関する条例(総務財政委員会付託案件)",
+      "result": "令和8年1月14日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24566.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回臨時会議案・議決結果の一覧",
+      "number": "議員提出議案第1号",
+      "name": "従来の健康保険証の復活を求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24566.html",
+      "evidence": "https://www.city.suginami.tokyo.jp/kugikai/s117/24566.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第38号",
+      "name": "杉並区特別区税条例等の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和8年3月31日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第37号",
+      "name": "令和8年度杉並区一般会計補正予算(第1号)(予算特別委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第36号",
+      "name": "杉並区介護保険条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第35号",
+      "name": "杉並区国民健康保険条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第31号",
+      "name": "令和8年度杉並区後期高齢者医療事業会計予算(予算特別委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第30号",
+      "name": "令和8年度杉並区介護保険事業会計予算(予算特別委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第29号",
+      "name": "令和8年度杉並区国民健康保険事業会計予算(予算特別委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第28号",
+      "name": "令和8年度杉並区一般会計予算(予算特別委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第27号",
+      "name": "令和7年度杉並区後期高齢者医療事業会計補正予算(第3号)(保健福祉委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第26号",
+      "name": "令和7年度杉並区介護保険事業会計補正予算(第1号)(保健福祉委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第25号",
+      "name": "令和7年度杉並区国民健康保険事業会計補正予算(第3号)(保健福祉委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第24号",
+      "name": "令和7年度杉並区一般会計補正予算(第8号)(総務財政委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第23号",
+      "name": "東京都後期高齢者医療広域連合規約の変更について(予算特別委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第22号",
+      "name": "杉並区議会議員及び杉並区長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第21号",
+      "name": "杉並区選挙長等の報酬及び費用弁償に関する条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第20号",
+      "name": "杉並区学校教育職員の給与に関する条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第19号",
+      "name": "杉並区幼稚園教育職員の給与に関する条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第18号",
+      "name": "杉並区事務手数料条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第17号",
+      "name": "杉並区営住宅条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第16号",
+      "name": "杉並区立自転車駐車場条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第15号",
+      "name": "杉並区立すぎのき生活園条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第14号",
+      "name": "杉並区立地域区民センター及び区民集会所条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第13号",
+      "name": "杉並区職員の給与に関する条例及び杉並区職員の給与に関する条例の一部を改正する条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第12号",
+      "name": "杉並区立済美教育センター条例の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第11号",
+      "name": "杉並区幼稚園教育職員の勤務時間、休日、休暇等に関する条例及び杉並区学校教育職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第10号",
+      "name": "杉並区職員の給与に関する条例等の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第9号",
+      "name": "杉並区特定乳児等通園支援事業の運営の基準に関する条例(保健福祉委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第8号",
+      "name": "杉並区立保育所及び小規模保育事業所条例の一部を改正する条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第7号",
+      "name": "杉並区乳児等通園支援事業の設備及び運営の基準に関する条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第6号",
+      "name": "杉並区印鑑条例の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第5号",
+      "name": "杉並区職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "第4号",
+      "name": "杉並区財政状況の公表に関する条例等の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和8年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html"
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "議員提出議案第4号",
+      "name": "訪問介護の基本報酬の引上げを求める意見書",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html",
+      "evidence": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第1回定例会議案・議決結果の一覧",
+      "number": "議員提出議案第2号",
+      "name": "カルテ等医療記録の保存期間見直しと保存体制の整備を求める意見書",
+      "result": "原案否決",
+      "status": "rejected",
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html",
+      "evidence": "https://www.city.suginami.tokyo.jp/kugikai/s117/24929.html",
+      "verified": "2026-12-27",
+      "tags": []
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第85号",
+      "name": "令和7年度杉並区後期高齢者医療事業会計補正予算(第2号)(保健福祉委員会付託案件)",
+      "result": "令和7年12月10日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第84号",
+      "name": "令和7年度杉並区国民健康保険事業会計補正予算(第2号)(保健福祉委員会付託案件)",
+      "result": "令和7年12月10日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第81号",
+      "name": "議会の議決を経た契約の一部変更について(総務財政委員会付託案件)",
+      "result": "令和7年12月10日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第80号",
+      "name": "議会の議決を経た契約の一部変更について(総務財政委員会付託案件)",
+      "result": "令和7年12月10日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第79号",
+      "name": "議会の議決を経た契約の一部変更について(総務財政委員会付託案件)",
+      "result": "令和7年12月10日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第78号",
+      "name": "議会の議決を経た契約の一部変更について(総務財政委員会付託案件)",
+      "result": "令和7年12月10日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第77号",
+      "name": "議会の議決を経た契約の一部変更について(総務財政委員会付託案件)",
+      "result": "令和7年12月10日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第76号",
+      "name": "議会の議決を経た契約の一部変更について(総務財政委員会付託案件)",
+      "result": "令和7年12月10日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第75号",
+      "name": "杉並区立中瀬中学校管理教室棟解体工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和7年12月10日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第74号",
+      "name": "杉並区立学校設置条例の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和7年12月10日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第73号",
+      "name": "杉並区立公園条例の一部を改正する条例(都市環境委員会付託案件)",
+      "result": "令和7年12月10日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第72号",
+      "name": "杉並区家庭的保育事業等の設備及び運営の基準に関する条例等の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和7年12月10日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第71号",
+      "name": "杉並区体育施設等に関する条例の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和7年12月10日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第70号",
+      "name": "杉並区事務手数料条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和7年12月10日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第69号",
+      "name": "杉並区職員の旅費に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和7年12月10日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第95号",
+      "name": "令和7年度杉並区一般会計補正予算(第5号)(総務財政委員会付託案件)",
+      "result": "令和7年12月5日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第94号",
+      "name": "杉並区学校教育職員の給与に関する条例及び杉並区学校教育職員の給与等に関する特別措置に関する条例の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和7年12月5日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第93号",
+      "name": "杉並区幼稚園教育職員の給与に関する条例の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和7年12月5日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第92号",
+      "name": "杉並区の一般職の任期付職員の採用に関する条例の一部を改正する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和7年12月5日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第91号",
+      "name": "杉並区会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和7年12月5日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第90号",
+      "name": "杉並区職員の給与に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和7年12月5日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第89号",
+      "name": "杉並区長等の給与等に関する条例等の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和7年12月5日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第87号",
+      "name": "杉並区立新高円寺地下自転車駐車場外5施設の指定管理者の指定について(都市環境委員会付託案件)",
+      "result": "令和7年12月5日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第86号",
+      "name": "杉並区立西荻地域区民センター外2施設の指定管理者の指定について(区民生活委員会付託案件)",
+      "result": "令和7年12月5日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第83号",
+      "name": "令和7年度杉並区一般会計補正予算(第4号)(総務財政委員会付託案件)",
+      "result": "令和7年12月5日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第4回定例会議案・議決結果の一覧",
+      "number": "第82号",
+      "name": "財産の処分について(総務財政委員会付託案件)",
+      "result": "令和7年12月5日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/23724.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議案・議決結果の一覧",
+      "number": "第68号",
+      "name": "損害の賠償について(総務財政委員会付託案件)",
+      "result": "令和7年10月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/22720.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議案・議決結果の一覧",
+      "number": "第67号",
+      "name": "杉並区立杉並芸術会館の指定管理者の指定について(区民生活委員会付託案件)",
+      "result": "令和7年10月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/22720.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議案・議決結果の一覧",
+      "number": "第66号",
+      "name": "令和7年度杉並区一般会計補正予算(第3号)(総務財政委員会付託案件)",
+      "result": "令和7年10月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/22720.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議案・議決結果の一覧",
+      "number": "第64号",
+      "name": "杉並区立杉並保健所等受変電設備取替その他工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和7年10月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/22720.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第3回定例会議案・議決結果の一覧",
+      "number": "第63号",
+      "name": "杉並区児童養護施設退所者等応援基金条例(保健福祉委員会付託案件)",
+      "result": "令和7年10月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/22720.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回臨時会議案・議決結果の一覧",
+      "number": "第40号",
+      "name": "杉並区特別区税条例の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和7年3月31日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/20085.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案・議決結果の一覧",
+      "number": "第62号",
+      "name": "令和7年度杉並区一般会計補正予算(第2号)(総務財政委員会付託案件)",
+      "result": "令和7年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/21065.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案・議決結果の一覧",
+      "number": "第59号",
+      "name": "令和7年度杉並区後期高齢者医療事業会計補正予算(第1号)(保健福祉委員会付託案件)",
+      "result": "令和7年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/21065.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案・議決結果の一覧",
+      "number": "第58号",
+      "name": "令和7年度杉並区国民健康保険事業会計補正予算(第1号)(保健福祉委員会付託案件)",
+      "result": "令和7年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/21065.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案・議決結果の一覧",
+      "number": "第57号",
+      "name": "令和7年度杉並区一般会計補正予算(第1号)(総務財政委員会付託案件)",
+      "result": "令和7年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/21065.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案・議決結果の一覧",
+      "number": "第56号",
+      "name": "地域支援事業委託における消費税相当額の返還に係る和解について(総務財政委員会付託案件)",
+      "result": "令和7年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/21065.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案・議決結果の一覧",
+      "number": "第55号",
+      "name": "杉並区ケアハウス今川改修建築工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和7年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/21065.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案・議決結果の一覧",
+      "number": "第54号",
+      "name": "杉並区立杉並第二小学校環境整備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和7年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/21065.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案・議決結果の一覧",
+      "number": "第53号",
+      "name": "杉並区立済美教育センター条例の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和7年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/21065.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案・議決結果の一覧",
+      "number": "第52号",
+      "name": "杉並区立学校設置条例の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和7年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/21065.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案・議決結果の一覧",
+      "number": "第51号",
+      "name": "杉並区幼稚園教育職員の勤務時間、休日、休暇等に関する条例及び杉並区学校教育職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和7年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/21065.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案・議決結果の一覧",
+      "number": "第50号",
+      "name": "杉並区廃棄物の処理及び再利用に関する条例の一部を改正する条例(都市環境委員会付託案件)",
+      "result": "令和7年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/21065.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案・議決結果の一覧",
+      "number": "第49号",
+      "name": "杉並区立自転車駐車場条例の一部を改正する条例(都市環境委員会付託案件)",
+      "result": "令和7年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/21065.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案・議決結果の一覧",
+      "number": "第48号",
+      "name": "杉並区保育料等に関する条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和7年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/21065.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案・議決結果の一覧",
+      "number": "第47号",
+      "name": "杉並区立保育所及び小規模保育事業所条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和7年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/21065.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案・議決結果の一覧",
+      "number": "第46号",
+      "name": "杉並区特別区税条例の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和7年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/21065.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案・議決結果の一覧",
+      "number": "第45号",
+      "name": "杉並区事務手数料条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和7年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/21065.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案・議決結果の一覧",
+      "number": "第44号",
+      "name": "杉並区の一般職の任期付職員の採用に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和7年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/21065.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案・議決結果の一覧",
+      "number": "第43号",
+      "name": "杉並区職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和7年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/21065.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第2回定例会議案・議決結果の一覧",
+      "number": "第42号",
+      "name": "杉並区職員の育児休業等に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和7年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/21065.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回臨時会議案・議決結果の一覧",
+      "number": "第1号",
+      "name": "令和6年度杉並区一般会計補正予算(第9号)(総務財政委員会付託案件)",
+      "result": "令和7年1月23日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18187.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第38号",
+      "name": "杉並区国民健康保険条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第37号",
+      "name": "杉並区職員の給与に関する条例等の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第36号",
+      "name": "杉並区立荻窪地域区民センター改修電気設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第35号",
+      "name": "杉並区立荻窪地域区民センター改修建築工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第34号",
+      "name": "杉並区幼稚園教育職員の勤務時間、休日、休暇等に関する条例及び杉並区学校教育職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第33号",
+      "name": "杉並区職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第31号",
+      "name": "令和7年度杉並区後期高齢者医療事業会計予算(予算特別委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第30号",
+      "name": "令和7年度杉並区介護保険事業会計予算(予算特別委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第29号",
+      "name": "令和7年度杉並区国民健康保険事業会計予算(予算特別委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第28号",
+      "name": "令和7年度杉並区一般会計予算(予算特別委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第27号",
+      "name": "令和6年度杉並区後期高齢者医療事業会計補正予算(第1号)(保健福祉委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第26号",
+      "name": "令和6年度杉並区介護保険事業会計補正予算(第1号)(保健福祉委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第25号",
+      "name": "令和6年度杉並区国民健康保険事業会計補正予算(第2号)(保健福祉委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第24号",
+      "name": "令和6年度杉並区一般会計補正予算(第10号)(総務財政委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第23号",
+      "name": "図書(令和7年度中学校教師用指導書)の買入れについて(総務財政委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第22号",
+      "name": "杉並区いじめの防止等に関する条例(予算特別委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第21号",
+      "name": "杉並区「特別区道」道路占用料等徴収条例等の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第20号",
+      "name": "杉並区事務手数料条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第19号",
+      "name": "杉並区子どもの権利に関する条例(予算特別委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第18号",
+      "name": "杉並区役所庁舎整備基金条例(予算特別委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第17号",
+      "name": "杉並区行政財産使用料条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第16号",
+      "name": "杉並区附属機関の構成員の報酬及び費用弁償に関する条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第14号",
+      "name": "杉並区立公園における移動等円滑化の基準に関する条例の一部を改正する条例(都市環境委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第13号",
+      "name": "杉並区建築物再生可能エネルギー利用促進区域内における説明義務の対象となる建築物の用途及び建築の規模を定める条例(都市環境委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第12号",
+      "name": "杉並区乳児等通園支援事業の設備及び運営の基準に関する条例(保健福祉委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第11号",
+      "name": "杉並区子ども・子育て支援法に基づく過料に関する条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第10号",
+      "name": "杉並区が設置する専用水道の水道技術管理者の資格に関する条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第9号",
+      "name": "杉並区公衆浴場法施行条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第8号",
+      "name": "杉並区指定地域密着型サービスの事業の人員、設備及び運営等の基準に関する条例及び杉並区家庭的保育事業等の設備及び運営の基準に関する条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第7号",
+      "name": "杉並区地域包括支援センターにおける包括的支援事業の実施に係る基準に関する条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第6号",
+      "name": "杉並区住民基本台帳に係る個人情報の保護に関する条例の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第4号",
+      "name": "杉並区職員の退職手当に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第3号",
+      "name": "杉並区情報公開・個人情報保護審議会条例等の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2025,
+      "session": "令和7年第1回定例会議案・議決結果の一覧",
+      "number": "第2号",
+      "name": "杉並区刑法等の一部を改正する法律の施行に伴う関係条例の整理等に関する条例(総務財政委員会付託案件)",
+      "result": "令和7年3月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18996.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回臨時会議案・議決結果の一覧",
+      "number": "第100号",
+      "name": "令和6年度杉並区一般会計補正予算(第8号)(総務財政委員会付託案件)",
+      "result": "令和6年12月25日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/18144.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案・議決結果の一覧",
+      "number": "第99号",
+      "name": "令和6年度杉並区一般会計補正予算(第7号)(総務財政委員会付託案件)",
+      "result": "令和6年12月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/17183.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案・議決結果の一覧",
+      "number": "第98号",
+      "name": "杉並区学校教育職員の給与に関する条例の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和6年12月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/17183.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案・議決結果の一覧",
+      "number": "第97号",
+      "name": "杉並区幼稚園教育職員の給与に関する条例の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和6年12月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/17183.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案・議決結果の一覧",
+      "number": "第96号",
+      "name": "杉並区会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和6年12月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/17183.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案・議決結果の一覧",
+      "number": "第95号",
+      "name": "杉並区職員の給与に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和6年12月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/17183.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案・議決結果の一覧",
+      "number": "第94号",
+      "name": "杉並区長等の給与等に関する条例等の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和6年12月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/17183.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案・議決結果の一覧",
+      "number": "第92号",
+      "name": "杉並区立高円寺図書館、杉並区立コミュニティふらっと高円寺南及び杉並区立すぎはち公園の指定管理者の指定について(文教委員会付託案件)",
+      "result": "令和6年12月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/17183.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案・議決結果の一覧",
+      "number": "第91号",
+      "name": "杉並区立成田図書館外2施設の指定管理者の指定について(文教委員会付託案件)",
+      "result": "令和6年12月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/17183.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案・議決結果の一覧",
+      "number": "第90号",
+      "name": "杉並区立宮前図書館外1施設の指定管理者の指定について(文教委員会付託案件)",
+      "result": "令和6年12月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/17183.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案・議決結果の一覧",
+      "number": "第89号",
+      "name": "杉並区立南荻窪図書館外3施設の指定管理者の指定について(文教委員会付託案件)",
+      "result": "令和6年12月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/17183.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案・議決結果の一覧",
+      "number": "第88号",
+      "name": "特別区道の路線の認定について(都市環境委員会付託案件)",
+      "result": "令和6年12月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/17183.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案・議決結果の一覧",
+      "number": "第87号",
+      "name": "令和6年度杉並区一般会計補正予算(第6号)(総務財政委員会付託案件)",
+      "result": "令和6年12月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/17183.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案・議決結果の一覧",
+      "number": "第86号",
+      "name": "負担付き譲与の受領について(総務財政委員会付託案件)",
+      "result": "令和6年12月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/17183.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案・議決結果の一覧",
+      "number": "第85号",
+      "name": "議会の議決を経た契約の一部変更について(総務財政委員会付託案件)",
+      "result": "令和6年12月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/17183.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案・議決結果の一覧",
+      "number": "第84号",
+      "name": "議会の議決を経た契約の一部変更について(総務財政委員会付託案件)",
+      "result": "令和6年12月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/17183.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案・議決結果の一覧",
+      "number": "第83号",
+      "name": "議会の議決を経た契約の一部変更について(総務財政委員会付託案件)",
+      "result": "令和6年12月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/17183.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案・議決結果の一覧",
+      "number": "第82号",
+      "name": "議会の議決を経た契約の一部変更について(総務財政委員会付託案件)",
+      "result": "令和6年12月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/17183.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案・議決結果の一覧",
+      "number": "第81号",
+      "name": "杉並区立荻窪地域区民センター改修空気調和設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和6年12月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/17183.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案・議決結果の一覧",
+      "number": "第80号",
+      "name": "杉並区立荻窪地域区民センター改修給排水衛生設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和6年12月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/17183.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案・議決結果の一覧",
+      "number": "第79号",
+      "name": "杉並区営住宅条例の一部を改正する条例(都市環境委員会付託案件)",
+      "result": "令和6年12月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/17183.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第4回定例会議案・議決結果の一覧",
+      "number": "第78号",
+      "name": "杉並区職員の育児休業等に関する条例等の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和6年12月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/17183.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案・議決結果の一覧",
+      "number": "第76号",
+      "name": "杉並区立児童相談所建設空気調和設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和6年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4940.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案・議決結果の一覧",
+      "number": "第75号",
+      "name": "杉並区立児童相談所建設給排水衛生設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和6年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4940.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案・議決結果の一覧",
+      "number": "第74号",
+      "name": "杉並区立児童相談所建設電気設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和6年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4940.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案・議決結果の一覧",
+      "number": "第73号",
+      "name": "杉並区立児童相談所建設建築工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和6年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4940.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案・議決結果の一覧",
+      "number": "第72号",
+      "name": "杉並区個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和6年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4940.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案・議決結果の一覧",
+      "number": "第70号",
+      "name": "杉並区立堀ノ内東保育園の指定管理者の指定について(保健福祉委員会付託案件)",
+      "result": "令和6年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4940.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案・議決結果の一覧",
+      "number": "第69号",
+      "name": "特別区道の路線の認定について(都市環境委員会付託案件)",
+      "result": "令和6年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4940.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案・議決結果の一覧",
+      "number": "第68号",
+      "name": "特別区道の路線の認定について(都市環境委員会付託案件)",
+      "result": "令和6年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4940.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案・議決結果の一覧",
+      "number": "第67号",
+      "name": "特別区道の路線の認定について(都市環境委員会付託案件)",
+      "result": "令和6年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4940.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案・議決結果の一覧",
+      "number": "第66号",
+      "name": "特別区道の路線の認定について(都市環境委員会付託案件)",
+      "result": "令和6年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4940.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案・議決結果の一覧",
+      "number": "第64号",
+      "name": "(仮称)杉並区立下高井戸おおぞら公園パークステーション2.建設建築工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和6年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4940.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案・議決結果の一覧",
+      "number": "第63号",
+      "name": "杉並区立済美教育センター及び併設2施設増築その他電気設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和6年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4940.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案・議決結果の一覧",
+      "number": "第62号",
+      "name": "杉並区立神明中学校改築給排水衛生設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和6年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4940.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案・議決結果の一覧",
+      "number": "第61号",
+      "name": "杉並区国民健康保険条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和6年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4940.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案・議決結果の一覧",
+      "number": "第60号",
+      "name": "杉並区災害弔慰金の支給等に関する条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和6年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4940.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案・議決結果の一覧",
+      "number": "第58号",
+      "name": "杉並区事務手数料条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和6年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4940.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案・議決結果の一覧",
+      "number": "第77号",
+      "name": "令和6年度杉並区一般会計補正予算(第5号)(総務財政委員会付託案件)",
+      "result": "令和6年10月10日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4940.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案・議決結果の一覧",
+      "number": "第65号",
+      "name": "令和6年度杉並区一般会計補正予算(第4号)(総務財政委員会付託案件)",
+      "result": "令和6年9月26日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4940.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第3回定例会議案・議決結果の一覧",
+      "number": "第59号",
+      "name": "杉並区ジェンダー平等に関する審議会条例(区民生活委員会付託案件)",
+      "result": "令和6年9月26日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4940.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回臨時会議案・議決結果の一覧",
+      "number": "第37号",
+      "name": "令和6年度杉並区一般会計補正予算(第2号)(総務財政委員会付託案件)",
+      "result": "令和6年4月25日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4937.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回臨時会議案・議決結果の一覧",
+      "number": "第36号",
+      "name": "杉並区特別区税条例の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和6年4月25日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4937.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回臨時会議案・議決結果の一覧",
+      "number": "第35号",
+      "name": "杉並区附属機関の構成員の報酬及び費用弁償に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和6年4月25日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4937.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議案・議決結果の一覧",
+      "number": "第53号",
+      "name": "令和6年度杉並区国民健康保険事業会計補正予算(第1号)(保健福祉委員会付託案件)",
+      "result": "令和6年6月21日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4939.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議案・議決結果の一覧",
+      "number": "第52号",
+      "name": "令和6年度杉並区一般会計補正予算(第3号)(総務財政委員会付託案件)",
+      "result": "令和6年6月21日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4939.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議案・議決結果の一覧",
+      "number": "第51号",
+      "name": "コミュニティふらっと本天沼増築その他工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和6年6月21日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4939.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議案・議決結果の一覧",
+      "number": "第50号",
+      "name": "(仮称)杉並区立国指定史跡「荻外荘(近衞文麿旧宅)」展示休憩施設棟建設工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和6年6月21日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4939.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議案・議決結果の一覧",
+      "number": "第49号",
+      "name": "杉並区立済美教育センター及び併設2施設増築その他空気調和設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和6年6月21日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4939.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議案・議決結果の一覧",
+      "number": "第48号",
+      "name": "杉並区立済美教育センター及び併設2施設増築その他給排水衛生設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和6年6月21日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4939.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議案・議決結果の一覧",
+      "number": "第47号",
+      "name": "杉並区立済美教育センター及び併設2施設増築その他建築工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和6年6月21日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4939.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議案・議決結果の一覧",
+      "number": "第46号",
+      "name": "杉並区立神明中学校改築空気調和設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和6年6月21日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4939.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議案・議決結果の一覧",
+      "number": "第45号",
+      "name": "杉並区立神明中学校改築電気設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和6年6月21日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4939.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議案・議決結果の一覧",
+      "number": "第44号",
+      "name": "杉並区立神明中学校改築建築工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和6年6月21日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4939.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議案・議決結果の一覧",
+      "number": "第43号",
+      "name": "杉並区子ども・子育て支援法の一部を改正する法律附則第4条に規定する児童福祉法第59条の2第1項に規定する施設に関する経過措置に関する条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和6年6月21日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4939.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議案・議決結果の一覧",
+      "number": "第42号",
+      "name": "杉並区家庭的保育事業等の設備及び運営の基準に関する条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和6年6月21日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4939.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議案・議決結果の一覧",
+      "number": "第41号",
+      "name": "杉並区立保育所及び小規模保育事業所条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和6年6月21日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4939.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議案・議決結果の一覧",
+      "number": "第40号",
+      "name": "アメリカ合衆国軍隊の構成員等の所有する軽自動車等に対する軽自動車税の証紙徴収の方法に関する条例の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和6年6月21日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4939.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第2回定例会議案・議決結果の一覧",
+      "number": "第39号",
+      "name": "杉並区事務手数料条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和6年6月21日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4939.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回臨時会議案・議決結果の一覧",
+      "number": "第1号",
+      "name": "令和5年度杉並区一般会計補正予算(第7号)(総務財政委員会付託案件)",
+      "result": "令和6年1月25日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4935.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第32号",
+      "name": "損害の賠償について(総務財政委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第31号",
+      "name": "杉並区国民健康保険条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第30号",
+      "name": "令和6年度杉並区一般会計補正予算(第1号)(予算特別委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第29号",
+      "name": "東京都後期高齢者医療広域連合規約の変更について(予算特別委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第27号",
+      "name": "杉並区立荻外荘公園外2公園の指定管理者の指定について(都市環境委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第26号",
+      "name": "令和6年度杉並区後期高齢者医療事業会計予算(予算特別委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第25号",
+      "name": "令和6年度杉並区介護保険事業会計予算(予算特別委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第24号",
+      "name": "令和6年度杉並区国民健康保険事業会計予算(予算特別委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第23号",
+      "name": "令和6年度杉並区一般会計予算(予算特別委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第22号",
+      "name": "令和5年度杉並区後期高齢者医療事業会計補正予算(第1号)(保健福祉委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第21号",
+      "name": "令和5年度杉並区介護保険事業会計補正予算(第1号)(保健福祉委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第20号",
+      "name": "令和5年度杉並区国民健康保険事業会計補正予算(第2号)(保健福祉委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第19号",
+      "name": "令和5年度杉並区一般会計補正予算(第8号)(総務財政委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第18号",
+      "name": "図書(令和6年度小学校教師用指導書)及びデジタル教科書の買入れについて(総務財政委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第17号",
+      "name": "下高井戸おおぞら公園第二期整備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第16号",
+      "name": "杉並区立図書館条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第15号",
+      "name": "杉並区立保育所及び小規模保育事業所条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第14号",
+      "name": "杉並区介護保険条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第13号",
+      "name": "杉並区中小企業資金融資あつせん条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第12号",
+      "name": "杉並区事務手数料条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第11号",
+      "name": "杉並区立コミュニティふらっと条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第10号",
+      "name": "杉並区職員定数条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第9号",
+      "name": "杉並区営住宅条例の一部を改正する条例(都市環境委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第8号",
+      "name": "杉並区特定教育・保育施設及び特定地域型保育事業の運営の基準に関する条例及び杉並区子ども・子育て支援法の一部を改正する法律附則第4条に規定する児童福祉法第59条の2第1項に規定する施設に関する経過措置に関する条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第7号",
+      "name": "杉並区指定地域密着型サービスの事業の人員、設備及び運営等の基準に関する条例等の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第6号",
+      "name": "杉並区立こども発達センター条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第5号",
+      "name": "杉並区住民基本台帳に係る個人情報の保護に関する条例の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第3号",
+      "name": "公益的法人等への杉並区職員の派遣に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第2号",
+      "name": "杉並区個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和6年3月18日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2024,
+      "session": "令和6年第1回定例会議案・議決結果の一覧",
+      "number": "第4号",
+      "name": "杉並区事務手数料条例の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和6年2月28日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4936.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議案・議決結果の一覧",
+      "number": "第96号",
+      "name": "杉並区学校教育職員の給与に関する条例の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和5年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4933.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議案・議決結果の一覧",
+      "number": "第95号",
+      "name": "杉並区幼稚園教育職員の給与に関する条例の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和5年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4933.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議案・議決結果の一覧",
+      "number": "第94号",
+      "name": "杉並区会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和5年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4933.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議案・議決結果の一覧",
+      "number": "第93号",
+      "name": "杉並区職員の給与に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和5年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4933.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議案・議決結果の一覧",
+      "number": "第92号",
+      "name": "杉並区長等の給与等に関する条例等の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和5年12月6日原案否決",
+      "status": "rejected",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4933.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議案・議決結果の一覧",
+      "number": "第91号",
+      "name": "(仮称)杉並第八小学校跡地公園整備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和5年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4933.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議案・議決結果の一覧",
+      "number": "第89号",
+      "name": "杉並区立永福図書館及び杉並区立コミュニティふらっと永福の指定管理者の指定について(文教委員会付託案件)",
+      "result": "令和5年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4933.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議案・議決結果の一覧",
+      "number": "第88号",
+      "name": "令和5年度杉並区一般会計補正予算(第5号)(総務財政委員会付託案件)",
+      "result": "令和5年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4933.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議案・議決結果の一覧",
+      "number": "第87号",
+      "name": "議会の議決を経た契約の一部変更について(総務財政委員会付託案件)",
+      "result": "令和5年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4933.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議案・議決結果の一覧",
+      "number": "第86号",
+      "name": "杉並区立杉並第二小学校管理・教室棟等解体工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和5年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4933.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議案・議決結果の一覧",
+      "number": "第85号",
+      "name": "杉並区立済美教育センター条例の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和5年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4933.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議案・議決結果の一覧",
+      "number": "第84号",
+      "name": "杉並区立学校施設使用料条例の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和5年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4933.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議案・議決結果の一覧",
+      "number": "第83号",
+      "name": "杉並区立児童青少年センター及び児童館条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和5年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4933.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議案・議決結果の一覧",
+      "number": "第82号",
+      "name": "杉並区特定教育・保育施設及び特定地域型保育事業の運営の基準に関する条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和5年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4933.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議案・議決結果の一覧",
+      "number": "第81号",
+      "name": "杉並区立ドッグラン広場条例(保健福祉委員会付託案件)",
+      "result": "令和5年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4933.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議案・議決結果の一覧",
+      "number": "第80号",
+      "name": "杉並区国民健康保険条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和5年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4933.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議案・議決結果の一覧",
+      "number": "第79号",
+      "name": "杉並区体育施設等に関する条例の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和5年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4933.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第4回定例会議案・議決結果の一覧",
+      "number": "第78号",
+      "name": "杉並区印鑑条例の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和5年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4933.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議案・議決結果の一覧",
+      "number": "第75号",
+      "name": "特別区道の路線の認定について(都市環境委員会付託案件)",
+      "result": "令和5年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4932.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議案・議決結果の一覧",
+      "number": "第73号",
+      "name": "杉並区立高井戸小学校増築建築その他工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和5年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4932.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議案・議決結果の一覧",
+      "number": "第72号",
+      "name": "杉並区立中瀬中学校改築建築工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和5年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4932.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議案・議決結果の一覧",
+      "number": "第71号",
+      "name": "杉並区立富士見丘中学校改築給排水衛生設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和5年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4932.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議案・議決結果の一覧",
+      "number": "第70号",
+      "name": "杉並区立富士見丘中学校改築建築工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和5年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4932.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議案・議決結果の一覧",
+      "number": "第69号",
+      "name": "杉並区特別養護老人ホーム上井草園及び併設2施設空気調和設備改修その他工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和5年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4932.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議案・議決結果の一覧",
+      "number": "第68号",
+      "name": "杉並区立公園条例の一部を改正する条例(都市環境委員会付託案件)",
+      "result": "令和5年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4932.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議案・議決結果の一覧",
+      "number": "第67号",
+      "name": "杉並区立自転車駐車場条例の一部を改正する条例(都市環境委員会付託案件)",
+      "result": "令和5年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4932.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議案・議決結果の一覧",
+      "number": "第66号",
+      "name": "杉並区空家等対策協議会条例の一部を改正する条例(都市環境委員会付託案件)",
+      "result": "令和5年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4932.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議案・議決結果の一覧",
+      "number": "第65号",
+      "name": "杉並区プールの衛生管理等に関する条例等の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和5年10月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4932.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第3回定例会議案・議決結果の一覧",
+      "number": "第74号",
+      "name": "令和5年度杉並区一般会計補正予算(第4号)(総務財政委員会付託案件)",
+      "result": "令和5年9月26日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4932.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回臨時会議案・議決結果の一覧",
+      "number": "第98号",
+      "name": "令和5年度杉並区一般会計補正予算(第6号)(総務財政委員会付託案件)",
+      "result": "令和5年12月20日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4934.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議案・議決結果の一覧",
+      "number": "第63号",
+      "name": "杉並区立富士見丘中学校改築空気調和設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和5年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4931.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議案・議決結果の一覧",
+      "number": "第62号",
+      "name": "杉並区立富士見丘中学校改築電気設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和5年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4931.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議案・議決結果の一覧",
+      "number": "第61号",
+      "name": "杉並区立中瀬中学校改築空気調和設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和5年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4931.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議案・議決結果の一覧",
+      "number": "第60号",
+      "name": "杉並区立中瀬中学校改築給排水衛生設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和5年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4931.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議案・議決結果の一覧",
+      "number": "第59号",
+      "name": "杉並区立中瀬中学校改築電気設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和5年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4931.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議案・議決結果の一覧",
+      "number": "第44号",
+      "name": "令和5年度杉並区一般会計補正予算(第3号)(総務財政委員会付託案件)",
+      "result": "令和5年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4931.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議案・議決結果の一覧",
+      "number": "第43号",
+      "name": "馬橋公園拡張整備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和5年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4931.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議案・議決結果の一覧",
+      "number": "第42号",
+      "name": "杉並区立富士見丘多目的広場条例(文教委員会付託案件)",
+      "result": "令和5年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4931.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議案・議決結果の一覧",
+      "number": "第41号",
+      "name": "杉並区立学校設置条例の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和5年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4931.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議案・議決結果の一覧",
+      "number": "第40号",
+      "name": "杉並区立保育所及び小規模保育事業所条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和5年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4931.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議案・議決結果の一覧",
+      "number": "第39号",
+      "name": "杉並区子どもの権利擁護に関する審議会条例(保健福祉委員会付託案件)",
+      "result": "令和5年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4931.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議案・議決結果の一覧",
+      "number": "第38号",
+      "name": "杉並区特別区税条例の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和5年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4931.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議案・議決結果の一覧",
+      "number": "第37号",
+      "name": "杉並区立コミュニティふらっと条例の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和5年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4931.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議案・議決結果の一覧",
+      "number": "第36号",
+      "name": "杉並区事務手数料条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和5年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4931.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議案・議決結果の一覧",
+      "number": "第35号",
+      "name": "杉並区職員の高齢者部分休業に関する条例(総務財政委員会付託案件)",
+      "result": "令和5年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4931.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議案・議決結果の一覧",
+      "number": "第34号",
+      "name": "杉並区職員の特殊勤務手当に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和5年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4931.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第2回定例会議案・議決結果の一覧",
+      "number": "第33号",
+      "name": "杉並区職員の給与に関する条例等の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和5年6月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4931.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回臨時会議案・議決結果の一覧",
+      "number": "第31号",
+      "name": "令和5年度杉並区一般会計補正予算(第2号)(総務財政委員会付託案件)",
+      "result": "令和5年5月22日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4930.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第30号",
+      "name": "令和5年度杉並区国民健康保険事業会計補正予算(第1号)(予算特別委員会付託案件)",
+      "result": "令和5年3月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第29号",
+      "name": "令和5年度杉並区一般会計補正予算(第1号)(予算特別委員会付託案件)",
+      "result": "令和5年3月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第28号",
+      "name": "杉並区国民健康保険条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和5年3月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第27号",
+      "name": "杉並区国民健康保険条例及び杉並区介護保険条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和5年3月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第23号",
+      "name": "令和5年度杉並区後期高齢者医療事業会計予算(予算特別委員会付託案件)",
+      "result": "令和5年3月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第22号",
+      "name": "令和5年度杉並区介護保険事業会計予算(予算特別委員会付託案件)",
+      "result": "令和5年3月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第21号",
+      "name": "令和5年度杉並区国民健康保険事業会計予算(予算特別委員会付託案件)",
+      "result": "令和5年3月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第20号",
+      "name": "令和5年度杉並区一般会計予算(予算特別委員会付託案件)",
+      "result": "令和5年3月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第15号",
+      "name": "杉並区事務手数料条例及び杉並区地区計画の区域内における建築物の制限に関する条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和5年3月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第14号",
+      "name": "杉並区営住宅条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和5年3月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第13号",
+      "name": "杉並区立コミュニティふらっと条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和5年3月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第12号",
+      "name": "杉並区性の多様性が尊重される地域社会を実現するための取組の推進に関する条例(予算特別委員会付託案件)",
+      "result": "令和5年3月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第11号",
+      "name": "杉並区職員の特殊勤務手当に関する条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和5年3月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第10号",
+      "name": "杉並区立社会教育センター条例の一部を改正する条例の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和5年3月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第9号",
+      "name": "杉並区立郷土博物館条例の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和5年3月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第8号",
+      "name": "杉並区高齢者住宅条例の一部を改正する条例(都市環境委員会付託案件)",
+      "result": "令和5年3月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第7号",
+      "name": "杉並区家庭的保育事業等の設備及び運営の基準に関する条例等の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和5年3月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第6号",
+      "name": "杉並区立保育所及び小規模保育事業所条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和5年3月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第5号",
+      "name": "杉並区立こども発達センター条例等の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和5年3月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第4号",
+      "name": "杉並区立地域区民センター及び区民集会所条例の一部を改正する条例の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和5年3月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第3号",
+      "name": "杉並区印鑑条例の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和5年3月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第2号",
+      "name": "杉並区長等の給料の特例に関する条例(総務財政委員会付託案件)",
+      "result": "令和5年3月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第1号",
+      "name": "杉並区個人情報の保護に関する条例(総務財政委員会付託案件)",
+      "result": "令和5年3月15日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第19号",
+      "name": "令和4年度杉並区後期高齢者医療事業会計補正予算(第1号)(保健福祉委員会付託案件)",
+      "result": "令和5年3月2日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第18号",
+      "name": "令和4年度杉並区介護保険事業会計補正予算(第1号)(保健福祉委員会付託案件)",
+      "result": "令和5年3月2日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第17号",
+      "name": "令和4年度杉並区国民健康保険事業会計補正予算(第3号)(保健福祉委員会付託案件)",
+      "result": "令和5年3月2日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2023,
+      "session": "令和5年第1回定例会議案・議決結果の一覧",
+      "number": "第16号",
+      "name": "令和4年度杉並区一般会計補正予算(第9号)(総務財政委員会付託案件)",
+      "result": "令和5年3月2日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4929.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議案・議決結果の一覧",
+      "number": "第75号",
+      "name": "令和4年度杉並区一般会計補正予算(第8号)(総務財政委員会付託案件)",
+      "result": "令和4年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4928.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議案・議決結果の一覧",
+      "number": "第74号",
+      "name": "杉並区学校教育職員の給与に関する条例の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和4年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4928.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議案・議決結果の一覧",
+      "number": "第73号",
+      "name": "杉並区幼稚園教育職員の給与に関する条例の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和4年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4928.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議案・議決結果の一覧",
+      "number": "第72号",
+      "name": "杉並区会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和4年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4928.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議案・議決結果の一覧",
+      "number": "第71号",
+      "name": "杉並区職員の給与に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和4年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4928.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議案・議決結果の一覧",
+      "number": "第70号",
+      "name": "杉並区長等の給与等に関する条例等の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和4年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4928.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議案・議決結果の一覧",
+      "number": "第69号",
+      "name": "(仮称)杉並区立高円寺図書館等複合施設建設空気調和設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和4年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4928.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議案・議決結果の一覧",
+      "number": "第67号",
+      "name": "令和4年度杉並区一般会計補正予算(第7号)(総務財政委員会付託案件)",
+      "result": "令和4年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4928.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議案・議決結果の一覧",
+      "number": "第66号",
+      "name": "杉並区廃棄物の処理及び再利用に関する条例の一部を改正する条例(都市環境委員会付託案件)",
+      "result": "令和4年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4928.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議案・議決結果の一覧",
+      "number": "第65号",
+      "name": "杉並区立子ども・子育てプラザ条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和4年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4928.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議案・議決結果の一覧",
+      "number": "第64号",
+      "name": "杉並区印鑑条例等の一部を改正する等の条例の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和4年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4928.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第4回定例会議案・議決結果の一覧",
+      "number": "第63号",
+      "name": "杉並区住民基本台帳に係る個人情報の保護に関する条例の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和4年12月6日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4928.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議案・議決結果の一覧",
+      "number": "第62号",
+      "name": "令和4年度杉並区一般会計補正予算(第6号)(総務財政委員会付託案件)",
+      "result": "令和4年10月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4927.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議案・議決結果の一覧",
+      "number": "第61号",
+      "name": "子ども・子育てプラザ善福寺内装改修その他工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和4年10月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4927.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議案・議決結果の一覧",
+      "number": "第59号",
+      "name": "(仮称)杉並区立高円寺図書館等複合施設建設給排水衛生設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和4年10月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4927.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議案・議決結果の一覧",
+      "number": "第58号",
+      "name": "(仮称)杉並区立高円寺図書館等複合施設建設電気設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和4年10月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4927.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議案・議決結果の一覧",
+      "number": "第57号",
+      "name": "(仮称)杉並区立高円寺図書館等複合施設建設建築工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和4年10月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4927.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議案・議決結果の一覧",
+      "number": "第53号",
+      "name": "杉並区乳幼児及び義務教育就学児の医療費の助成に関する条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和4年10月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4927.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議案・議決結果の一覧",
+      "number": "第51号",
+      "name": "杉並区事務手数料条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和4年10月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4927.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議案・議決結果の一覧",
+      "number": "第50号",
+      "name": "杉並区長の退職手当の特例に関する条例(総務財政委員会付託案件)",
+      "result": "令和4年10月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4927.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議案・議決結果の一覧",
+      "number": "第49号",
+      "name": "公益的法人等への杉並区職員の派遣に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和4年10月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4927.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議案・議決結果の一覧",
+      "number": "第47号",
+      "name": "杉並区非常勤職員の報酬及び費用弁償に関する条例等の一部を改正する等の条例(総務財政委員会付託案件)",
+      "result": "令和4年10月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4927.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議案・議決結果の一覧",
+      "number": "第46号",
+      "name": "杉並区個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和4年10月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4927.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議案・議決結果の一覧",
+      "number": "第60号",
+      "name": "令和4年度杉並区一般会計補正予算(第5号)(総務財政委員会付託案件)",
+      "result": "令和4年9月29日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4927.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議案・議決結果の一覧",
+      "number": "第54号",
+      "name": "令和4年度杉並区一般会計補正予算(第4号)(総務財政委員会付託案件)",
+      "result": "令和4年9月29日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4927.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議案・議決結果の一覧",
+      "number": "第52号",
+      "name": "杉並区中小企業資金融資あつせん条例の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和4年9月29日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4927.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第3回定例会議案・議決結果の一覧",
+      "number": "第48号",
+      "name": "杉並区職員の育児休業等に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和4年9月29日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4927.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回臨時会議案・議決結果の一覧",
+      "number": "第29号",
+      "name": "令和4年度杉並区一般会計補正予算(第2号)(総務財政委員会付託案件)",
+      "result": "令和4年4月21日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4925.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回臨時会議案・議決結果の一覧",
+      "number": "第28号",
+      "name": "杉並区国民健康保険条例及び杉並区介護保険条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和4年4月21日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4925.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回臨時会議案・議決結果の一覧",
+      "number": "第27号",
+      "name": "杉並区立地域区民センター及び区民集会所条例の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和4年4月21日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4925.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議案・議決結果の一覧",
+      "number": "第45号",
+      "name": "杉並会館空気調和設備改修その他工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和4年6月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4926.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議案・議決結果の一覧",
+      "number": "第44号",
+      "name": "国指定史跡荻外荘(近衞文麿旧宅)復原整備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和4年6月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4926.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議案・議決結果の一覧",
+      "number": "第39号",
+      "name": "杉並区立社会教育センター外1施設の指定管理者の指定について(文教委員会付託案件)",
+      "result": "令和4年6月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4926.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議案・議決結果の一覧",
+      "number": "第38号",
+      "name": "令和4年度杉並区国民健康保険事業会計補正予算(第2号)(保健福祉委員会付託案件)",
+      "result": "令和4年6月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4926.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議案・議決結果の一覧",
+      "number": "第37号",
+      "name": "令和4年度杉並区一般会計補正予算(第3号)(総務財政委員会付託案件)",
+      "result": "令和4年6月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4926.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議案・議決結果の一覧",
+      "number": "第36号",
+      "name": "杉並区幼稚園教育職員の給与に関する条例の一部を改正する条例(文教委員会付託案件)",
+      "result": "令和4年6月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4926.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議案・議決結果の一覧",
+      "number": "第35号",
+      "name": "杉並区立保育所及び小規模保育事業所条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和4年6月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4926.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議案・議決結果の一覧",
+      "number": "第34号",
+      "name": "杉並区立高齢者活動支援センター及びゆうゆう館条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和4年6月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4926.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議案・議決結果の一覧",
+      "number": "第33号",
+      "name": "杉並区特別区税条例の一部を改正する条例(区民生活委員会付託案件)",
+      "result": "令和4年6月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4926.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議案・議決結果の一覧",
+      "number": "第32号",
+      "name": "杉並区議会議員及び杉並区長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和4年6月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4926.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議案・議決結果の一覧",
+      "number": "第31号",
+      "name": "杉並区事務手数料条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和4年6月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4926.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第2回定例会議案・議決結果の一覧",
+      "number": "第30号",
+      "name": "杉並区行政財産使用料条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和4年6月9日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4926.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回臨時会議案・議決結果の一覧",
+      "number": "第1号",
+      "name": "令和3年度杉並区一般会計補正予算(第14号)(総務財政委員会付託案件)",
+      "result": "令和4年1月19日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4923.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第26号",
+      "name": "令和4年度杉並区国民健康保険事業会計補正予算(第1号)(予算特別委員会付託案件)",
+      "result": "令和4年3月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第25号",
+      "name": "令和4年度杉並区一般会計補正予算(第1号)(予算特別委員会付託案件)",
+      "result": "令和4年3月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第24号",
+      "name": "杉並区国民健康保険条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和4年3月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第22号",
+      "name": "杉並区学校教育職員の給与に関する条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和4年3月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第21号",
+      "name": "杉並区職員の育児休業等に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和4年3月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第20号",
+      "name": "令和4年度杉並区後期高齢者医療事業会計予算(予算特別委員会付託案件)",
+      "result": "令和4年3月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第19号",
+      "name": "令和4年度杉並区介護保険事業会計予算(予算特別委員会付託案件)",
+      "result": "令和4年3月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第18号",
+      "name": "令和4年度杉並区国民健康保険事業会計予算(予算特別委員会付託案件)",
+      "result": "令和4年3月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第17号",
+      "name": "令和4年度杉並区一般会計予算(予算特別委員会付託案件)",
+      "result": "令和4年3月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第12号",
+      "name": "東京都後期高齢者医療広域連合規約の変更について(予算特別委員会付託案件)",
+      "result": "令和4年3月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第11号",
+      "name": "杉並区立高円寺北子供園及び併設2施設改修空気調和給排水衛生設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和4年3月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第10号",
+      "name": "杉並区立高円寺北子供園及び併設2施設改修電気設備工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和4年3月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第9号",
+      "name": "杉並区立高円寺北子供園及び併設2施設改修建築工事の請負契約の締結について(総務財政委員会付託案件)",
+      "result": "令和4年3月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第8号",
+      "name": "杉並区「特別区道」道路占用料等徴収条例等の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和4年3月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第7号",
+      "name": "杉並区事務手数料条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和4年3月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第6号",
+      "name": "杉並区立杉並会館条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和4年3月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第5号",
+      "name": "杉並区行政財産使用料条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和4年3月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第4号",
+      "name": "杉並区職員定数条例の一部を改正する条例(予算特別委員会付託案件)",
+      "result": "令和4年3月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第3号",
+      "name": "杉並区立保育所及び小規模保育事業所条例の一部を改正する条例(保健福祉委員会付託案件)",
+      "result": "令和4年3月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第2号",
+      "name": "杉並区職員の倫理の保持及び公益通報に関する条例の一部を改正する条例(総務財政委員会付託案件)",
+      "result": "令和4年3月16日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第23号",
+      "name": "令和3年度杉並区一般会計補正予算(第16号)(総務財政委員会付託案件)",
+      "result": "令和4年3月3日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第16号",
+      "name": "令和3年度杉並区後期高齢者医療事業会計補正予算(第2号)(保健福祉委員会付託案件)",
+      "result": "令和4年3月3日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第15号",
+      "name": "令和3年度杉並区介護保険事業会計補正予算(第2号)(保健福祉委員会付託案件)",
+      "result": "令和4年3月3日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第14号",
+      "name": "令和3年度杉並区国民健康保険事業会計補正予算(第4号)(保健福祉委員会付託案件)",
+      "result": "令和4年3月3日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    },
+    {
+      "year": 2022,
+      "session": "令和4年第1回定例会議案・議決結果の一覧",
+      "number": "第13号",
+      "name": "令和3年度杉並区一般会計補正予算(第15号)(総務財政委員会付託案件)",
+      "result": "令和4年3月3日原案可決",
+      "status": "enacted",
+      "tags": [],
+      "source": "https://www.city.suginami.tokyo.jp/kugikai/s117/4924.html"
+    }
+  ],
+  "checked": "2026-12-26"
+}

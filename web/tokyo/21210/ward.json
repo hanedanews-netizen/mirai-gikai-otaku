@@ -1,0 +1,2201 @@
+{
+  "code": "21210",
+  "name": "恵那市",
+  "url": "https://www.city.ena.lg.jp/gikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年第5回定例会(12月議会)【議決結果】(PDFファイル:155.5KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/20261225_kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第5回定例会(12月議会)議案一覧【結果】(PDFファイル:158.6KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第4回臨時会(11月議会)【議決結果】(PDFファイル:49.2KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/202611_kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第4回臨時会(11月議会)議案一覧【結果】(PDFファイル:38.7KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/gianichiran1117.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第3回定例会(9月議会)【議決結果】(PDFファイル:131.4KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/20260929_kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第3回定例会(9月議会)議案一覧【結果】(PDFファイル:98.6KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/929gianichiran.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第2回定例会(6月議会)【議決結果】(PDFファイル:129.3KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/20260626_kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年議案/ようこそ恵那市へ|恵那市公式ウェブサイト",
+      "url": "https://www.city.ena.lg.jp/soshikiichiran/gikaijimukyoku/gyomuannai/gikai/nitteikekka/gian_kekka/20161.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第5回定例会(12月議会)【議決結果】(PDFファイル:212.9KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/20251225_kekka4.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第5回定例会(12月議会)議案一覧【結果】(PDFファイル:116.2KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第4回臨時会(11月議会)【議決結果】(PDFファイル:50.8KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/202511_kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第3回定例会(9月議会)【議決結果】(PDFファイル:115.9KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/202509_kekka4.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第3回定例会(9月議会)議案一覧【結果】(PDFファイル:156.3KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第2回定例会(6月議会)【議決結果】(PDFファイル:70.0KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/20250627_kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年議案/ようこそ恵那市へ|恵那市公式ウェブサイト",
+      "url": "https://www.city.ena.lg.jp/soshikiichiran/gikaijimukyoku/gyomuannai/gikai/nitteikekka/gian_kekka/15529.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第6回定例会(12月議会)【議決結果】(PDFファイル:135.8KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/20241226_kekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第6回定例会(12月議会)議案一覧【結果】(PDFファイル:86.4KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第5回定例会(9月議会)【議決結果】(PDFファイル:101.7KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/giketu0609.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第5回定例会(9月議会)議案一覧【結果】(PDFファイル:67.7KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/kekka0609.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第4回臨時会(7月議会)【議決結果】(PDFファイル:80.3KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/13227_1.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 70
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第4回臨時会(7月議会)議案一覧【結果】(PDFファイル:42.1KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/13227_2.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 70
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第3回定例会(6月議会)【議決結果】(PDFファイル:106.4KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/13227_3.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年議案/ようこそ恵那市へ|恵那市公式ウェブサイト",
+      "url": "https://www.city.ena.lg.jp/soshikiichiran/gikaijimukyoku/gyomuannai/gikai/nitteikekka/gian_kekka/13227.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第5回定例会(12月議会)【議決結果】(PDFファイル:115.9KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/13228_1.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第5回定例会(12月議会)議案一覧【結果】(PDFファイル:177.7KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第4回定例会(9月議会)【議決結果】(PDFファイル:120.7KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/13228_3.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第4回定例会(9月議会)議案一覧【結果】(PDFファイル:74.3KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/13228_4.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第3回定例会(6月議会)【議決結果】(PDFファイル:100.9KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/13228_5.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第3回定例会(6月議会)議案一覧【結果】(PDFファイル:67.3KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/13228_6.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第2回定例会(3月議会)【議決結果】(PDFファイル:115.6KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/13228_7.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年議案/ようこそ恵那市へ|恵那市公式ウェブサイト",
+      "url": "https://www.city.ena.lg.jp/soshikiichiran/gikaijimukyoku/gyomuannai/gikai/nitteikekka/gian_kekka/13228.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会(12月議会)【議決結果】(PDFファイル:115.6KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/13229_1.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会(12月議会)議案一覧【結果】(PDFファイル:84.7KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第3回定例会(9月議会)【議決結果】(PDFファイル:116.6KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/13229_3.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第3回定例会(9月議会)議案一覧【結果】(PDFファイル:166.5KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第2回定例会(6月議会)【議決結果】(PDFファイル:101.6KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/13229_5.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第2回定例会(6月議会)議案一覧【結果】(PDFファイル:67.2KB)",
+      "url": "https://www.city.ena.lg.jp/material/files/group/36/13229_6.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "令和4年議案/ようこそ恵那市へ|恵那市公式ウェブサイト",
+      "url": "https://www.city.ena.lg.jp/soshikiichiran/gikaijimukyoku/gyomuannai/gikai/nitteikekka/gian_kekka/13229.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8年度恵那市国民健康保険診療所事業会計補正予算(第2号)",
+      "number": "議第114号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "令和8年度恵那市病院事業会計補正予算(第2号)",
+      "number": "議第113号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "令和8年度恵那市介護保険事業特別会計補正予算(第3号)",
+      "number": "議第109号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "令和8年度恵那市一般会計補正予算(第8号)",
+      "number": "議第107号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "恵那市会計年度任用職員の報酬、期末手当、勤勉手当及び費用弁償に関する条例の一部改正について",
+      "number": "議第106号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "恵那市一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について",
+      "number": "議第105号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "恵那市職員の給与に関する条例の一部改正について",
+      "number": "議第104号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "恵那市常勤の特別職職員の給与に関する条例の一部改正について",
+      "number": "議第103号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "恵那市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+      "number": "議第102号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "令和8年度恵那市国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議第101号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "令和8年度恵那市病院事業会計補正予算(第1号)",
+      "number": "議第100号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "令和8年度恵那市介護保険事業特別会計補正予算(第2号)",
+      "number": "議第97号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議第94号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議第93号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "恵那市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "number": "議第92号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "恵那市家庭的保育事業等の設備及び運営に関する基準を定める条例等の一部改正について",
+      "number": "議第91号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "恵那市火災予防条例の一部改正について",
+      "number": "議第90号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "恵那市消防関係手数料徴収条例の一部改正について",
+      "number": "議第89号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "恵那市下水道条例の一部改正について",
+      "number": "議第88号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "恵那市福祉医療費助成に関する条例の一部改正について",
+      "number": "議第87号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "恵那市行政手続条例の一部改正について",
+      "number": "議第86号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "恵那市公平委員会の委員の選任について",
+      "number": "議第85号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "恵那市監査委員の選任について",
+      "number": "議第84号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "恵那市教育委員会の委員の任命について",
+      "number": "議第83号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "恵那市固定資産評価審査委員会の委員の選任について",
+      "number": "議第82号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann81225.pdf"
+    },
+    {
+      "name": "令和8年度恵那市一般会計補正予算(第7号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20261225_kekka.pdf"
+    },
+    {
+      "name": "令和8年度恵那市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20261225_kekka.pdf"
+    },
+    {
+      "name": "令和8年度恵那市水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20261225_kekka.pdf"
+    },
+    {
+      "name": "令和8年度恵那市下水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20261225_kekka.pdf"
+    },
+    {
+      "name": "令和8年度恵那市国民健康保険事業特別会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20261225_kekka.pdf"
+    },
+    {
+      "name": "令和8年度恵那市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20261225_kekka.pdf"
+    },
+    {
+      "name": "令和8年度恵那市水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20261225_kekka.pdf"
+    },
+    {
+      "name": "令和8年度恵那市下水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20261225_kekka.pdf"
+    },
+    {
+      "name": "令和8年度恵那市一般会計補正予算(第6号)",
+      "number": "議第81号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gianichiran1117.pdf"
+    },
+    {
+      "name": "令和8年度恵那市上財産区特別会計補正予算(第1号)",
+      "number": "議第78号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/929gianichiran.pdf"
+    },
+    {
+      "name": "令和8年度恵那市遠山財産区特別会計補正予算(第1号)",
+      "number": "議第77号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/929gianichiran.pdf"
+    },
+    {
+      "name": "人権擁護委員の候補者の推薦について",
+      "number": "議第73号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/929gianichiran.pdf"
+    },
+    {
+      "name": "人権擁護委員の候補者の推薦について",
+      "number": "議第72号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/929gianichiran.pdf"
+    },
+    {
+      "name": "人権擁護委員の候補者の推薦について",
+      "number": "議第71号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/929gianichiran.pdf"
+    },
+    {
+      "name": "人権擁護委員の候補者の推薦について",
+      "number": "議第70号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/929gianichiran.pdf"
+    },
+    {
+      "name": "人権擁護委員の候補者の推薦について",
+      "number": "議第69号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/929gianichiran.pdf"
+    },
+    {
+      "name": "人権擁護委員の候補者の推薦について",
+      "number": "議第68号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/929gianichiran.pdf"
+    },
+    {
+      "name": "恵那市上財産区管理会の委員の選任について",
+      "number": "議第67号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/929gianichiran.pdf"
+    },
+    {
+      "name": "多治見市と恵那市との間の証明書の交付等に係る事務委託の廃止に関する協議について",
+      "number": "議第66号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/929gianichiran.pdf"
+    },
+    {
+      "name": "土岐市と恵那市との間の証明書の交付等に係る事務委託の廃止に関する協議について",
+      "number": "議第65号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/929gianichiran.pdf"
+    },
+    {
+      "name": "瑞浪市と恵那市との間の証明書の交付等に係る事務委託の廃止に関する協議について",
+      "number": "議第64号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/929gianichiran.pdf"
+    },
+    {
+      "name": "中津川市と恵那市との間の証明書の交付等に係る事務委託の廃止に関する協議について",
+      "number": "議第63号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/929gianichiran.pdf"
+    },
+    {
+      "name": "恵那市市立公園条例の一部改正について",
+      "number": "議第62号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/929gianichiran.pdf"
+    },
+    {
+      "name": "恵那市景観条例の一部改正について",
+      "number": "議第61号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/929gianichiran.pdf"
+    },
+    {
+      "name": "恵那市税条例の一部改正について",
+      "number": "議第60号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/929gianichiran.pdf"
+    },
+    {
+      "name": "恵那市認可地縁団体の印鑑の登録及び証明に関する条例の一部改正について",
+      "number": "議第59号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/929gianichiran.pdf"
+    },
+    {
+      "name": "恵那市情報通信技術を活用した行政の推進に関する条例の制定について",
+      "number": "議第58号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/929gianichiran.pdf"
+    },
+    {
+      "name": "令和7年度恵那市国民健康保険診療所事業会計利益の処分及び決算の認定について",
+      "number": "議第57号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/929gianichiran.pdf"
+    },
+    {
+      "name": "令和7年度恵那市下水道事業会計利益の処分及び決算の認定について",
+      "number": "議第56号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/929gianichiran.pdf"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "議第55号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/929gianichiran.pdf"
+    },
+    {
+      "name": "令和8年度恵那市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20260929_kekka.pdf"
+    },
+    {
+      "name": "令和8年度恵那市一般会計補正予算(第5号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20260929_kekka.pdf"
+    },
+    {
+      "name": "令和8年度恵那市一般会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20260929_kekka.pdf"
+    },
+    {
+      "name": "令和8年度恵那市一般会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20260626_kekka.pdf"
+    },
+    {
+      "name": "令和8年度恵那市一般会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20260626_kekka.pdf"
+    },
+    {
+      "name": "令和7年度恵那市国民健康保険診療所事業会計補正予算(第2号)",
+      "number": "議第174号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "令和7年度恵那市病院事業会計補正予算(第3号)",
+      "number": "議第173号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "令和7年度恵那市介護保険事業特別会計補正予算(第3号)",
+      "number": "議第169号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "令和7年度恵那市国民健康保険事業特別会計補正予算(第3号)",
+      "number": "議第168号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "恵那市火入れに関する条例の一部改正について",
+      "number": "議第166号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "恵那市火災予防条例の一部改正について",
+      "number": "議第165号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "恵那市会計年度任用職員の報酬、期末手当、勤勉手当及び費用弁償に関する条例の一部改正について",
+      "number": "議第164号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "恵那市一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について",
+      "number": "議第163号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "恵那市職員の給与に関する条例の一部改正について",
+      "number": "議第162号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "恵那市常勤の特別職職員の給与に関する条例の一部改正について",
+      "number": "議第161号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "恵那市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+      "number": "議第160号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "恵那市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "number": "議第159号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "恵那市乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について",
+      "number": "議第158号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "恵那市病院及び診療所に係る使用料等の見直しに伴う関係条例の整備に関する条例の制定について",
+      "number": "議第157号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "令和7年度恵那市国民健康保険診療所事業会計補正予算(第1号)",
+      "number": "議第156号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "令和7年度恵那市病院事業会計補正予算(第2号)",
+      "number": "議第155号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "令和7年度恵那市介護保険事業特別会計補正予算(第2号)",
+      "number": "議第152号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "岐阜県市町村職員退職手当組合を組織する地方公共団体の数の減少及び岐阜県市町村職員退職手当組合規約の変更に関する協議について",
+      "number": "議第149号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "岐阜県市町村会館組合の解散及び財産処分並びに事務の承継等に関する協議について",
+      "number": "議第148号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "岐阜県市町村会館組合規約の変更に関する協議について",
+      "number": "議第147号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "恵那市スポーツ施設条例の一部改正について",
+      "number": "議第97号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "恵那市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "number": "議第96号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "恵那市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+      "number": "議第95号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "恵那市廃棄物の処理及び清掃に関する条例の一部改正について",
+      "number": "議第94号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "恵那市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "number": "議第93号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "恵那市印鑑条例の一部改正について",
+      "number": "議第92号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "恵那市公の施設に係る使用料等の見直しに伴う関係条例の整備に関する条例の制定について",
+      "number": "議第91号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "恵那市監査委員の選任について",
+      "number": "議第90号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "恵那市教育委員会の委員の任命について",
+      "number": "議第89号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "恵那市固定資産評価委員会の委員の選任について",
+      "number": "議第88号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giannichirann1225.pdf"
+    },
+    {
+      "name": "令和7年度恵那市一般会計補正予算(第6号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20251225_kekka4.pdf"
+    },
+    {
+      "name": "令和7年度恵那市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20251225_kekka4.pdf"
+    },
+    {
+      "name": "令和7年度恵那市水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20251225_kekka4.pdf"
+    },
+    {
+      "name": "令和7年度恵那市下水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20251225_kekka4.pdf"
+    },
+    {
+      "name": "令和7年度恵那市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20251225_kekka4.pdf"
+    },
+    {
+      "name": "令和7年度恵那市水道事業会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20251225_kekka4.pdf"
+    },
+    {
+      "name": "令和7年度恵那市下水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20251225_kekka4.pdf"
+    },
+    {
+      "name": "令和7年度恵那市一般会計補正予算(第7号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20251225_kekka4.pdf"
+    },
+    {
+      "name": "令和7年度恵那市一般会計補正予算(第5号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/202511_kekka.pdf"
+    },
+    {
+      "name": "令和7年度恵那市水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/202511_kekka.pdf"
+    },
+    {
+      "name": "令和7年度恵那市恵那市病院事業会計補正予算(第1号)",
+      "number": "議第85号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "令和7年度恵那市上財産区特別会計補正予算(第1号)",
+      "number": "議第83号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "令和7年度恵那市遠山財産区特別会計補正予算(第1号)",
+      "number": "議第82号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "令和7年度恵那市介護保険事業特別会計補正予算(第1号)",
+      "number": "議第81号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "令和7年度恵那市国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議第80号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "令和7年度恵那市一般会計補正予算(第4号)",
+      "number": "議第79号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第78号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第77号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第76号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第75号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第74号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第73号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第72号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第71号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第70号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第69号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第68号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第67号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第66号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第65号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第64号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第63号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第62号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第61号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第60号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "第3恵那市総合基本構想の策定について",
+      "number": "議第59号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "議第58号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "議第57号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市消防団員等公務災害補償条例の一部改正について",
+      "number": "議第56号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市水道事業給水条例の一部改正について",
+      "number": "議第55号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市下水道条例の一部改正について",
+      "number": "議第54号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市火入れに関する条例の一部改正について",
+      "number": "議第53号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市税条例の一部改正について",
+      "number": "議第52号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市基金条例の一部改正について",
+      "number": "議第51号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市総合計画条例の一部改正について",
+      "number": "議第49号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "恵那市職員の育児休業等に関する条例の一部改正について",
+      "number": "議第48号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "令和6年度恵那市国民健康保険診療所事業会計利益の処分及び決算の認定について",
+      "number": "議第46号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "令和6年度恵那市下水道事業会計利益の処分及び決算の認定について",
+      "number": "議第45号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/gikeetsuichiran70930.pdf"
+    },
+    {
+      "name": "令和7年度恵那市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/202509_kekka4.pdf"
+    },
+    {
+      "name": "令和6年度恵那市一般会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/202509_kekka4.pdf"
+    },
+    {
+      "name": "令和7年度恵那市一般会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20250627_kekka.pdf"
+    },
+    {
+      "name": "令和7年度恵那市一般会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20250627_kekka.pdf"
+    },
+    {
+      "name": "令和6年度恵那市病院事業会計補正予算(第3号)",
+      "number": "議第141号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "令和6年度恵那市水道事業会計補正予算(第2号)",
+      "number": "議第139号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "令和6年度恵那市後期高齢者医療保険特別会計補正予算(第2号)",
+      "number": "議第138号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "令和6年度恵那市国民健康保険事業特別会計補正予算(第3号)",
+      "number": "議第136号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "令和6年度恵那市一般会計補正予算(第9号)",
+      "number": "議第135号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市公平委員会の委員の選任について",
+      "number": "議第134号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市会計年度認証職員の報酬、期末手当、勤勉手当及び費用弁償に関する条例の一部改正について",
+      "number": "議第133号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市一般職の任期付き職員の採用及び給与の特例に関する条例の一部改正について",
+      "number": "議第132号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市常勤の特別職員の給与に関する条例の一部改正について",
+      "number": "議第131号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+      "number": "議第130号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市職員の給与に関する条例の一部改正について",
+      "number": "議第129号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市監査委員の選任について",
+      "number": "議第128号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "令和6年度恵那市国民健康保険診療所事業会計補正予算(第2号)",
+      "number": "議第127号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "令和6年度恵那市病院事業会計補正予算(第2号)",
+      "number": "議第126号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "令和6年度恵那市水道事業会計補正予算(第1号)",
+      "number": "議第124号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "令和6年度恵那市介護保険事業特別会計補正予算(第2号)",
+      "number": "議第123号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "令和6年度恵那市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "議第122号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "令和6年度恵那市一般会計補正予算(第8号)",
+      "number": "議第121号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "市道路線の変更について",
+      "number": "議第120号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議第119号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "変更契約の締結について",
+      "number": "議第115号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "契約の締結について",
+      "number": "議第114号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "契約の締結について",
+      "number": "議第113号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "契約の締結について",
+      "number": "議第112号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "字の区域の変更について",
+      "number": "議第111号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市歯科保健センター設置条例の一部改正について",
+      "number": "議第110号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市都市計画税条例の一部改正について",
+      "number": "議第109号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市税条例の一部改正について",
+      "number": "議第108号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市手数料条例の一部改正について",
+      "number": "議第107号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市印鑑条例の一部改正について",
+      "number": "議第106号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市佐藤一斎學びのひろば条例の制定について",
+      "number": "議第104号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市教育委員会の委員の任命について",
+      "number": "議第103号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市上財産区管理会の委員の選任について",
+      "number": "議第102号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市上財産区管理会の委員の選任について",
+      "number": "議第101号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市上財産区管理会の委員の選任について",
+      "number": "議第100号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市上財産区管理会の委員の選任について",
+      "number": "議第99号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市上財産区管理会の委員の選任について",
+      "number": "議第98号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市上財産区管理会の委員の選任について",
+      "number": "議第97号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市上財産区管理会の委員の選任について",
+      "number": "議第96号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市遠山財産区管理会の委員の選任について",
+      "number": "議第95号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市遠山財産区管理会の委員の選任について",
+      "number": "議第94号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市遠山財産区管理会の委員の選任について",
+      "number": "議第93号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市遠山財産区管理会の委員の選任について",
+      "number": "議第92号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市遠山財産区管理会の委員の選任について",
+      "number": "議第91号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市遠山財産区管理会の委員の選任について",
+      "number": "議第90号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市遠山財産区管理会の委員の選任について",
+      "number": "議第89号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市固定資産評価審査委員会の委員の選任について",
+      "number": "議第88号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市公平委員会の委員の選任について",
+      "number": "議第87号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "恵那市監査委員の選任について",
+      "number": "議第86号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_gian.pdf"
+    },
+    {
+      "name": "令和6年度恵那市下水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_kekka.pdf"
+    },
+    {
+      "name": "令和6年度恵那市下水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/20241226_kekka.pdf"
+    },
+    {
+      "name": "令和6年度恵那市一般会計補正予算(第6号)",
+      "number": "議第85号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/kekka0609.pdf"
+    },
+    {
+      "name": "契約の締結について",
+      "number": "議第84号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/kekka0609.pdf"
+    },
+    {
+      "name": "令和6年度恵那市国民健康保険診療所事業会計補正予算(第1号)",
+      "number": "議第83号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/kekka0609.pdf"
+    },
+    {
+      "name": "令和6年度恵那市病院事業会計補正予算(第1号)",
+      "number": "議第82号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/kekka0609.pdf"
+    },
+    {
+      "name": "令和6年度恵那市上財産区特別会計補正予算(第1号)",
+      "number": "議第80号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/kekka0609.pdf"
+    },
+    {
+      "name": "令和6年度恵那市遠山財産区特別会計補正予算(第1号)",
+      "number": "議第79号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/kekka0609.pdf"
+    },
+    {
+      "name": "令和5年度恵那市介護保険事業特別会計補正予算(第1号)",
+      "number": "議第78号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/kekka0609.pdf"
+    },
+    {
+      "name": "令和6年度恵那市国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議第77号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/kekka0609.pdf"
+    },
+    {
+      "name": "人権擁護委員の候補者の推薦について",
+      "number": "議第75号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/kekka0609.pdf"
+    },
+    {
+      "name": "人権擁護委員の候補者の推薦について",
+      "number": "議第74号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/kekka0609.pdf"
+    },
+    {
+      "name": "人権擁護委員の候補者の推薦について",
+      "number": "議第73号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/kekka0609.pdf"
+    },
+    {
+      "name": "人権擁護委員の候補者の推薦について",
+      "number": "議第72号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/kekka0609.pdf"
+    },
+    {
+      "name": "人権擁護委員の候補者の推薦について",
+      "number": "議第71号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/kekka0609.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議第70号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/kekka0609.pdf"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "議第69号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/kekka0609.pdf"
+    },
+    {
+      "name": "恵那市福祉医療費助成に関する条例の一部改正について",
+      "number": "議第68号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/kekka0609.pdf"
+    },
+    {
+      "name": "恵那市民の歯と口腔の健康づくり推進条例の一部改正について",
+      "number": "議第67号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/kekka0609.pdf"
+    },
+    {
+      "name": "恵那市国民健康保険条例の一部改正について",
+      "number": "議第66号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/kekka0609.pdf"
+    },
+    {
+      "name": "令和5年度恵那市国民健康保険診療所事業会計利益の処分及び決算の認定について",
+      "number": "議第65号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/kekka0609.pdf"
+    },
+    {
+      "name": "令和5年度恵那市下水道事業会計利益の処分及び決算の認定について",
+      "number": "議第64号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/kekka0609.pdf"
+    },
+    {
+      "name": "令和6年度恵那市一般会計補正予算(第5号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giketu0609.pdf"
+    },
+    {
+      "name": "令和6年度恵那市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/giketu0609.pdf"
+    },
+    {
+      "name": "令和6年度恵那市一般会計補正予算(第4号)",
+      "number": "議第63号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13227_2.pdf"
+    },
+    {
+      "name": "恵那市学校設置条例の一部改正について",
+      "number": "議第62号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13227_2.pdf"
+    },
+    {
+      "name": "令和6年度恵那市一般会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13227_3.pdf"
+    },
+    {
+      "name": "令和5年度恵那市国民健康保険診療所事業会計補正予算(第3号)",
+      "number": "議第109号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "令和5年度恵那市病院事業会計補正予算(第2号)",
+      "number": "議第108号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "令和5年度恵那市水道事業会計補正予算(第2号)",
+      "number": "議第106号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "令和5年度恵那市介護保険事業特別会計補正予算(第3号)",
+      "number": "議第104号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "令和5年度恵那市一般会計補正予算(第7号)",
+      "number": "議第102号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "恵那市一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について",
+      "number": "議第101号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "恵那市職員の給与に関する条例の一部改正について",
+      "number": "議第100号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "恵那市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+      "number": "議第99号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "恵那市常勤の特別職職員の給与に関する条例の一部改正について",
+      "number": "議第98号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "令和5年度恵那市国民健康保険診療所事業会計補正予算(第2号)",
+      "number": "議第97号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "令和5年度恵那市病院事業会計補正予算(第1号)",
+      "number": "議第96号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "令和5年度恵那市水道事業会計補正予算(第1号)",
+      "number": "議第94号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "令和5年度恵那市介護保険事業特別会計補正予算(第2号)",
+      "number": "議第92号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "令和5年度恵那市一般会計補正予算(第6号)",
+      "number": "議第90号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "行政区域を超える市道路線の廃止の承諾について",
+      "number": "議第89号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "市道路線の廃止について",
+      "number": "議第88号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議第87号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議第86号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議第85号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "指定管理者の指定について",
+      "number": "議第84号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "恵那市特定空家等審査会設置条例の一部改正について",
+      "number": "議第83号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "恵那市国民健康保険条例の一部改正について",
+      "number": "議第82号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "恵那市市長等の損害賠償責任の一部の免責に関する条例等の一部改正について",
+      "number": "議第80号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "恵那市非常勤特別職職員の報酬及び費用弁償に関する条例の一部改正について",
+      "number": "議第79号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "恵那市消防関係手数料徴収条例の一部改正について",
+      "number": "議第78号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "恵那市監査委員の選任について",
+      "number": "議第77号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "恵那市教育委員会の委員の任命について",
+      "number": "議第76号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "恵那市固定資産評価審査委員会の委員の選任について",
+      "number": "議第75号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "恵那市公平委員会の委員の選任について",
+      "number": "議第74号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_2.pdf"
+    },
+    {
+      "name": "令和5年度恵那市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_1.pdf"
+    },
+    {
+      "name": "令和5年度恵那市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_1.pdf"
+    },
+    {
+      "name": "令和5年度恵那市下水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_1.pdf"
+    },
+    {
+      "name": "令和5年度恵那市国民健康保険事業特別会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_1.pdf"
+    },
+    {
+      "name": "令和5年度恵那市後期高齢者医療特別会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_1.pdf"
+    },
+    {
+      "name": "令和5年度恵那市下水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_1.pdf"
+    },
+    {
+      "name": "契約の締結について",
+      "number": "議第73号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_4.pdf"
+    },
+    {
+      "name": "令和5年度恵那市国民健康保険診療所事業会計補正予算(第1号)",
+      "number": "議第72号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_4.pdf"
+    },
+    {
+      "name": "令和5年度恵那市上財産区特別会計補正予算(第1号)",
+      "number": "議第70号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_4.pdf"
+    },
+    {
+      "name": "令和5年度恵那市遠山財産区特別会計補正予算(第1号)",
+      "number": "議第69号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_4.pdf"
+    },
+    {
+      "name": "令和5年度恵那市介護保険事業特別会計補正予算(第1号)",
+      "number": "議第68号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_4.pdf"
+    },
+    {
+      "name": "令和5年度恵那市国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議第67号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_4.pdf"
+    },
+    {
+      "name": "人権擁護委員の候補者の推薦について",
+      "number": "議第65号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_4.pdf"
+    },
+    {
+      "name": "人権擁護委員の候補者の推薦について",
+      "number": "議第64号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_4.pdf"
+    },
+    {
+      "name": "人権擁護委員の候補者の推薦について",
+      "number": "議第63号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_4.pdf"
+    },
+    {
+      "name": "人権擁護委員の候補者の推薦について",
+      "number": "議第62号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_4.pdf"
+    },
+    {
+      "name": "人権擁護委員の候補者の推薦について",
+      "number": "議第61号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_4.pdf"
+    },
+    {
+      "name": "人権擁護委員の候補者の推薦について",
+      "number": "議第60号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_4.pdf"
+    },
+    {
+      "name": "辺地に係る公共的施設の総合整備計画の策定について",
+      "number": "議第59号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_4.pdf"
+    },
+    {
+      "name": "恵那市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+      "number": "議第58号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_4.pdf"
+    },
+    {
+      "name": "恵那市火災予防条例の一部改正について",
+      "number": "議第57号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_4.pdf"
+    },
+    {
+      "name": "恵那市太陽光発電設備設置に関する条例の一部改正について",
+      "number": "議第56号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_4.pdf"
+    },
+    {
+      "name": "恵那市景観条例の一部改正について",
+      "number": "議第55号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_4.pdf"
+    },
+    {
+      "name": "恵那市職員の給与に関する条例の一部改正について",
+      "number": "議第54号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_4.pdf"
+    },
+    {
+      "name": "恵那市常勤の特別職職員の給与に関する条例の一部改正について",
+      "number": "議第53号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_4.pdf"
+    },
+    {
+      "name": "令和4年度恵那市国民健康保険診療所事業会計利益の処分及び決算の認定について",
+      "number": "議第52号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_4.pdf"
+    },
+    {
+      "name": "令和4年度恵那市下水道事業会計利益の処分及び決算の認定について",
+      "number": "議第51号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_4.pdf"
+    },
+    {
+      "name": "令和5年度恵那市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_3.pdf"
+    },
+    {
+      "name": "令和5年度恵那市一般会計補正予算(第5号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_3.pdf"
+    },
+    {
+      "name": "令和5年度恵那市一般会計補正予算(第2号)",
+      "number": "議第50号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_6.pdf"
+    },
+    {
+      "name": "令和5年度恵那市一般会計補正予算(第3号)",
+      "number": "議第49号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_6.pdf"
+    },
+    {
+      "name": "恵那市上財産区管理会の委員の選任について",
+      "number": "議第48号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_6.pdf"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "議第47号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_6.pdf"
+    },
+    {
+      "name": "恵那市火災予防条例の一部改正について",
+      "number": "議第46号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_6.pdf"
+    },
+    {
+      "name": "恵那市水道事業給水条例の一部改正について",
+      "number": "議第45号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_6.pdf"
+    },
+    {
+      "name": "恵那市介護保険条例の一部改正について",
+      "number": "議第44号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_6.pdf"
+    },
+    {
+      "name": "恵那市税条例の一部改正について",
+      "number": "議第43号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_6.pdf"
+    },
+    {
+      "name": "恵那市国民健康保険条例の一部改正について",
+      "number": "議第42号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_6.pdf"
+    },
+    {
+      "name": "令和4年度恵那市後期高齢者医療特別会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_7.pdf"
+    },
+    {
+      "name": "令和4年度恵那市下水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_7.pdf"
+    },
+    {
+      "name": "令和5年度恵那市国民健康保険事業特別会計予算",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_7.pdf"
+    },
+    {
+      "name": "令和5年度恵那市後期高齢者医療特別会計予算",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_7.pdf"
+    },
+    {
+      "name": "令和5年度恵那市水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_7.pdf"
+    },
+    {
+      "name": "令和5年度恵那市下水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_7.pdf"
+    },
+    {
+      "name": "令和4年度恵那市一般会計補正予算(第9号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_7.pdf"
+    },
+    {
+      "name": "令和5年度恵那市一般会計予算",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13228_7.pdf"
+    },
+    {
+      "name": "令和4年度恵那市一般会計補正予算(第8号)",
+      "number": "議第116号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "令和4年度恵那市国民健康保険診療所事業会計補正予算(第2号)",
+      "number": "議第115号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "令和4年度恵那市病院事業会計補正予算(第2号)",
+      "number": "議第114号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "令和4年度恵那市水道事業会計補正予算(第1号)",
+      "number": "議第112号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "令和4年度恵那市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議第111号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "令和4年度恵那市介護保険事業特別会計補正予算(第2号)",
+      "number": "議第110号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "令和4年度恵那市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "議第109号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "令和4年度恵那市一般会計補正予算(第7号)",
+      "number": "議第108号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "和解及び損害賠償の額を定めることについて",
+      "number": "議第107号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "恵那市消防団員の定員、任免、給与、服務等に関する条例の一部改正について",
+      "number": "議第104号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "恵那市貸付金の返還債務の免除に関する条例の一部を改正する条例の一部改正について",
+      "number": "議第103号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "恵那市介護老人保健施設条例の一部改正について",
+      "number": "議第102号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "恵那市一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について",
+      "number": "議第101号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "恵那市職員の給与に関する条例の一部改正について",
+      "number": "議第100号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "恵那市職員の定年延長制度の導入に伴う関係条例の整備に関する条例の制定について",
+      "number": "議第99号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "恵那市情報公開・個人情報保護審査会条例の制定について",
+      "number": "議第98号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "恵那市個人情報の保護に関する法律施行条例の制定について",
+      "number": "議第97号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "令和4年度恵那市一般会計補正予算(第6号)",
+      "number": "議第96号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "東濃5市消防通信指令事務協議会の設置について",
+      "number": "議第95号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "恵那市一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について",
+      "number": "議第94号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "恵那市職員の給与に関する条例の一部改正について",
+      "number": "議第93号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "恵那市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+      "number": "議第92号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "恵那市常勤の特別職職員の給与に関する条例の一部改正について",
+      "number": "議第91号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "恵那市監査委員の選任について",
+      "number": "議第90号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "恵那市教育委員会の委員の任命について",
+      "number": "議第89号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "恵那市固定資産評価審査委員会の委員の選任について",
+      "number": "議第88号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "恵那市公平委員会の委員の選任について",
+      "number": "議第87号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_2.pdf"
+    },
+    {
+      "name": "令和4年度恵那市下水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_1.pdf"
+    },
+    {
+      "name": "令和4年度恵那市国民健康保険診療所事業会計補正予算(第1号)",
+      "number": "議第85号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "令和4年度恵那市病院事業会計補正予算(第1号)",
+      "number": "議第84号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "令和4年度恵那市上財産区特別会計補正予算(第1号)",
+      "number": "議第82号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "令和4年度恵那市遠山財産区特別会計補正予算(第1号)",
+      "number": "議第81号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "令和4年度恵那市介護保険事業特別会計補正予算(第1号)",
+      "number": "議第80号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "令和4年度恵那市一般会計補正予算(第4号)",
+      "number": "議第78号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第77号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第76号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第75号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第74号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第73号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第72号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第71号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第70号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第69号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第68号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第67号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第66号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第65号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第63号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第62号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第61号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第60号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市農業委員会の委員の任命について",
+      "number": "議第59号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "字の区域の変更について",
+      "number": "議第58号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市貸付金の返還債務の免除に関する条例の一部改正について",
+      "number": "議第57号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市基金条例の一部改正について",
+      "number": "議第56号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市自転車駐車場条例の一部改正について",
+      "number": "議第55号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市駐車場条例の一部改正について",
+      "number": "議第54号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市一般住宅条例の一部改正について",
+      "number": "議第53号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市若者住宅条例の一部改正について",
+      "number": "議第52号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市営住宅条例の一部改正について",
+      "number": "議第51号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市特定公共賃貸住宅管理条例の一部改正について",
+      "number": "議第50号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市本社機能移転促進条例の一部改正について",
+      "number": "議第49号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "恵那市職員の育児休業等に関する条例の一部改正について",
+      "number": "議第48号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "令和3年度恵那市国民健康保険診療所事業会計利益の処分及び決算の認定について",
+      "number": "議第47号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "令和3年度恵那市下水道事業会計利益の処分及び決算の認定について",
+      "number": "議第46号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "令和3年度恵那市水道事業会計利益の処分及び決算の認定について",
+      "number": "議第45号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_4.pdf"
+    },
+    {
+      "name": "令和4年度恵那市国民健康保険事業特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_3.pdf"
+    },
+    {
+      "name": "令和4年度恵那市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_3.pdf"
+    },
+    {
+      "name": "令和4年度恵那市一般会計補正予算(第5号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_3.pdf"
+    },
+    {
+      "name": "令和4年度恵那市一般会計補正予算(第2号)",
+      "number": "議第43号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_6.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議第42号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_6.pdf"
+    },
+    {
+      "name": "財産の取得について",
+      "number": "議第41号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_6.pdf"
+    },
+    {
+      "name": "恵那市消防団員等公務災害補償条例の一部改正について",
+      "number": "議第40号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_6.pdf"
+    },
+    {
+      "name": "恵那市営住宅条例の一部改正について",
+      "number": "議第39号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_6.pdf"
+    },
+    {
+      "name": "恵那市介護保険条例の一部改正について",
+      "number": "議第38号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_6.pdf"
+    },
+    {
+      "name": "恵那市過疎地域の持続的発展の支援に関する特別措置法の適用に伴う固定資産税の課税免除に関する条例の一部改正について",
+      "number": "議第37号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_6.pdf"
+    },
+    {
+      "name": "恵那市税条例等の一部改正について",
+      "number": "議第36号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_6.pdf"
+    },
+    {
+      "name": "恵那市国民健康保険条例の一部改正について",
+      "number": "議第35号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_6.pdf"
+    },
+    {
+      "name": "令和4年度恵那市一般会計補正予算(第1号)",
+      "number": "議第34号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_6.pdf"
+    },
+    {
+      "name": "恵那市会計年度任用職員の報酬、期末手当及び費用弁償に関する条例の一部改正について",
+      "number": "議第33号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_6.pdf"
+    },
+    {
+      "name": "恵那市一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について",
+      "number": "議第32号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_6.pdf"
+    },
+    {
+      "name": "恵那市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+      "number": "議第31号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_6.pdf"
+    },
+    {
+      "name": "恵那市常勤の特別職職員の給与に関する条例の一部改正について",
+      "number": "議第30号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_6.pdf"
+    },
+    {
+      "name": "恵那市職員の給与に関する条例の一部改正について",
+      "number": "議第29号",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_6.pdf"
+    },
+    {
+      "name": "令和4年度恵那市一般会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.ena.lg.jp/material/files/group/36/13229_5.pdf"
+    }
+  ]
+}

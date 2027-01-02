@@ -1,0 +1,1401 @@
+{
+  "code": "27217",
+  "name": "松原市",
+  "url": "https://www.city.matsubara.lg.jp/shisei/shisei/gikai/",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年第4回定例会(PDF123KB)",
+      "url": "https://www.city.matsubara.lg.jp/fs/3/7/3/9/0/6/_/____________HP__.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第3回定例会(PDF156KB)",
+      "url": "https://www.city.matsubara.lg.jp/fs/3/6/5/0/3/6/_/____________R8_3______HP__.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第1回定例会(PDF157KB)",
+      "url": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第4回定例会(PDF115KB)",
+      "url": "https://www.city.matsubara.lg.jp/fs/3/1/9/7/1/9/_/____________HP__.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年第1回定例会(PDF224KB)",
+      "url": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第4回定例会(PDF120KB)",
+      "url": "https://www.city.matsubara.lg.jp/fs/2/6/2/2/2/7/_/____________HP__.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第3回定例会(PDF156KB)",
+      "url": "https://www.city.matsubara.lg.jp/fs/2/4/8/1/3/9/_/____________R6_3_____HP_.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第2回定例会(PDF105KB)",
+      "url": "https://www.city.matsubara.lg.jp/fs/2/3/6/7/0/1/_/R6_2_______HP_.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年第1回定例会(PDF169KB)",
+      "url": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第4回定例会(PDF128KB)",
+      "url": "https://www.city.matsubara.lg.jp/fs/2/1/1/6/0/3/_/_____________HP__.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回定例会(令和5年2月27日~3月27日)(PDFファイル:190.1KB)",
+      "url": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会(令和4年11月28日~令和4年12月16日)(PDFファイル:116.8KB)",
+      "url": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/0/_/reiwa4nendai4kaiteireikai_giketukekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回定例会(令和4年2月28日~3月25日)(PDFファイル:209.6KB)",
+      "url": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "松原市会計年度任用職員の給与等に関する条例の一部を改正する条例制定について",
+      "number": "議案第77号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/7/3/9/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "一般職の職員の給与に関する条例の一部を改正する条例制定について",
+      "number": "議案第76号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/7/3/9/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例制定について",
+      "number": "議案第75号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/7/3/9/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市一般職の任期付職員の採用等に関する条例の一部を改正する条例制定について",
+      "number": "議案第74号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/7/3/9/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和8年度松原市一般会計補正予算(第5号)",
+      "number": "議案第73号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/7/3/9/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "まつばらテラス(輝)に係る指定管理者の指定について",
+      "number": "議案第72号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/7/3/9/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市火災予防条例の一部を改正する条例制定について",
+      "number": "議案第71号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/7/3/9/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市都市公園条例の一部を改正する条例制定について",
+      "number": "議案第70号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/7/3/9/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市道路占用料徴収条例の一部を改正する条例制定について",
+      "number": "議案第69号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/7/3/9/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市特定乳児等通園支援事業の運営に関する基準を定める条例制定について",
+      "number": "議案第68号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/7/3/9/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市手数料条例の一部を改正する条例制定について",
+      "number": "議案第67号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/7/3/9/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市文化振興基金条例の一部を改正する条例制定について",
+      "number": "議案第66号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/7/3/9/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和8年度松原市一般会計補正予算(第4号)",
+      "number": "議案第65号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/7/3/9/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "別所財産区管理委員の選任について",
+      "number": "議案第64号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/6/5/0/3/6/_/____________R8_3______HP__.pdf"
+    },
+    {
+      "name": "岡財産区管理委員の選任について",
+      "number": "議案第63号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/6/5/0/3/6/_/____________R8_3______HP__.pdf"
+    },
+    {
+      "name": "丹南財産区管理委員の選任について",
+      "number": "議案第62号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/6/5/0/3/6/_/____________R8_3______HP__.pdf"
+    },
+    {
+      "name": "農業委員会委員の任命について",
+      "number": "議案第61号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/6/5/0/3/6/_/____________R8_3______HP__.pdf"
+    },
+    {
+      "name": "教育委員会委員の任命について",
+      "number": "議案第60号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/6/5/0/3/6/_/____________R8_3______HP__.pdf"
+    },
+    {
+      "name": "令和7年度松原市水道事業会計未処分利益剰余金の処分について",
+      "number": "議案第59号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/6/5/0/3/6/_/____________R8_3______HP__.pdf"
+    },
+    {
+      "name": "令和8・9年度都市計画道路若林小川線新設事業に伴う仮設橋設置工事請負契約について",
+      "number": "議案第56号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/6/5/0/3/6/_/____________R8_3______HP__.pdf"
+    },
+    {
+      "name": "(仮称)中央防災備蓄センター建設工事請負変更契約について",
+      "number": "議案第55号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/6/5/0/3/6/_/____________R8_3______HP__.pdf"
+    },
+    {
+      "name": "松原市下水道条例の一部を改正する条例制定について",
+      "number": "議案第54号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/6/5/0/3/6/_/____________R8_3______HP__.pdf"
+    },
+    {
+      "name": "松原市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例制定について",
+      "number": "議案第53号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/6/5/0/3/6/_/____________R8_3______HP__.pdf"
+    },
+    {
+      "name": "松原市南部大阪都市計画三宅東地区地区計画の区域内における建築物の制限に関する条例制定について",
+      "number": "議案第52号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/6/5/0/3/6/_/____________R8_3______HP__.pdf"
+    },
+    {
+      "name": "松原市財政事情の作成及び公表に関する条例の一部を改正する条例制定について",
+      "number": "議案第51号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/6/5/0/3/6/_/____________R8_3______HP__.pdf"
+    },
+    {
+      "name": "令和8年度松原市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第50号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/6/5/0/3/6/_/____________R8_3______HP__.pdf"
+    },
+    {
+      "name": "令和8年度松原市介護保険特別会計補正予算(第1号)",
+      "number": "議案第49号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/6/5/0/3/6/_/____________R8_3______HP__.pdf"
+    },
+    {
+      "name": "令和8年度松原市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第48号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/6/5/0/3/6/_/____________R8_3______HP__.pdf"
+    },
+    {
+      "name": "令和8年度松原市一般会計補正予算(第3号)",
+      "number": "議案第47号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/6/5/0/3/6/_/____________R8_3______HP__.pdf"
+    },
+    {
+      "name": "公平委員会委員の選任について",
+      "number": "議案第31号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "教育委員会委員の任命について",
+      "number": "議案第30号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "副市長の選任について",
+      "number": "議案第29号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市第6次総合計画基本構想を定めることについて",
+      "number": "議案第28号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "市道路線の認定及び廃止について",
+      "number": "議案第27号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市火災予防条例の一部を改正する条例制定について",
+      "number": "議案第26号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市下水道条例の一部を改正する条例制定について",
+      "number": "議案第25号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市水道事業給水条例の一部を改正する条例制定について",
+      "number": "議案第24号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市国民健康保険条例の一部を改正する条例制定について",
+      "number": "議案第23号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市介護保険条例の一部を改正する条例制定について",
+      "number": "議案第22号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市手数料条例の一部を改正する条例制定について",
+      "number": "議案第21号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市職員旅費条例の一部を改正する条例制定について",
+      "number": "議案第20号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市印鑑条例の一部を改正する条例制定について",
+      "number": "議案第19号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市行政手続条例の一部を改正する条例制定について",
+      "number": "議案第18号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和8年度田井城財産区特別会計予算",
+      "number": "議案第17号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和8年度別所財産区特別会計予算",
+      "number": "議案第16号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和8年度一津屋財産区特別会計予算",
+      "number": "議案第15号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和8年度小川財産区特別会計予算",
+      "number": "議案第14号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和8年度大堀財産区特別会計予算",
+      "number": "議案第13号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和8年度岡財産区特別会計予算",
+      "number": "議案第12号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和8年度若林財産区特別会計予算",
+      "number": "議案第11号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和8年度丹南財産区特別会計予算",
+      "number": "議案第10号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和8年度松原市後期高齢者医療特別会計予算",
+      "number": "議案第9号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和8年度松原市介護保険特別会計予算",
+      "number": "議案第8号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和8年度松原市下水道事業会計予算",
+      "number": "議案第7号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和8年度松原市水道事業会計予算",
+      "number": "議案第6号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和8年度松原市国民健康保険特別会計予算",
+      "number": "議案第5号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和8年度松原市一般会計予算",
+      "number": "議案第4号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和7年度松原市介護保険特別会計補正予算(第2号)",
+      "number": "議案第3号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和7年度松原市下水道事業会計補正予算(第2号)",
+      "number": "議案第2号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和7年度松原市一般会計補正予算(第8号)",
+      "number": "議案第1号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/3/2/6/0/6/_/____________HP__.pdf"
+    },
+    {
+      "name": "監査委員の選任について",
+      "number": "議案第69号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/1/9/7/1/9/_/____________HP__.pdf"
+    },
+    {
+      "name": "教育長の任命について",
+      "number": "議案第68号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/1/9/7/1/9/_/____________HP__.pdf"
+    },
+    {
+      "name": "一般職の職員の給与に関する条例の一部を改正する条例制定について",
+      "number": "議案第67号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/1/9/7/1/9/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例制定について",
+      "number": "議案第66号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/1/9/7/1/9/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市一般職の任期付職員の採用等に関する条例の一部を改正する条例制定について",
+      "number": "議案第65号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/1/9/7/1/9/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和7年度松原市一般会計補正予算(第4号)",
+      "number": "議案第64号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/1/9/7/1/9/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市文化会館等に係る指定管理者の指定について",
+      "number": "議案第63号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/1/9/7/1/9/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市立公民館学校幼稚園使用料条例の一部を改正する条例制定について",
+      "number": "議案第62号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/1/9/7/1/9/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和7年度松原市一般会計補正予算(第3号)",
+      "number": "議案第61号",
+      "source": "https://www.city.matsubara.lg.jp/fs/3/1/9/7/1/9/_/____________HP__.pdf"
+    },
+    {
+      "name": "別所財産区管理委員の選任について",
+      "number": "議案第34号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "市道路線の認定及び廃止について",
+      "number": "議案第33号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "(仮称)北認定こども園建設工事請負変更契約について",
+      "number": "議案第32号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市非常勤消防団員に係る退職報償金の支給に関する条例の一部を改正する条例制定について",
+      "number": "議案第31号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市消防団条例の一部を改正する条例制定について",
+      "number": "議案第30号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市下水道条例の一部を改正する条例制定について",
+      "number": "議案第29号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市水道事業給水に係る料金の特例に関する条例制定について",
+      "number": "議案第28号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市南部大阪都市計画三宅西地区地区計画の区域内における建築物の制限に関する条例の一部を改正する条例制定について",
+      "number": "議案第27号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市ラブホテル建築規制条例の一部を改正する条例制定について",
+      "number": "議案第26号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市職員旅費条例の一部を改正する条例制定について",
+      "number": "議案第25号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市職員の退職手当に関する条例の一部を改正する条例制定について",
+      "number": "議案第24号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市会計年度任用職員の給与等に関する条例の一部を改正する条例制定について",
+      "number": "議案第23号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "一般職の職員の給与に関する条例の一部を改正する条例制定について",
+      "number": "議案第22号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市職員の育児休業等に関する条例の一部を改正する条例制定について",
+      "number": "議案第21号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市職員の勤務時間、休日、休暇等に関する条例の一部を改正する条例制定について",
+      "number": "議案第20号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "執行機関の附属機関設置条例の一部を改正する条例制定について",
+      "number": "議案第19号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市個人情報の保護に関する法律施行条例の一部を改正する条例制定について",
+      "number": "議案第18号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例制定について",
+      "number": "議案第17号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和7年度田井城財産区特別会計予算",
+      "number": "議案第16号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和7年度別所財産区特別会計予算",
+      "number": "議案第15号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和7年度一津屋財産区特別会計予算",
+      "number": "議案第14号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和7年度小川財産区特別会計予算",
+      "number": "議案第13号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和7年度大堀財産区特別会計予算",
+      "number": "議案第12号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和7年度岡財産区特別会計予算",
+      "number": "議案第11号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和7年度若林財産区特別会計予算",
+      "number": "議案第10号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和7年度丹南財産区特別会計予算",
+      "number": "議案第9号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和7年度松原市後期高齢者医療特別会計予算",
+      "number": "議案第8号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和7年度松原市介護保険特別会計予算",
+      "number": "議案第7号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和7年度松原市下水道事業会計予算",
+      "number": "議案第6号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和7年度松原市水道事業会計予算",
+      "number": "議案第5号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和7年度松原市国民健康保険特別会計予算",
+      "number": "議案第4号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和7年度松原市一般会計予算",
+      "number": "議案第3号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和6年度松原市介護保険特別会計補正予算(第2号)",
+      "number": "議案第2号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和6年度松原市一般会計補正予算(第8号)",
+      "number": "議案第1号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/7/4/0/8/4/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市上下水道事業企業職員の給与の種類及び基準に関する条例の一部を改正する条例制定について",
+      "number": "議案第64号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/6/2/2/2/7/_/____________HP__.pdf"
+    },
+    {
+      "name": "一般職の職員の給与に関する条例の一部を改正する条例制定について",
+      "number": "議案第63号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/6/2/2/2/7/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例制定について",
+      "number": "議案第62号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/6/2/2/2/7/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市一般職の任期付職員の採用等に関する条例の一部を改正する条例制定について",
+      "number": "議案第61号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/6/2/2/2/7/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和6年度松原市一般会計補正予算(第6号)",
+      "number": "議案第60号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/6/2/2/2/7/_/____________HP__.pdf"
+    },
+    {
+      "name": "第2期松原市教育振興基本計画を定めることについて",
+      "number": "議案第59号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/6/2/2/2/7/_/____________HP__.pdf"
+    },
+    {
+      "name": "スポーツパークまつばらに係る指定管理者の指定について",
+      "number": "議案第58号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/6/2/2/2/7/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市民松原図書館に係る指定管理者の指定について",
+      "number": "議案第57号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/6/2/2/2/7/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市路上喫煙防止条例制定について",
+      "number": "議案第56号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/6/2/2/2/7/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市少年自然の家条例を廃止する条例制定について",
+      "number": "議案第55号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/6/2/2/2/7/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市立公民館学校幼稚園使用料条例の一部を改正する条例制定について",
+      "number": "議案第54号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/6/2/2/2/7/_/____________HP__.pdf"
+    },
+    {
+      "name": "松原市職員の退職手当に関する条例の一部を改正する条例制定について",
+      "number": "議案第53号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/6/2/2/2/7/_/____________HP__.pdf"
+    },
+    {
+      "name": "市長の退職手当の特例に関する条例制定について",
+      "number": "議案第52号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/6/2/2/2/7/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和6年度若林財産区特別会計補正予算(第1号)",
+      "number": "議案第51号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/6/2/2/2/7/_/____________HP__.pdf"
+    },
+    {
+      "name": "令和6年度松原市一般会計補正予算(第5号)",
+      "number": "議案第50号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/6/2/2/2/7/_/____________HP__.pdf"
+    },
+    {
+      "name": "農業委員会委員の任命について",
+      "number": "議案第49号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/4/8/1/3/9/_/____________R6_3_____HP_.pdf"
+    },
+    {
+      "name": "令和5年度松原市水道事業会計未処分利益剰余金の処分について",
+      "number": "議案第48号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/4/8/1/3/9/_/____________R6_3_____HP_.pdf"
+    },
+    {
+      "name": "大阪府後期高齢者医療広域連合規約の変更に関する協議について",
+      "number": "議案第47号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/4/8/1/3/9/_/____________R6_3_____HP_.pdf"
+    },
+    {
+      "name": "大阪広域水道企業団の共同処理する事務の変更及びこれに伴う大阪広域水道企業団規約の変更に関する協議について",
+      "number": "議案第46号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/4/8/1/3/9/_/____________R6_3_____HP_.pdf"
+    },
+    {
+      "name": "松原市立認定こども園条例の一部を改正する条例制定について",
+      "number": "議案第45号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/4/8/1/3/9/_/____________R6_3_____HP_.pdf"
+    },
+    {
+      "name": "松原市立保育所条例の一部を改正する条例制定について",
+      "number": "議案第44号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/4/8/1/3/9/_/____________R6_3_____HP_.pdf"
+    },
+    {
+      "name": "松原市立幼稚園条例の一部を改正する条例制定について",
+      "number": "議案第43号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/4/8/1/3/9/_/____________R6_3_____HP_.pdf"
+    },
+    {
+      "name": "令和6年度松原市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "議案第42号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/4/8/1/3/9/_/____________R6_3_____HP_.pdf"
+    },
+    {
+      "name": "令和6年度松原市介護保険特別会計補正予算(第1号)",
+      "number": "議案第41号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/4/8/1/3/9/_/____________R6_3_____HP_.pdf"
+    },
+    {
+      "name": "令和6年度松原市国民健康保険特別会計補正予算(第2号)",
+      "number": "議案第40号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/4/8/1/3/9/_/____________R6_3_____HP_.pdf"
+    },
+    {
+      "name": "令和6年度松原市一般会計補正予算(第3号)",
+      "number": "議案第39号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/4/8/1/3/9/_/____________R6_3_____HP_.pdf"
+    },
+    {
+      "name": "松原市児童遊園条例の一部を改正する条例制定について",
+      "number": "議案第35号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/3/6/7/0/1/_/R6_2_______HP_.pdf"
+    },
+    {
+      "name": "令和6年度松原市一般会計補正予算(第2号)",
+      "number": "議案第34号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/3/6/7/0/1/_/R6_2_______HP_.pdf"
+    },
+    {
+      "name": "田井城財産区管理委員の選任について",
+      "number": "議案第33号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "一津屋財産区管理委員の選任について",
+      "number": "議案第32号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "若林財産区管理委員の選任について",
+      "number": "議案第31号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "丹南財産区管理委員の選任について",
+      "number": "議案第30号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "市道路線の認定及び廃止について",
+      "number": "議案第29号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "(仮称)北認定こども園建設工事請負契約について",
+      "number": "議案第28号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "松原市水道事業給水条例の一部を改正する条例制定について",
+      "number": "議案第27号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "松原市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例制定について",
+      "number": "議案第26号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "松原市都市公園条例の一部を改正する条例制定について",
+      "number": "議案第25号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "松原市空き家等の適切な管理に関する条例の一部を改正する条例制定について",
+      "number": "議案第24号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "松原市南部大阪都市計画田井城6丁目地区地区計画の区域内における建築物の制限に関する条例制定について",
+      "number": "議案第23号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "松原市道路占用料徴収条例の一部を改正する条例制定について",
+      "number": "議案第22号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "松原市国民健康保険条例の一部を改正する条例制定について",
+      "number": "議案第21号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "松原市介護保険条例の一部を改正する条例制定について",
+      "number": "議案第20号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "松原市手数料条例の一部を改正する条例制定について",
+      "number": "議案第19号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "松原市監査委員に関する条例の一部を改正する条例制定について",
+      "number": "議案第18号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "松原市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例制定について",
+      "number": "議案第17号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "令和6年度田井城財産区特別会計予算",
+      "number": "議案第16号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "令和6年度別所財産区特別会計予算",
+      "number": "議案第15号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "令和6年度一津屋財産区特別会計予算",
+      "number": "議案第14号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "令和6年度小川財産区特別会計予算",
+      "number": "議案第13号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "令和6年度大堀財産区特別会計予算",
+      "number": "議案第12号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "令和6年度岡財産区特別会計予算",
+      "number": "議案第11号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "令和6年度若林財産区特別会計予算",
+      "number": "議案第10号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "令和6年度丹南財産区特別会計予算",
+      "number": "議案第9号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "令和6年度松原市後期高齢者医療特別会計予算",
+      "number": "議案第8号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "令和6年度松原市介護保険特別会計予算",
+      "number": "議案第7号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "令和6年度松原市下水道事業会計予算",
+      "number": "議案第6号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "令和6年度松原市水道事業会計予算",
+      "number": "議案第5号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "令和6年度松原市国民健康保険特別会計予算",
+      "number": "議案第4号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "令和6年度松原市一般会計予算",
+      "number": "議案第3号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "令和5年度松原市介護保険特別会計補正予算(第2号)",
+      "number": "議案第2号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "令和5年度松原市一般会計補正予算(第7号)",
+      "number": "議案第1号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/2/5/9/0/3/_/reiwa6nen_dai1kaiteireikai_giketukekkaitiran.pdf"
+    },
+    {
+      "name": "公平委員会委員の選任について",
+      "number": "議案第73号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/1/1/6/0/3/_/_____________HP__.pdf"
+    },
+    {
+      "name": "松原市会計年度任用職員の給与等に関する条例の一部を改正する条例制定について",
+      "number": "議案第72号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/1/1/6/0/3/_/_____________HP__.pdf"
+    },
+    {
+      "name": "一般職の職員の給与に関する条例の一部を改正する条例制定について",
+      "number": "議案第71号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/1/1/6/0/3/_/_____________HP__.pdf"
+    },
+    {
+      "name": "特別職の職員の給与に関する条例の一部を改正する条例制定について",
+      "number": "議案第70号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/1/1/6/0/3/_/_____________HP__.pdf"
+    },
+    {
+      "name": "松原市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例制定について",
+      "number": "議案第69号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/1/1/6/0/3/_/_____________HP__.pdf"
+    },
+    {
+      "name": "松原市職員の育児休業等に関する条例の一部を改正する条例制定について",
+      "number": "議案第68号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/1/1/6/0/3/_/_____________HP__.pdf"
+    },
+    {
+      "name": "松原市一般職の任期付職員の採用等に関する条例の一部を改正する条例制定について",
+      "number": "議案第67号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/1/1/6/0/3/_/_____________HP__.pdf"
+    },
+    {
+      "name": "令和5年度松原市一般会計補正予算(第5号)",
+      "number": "議案第66号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/1/1/6/0/3/_/_____________HP__.pdf"
+    },
+    {
+      "name": "田井城今池総合駐車場に係る指定管理者の指定について",
+      "number": "議案第65号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/1/1/6/0/3/_/_____________HP__.pdf"
+    },
+    {
+      "name": "松原市民体育館等に係る指定管理者の指定について",
+      "number": "議案第64号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/1/1/6/0/3/_/_____________HP__.pdf"
+    },
+    {
+      "name": "松原市手数料条例の一部を改正する条例制定について",
+      "number": "議案第62号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/1/1/6/0/3/_/_____________HP__.pdf"
+    },
+    {
+      "name": "松原市公告式条例の一部を改正する条例制定について",
+      "number": "議案第61号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/1/1/6/0/3/_/_____________HP__.pdf"
+    },
+    {
+      "name": "令和5年度松原市一般会計補正予算(第4号)",
+      "number": "議案第60号",
+      "source": "https://www.city.matsubara.lg.jp/fs/2/1/1/6/0/3/_/_____________HP__.pdf"
+    },
+    {
+      "name": "別所財産区管理委員の選任について",
+      "number": "議案第36号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "岡財産区管理委員の選任について",
+      "number": "議案第35号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "若林財産区管理委員の選任について",
+      "number": "議案第34号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "副市長の選任について",
+      "number": "議案第33号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "令和4年度松原市一般会計補正予算(第11号)",
+      "number": "議案第32号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "私立保育園に対する土地売却に係る調停の成立について",
+      "number": "議案第31号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "市道路線の認定及び廃止について",
+      "number": "議案第30号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "松原市営住宅条例の一部を改正する条例制定について",
+      "number": "議案第29号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "松原市国民健康保険条例の一部を改正する条例制定について",
+      "number": "議案第28号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "重度障害者の医療費の助成に関する条例の一部を改正する条例制定について",
+      "number": "議案第27号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "松原市敬老祝金条例の一部を改正する条例制定について",
+      "number": "議案第26号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "子どもの医療費の助成に関する条例の一部を改正する条例制定について",
+      "number": "議案第25号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "松原市子ども・子育て会議条例の一部を改正する条例制定について",
+      "number": "議案第24号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "ひとり親家庭の医療費の助成に関する条例の一部を改正する条例制定について",
+      "number": "議案第23号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "松原市手数料条例の一部を改正する条例制定について",
+      "number": "議案第22号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "松原市まち・ひと・しごと創生基金条例制定について",
+      "number": "議案第21号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "松原市財政調整基金条例の一部を改正する条例制定について",
+      "number": "議案第20号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "松原市犯罪被害者等支援条例制定について",
+      "number": "議案第19号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "松原市個人情報の保護に関する法律施行条例制定について",
+      "number": "議案第18号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "令和5年度田井城財産区特別会計予算",
+      "number": "議案第17号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "令和5年度別所財産区特別会計予算",
+      "number": "議案第16号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "令和5年度一津屋財産区特別会計予算",
+      "number": "議案第15号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "令和5年度小川財産区特別会計予算",
+      "number": "議案第14号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "令和5年度大堀財産区特別会計予算",
+      "number": "議案第13号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "令和5年度岡財産区特別会計予算",
+      "number": "議案第12号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "令和5年度若林財産区特別会計予算",
+      "number": "議案第11号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "令和5年度丹南財産区特別会計予算",
+      "number": "議案第10号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "令和5年度松原市後期高齢者医療特別会計予算",
+      "number": "議案第9号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "令和5年度松原市介護保険特別会計予算",
+      "number": "議案第8号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "令和5年度松原市下水道事業会計予算",
+      "number": "議案第7号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "令和5年度松原市水道事業会計予算",
+      "number": "議案第6号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "令和5年度松原市国民健康保険特別会計予算",
+      "number": "議案第5号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "令和5年度松原市一般会計予算",
+      "number": "議案第4号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "令和4年度松原市介護保険特別会計補正予算(第2号)",
+      "number": "議案第3号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "令和4年度松原市国民健康保険特別会計補正予算(第4号)",
+      "number": "議案第2号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "令和4年度松原市一般会計補正予算(第10号)",
+      "number": "議案第1号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/7/9/9/_/reiwa5nendai1kaiteireikai_gikestukkka.pdf"
+    },
+    {
+      "name": "教育長の任命について",
+      "number": "議案第72号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/0/_/reiwa4nendai4kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "一般職の職員の給与に関する条例の一部を改正する条例制定について",
+      "number": "議案第71号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/0/_/reiwa4nendai4kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "特別職の職員の給与に関する条例の一部を改正する条例制定について",
+      "number": "議案第70号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/0/_/reiwa4nendai4kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "松原市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例制定について",
+      "number": "議案第69号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/0/_/reiwa4nendai4kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "松原市一般職の任期付職員の採用等に関する条例の一部を改正する条例制定について",
+      "number": "議案第68号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/0/_/reiwa4nendai4kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度松原市一般会計補正予算(第9号)",
+      "number": "議案第67号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/0/_/reiwa4nendai4kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "スケボーパークまつばらに係る指定管理者の指定について",
+      "number": "議案第66号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/0/_/reiwa4nendai4kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度若林2丁目調整池築造工事請負契約について",
+      "number": "議案第65号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/0/_/reiwa4nendai4kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "松原市都市公園条例の一部を改正する条例制定について",
+      "number": "議案第64号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/0/_/reiwa4nendai4kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度松原市下水道事業会計補正予算(第1号)",
+      "number": "議案第63号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/0/_/reiwa4nendai4kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度松原市国民健康保険特別会計補正予算(第3号)",
+      "number": "議案第62号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/0/_/reiwa4nendai4kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度松原市一般会計補正予算(第8号)",
+      "number": "議案第61号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/0/_/reiwa4nendai4kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "公平委員会委員の選任について",
+      "number": "議案第33号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "教育委員会委員の任命について",
+      "number": "議案第32号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "副市長の選任について",
+      "number": "議案第31号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "一般職の職員の給与に関する条例の一部を改正する条例制定について",
+      "number": "議案第30号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "特別職の職員の給与に関する条例の一部を改正する条例制定について",
+      "number": "議案第29号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "松原市議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例制定について",
+      "number": "議案第28号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "松原市一般職の任期付職員の採用等に関する条例の一部を改正する条例制定について",
+      "number": "議案第27号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "議案第26号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "松原市消防団条例の一部を改正する条例制定について",
+      "number": "議案第24号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "松原市南部大阪都市計画三宅西地区地区計画の区域内における建築物の制限に関する条例制定について",
+      "number": "議案第23号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "松原市国民健康保険条例の一部を改正する条例の一部を改正する条例制定について",
+      "number": "議案第22号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "松原市自転車駐車場並びに放置自転車の撤去及び保管に関する条例の一部を改正する条例制定について",
+      "number": "議案第21号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "松原市手数料条例の一部を改正する条例制定について",
+      "number": "議案第20号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "松原市職員の育児休業等に関する条例の一部を改正する条例制定について",
+      "number": "議案第19号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "松原市個人情報保護条例の一部を改正する条例制定について",
+      "number": "議案第18号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度田井城財産区特別会計予算",
+      "number": "議案第17号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度別所財産区特別会計予算",
+      "number": "議案第16号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度一津屋財産区特別会計予算",
+      "number": "議案第15号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度小川財産区特別会計予算",
+      "number": "議案第14号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度大堀財産区特別会計予算",
+      "number": "議案第13号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度岡財産区特別会計予算",
+      "number": "議案第12号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度若林財産区特別会計予算",
+      "number": "議案第11号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度丹南財産区特別会計予算",
+      "number": "議案第10号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度松原市後期高齢者医療特別会計予算",
+      "number": "議案第9号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度松原市介護保険特別会計予算",
+      "number": "議案第8号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度松原市下水道事業会計予算",
+      "number": "議案第7号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度松原市水道事業会計予算",
+      "number": "議案第6号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度松原市国民健康保険特別会計予算",
+      "number": "議案第5号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "令和4年度松原市一般会計予算",
+      "number": "議案第4号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "令和3年度松原市下水道事業会計補正予算(第1号)",
+      "number": "議案第3号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "令和3年度松原市介護保険特別会計補正予算(第2号)",
+      "number": "議案第2号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    },
+    {
+      "name": "令和3年度松原市一般会計補正予算(第12号)",
+      "number": "議案第1号",
+      "source": "https://www.city.matsubara.lg.jp/fs/1/9/0/8/0/4/_/reiwa4nendai1kaiteireikai_giketukekka.pdf"
+    }
+  ]
+}

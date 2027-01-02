@@ -1,0 +1,3292 @@
+{
+  "code": "23202",
+  "name": "岡崎市",
+  "url": "https://www.city.okazaki.lg.jp/shigikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年12月定例会 議案書(PDF2.1MB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/014/450/0812gian1.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "議決結果(令和8年9月定例会)(PDF214.4KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0809.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "議決結果(令和8年6月定例会)(PDF162.0KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0806giketsukekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "議決結果(令和8年3月定例会)(PDF275.9KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "令和8年の議案情報|岡崎市公式ホームページ",
+      "url": "https://www.city.okazaki.lg.jp/shigikai/giansho/1014450.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "議決結果(令和7年12月定例会)(PDF198.4KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "議決結果(令和7年11月臨時会)(PDF57.2KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0711.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2025,
+      "title": "議決結果(令和7年9月定例会)(PDF271.3KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "議決結果(令和7年6月定例会)(PDF188.3KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0706.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "議決結果(令和7年3月定例会)(PDF289.9KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年の議案情報|岡崎市公式ホームページ",
+      "url": "https://www.city.okazaki.lg.jp/shigikai/giansho/1012657.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "議決結果(令和6年12月定例会)(PDF194.9KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "議決結果(令和6年11月臨時会)(PDF69.3KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0611.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2024,
+      "title": "議決結果(令和6年9月定例会)(PDF231.2KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0609.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "議決結果(令和6年6月定例会)(PDF204.5KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0606.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "議決結果(令和6年3月定例会)(PDF242.6KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年の議案情報|岡崎市公式ホームページ",
+      "url": "https://www.city.okazaki.lg.jp/shigikai/giansho/1012658.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "議決結果(令和5年12月定例会)(PDF132.4KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "議決結果(令和5年11月臨時会)(PDF78.5KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0511.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2023,
+      "title": "議決結果(令和5年9月定例会)(PDF134.3KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0509.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "議決結果(令和5年6月定例会)(PDF102.0KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0506.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2023,
+      "title": "議決結果(令和5年4月臨時会)(PDF32.2KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0504.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 40
+    },
+    {
+      "year": 2023,
+      "title": "議決結果(令和5年3月定例会)(PDF70.6KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年の議案情報|岡崎市公式ホームページ",
+      "url": "https://www.city.okazaki.lg.jp/shigikai/giansho/1012659.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "議決結果(令和4年12月定例会)(PDF70.6KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2022,
+      "title": "議決結果(令和4年11月臨時会)(PDF37.4KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0411.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2022,
+      "title": "議決結果(令和4年9月定例会)(PDF81.4KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "議決結果(令和4年6月定例会)(PDF11.2KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0406.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "議決結果(令和4年3月定例会)(PDF17.0KB)",
+      "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年の議案情報|岡崎市公式ホームページ",
+      "url": "https://www.city.okazaki.lg.jp/shigikai/giansho/1012660.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8年度岡崎市病院事業会計補正予算(第1号)",
+      "number": "148",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/014/450/0812gian1.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市こども発達医療センター特別会計補正予算(第1号)",
+      "number": "147",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/014/450/0812gian1.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市額田北部診療所特別会計補正予算(第2号)",
+      "number": "146",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/014/450/0812gian1.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "143",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/014/450/0812gian1.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市阿知和地区工業団地造成事業特別会計補正予算(第3号)",
+      "number": "142",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/014/450/0812gian1.pdf"
+    },
+    {
+      "name": "岡崎市市費負担教員の給与等の特例に関する条例の一部改正について",
+      "number": "140",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/014/450/0812gian1.pdf"
+    },
+    {
+      "name": "岡崎市火災予防条例の一部改正について",
+      "number": "139",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/014/450/0812gian1.pdf"
+    },
+    {
+      "name": "岡崎市病院事業の設置等に関する条例の一部改正について",
+      "number": "138",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/014/450/0812gian1.pdf"
+    },
+    {
+      "name": "岡崎市病院事業の料金に関する条例等の一部改正について",
+      "number": "137",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/014/450/0812gian1.pdf"
+    },
+    {
+      "name": "西三河都市計画事業岡崎駅東土地区画整理事業施行規程及び西三河都市計画事業岡崎駅針崎若松土地区画整理事業施行規程の一部改正について",
+      "number": "136",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/014/450/0812gian1.pdf"
+    },
+    {
+      "name": "岡崎市廃棄物の処理及び清掃に関する法律に基づく手続等に関する条例の一部改正について",
+      "number": "135",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/014/450/0812gian1.pdf"
+    },
+    {
+      "name": "岡崎市議会の議員の議員報酬等に関する条例の一部改正について",
+      "number": "134",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/014/450/0812gian1.pdf"
+    },
+    {
+      "name": "岡崎市職員の給与に関する条例及び岡崎市一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について",
+      "number": "133",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/014/450/0812gian1.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市一般会計補正予算(第7号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/014/450/0812gian1.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市国民健康保険事業特別会計補正予算(第214387号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/014/450/0812gian1.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/014/450/0812gian1.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市介護保険特別会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/014/450/0812gian1.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/014/450/0812gian1.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市下水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/014/450/0812gian1.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市介護保険特別会計補正予算(第2号)",
+      "number": "120",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0809.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市介護保険特別会計補正予算(第1号)",
+      "number": "117",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0809.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "116",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0809.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市国民健康保険事業特別会計補正予算(第1号)",
+      "number": "115",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0809.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市阿知和地区工業団地造成事業特別会計補正予算(第2号)",
+      "number": "114",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0809.pdf"
+    },
+    {
+      "name": "岡崎市都市公園条例の一部改正について",
+      "number": "112",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0809.pdf"
+    },
+    {
+      "name": "岡崎市農林産物等展示即売施設条例の一部改正について",
+      "number": "111",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0809.pdf"
+    },
+    {
+      "name": "岡崎市特定教育・保育施設及び特定地域型保育事業の利用者負担額等を定める条例の一部改正について",
+      "number": "110",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0809.pdf"
+    },
+    {
+      "name": "岡崎市交通安全対策会議条例の廃止について",
+      "number": "109",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0809.pdf"
+    },
+    {
+      "name": "岡崎市職員の勤務時間、休日及び休暇に関する条例及び岡崎市職員の育児休業等に関する条例の一部改正について",
+      "number": "108",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0809.pdf"
+    },
+    {
+      "name": "和解及び損害賠償の額を定めることについて",
+      "number": "104",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0809.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "102",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0809.pdf"
+    },
+    {
+      "name": "市道路線の廃止について",
+      "number": "101",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0809.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市一般会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0809.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市下水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0809.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市一般会計補正予算(第5号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0809.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市宮崎財産区特別会計補正予算(第1号)",
+      "number": "93",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0806giketsukekka.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市額田北部診療所特別会計補正予算(第1号)",
+      "number": "92",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0806giketsukekka.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市阿知和地区工業団地造成事業特別会計補正予算(第1号)",
+      "number": "91",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0806giketsukekka.pdf"
+    },
+    {
+      "name": "岡崎市病院事業の料金に関する条例の一部改正について",
+      "number": "88",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0806giketsukekka.pdf"
+    },
+    {
+      "name": "アジア・アジアパラ競技大会の開催に伴う病院の料金の特例に関する条例の制定について",
+      "number": "87",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0806giketsukekka.pdf"
+    },
+    {
+      "name": "岡崎市幼保連携型認定こども園の学級の編制、職員、設備及び運営の基準に関する条例等の一部改正について",
+      "number": "86",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0806giketsukekka.pdf"
+    },
+    {
+      "name": "岡崎市児童福祉施設の設備及び運営の基準に関する条例等の一部改正について",
+      "number": "85",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0806giketsukekka.pdf"
+    },
+    {
+      "name": "岡崎市幼保連携型認定こども園以外の認定こども園の認定の要件を定める条例等の一部改正について",
+      "number": "84",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0806giketsukekka.pdf"
+    },
+    {
+      "name": "岡崎市子ども医療費助成条例の一部改正について",
+      "number": "83",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0806giketsukekka.pdf"
+    },
+    {
+      "name": "岡崎市市税条例の一部改正について",
+      "number": "82",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0806giketsukekka.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市一般会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0806giketsukekka.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市一般会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0806giketsukekka.pdf"
+    },
+    {
+      "name": "岡崎市幼保連携型認定こども園の学級の編制、職員、設備及び運営の基準に関する条例の一部改正について",
+      "number": "75",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "岡崎市幼保連携型認定こども園以外の認定こども園の認定の要件を定める条例の一部改正について",
+      "number": "74",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市病院事業会計予算",
+      "number": "68",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市形埜財産区特別会計予算",
+      "number": "67",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市宮崎財産区特別会計予算",
+      "number": "66",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市母子父子寡婦福祉資金貸付事業特別会計予算",
+      "number": "65",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市岡崎駅東土地区画整理事業清算金特別会計予算",
+      "number": "64",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市こども発達医療センター特別会計予算",
+      "number": "63",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市額田北部診療所特別会計予算",
+      "number": "62",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市継続契約集合支払特別会計予算",
+      "number": "61",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市阿知和地区工業団地造成事業特別会計予算",
+      "number": "57",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市下水道事業会計補正予算(第4号)",
+      "number": "55",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市病院事業会計補正予算(第3号)",
+      "number": "53",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市形埜財産区特別会計補正予算(第2号)",
+      "number": "52",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市宮崎財産区特別会計補正予算(第2号)",
+      "number": "51",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市岡崎駅東土地区画整理事業清算金特別会計補正予算(第1号)",
+      "number": "50",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市こども発達医療センター特別会計補正予算(第3号)",
+      "number": "49",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市継続契約集合支払特別会計補正予算(第2号)",
+      "number": "48",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市介護保険特別会計補正予算(第4号)",
+      "number": "47",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市後期高齢者医療特別会計補正予算(第4号)",
+      "number": "46",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市国民健康保険事業特別会計補正予算(第4号)",
+      "number": "45",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市阿知和地区工業団地造成事業特別会計補正予算(第3号)",
+      "number": "44",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "岡崎市農業集落排水処理施設条例の一部改正について",
+      "number": "42",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "岡崎市水道事業及び下水道事業の設置等に関する条例の一部改正について",
+      "number": "41",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "岡崎市衛生設備資金貸付条例の一部改正について",
+      "number": "40",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "岡崎市下水道条例の一部改正について",
+      "number": "39",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "岡崎市水道事業給水条例の一部改正について",
+      "number": "38",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "岡崎市火災予防条例の一部改正について",
+      "number": "37",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "岡崎市保育所条例及び岡崎市特定教育・保育施設及び特定地域型保育事業の利用者負担額等を定める条例の一部改正について",
+      "number": "36",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "岡崎市食文化の継承及び振興に関する条例の制定について",
+      "number": "35",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "岡崎市国民健康保険条例の一部改正について",
+      "number": "34",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "岡崎市介護保険条例の一部改正について",
+      "number": "33",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "アジア・アジアパラ競技大会の開催に伴う中央総合公園スポーツ施設の管理の特例に関する条例の制定について",
+      "number": "32",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "岡崎市竜美丘会館条例の廃止について",
+      "number": "31",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "岡崎市印鑑登録条例の一部改正について",
+      "number": "30",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "町及び字の新設に伴う関係条例の整理に関する条例の制定について",
+      "number": "29",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "岡崎市地域交流センター条例の一部改正について",
+      "number": "28",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "岡崎市会計年度任用職員の給与及び費用弁償に関する条例の一部改正について",
+      "number": "26",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "岡崎市職員の特殊勤務手当に関する条例の一部改正について",
+      "number": "25",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "岡崎市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部改正について",
+      "number": "24",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "岡崎市職員の給与に関する条例等の一部改正について",
+      "number": "23",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "岡崎市職員定数条例の一部改正について",
+      "number": "22",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "岡崎市行政手続条例の一部改正について",
+      "number": "21",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "岡崎市の債権の管理に関する条例の一部改正について",
+      "number": "20",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "岡崎市附属機関設置条例の一部改正について",
+      "number": "19",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "岡崎市手数料条例の一部改正について",
+      "number": "18",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "和解及び損害賠償の額を定めることについて",
+      "number": "15",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "財産の交換について",
+      "number": "14",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "8",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "市道路線の廃止について",
+      "number": "7",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "包括外部監査契約について",
+      "number": "1",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市一般会計補正予算(第11号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市水道事業会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市一般会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市国民健康保険事業特別会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市後期高齢者医療特別会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市介護保険特別会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市下水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市一般会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和8年度岡崎市水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市一般会計補正予算(第12号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0803gikateukekka.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市病院事業会計補正予算(第2号)",
+      "number": "180",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市形埜財産区特別会計補正予算(第1号)",
+      "number": "179",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市宮崎財産区特別会計補正予算(第1号)",
+      "number": "178",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市こども発達医療センター特別会計補正予算(第2号)",
+      "number": "177",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市額田北部診療所特別会計補正予算(第1号)",
+      "number": "176",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市継続契約集合支払特別会計補正予算(第1号)",
+      "number": "175",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市介護保険特別会計補正予算(第3号)",
+      "number": "174",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市後期高齢者医療特別会計補正予算(第3号)",
+      "number": "173",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市国民健康保険事業特別会計補正予算(第3号)",
+      "number": "172",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市阿知和地区工業団地造成事業特別会計補正予算(第2号)",
+      "number": "171",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "岡崎市市費負担教員の給与等の特例に関する条例の一部改正について",
+      "number": "169",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "岡崎市火災予防条例の一部改正について",
+      "number": "168",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "岡崎市消防団条例の一部改正について",
+      "number": "167",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "岡崎市駐車施設条例の一部改正について",
+      "number": "166",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "岡崎市農地中間管理機構関連土地改良事業に係る特別徴収金に関する条例の制定について",
+      "number": "165",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "岡崎市乳児等通園支援事業の設備及び運営の基準に関する条例の制定について",
+      "number": "164",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "岡崎市特定乳児等通園支援事業の運営の基準に関する条例の制定について",
+      "number": "163",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "岡崎市議会の議員の議員報酬等に関する条例の一部改正について",
+      "number": "161",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "岡崎市職員の給与に関する条例及び岡崎市一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について",
+      "number": "160",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "岡崎市議会の議決に付すべき契約及び財産の取得又は処分に関する条例の一部改正について",
+      "number": "159",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "和解及び損害賠償の額を定めることについて",
+      "number": "158",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "岡崎市議会政務活動費の交付の特例に関する条例の制定について",
+      "number": "議員提出7",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市一般会計補正予算(第8号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市下水道事業会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市一般会計補正予算(第9号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市一般会計補正予算(第10号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0712.pdf"
+    },
+    {
+      "name": "ハラスメント対策調査検討特別委員会の設置について",
+      "number": "議員提出6",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0711.pdf"
+    },
+    {
+      "name": "岡崎市議会委員会条例の一部改正について",
+      "number": "議員提出5",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0711.pdf"
+    },
+    {
+      "name": "岡崎市議会会議規則の一部改正について",
+      "number": "議員提出4",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0711.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市母子父子寡婦福祉資金貸付事業特別会計補正予算(第1号)",
+      "number": "142",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市こども発達医療センター特別会計補正予算(第1号)",
+      "number": "141",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市介護保険特別会計補正予算(第2号)",
+      "number": "140",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "139",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "138",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市阿知和地区工業団地造成事業特別会計補正予算(第1号)",
+      "number": "137",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市旧本多忠次邸条例の一部改正について",
+      "number": "134",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市少年自然の家条例の一部改正について",
+      "number": "133",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市額田宮崎診療所条例及び岡崎市額田北部診療所条例の一部改正について",
+      "number": "132",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市病院事業の料金に関する条例の一部改正について",
+      "number": "131",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市都市公園条例の一部改正について",
+      "number": "130",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市ホタル学校条例の一部改正について",
+      "number": "129",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市農村環境改善センター条例の一部改正について",
+      "number": "128",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市未来環境整備基金条例の制定について",
+      "number": "127",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市自然体験の森条例の一部改正について",
+      "number": "126",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市こども発達センター条例の一部改正について",
+      "number": "125",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市幼保連携型認定こども園以外の認定こども園の認定の要件を定める条例の一部改正について",
+      "number": "124",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市児童育成センター条例の一部改正について",
+      "number": "123",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市動物総合センター条例の一部改正について",
+      "number": "122",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市げんき館条例の一部改正について",
+      "number": "121",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市友愛の家条例の一部改正について",
+      "number": "120",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市指定障がい福祉サービスの事業等の人員、設備及び運営の基準等に関する条例の一部改正について",
+      "number": "119",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市美術館条例の一部改正について",
+      "number": "118",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市地域文化広場条例の一部改正について",
+      "number": "117",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市市民センター条例の一部改正について",
+      "number": "116",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市図書館交流プラザ条例の一部改正について",
+      "number": "115",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市スポーツ施設条例の一部改正について",
+      "number": "114",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市中央総合公園スポーツ施設条例の一部改正について",
+      "number": "113",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市農業者体育センター条例の一部改正について",
+      "number": "112",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市シビックセンター条例の一部改正について",
+      "number": "111",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市甲山閣条例の一部改正について",
+      "number": "110",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市せきれいホール条例の一部改正について",
+      "number": "109",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市市民会館条例の一部改正について",
+      "number": "108",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市地域交流センター条例の一部改正について",
+      "number": "107",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市の議会の議員及び長の選挙における自動車の使用及びポスターの作成の公営に関する条例及び岡崎市の議会の議員及び長の選挙におけるビラの作成の公営に関する条例の一部改正について",
+      "number": "106",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "99",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "市道路線の廃止について",
+      "number": "98",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "定数改善計画の早期策定・実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について",
+      "number": "議員提出3",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市一般会計補正予算(第5号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市一般会計補正予算(第6号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市下水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市一般会計補正予算(第7号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0709.pdf"
+    },
+    {
+      "name": "岡崎市職員の分限に関する条例の一部改正について",
+      "number": "94",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0706.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市病院事業会計補正予算(第1号)",
+      "number": "92",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0706.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市介護保険特別会計補正予算(第1号)",
+      "number": "91",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0706.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "90",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0706.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市国民健康保険事業特別会計補正予算(第1号)",
+      "number": "89",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0706.pdf"
+    },
+    {
+      "name": "岡崎市地区計画の区域内における建築物制限条例の一部改正について",
+      "number": "87",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0706.pdf"
+    },
+    {
+      "name": "岡崎市職員の勤務時間、休日及び休暇に関する条例及び岡崎市職員の育児休業等に関する条例の一部改正について",
+      "number": "86",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0706.pdf"
+    },
+    {
+      "name": "岡崎市市税条例の一部改正について",
+      "number": "85",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0706.pdf"
+    },
+    {
+      "name": "和解及び損害賠償の額を定めることについて",
+      "number": "79",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0706.pdf"
+    },
+    {
+      "name": "愛知県中核市小児慢性特定疾病審査会共同設置規約の一部変更に関する協議について",
+      "number": "77",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0706.pdf"
+    },
+    {
+      "name": "地方消費者行政に対する恒久的な財源確保等を求める意見書の提出について",
+      "number": "議員提出2",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0706.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市一般会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0706.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0706.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市一般会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0706.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市一般会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0706.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市病院事業会計予算",
+      "number": "70",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市形埜財産区特別会計予算",
+      "number": "69",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市宮崎財産区特別会計予算",
+      "number": "68",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市母子父子寡婦福祉資金貸付事業特別会計予算",
+      "number": "67",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市岡崎駅東土地区画整理事業清算金特別会計予算",
+      "number": "66",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市こども発達医療センター特別会計予算",
+      "number": "65",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市額田北部診療所特別会計予算",
+      "number": "64",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市継続契約集合支払特別会計予算",
+      "number": "63",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市阿知和地区工業団地造成事業特別会計予算",
+      "number": "59",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市病院事業会計補正予算(第3号)",
+      "number": "55",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市形埜財産区特別会計補正予算(第2号)",
+      "number": "54",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市宮崎財産区特別会計補正予算(第2号)",
+      "number": "53",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市こども発達医療センター特別会計補正予算(第3号)",
+      "number": "52",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市額田北部診療所特別会計補正予算(第2号)",
+      "number": "51",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市継続契約集合支払特別会計補正予算(第2号)",
+      "number": "50",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市介護保険特別会計補正予算(第3号)",
+      "number": "49",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市後期高齢者医療特別会計補正予算(第3号)",
+      "number": "48",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市国民健康保険事業特別会計補正予算(第3号)",
+      "number": "47",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市阿知和地区工業団地造成事業特別会計補正予算(第3号)",
+      "number": "46",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市消防団員退職報償金条例の一部改正について",
+      "number": "44",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市市営住宅条例の一部改正について",
+      "number": "43",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市道路の占用に関する条例及び岡崎市準用河川流水占用料等徴収条例の一部改正について",
+      "number": "42",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市くらがり渓谷レクリエーション施設条例の一部改正について",
+      "number": "41",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市公衆浴場における衛生措置等の基準に関する条例の一部改正について",
+      "number": "40",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市国民健康保険条例の一部改正について",
+      "number": "39",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市介護保険条例の一部改正について",
+      "number": "38",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市敬老祝金の支給に関する条例の一部改正について",
+      "number": "37",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市地域福祉センター条例の一部改正について",
+      "number": "36",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市総合老人福祉センター条例の一部改正について",
+      "number": "35",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市ふれあいデイサービスセンター条例の廃止について",
+      "number": "34",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市高齢者生きがいセンター条例の廃止について",
+      "number": "33",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市民生委員定数条例の一部改正について",
+      "number": "32",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市災害弔慰金の支給等に関する条例の一部改正について",
+      "number": "31",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "町の新設に伴う関係条例の整理に関する条例の制定について",
+      "number": "30",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市自転車等の放置の防止に関する条例の一部改正について",
+      "number": "29",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市職員の公益的法人等への派遣等に関する条例の一部改正について",
+      "number": "27",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市職員等の旅費に関する条例の一部改正について",
+      "number": "26",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部改正について",
+      "number": "25",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市職員の勤務時間、休日及び休暇に関する条例の一部改正について",
+      "number": "24",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市職員の給与に関する条例等の一部改正について",
+      "number": "23",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市吏員退隠料其ノ他給与金条例等の廃止について",
+      "number": "22",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について",
+      "number": "21",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市附属機関設置条例の一部改正について",
+      "number": "20",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市手数料条例の一部改正について",
+      "number": "19",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "土地区画整理に伴う町及び字の区域の変更について",
+      "number": "12",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "8",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "包括外部監査契約について",
+      "number": "3",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "岡崎市議会の個人情報の保護に関する条例の一部改正について",
+      "number": "議員提出1",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市一般会計補正予算(第7号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市水道事業会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市下水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市一般会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市国民健康保険事業特別会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市後期高齢者医療特別会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市介護保険特別会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市下水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市一般会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市一般会計補正予算(第8号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市下水道事業会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和7年度岡崎市下水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0703.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市下水道事業会計補正予算(第1号)",
+      "number": "140",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市病院事業会計補正予算(第2号)",
+      "number": "138",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市形埜財産区特別会計補正予算(第1号)",
+      "number": "137",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市宮崎財産区特別会計補正予算(第1号)",
+      "number": "136",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市こども発達医療センター特別会計補正予算(第2号)",
+      "number": "135",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市額田北部診療所特別会計補正予算(第1号)",
+      "number": "134",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市介護保険特別会計補正予算(第2号)",
+      "number": "133",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "132",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "131",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市阿知和地区工業団地造成事業特別会計補正予算(第2号)",
+      "number": "130",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "岡崎市市費負担教員の給与等の特例に関する条例の一部改正について",
+      "number": "128",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "岡崎市学校給食センター条例の一部改正について",
+      "number": "127",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "岡崎市水道事業給水条例の一部改正について",
+      "number": "126",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "岡崎市消防団条例の一部改正について",
+      "number": "125",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "岡崎市駐車施設条例の一部改正について",
+      "number": "124",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "岡崎市市産材調達管理基金条例の一部改正について",
+      "number": "123",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "岡崎市議会の議員の議員報酬等に関する条例の一部改正について",
+      "number": "122",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "岡崎市職員の退職手当に関する条例の一部改正について",
+      "number": "121",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "岡崎市職員の給与に関する条例及び岡崎市一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について",
+      "number": "120",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "岡崎市手数料条例の一部改正について",
+      "number": "119",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "和解及び損害賠償の額を定めることについて",
+      "number": "117",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "岡崎市額田郡模範造林組合の財産処分に関する協議について",
+      "number": "113",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "岡崎市額田郡模範造林組合規約の一部変更に関する協議について",
+      "number": "112",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "岡崎市額田郡模範造林組合の解散に関する協議について",
+      "number": "111",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市一般会計補正予算(第5号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市一般会計補正予算(第6号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0612.pdf"
+    },
+    {
+      "name": "市民病院のあり方検討特別委員会の設置について",
+      "number": "議員提出第6号",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0611.pdf"
+    },
+    {
+      "name": "PFI事業検証特別委員会の設置について",
+      "number": "議員提出第5号",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0611.pdf"
+    },
+    {
+      "name": "岡崎市国民健康保険条例の一部改正について",
+      "number": "第106号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0609.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市病院事業会計補正予算(第1号)",
+      "number": "第103号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0609.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市こども発達医療センター特別会計補正予算(第1号)",
+      "number": "第102号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0609.pdf"
+    },
+    {
+      "name": "岡崎市病院事業の料金に関する条例等の一部改正について",
+      "number": "第97号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0609.pdf"
+    },
+    {
+      "name": "岡崎市都市公園条例の一部改正について",
+      "number": "第96号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0609.pdf"
+    },
+    {
+      "name": "岡崎市幼保連携型認定こども園の学級の編制、職員、設備及び運営の基準に関する条例の一部改正について",
+      "number": "第95号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0609.pdf"
+    },
+    {
+      "name": "岡崎市児童福祉施設の設備及び運営の基準に関する条例の一部改正について",
+      "number": "第94号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0609.pdf"
+    },
+    {
+      "name": "岡崎市幼保連携型認定こども園以外の認定こども園の認定の要件を定める条例の一部改正について",
+      "number": "第93号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0609.pdf"
+    },
+    {
+      "name": "岡崎市放課後児童健全育成事業の設備及び運営の基準に関する条例の一部改正について",
+      "number": "第92号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0609.pdf"
+    },
+    {
+      "name": "岡崎市子ども医療費助成条例の一部改正について",
+      "number": "第91号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0609.pdf"
+    },
+    {
+      "name": "岡崎市長の退職手当の特例に関する条例の制定について",
+      "number": "第89号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0609.pdf"
+    },
+    {
+      "name": "岡崎市徳川家康公顕彰条例の制定について",
+      "number": "第88号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0609.pdf"
+    },
+    {
+      "name": "再審法改正を求める意見書の提出について",
+      "number": "議員提出第3号",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0609.pdf"
+    },
+    {
+      "name": "定数改善計画の早期策定・実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について",
+      "number": "議員提出第2号",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0609.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市一般会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0609.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市国民健康保険事業特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0609.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0609.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市介護保険特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0609.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0609.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市一般会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0609.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市継続契約集合支払特別会計補正予算(第1号)",
+      "number": "第75号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0606.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市阿知和地区工業団地造成事業特別会計補正予算(第1号)",
+      "number": "第74号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0606.pdf"
+    },
+    {
+      "name": "岡崎市家康公観光振興基金条例の一部改正について",
+      "number": "第71号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0606.pdf"
+    },
+    {
+      "name": "岡崎市工場等建設奨励条例の一部改正について",
+      "number": "第70号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0606.pdf"
+    },
+    {
+      "name": "岡崎市脱炭素社会の実現に向けた気候変動対策推進条例の制定について",
+      "number": "第69号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0606.pdf"
+    },
+    {
+      "name": "岡崎市国民健康保険条例の一部改正について",
+      "number": "第68号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0606.pdf"
+    },
+    {
+      "name": "岡崎市市税条例の一部改正について",
+      "number": "第66号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0606.pdf"
+    },
+    {
+      "name": "愛知県後期高齢者医療広域連合規約の一部変更に関する協議について",
+      "number": "第58号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0606.pdf"
+    },
+    {
+      "name": "損害賠償の額を定めることについて",
+      "number": "第57号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0606.pdf"
+    },
+    {
+      "name": "医療用医薬品の安定供給の実現を求める意見書の提出について",
+      "number": "議員提出第1号",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0606.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市一般会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0606.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市一般会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0606.pdf"
+    },
+    {
+      "name": "岡崎市市税条例の一部改正について",
+      "number": "第55号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "和解及び損害賠償の額を定めることについて",
+      "number": "第53号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "和解及び損害賠償の額を定めることについて",
+      "number": "第52号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市病院事業会計予算",
+      "number": "第49号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市形埜財産区特別会計予算",
+      "number": "第48号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市宮崎財産区特別会計予算",
+      "number": "第47号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市母子父子寡婦福祉資金貸付事業特別会計予算",
+      "number": "第46号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市岡崎駅東土地区画整理事業清算金特別会計予算",
+      "number": "第45号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市こども発達医療センター特別会計予算",
+      "number": "第44号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市額田北部診療所特別会計予算",
+      "number": "第43号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市継続契約集合支払特別会計予算",
+      "number": "第42号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市阿知和地区工業団地造成事業特別会計予算",
+      "number": "第38号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市病院事業会計補正予算(第3号)",
+      "number": "第34号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市形埜財産区特別会計補正予算(第1号)",
+      "number": "第33号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市宮崎財産区特別会計補正予算(第1号)",
+      "number": "第32号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市岡崎駅東土地区画整理事業清算金特別会計補正予算(第1号)",
+      "number": "第31号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市こども発達医療センター特別会計補正予算(第3号)",
+      "number": "第30号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市継続契約集合支払特別会計補正予算(第1号)",
+      "number": "第29号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市農業集落排水事業特別会計補正予算(第3号)",
+      "number": "第26号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市阿知和地区工業団地造成事業特別会計補正予算(第2号)",
+      "number": "第25号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "岡崎市企業職員の給与の種類及び基準を定める条例の一部改正について",
+      "number": "第23号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "岡崎市火災予防条例の一部改正について",
+      "number": "第22号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "岡崎市消防団員等救慰金条例及び岡崎市消防団員公務災害補償等条例の一部改正について",
+      "number": "第21号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "岡崎市市営住宅条例の一部改正について",
+      "number": "第20号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "岡崎市八帖地区計画の区域内における建築物制限条例の一部改正について",
+      "number": "第19号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "岡崎市子ども・子育て会議条例の一部改正について",
+      "number": "第18号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "岡崎市国民健康保険条例の一部改正について",
+      "number": "第17号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "岡崎市介護保険条例の一部改正について",
+      "number": "第16号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "岡崎市障がい者コミュニケーション条例の制定について",
+      "number": "第15号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "岡崎市犯罪被害者等支援条例の制定について",
+      "number": "第14号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "岡崎市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部改正について",
+      "number": "第12号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "岡崎市議会の議員の議員報酬等に関する条例の一部改正について",
+      "number": "第11号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "岡崎市職員の勤務時間、休日及び休暇に関する条例の一部改正について",
+      "number": "第10号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "岡崎市職員定数条例の一部改正について",
+      "number": "第9号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "岡崎市長等の給料の月額の特例に関する条例の制定について",
+      "number": "第8号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "岡崎市附属機関設置条例の一部改正について",
+      "number": "第7号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "岡崎市手数料条例の一部改正について",
+      "number": "第6号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "第2号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "包括外部監査契約について",
+      "number": "第1号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市一般会計補正予算(第12号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市国民健康保険事業特別会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市介護保険特別会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市下水道事業会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市一般会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市国民健康保険事業特別会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市後期高齢者医療特別会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市介護保険特別会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和6年度岡崎市下水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市一般会計補正予算(第13号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市一般会計補正予算(第14号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0603.pdf"
+    },
+    {
+      "name": "岡崎市市費負担教員の給与等の特例に関する条例の一部改正について",
+      "number": "第114号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "岡崎市手数料条例の一部改正について",
+      "number": "第113号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "岡崎市国民健康保険条例の一部改正について",
+      "number": "第112号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市病院事業会計補正予算(第2号)",
+      "number": "第107号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市こども発達医療センター特別会計補正予算(第2号)",
+      "number": "第106号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市額田北部診療所特別会計補正予算(第1号)",
+      "number": "第105号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市農業集落排水事業特別会計補正予算(第2号)",
+      "number": "第101号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市阿知和地区工業団地造成事業特別会計補正予算(第1号)",
+      "number": "第100号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "岡崎市農業集落排水事業に地方公営企業法の規定の全部を適用することに伴う関係条例の整備に関する条例の制定について",
+      "number": "第98号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "岡崎市都市公園条例の一部改正について",
+      "number": "第97号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "岡崎市屋外広告物条例の一部改正について",
+      "number": "第96号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "岡崎市開発行為の許可等に関する条例の一部改正について",
+      "number": "第95号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "岡崎市市産材調達管理基金条例の一部改正について",
+      "number": "第94号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "岡崎市議会の議員の議員報酬等に関する条例の一部改正について",
+      "number": "第93号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "岡崎市職員の給与に関する条例等の一部改正について",
+      "number": "第92号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "岡崎市市税条例の一部改正について",
+      "number": "第91号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "土地区画整理に伴う町及び字の区域の設定について",
+      "number": "第88号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "第87号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "市道路線の廃止について",
+      "number": "第86号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "財産の処分の変更について",
+      "number": "第84号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市一般会計補正予算(第9号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市後期高齢者医療特別会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市介護保険特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市下水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市一般会計補正予算(第8号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市一般会計補正予算(第10号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市一般会計補正予算(第11号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0512.pdf"
+    },
+    {
+      "name": "岡崎未来まちづくり推進特別委員会の設置について",
+      "number": "議員提出第6号",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0511.pdf"
+    },
+    {
+      "name": "こどもまんなか社会推進特別委員会の設置について",
+      "number": "議員提出第5号",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0511.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市病院事業会計補正予算(第1号)",
+      "number": "第78号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0509.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市こども発達医療センター特別会計補正予算(第1号)",
+      "number": "第77号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0509.pdf"
+    },
+    {
+      "name": "岡崎市火災予防条例の一部改正について",
+      "number": "第72号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0509.pdf"
+    },
+    {
+      "name": "岡崎市わんパーク条例の一部改正について",
+      "number": "第71号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0509.pdf"
+    },
+    {
+      "name": "岡崎市公衆浴場における衛生措置等の基準に関する条例の一部改正について",
+      "number": "第70号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0509.pdf"
+    },
+    {
+      "name": "岡崎市保健所の設置等に関する条例及び岡崎市旅館業の施設の衛生措置及び構造設備の基準等に関する条例の一部改正について",
+      "number": "第69号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0509.pdf"
+    },
+    {
+      "name": "岡崎市印鑑登録条例の一部改正について",
+      "number": "第68号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0509.pdf"
+    },
+    {
+      "name": "岡崎市職員の特殊勤務手当に関する条例の一部改正について",
+      "number": "第67号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0509.pdf"
+    },
+    {
+      "name": "定数改善計画の早期策定・実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について",
+      "number": "議員提出第4号",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0509.pdf"
+    },
+    {
+      "name": "岡崎市議会会議規則の一部改正について",
+      "number": "議員提出第3号",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0509.pdf"
+    },
+    {
+      "name": "岡崎市議会の議員の議員報酬等に関する条例の一部改正について",
+      "number": "議員提出第2号",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0509.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市一般会計補正予算(第5号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0509.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市国民健康保険事業特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0509.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0509.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市介護保険特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0509.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市一般会計補正予算(第6号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0509.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市一般会計補正予算(第7号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0509.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0509.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市農業集落排水事業特別会計補正予算(第1号)",
+      "number": "第60号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0506.pdf"
+    },
+    {
+      "name": "岡崎市火災予防条例の一部改正について",
+      "number": "第56号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0506.pdf"
+    },
+    {
+      "name": "岡崎市地区計画の区域内における建築物制限条例の一部改正について",
+      "number": "第55号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0506.pdf"
+    },
+    {
+      "name": "岡崎市スポーツ施設条例の一部改正について",
+      "number": "第54号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0506.pdf"
+    },
+    {
+      "name": "岡崎市長の期末手当の特例に関する条例の制定について",
+      "number": "第53号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0506.pdf"
+    },
+    {
+      "name": "岡崎市市税条例の一部改正について",
+      "number": "第52号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0506.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市一般会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0506.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市下水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0506.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市一般会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0506.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市一般会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0504.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市病院事業会計予算",
+      "number": "第42号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市形埜財産区特別会計予算",
+      "number": "第41号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市宮崎財産区特別会計予算",
+      "number": "第40号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市母子父子寡婦福祉資金貸付事業特別会計予算",
+      "number": "第39号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市岡崎駅東土地区画整理事業清算金特別会計予算",
+      "number": "第38号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市こども発達医療センター特別会計予算",
+      "number": "第37号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市額田北部診療所特別会計予算",
+      "number": "第36号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市継続契約集合支払特別会計予算",
+      "number": "第35号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市農業集落排水事業特別会計予算",
+      "number": "第31号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市阿知和地区工業団地造成事業特別会計予算",
+      "number": "第30号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市病院事業会計補正予算(第3号)",
+      "number": "第26号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市形埜財産区特別会計補正予算(第1号)",
+      "number": "第25号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市宮崎財産区特別会計補正予算(第1号)",
+      "number": "第24号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市岡崎駅東土地区画整理事業清算金特別会計補正予算(第1号)",
+      "number": "第23号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市こども発達医療センター特別会計補正予算(第3号)",
+      "number": "第22号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市額田北部診療所特別会計補正予算(第2号)",
+      "number": "第21号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市継続契約集合支払特別会計補正予算(第3号)",
+      "number": "第20号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市農業集落排水事業特別会計補正予算(第3号)",
+      "number": "第16号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市阿知和地区工業団地造成事業特別会計補正予算(第4号)",
+      "number": "第15号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "岡崎市市費負担教員の給与等の特例に関する条例の一部改正について",
+      "number": "第13号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "岡崎市水道事業及び下水道事業の設置等に関する条例の一部改正について",
+      "number": "第12号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "岡崎市市営住宅条例の一部改正について",
+      "number": "第11号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "岡崎市幼保連携型認定こども園の学級の編制、職員、設備及び運営の基準に関する条例の一部改正について",
+      "number": "第10号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "岡崎市幼保連携型認定こども園以外の認定こども園の認定の要件を定める条例の一部改正について",
+      "number": "第9号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "岡崎市国民健康保険条例の一部改正について",
+      "number": "第8号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "岡崎市長等の給料の月額の特例に関する条例の制定について",
+      "number": "第7号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "岡崎市職員定数条例の一部改正について",
+      "number": "第6号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "岡崎市附属機関設置条例の一部改正について",
+      "number": "第5号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "岡崎市手数料条例の一部改正について",
+      "number": "第4号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "財産の交換について",
+      "number": "第3号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "包括外部監査契約について",
+      "number": "第1号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "岡崎市議会委員会条例の一部改正について",
+      "number": "議員提出第1号",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市一般会計補正予算(第14号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市国民健康保険事業特別会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市後期高齢者医療特別会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市介護保険特別会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市水道事業会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市下水道事業会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市一般会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市国民健康保険事業特別会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市後期高齢者医療特別会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市介護保険特別会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市下水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "令和5年度岡崎市一般会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0503.pdf"
+    },
+    {
+      "name": "岡崎市水道事業及び下水道事業の設置等に関する条例の一部改正について",
+      "number": "第140号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "岡崎市病院事業の設置等に関する条例の一部改正について",
+      "number": "第139号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市病院事業会計補正予算(第2号)",
+      "number": "第136号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市こども発達医療センター特別会計補正予算(第2号)",
+      "number": "第135号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市額田北部診療所特別会計補正予算(第1号)",
+      "number": "第134号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市継続契約集合支払特別会計補正予算(第2号)",
+      "number": "第133号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市農業集落排水事業特別会計補正予算(第2号)",
+      "number": "第129号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市阿知和地区工業団地造成事業特別会計補正予算(第3号)",
+      "number": "第128号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "岡崎市下水道事業の受益者負担金及び分担金に関する条例の一部改正について",
+      "number": "第126号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "岡崎市消防団条例の一部改正について",
+      "number": "第125号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "岡崎市都市公園条例の一部改正について",
+      "number": "第124号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "岡崎市駐車場条例の一部改正について",
+      "number": "第123号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "岡崎市特別用途地区内における建築物の制限の緩和に関する条例の制定について",
+      "number": "第122号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "岡崎市事務分掌条例の一部改正について",
+      "number": "第121号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "岡崎市議会の議員の議員報酬等に関する条例の一部改正について",
+      "number": "第120号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "岡崎市職員の給与に関する条例等の一部改正について",
+      "number": "第119号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "岡崎市情報公開・個人情報保護審査会条例の一部改正について",
+      "number": "第118号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "岡崎市個人情報保護法施行条例の制定について",
+      "number": "第117号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "損害賠償の額を定めることについて",
+      "number": "第116号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "第112号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "市道路線の廃止について",
+      "number": "第111号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "町の区域の設定について",
+      "number": "第110号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "財産の処分について",
+      "number": "第108号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "岡崎市議会の個人情報の保護に関する条例の制定について",
+      "number": "議員提出第11号",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "帯状疱疹ワクチンへの助成を求める意見書の提出について",
+      "number": "議員提出第10号",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "議会の権限に属する事項中、市長の専決処分事項の変更について",
+      "number": "議員提出第9号",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市一般会計補正予算(第12号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市後期高齢者医療特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市介護保険特別会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市下水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市一般会計補正予算(第13号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0412.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市一般会計補正予算(第11号)",
+      "number": "第107号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0411.pdf"
+    },
+    {
+      "name": "議会BCP策定特別委員会の設置について",
+      "number": "議員提出第8号",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0411.pdf"
+    },
+    {
+      "name": "ごみ減量推進特別委員会の設置について",
+      "number": "議員提出第7号",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0411.pdf"
+    },
+    {
+      "name": "岡崎市議会委員会条例の一部改正について",
+      "number": "議員提出第6号",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0411.pdf"
+    },
+    {
+      "name": "岡崎市議会会議規則の一部改正について",
+      "number": "議員提出第5号",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0411.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市阿知和地区工業団地造成事業特別会計補正予算(第2号)",
+      "number": "第106号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市病院事業会計補正予算(第1号)",
+      "number": "第101号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市こども発達医療センター特別会計補正予算(第1号)",
+      "number": "第100号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市継続契約集合支払特別会計補正予算(第1号)",
+      "number": "第99号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市農業集落排水事業特別会計補正予算(第1号)",
+      "number": "第95号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市阿知和地区工業団地造成事業特別会計補正予算(第1号)",
+      "number": "第94号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "岡崎市少年愛護センター条例の廃止について",
+      "number": "第91号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "岡崎市特定公共賃貸住宅条例の一部改正について",
+      "number": "第90号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "岡崎市都市公園条例の一部改正について",
+      "number": "第89号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "岡崎市市産材調達管理基金条例の制定について",
+      "number": "第88号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "岡崎市廃棄物の減量及び適正処理に関する条例の一部改正について",
+      "number": "第87号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "岡崎市生活環境の美化の推進に関する条例の一部改正について",
+      "number": "第86号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "岡崎市保育所条例及び岡崎市職員の公益的法人等への派遣等に関する条例の一部改正について",
+      "number": "第85号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "岡崎市児童育成センター条例の一部改正について",
+      "number": "第84号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "岡崎市職員の育児休業等に関する条例及び岡崎市職員の勤務時間、休日及び休暇に関する条例の一部改正について",
+      "number": "第83号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "岡崎市職員の定年等に関する条例の一部改正について",
+      "number": "第82号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "岡崎市職員の退職手当に関する条例等の一部改正について",
+      "number": "第81号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "岡崎市職員の給与に関する条例の一部改正について",
+      "number": "第80号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "地方公務員法の一部を改正する法律の施行に伴う関係条例の整備に関する条例の制定について",
+      "number": "第79号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "岡崎市長等の給料の月額の特例に関する条例の制定について",
+      "number": "第78号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "岡崎市手数料条例の一部改正について",
+      "number": "第77号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "損害賠償の額を定めることについて",
+      "number": "第75号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "土地区画整理に伴う町及び字の区域の設定並びに字の区域の変更について",
+      "number": "第74号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "損害賠償の額を定めることについて",
+      "number": "第70号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "定数改善計画の早期策定・実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書の提出について",
+      "number": "議員提出第4号",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市一般会計補正予算(第7号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市一般会計補正予算(第9号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市国民健康保険事業特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市後期高齢者医療特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市介護保険特別会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市下水道事業会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市一般会計補正予算(第8号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市一般会計補正予算(第10号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0409.pdf"
+    },
+    {
+      "name": "岡崎市病院事業の料金に関する条例の一部改正について",
+      "number": "第65号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0406.pdf"
+    },
+    {
+      "name": "岡崎市民生委員定数条例の一部改正について",
+      "number": "第64号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0406.pdf"
+    },
+    {
+      "name": "岡崎市職員の特殊勤務手当に関する条例の一部改正について",
+      "number": "第63号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0406.pdf"
+    },
+    {
+      "name": "岡崎市の議会の議員及び長の選挙における自動車の使用及びポスターの作成の公営に関する条例及び岡崎市の議会の議員及び長の選挙におけるビラの作成の公営に関する条例の一部改正について",
+      "number": "第62号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0406.pdf"
+    },
+    {
+      "name": "岡崎市市税条例等の一部改正について",
+      "number": "第61号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0406.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市一般会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0406.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市一般会計補正予算(第4号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0406.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市一般会計補正予算(第5号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0406.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市一般会計補正予算(第6号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0406.pdf"
+    },
+    {
+      "name": "岡崎市国民健康保険条例の一部改正について",
+      "number": "第51号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市病院事業会計予算",
+      "number": "第48号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市形埜財産区特別会計予算",
+      "number": "第47号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市宮崎財産区特別会計予算",
+      "number": "第46号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市母子父子寡婦福祉資金貸付事業特別会計予算",
+      "number": "第45号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市岡崎駅東土地区画整理事業清算金特別会計予算",
+      "number": "第44号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市こども発達医療センター特別会計予算",
+      "number": "第43号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市額田北部診療所特別会計予算",
+      "number": "第42号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市継続契約集合支払特別会計予算",
+      "number": "第41号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市農業集落排水事業特別会計予算",
+      "number": "第37号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市阿知和地区工業団地造成事業特別会計予算",
+      "number": "第36号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和3年度岡崎市病院事業会計補正予算(第3号)",
+      "number": "第32号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和3年度岡崎市宮崎財産区特別会計補正予算(第1号)",
+      "number": "第31号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和3年度岡崎市岡崎駅東土地区画整理事業清算金特別会計補正予算(第1号)",
+      "number": "第30号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和3年度岡崎市継続契約集合支払特別会計補正予算(第2号)",
+      "number": "第29号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和3年度岡崎市農業集落排水事業特別会計補正予算(第2号)",
+      "number": "第25号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "岡崎市市費負担教員の給与等の特例に関する条例の制定について",
+      "number": "第23号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "岡崎市道路の占用に関する条例及び岡崎市準用河川流水占用料等徴収条例の一部改正について",
+      "number": "第22号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "岡崎市ホタル学校条例の一部改正について",
+      "number": "第21号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "岡崎市こども自然遊びの森条例の一部改正について",
+      "number": "第20号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "岡崎市特定教育・保育施設及び特定地域型保育事業の利用者負担額等を定める条例の一部改正について",
+      "number": "第19号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "岡崎市子ども医療費助成条例の一部改正について",
+      "number": "第18号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "岡崎市手と心でつなぐ手話言語条例の制定について",
+      "number": "第17号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "岡崎市男女共同参画推進条例の一部改正について",
+      "number": "第16号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "岡崎市職員の公益的法人等への派遣に関する条例の一部改正について",
+      "number": "第15号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "岡崎市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部改正について",
+      "number": "第14号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "岡崎市議会の議員の議員報酬等に関する条例等の一部改正について",
+      "number": "第13号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "岡崎市職員の勤務時間、休日及び休暇に関する条例及び岡崎市職員の育児休業等に関する条例の一部改正について",
+      "number": "第12号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "岡崎市職員の給与に関する条例及び岡崎市一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について",
+      "number": "第11号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "岡崎市職員定数条例の一部改正について",
+      "number": "第10号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "岡崎市長等の給料の月額の特例に関する条例の制定について",
+      "number": "第9号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "岡崎市附属機関設置条例の一部改正について",
+      "number": "第8号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "岡崎市手数料条例の一部改正について",
+      "number": "第7号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "岡崎市企業版ふるさと納税地方創生基金条例の制定について",
+      "number": "第6号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "市道路線の廃止について",
+      "number": "第4号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "ウクライナ避難民の適切な受入れ態勢の整備を求める意見書の提出について",
+      "number": "議員提出第3号",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "包括外部監査契約について",
+      "number": "第2号議案",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "岡崎市議会政務活動費の交付の特例に関する条例の制定について",
+      "number": "議員提出第2号",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "三塩菜摘議員に対する辞職勧告決議について",
+      "number": "議員提出第1号",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和3年度岡崎市一般会計補正予算(第11号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和3年度岡崎市国民健康保険事業特別会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和3年度岡崎市後期高齢者医療特別会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和3年度岡崎市介護保険特別会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和3年度岡崎市水道事業会計補正予算(第3号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和3年度岡崎市下水道事業会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市一般会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市国民健康保険事業特別会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市後期高齢者医療特別会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市介護保険特別会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市下水道事業会計予算",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市一般会計補正予算(第1号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和3年度岡崎市一般会計補正予算(第12号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    },
+    {
+      "name": "令和4年度岡崎市一般会計補正予算(第2号)",
+      "number": "",
+      "source": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/835/0403.pdf"
+    }
+  ]
+}

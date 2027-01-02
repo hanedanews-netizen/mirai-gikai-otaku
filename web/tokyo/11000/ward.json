@@ -1,0 +1,1185 @@
+{
+  "code": "11000",
+  "name": "埼玉県",
+  "url": "https://www.pref.saitama.lg.jp/s-gikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年12月定例会-埼玉県議会",
+      "url": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0812.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年12月定例会議案一覧-埼玉県議会",
+      "url": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0812/2.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年9月定例会-埼玉県議会",
+      "url": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0809.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年9月定例会議案一覧-埼玉県議会",
+      "url": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0809/2.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年12月定例会-埼玉県議会",
+      "url": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年12月定例会議案一覧-埼玉県議会",
+      "url": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2025,
+      "title": "令和7年9月定例会-埼玉県議会",
+      "url": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0709.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年9月定例会議案一覧-埼玉県議会",
+      "url": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0709/5.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年6月定例会-埼玉県議会",
+      "url": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0706.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2025,
+      "title": "令和7年6月定例会議案一覧-埼玉県議会",
+      "url": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0706/r0706-3.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2024,
+      "title": "令和6年12月定例会-埼玉県議会",
+      "url": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年12月定例会議案一覧-埼玉県議会",
+      "url": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2024,
+      "title": "令和6年9月定例会-埼玉県議会",
+      "url": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年9月定例会議案一覧-埼玉県議会",
+      "url": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年12月定例会-埼玉県議会",
+      "url": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年12月定例会議案一覧-埼玉県議会",
+      "url": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2023,
+      "title": "令和5年9月定例会-埼玉県議会",
+      "url": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2023,
+      "title": "令和5年9月定例会議案一覧-埼玉県議会",
+      "url": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年6月定例会-埼玉県議会",
+      "url": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0406.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "令和4年2月定例会-埼玉県議会",
+      "url": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0402.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2022,
+      "title": "令和4年2月定例会議案一覧-埼玉県議会",
+      "url": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0402/r0402-2.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "埼玉県議会の保有する個人情報の保護に関する条例の一部を改正する条例",
+      "number": "議第61号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0812/2.html"
+    },
+    {
+      "name": "埼玉県議会議員の定数並びに選挙区及び各選挙区において選挙すべき議員の数に関する条例の一部を改正する条例",
+      "number": "議第60号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0812/2.html"
+    },
+    {
+      "name": "埼玉県議会議員の定数並びに選挙区及び各選挙区において選挙すべき議員の数に関する条例の一部を改正する条例",
+      "number": "議第59号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0812/2.html"
+    },
+    {
+      "name": "埼玉県中小企業制度融資の損失補償契約に係る回収納付金を受け取る権利の放棄に関する条例の一部を改正する条例",
+      "number": "議第58号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0812/2.html"
+    },
+    {
+      "name": "埼玉県プレミアムいちご振興条例",
+      "number": "議第57号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0812/2.html"
+    },
+    {
+      "name": "埼玉県人工知能関連技術を活用した社会変革を推進する条例",
+      "number": "議第56号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0812/2.html"
+    },
+    {
+      "name": "埼玉県収用委員会予備委員の任命について",
+      "number": "第179号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "埼玉県収用委員会委員の任命について",
+      "number": "第178号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "埼玉県収用委員会委員の任命について",
+      "number": "第177号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "埼玉県教育委員会委員の任命について",
+      "number": "第176号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "令和7年度埼玉県一般会計補正予算(第6号)",
+      "number": "第175号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "学校職員の給与に関する条例等の一部を改正する条例",
+      "number": "第174号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "職員の給与に関する条例等の一部を改正する条例",
+      "number": "第173号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "特別職の職員の給与及び旅費に関する条例及び埼玉県教育委員会教育長の給与等に関する条例の一部を改正する条例",
+      "number": "第172号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "令和7年度埼玉県一般会計補正予算(第5号)",
+      "number": "第171号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "市野川流域下水道の維持管理に要する経費の関係3町の負担額について",
+      "number": "第170号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "地方独立行政法人埼玉県立病院機構第2期中期目標を定めることについて",
+      "number": "第169号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "審査請求に関する諮問について",
+      "number": "第168号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "当せん金付証票の発売について",
+      "number": "第138号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "訴えの提起について",
+      "number": "第137号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "訴えの提起について",
+      "number": "第136号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "埼玉県都市公園条例の一部を改正する条例",
+      "number": "第133号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "埼玉県カスタマーハラスメント防止条例",
+      "number": "第132号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "埼玉県産業技術総合センター条例の一部を改正する条例",
+      "number": "第131号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "児童福祉法施行条例の一部を改正する条例",
+      "number": "第130号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "埼玉県幼保連携型認定こども園の設備及び運営に関する基準等を定める条例の一部を改正する条例",
+      "number": "第129号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "知事の権限に属する事務処理の特例に関する条例の一部を改正する条例",
+      "number": "第128号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "埼玉県手数料条例の一部を改正する条例",
+      "number": "第127号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "令和7年度埼玉県流域下水道事業会計補正予算(第3号)",
+      "number": "第126号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "令和7年度埼玉県地域整備事業会計補正予算(第1号)",
+      "number": "第125号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "令和7年度埼玉県水道用水供給事業会計補正予算(第1号)",
+      "number": "第124号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "令和7年度埼玉県工業用水道事業会計補正予算(第1号)",
+      "number": "第123号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "令和7年度埼玉県一般会計補正予算(第4号)",
+      "number": "第122号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "令和6年度埼玉県公営企業会計決算の認定について",
+      "number": "第114号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "令和6年度埼玉県の一般会計及び特別会計決算の認定について",
+      "number": "第113号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0712/3.html"
+    },
+    {
+      "name": "埼玉県土地利用審査会委員の任命について",
+      "number": "第121号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0709/5.html"
+    },
+    {
+      "name": "埼玉県土地利用審査会委員の任命について",
+      "number": "第120号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0709/5.html"
+    },
+    {
+      "name": "埼玉県土地利用審査会委員の任命について",
+      "number": "第119号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0709/5.html"
+    },
+    {
+      "name": "埼玉県土地利用審査会委員の任命について",
+      "number": "第118号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0709/5.html"
+    },
+    {
+      "name": "埼玉県土地利用審査会委員の任命について",
+      "number": "第117号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0709/5.html"
+    },
+    {
+      "name": "埼玉県土地利用審査会委員の任命について",
+      "number": "第116号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0709/5.html"
+    },
+    {
+      "name": "埼玉県土地利用審査会委員の任命について",
+      "number": "第115号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0709/5.html"
+    },
+    {
+      "name": "損害賠償の額を定めることについて",
+      "number": "第112号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0709/5.html"
+    },
+    {
+      "name": "埼玉県立学校の学校医、学校歯科医及び学校薬剤師の公務災害補償に関する条例の一部を改正する条例",
+      "number": "第109号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0709/5.html"
+    },
+    {
+      "name": "知事の権限に属する事務処理の特例に関する条例の一部を改正する条例",
+      "number": "第108号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0709/5.html"
+    },
+    {
+      "name": "法人の県民税の特例に関する条例の一部を改正する条例",
+      "number": "第107号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0709/5.html"
+    },
+    {
+      "name": "令和7年度埼玉県流域下水道事業会計補正予算(第2号)",
+      "number": "第106号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0709/5.html"
+    },
+    {
+      "name": "令和7年度埼玉県一般会計補正予算(第3号)",
+      "number": "第105号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0709/5.html"
+    },
+    {
+      "name": "埼玉県虐待禁止条例の一部を改正する条例",
+      "number": "議第41号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0709/5.html"
+    },
+    {
+      "name": "埼玉県公安委員会委員の任命について",
+      "number": "第104号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0706/r0706-3.html"
+    },
+    {
+      "name": "埼玉県監査委員の選任について",
+      "number": "第103号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0706/r0706-3.html"
+    },
+    {
+      "name": "埼玉県教育委員会委員の任命について",
+      "number": "第102号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0706/r0706-3.html"
+    },
+    {
+      "name": "令和7年度埼玉県一般会計補正予算(第2号)",
+      "number": "第101号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0706/r0706-3.html"
+    },
+    {
+      "name": "和解することについて",
+      "number": "第100号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0706/r0706-3.html"
+    },
+    {
+      "name": "警察官に対する給貸与品に関する条例の一部を改正する条例",
+      "number": "第98号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0706/r0706-3.html"
+    },
+    {
+      "name": "埼玉県立学校の学校医、学校歯科医及び学校薬剤師の公務災害補償に関する条例の一部を改正する条例",
+      "number": "第97号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0706/r0706-3.html"
+    },
+    {
+      "name": "学校職員の勤務時間、休暇等に関する条例の一部を改正する条例",
+      "number": "第96号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0706/r0706-3.html"
+    },
+    {
+      "name": "埼玉県立げんきプラザ条例の一部を改正する条例",
+      "number": "第95号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0706/r0706-3.html"
+    },
+    {
+      "name": "埼玉県流域下水道事業企業職員の給与の種類及び基準に関する条例の一部を改正する条例",
+      "number": "第94号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0706/r0706-3.html"
+    },
+    {
+      "name": "埼玉県職員定数条例の一部を改正する条例",
+      "number": "第93号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0706/r0706-3.html"
+    },
+    {
+      "name": "埼玉県企業職員の給与の種類及び基準に関する条例の一部を改正する条例",
+      "number": "第92号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0706/r0706-3.html"
+    },
+    {
+      "name": "埼玉県税条例の一部を改正する条例",
+      "number": "第91号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0706/r0706-3.html"
+    },
+    {
+      "name": "職員の育児休業等に関する条例及び職員の勤務時間、休暇等に関する条例の一部を改正する条例",
+      "number": "第90号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0706/r0706-3.html"
+    },
+    {
+      "name": "埼玉県議会議員又は埼玉県知事の選挙における選挙運動用自動車の使用等の公営に関する条例の一部を改正する条例",
+      "number": "第89号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0706/r0706-3.html"
+    },
+    {
+      "name": "選挙長等の報酬及び費用弁償に関する条例の一部を改正する条例",
+      "number": "第88号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0706/r0706-3.html"
+    },
+    {
+      "name": "令和7年度埼玉県流域下水道事業会計補正予算(第1号)",
+      "number": "第87号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0706/r0706-3.html"
+    },
+    {
+      "name": "令和7年度埼玉県一般会計補正予算(第1号)",
+      "number": "第86号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0706/r0706-3.html"
+    },
+    {
+      "name": "議員派遣について",
+      "number": "議第40号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0706/r0706-3.html"
+    },
+    {
+      "name": "議員派遣について",
+      "number": "議第39号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0706/r0706-3.html"
+    },
+    {
+      "name": "埼玉県被保護者等住居・生活サービス提供事業の業務の適正化等に関する条例の一部を改正する条例",
+      "number": "議第22号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0706/r0706-3.html"
+    },
+    {
+      "name": "埼玉県公害審査会委員の任命について",
+      "number": "第172号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "埼玉県公害審査会委員の任命について",
+      "number": "第171号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "埼玉県公害審査会委員の任命について",
+      "number": "第170号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "埼玉県公害審査会委員の任命について",
+      "number": "第169号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "埼玉県公害審査会委員の任命について",
+      "number": "第168号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "埼玉県公害審査会委員の任命について",
+      "number": "第167号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "埼玉県公害審査会委員の任命について",
+      "number": "第166号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "埼玉県公害審査会委員の任命について",
+      "number": "第165号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "埼玉県公害審査会委員の任命について",
+      "number": "第164号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "埼玉県公害審査会委員の任命について",
+      "number": "第163号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "埼玉県公害審査会委員の任命について",
+      "number": "第162号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "埼玉県収用委員会予備委員の任命について",
+      "number": "第161号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "埼玉県収用委員会委員の任命について",
+      "number": "第160号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "埼玉県教育委員会委員の任命について",
+      "number": "第159号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "特別職の職員の給与及び旅費に関する条例及び埼玉県教育委員会教育長の給与等に関する条例の一部を改正する条例",
+      "number": "第158号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "学校職員の給与に関する条例の一部を改正する条例",
+      "number": "第157号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "職員の給与に関する条例等の一部を改正する条例",
+      "number": "第156号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "令和6年度埼玉県一般会計補正予算(第4号)",
+      "number": "第155号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "市野川流域下水道の設置等に要する経費の関係3町の負担額について",
+      "number": "第154号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "荒川上流流域下水道の設置等に要する経費の関係2市町の負担額について",
+      "number": "第153号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "古利根川流域下水道の設置等に要する経費の関係2市の負担額について",
+      "number": "第152号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "中川流域下水道の設置等に要する経費の関係15市町の負担額について",
+      "number": "第151号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "荒川右岸流域下水道の設置等に要する経費の関係13市町の負担額について",
+      "number": "第150号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "荒川左岸北部流域下水道の設置等に要する経費の関係5市の負担額について",
+      "number": "第149号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "荒川左岸南部流域下水道の設置等に要する経費の関係5市の負担額について",
+      "number": "第148号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "中川流域下水道の維持管理に要する経費の関係15市町の負担額について",
+      "number": "第147号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "荒川右岸流域下水道の維持管理に要する経費の関係13市町の負担額について",
+      "number": "第146号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "荒川左岸南部流域下水道の維持管理に要する経費の関係5市の負担額について",
+      "number": "第145号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "当せん金付証票の発売について",
+      "number": "第138号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "訴えの提起について",
+      "number": "第137号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "埼玉県公安委員会等が行う事務に関する手数料条例の一部を改正する条例",
+      "number": "第134号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "埼玉県水道用水料金徴収条例の一部を改正する条例",
+      "number": "第133号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "埼玉県工業用水道料金徴収条例の一部を改正する条例",
+      "number": "第132号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "特定都市河川浸水被害対策法施行条例",
+      "number": "第131号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "埼玉県雨水流出抑制施設の設置等に関する条例の一部を改正する条例",
+      "number": "第130号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "埼玉県産業技術総合センター条例の一部を改正する条例",
+      "number": "第129号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "刑法等の一部を改正する法律等の施行に伴う関係条例の整備に関する条例",
+      "number": "第128号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "知事の権限に属する事務処理の特例に関する条例の一部を改正する条例",
+      "number": "第127号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "埼玉県手数料条例の一部を改正する条例",
+      "number": "第126号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "令和6年度埼玉県地域整備事業会計補正予算(第1号)",
+      "number": "第125号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "令和6年度埼玉県水道用水供給事業会計補正予算(第1号)",
+      "number": "第124号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "令和6年度埼玉県工業用水道事業会計補正予算(第1号)",
+      "number": "第123号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "令和6年度埼玉県公営競技事業特別会計補正予算(第1号)",
+      "number": "第122号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "令和6年度埼玉県一般会計補正予算(第3号)",
+      "number": "第121号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "埼玉県中小企業制度融資の損失補償契約に係る回収納付金を受け取る権利の放棄に関する条例",
+      "number": "議第42号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "埼玉県拉致問題等の早期解決に向けた施策の推進に関する条例",
+      "number": "議第41号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0612/2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第120号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第119号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第118号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第117号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第116号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第115号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第114号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第113号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第112号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第111号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第110号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第109号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第108号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第107号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第106号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第105号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第104号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第103号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第102号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第101号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第100号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第99号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第98号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "令和6年度埼玉県一般会計補正予算(第2号)",
+      "number": "第97号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "令和5年度埼玉県公営企業会計決算の認定について",
+      "number": "第96号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "令和5年度埼玉県の一般会計及び特別会計決算の認定について",
+      "number": "第95号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "埼玉県水道用水供給事業に係る技術上の監督を要する水道の布設工事等を定める条例の一部を改正する条例",
+      "number": "第90号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "埼玉県手数料条例の一部を改正する条例",
+      "number": "第89号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "埼玉県専用水道に係る水道技術管理者の資格を定める条例の一部を改正する条例",
+      "number": "第88号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "埼玉県医師育成奨学金貸与条例の一部を改正する条例",
+      "number": "第87号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "埼玉県児童相談所設置条例の一部を改正する条例",
+      "number": "第86号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "埼玉県保護施設等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": "第85号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "埼玉県特定再生資源屋外保管業の規制に関する条例に係る手数料に関する条例",
+      "number": "第84号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "令和6年度埼玉県一般会計補正予算(第1号)",
+      "number": "第83号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "埼玉県こども・若者基本条例",
+      "number": "議第30号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0609/r0606-2.html"
+    },
+    {
+      "name": "埼玉県収用委員会委員の任命について",
+      "number": "第151号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html"
+    },
+    {
+      "name": "埼玉県収用委員会委員の任命について",
+      "number": "第150号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html"
+    },
+    {
+      "name": "埼玉県収用委員会委員の任命について",
+      "number": "第149号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html"
+    },
+    {
+      "name": "埼玉県人事委員会委員の選任について",
+      "number": "第148号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html"
+    },
+    {
+      "name": "令和5年度埼玉県一般会計補正予算(第5号)",
+      "number": "第147号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html"
+    },
+    {
+      "name": "学校職員の給与に関する条例及び会計年度任用学校職員の報酬等に関する条例の一部を改正する条例",
+      "number": "第146号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html"
+    },
+    {
+      "name": "埼玉県流域下水道事業企業職員の給与の種類及び基準に関する条例の一部を改正る条例",
+      "number": "第145号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html"
+    },
+    {
+      "name": "埼玉県企業職員の給与の種類及び基準に関する条例の一部を改正する条例",
+      "number": "第144号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html"
+    },
+    {
+      "name": "職員の給与に関する条例等の一部を改正する条例",
+      "number": "第143号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html"
+    },
+    {
+      "name": "特別職の職員の給与及び旅費に関する条例及び埼玉県教育委員会教育長の給与等に関する条例の一部を改正する条例",
+      "number": "第142号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html"
+    },
+    {
+      "name": "令和5年度埼玉県一般会計補正予算(第4号)",
+      "number": "第141号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html"
+    },
+    {
+      "name": "利根川右岸流域下水道の維持管理に要する経費の関係4市町の負担額について",
+      "number": "第140号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html"
+    },
+    {
+      "name": "荒川左岸北部流域下水道の維持管理に要する経費の関係5市の負担額について",
+      "number": "第139号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html"
+    },
+    {
+      "name": "当せん金付証票の発売について",
+      "number": "第130号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html"
+    },
+    {
+      "name": "和解することについて",
+      "number": "第129号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html"
+    },
+    {
+      "name": "埼玉県手数料条例の一部を改正する条例",
+      "number": "第128号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html"
+    },
+    {
+      "name": "埼玉県女性自立支援施設の設備及び運営に関する基準を定める条例",
+      "number": "第127号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html"
+    },
+    {
+      "name": "埼玉県男女共同参画推進センター条例の一部を改正する条例",
+      "number": "第126号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html"
+    },
+    {
+      "name": "知事の権限に属する事務処理の特例に関する条例の一部を改正する条例",
+      "number": "第125号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html"
+    },
+    {
+      "name": "令和5年度埼玉県地域整備事業会計補正予算(第1号)",
+      "number": "第124号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html"
+    },
+    {
+      "name": "令和5年度埼玉県水道用水供給事業会計補正予算(第1号)",
+      "number": "第123号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html"
+    },
+    {
+      "name": "令和5年度埼玉県工業用水道事業会計補正予算(第1号)",
+      "number": "第122号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html"
+    },
+    {
+      "name": "令和5年度埼玉県一般会計補正予算(第3号)",
+      "number": "第121号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0512/r0512-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第120号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第119号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第118号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第117号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第116号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第115号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第114号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第113号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第112号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第111号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第110号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "彩の国功労賞の贈呈について",
+      "number": "第109号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "損害賠償の額を定めることについて",
+      "number": "第108号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "令和4年度埼玉県公営企業会計決算の認定について",
+      "number": "第107号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "令和4年度埼玉県の一般会計及び特別会計決算の認定について",
+      "number": "第106号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "埼玉県国土利用計画の変更について",
+      "number": "第105号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "第2期埼玉県まち・ひと・しごと創生総合戦略の変更について",
+      "number": "第104号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "訴えの提起について",
+      "number": "第103号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "警察署の名称、位置及び管轄区域に関する条例の一部を改正する条例",
+      "number": "第96号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "埼玉県ふぐの取扱い等に関する条例の一部を改正する条例",
+      "number": "第95号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "埼玉県手数料条例の一部を改正する条例",
+      "number": "第94号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "旅館業法施行条例の一部を改正する条例",
+      "number": "第93号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "災害派遣手当等の額に関する条例の一部を改正する条例",
+      "number": "第92号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "令和5年度埼玉県一般会計補正予算(第2号)",
+      "number": "第91号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "議員派遣の中止について",
+      "number": "議第36号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "議員派遣について",
+      "number": "議第35号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0509/r0509-2.html"
+    },
+    {
+      "name": "埼玉県ひきこもり支援に関する条例",
+      "number": "議第2号",
+      "source": "https://www.pref.saitama.lg.jp/e1601/gikai-gaiyou/r0402/r0402-2.html"
+    }
+  ]
+}

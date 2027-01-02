@@ -1,0 +1,2426 @@
+{
+  "code": "33000",
+  "name": "岡山県",
+  "url": "https://www.pref.okayama.lg.jp/site/gikai/",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "岡山県議会-令和8年11月定例会日程・概要等-岡山県ホームページ(議会事務局)",
+      "url": "https://www.pref.okayama.lg.jp/site/gikai/1066634.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2026,
+      "title": "岡山県議会-令和8年9月定例会日程・概要等-岡山県ホームページ(議会事務局)",
+      "url": "https://www.pref.okayama.lg.jp/site/gikai/1049990.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "岡山県議会-令和8年6月定例会日程・概要等-岡山県ホームページ(議会事務局)",
+      "url": "https://www.pref.okayama.lg.jp/site/gikai/1036198.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年6月定例会 提出議案及び議決結果[PDFファイル/97KB]",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/416789.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "岡山県議会-令和8年5月臨時会日程・概要等-岡山県ホームページ(議会事務局)",
+      "url": "https://www.pref.okayama.lg.jp/site/gikai/1032223.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 50
+    },
+    {
+      "year": 2026,
+      "title": "岡山県議会-令和8年5月臨時会日程・概要等-岡山県ホームページ(議会事務局) 提出議案及び議決結果",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/413438.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 50
+    },
+    {
+      "year": 2026,
+      "title": "岡山県議会-令和8年2月定例会日程・概要等-岡山県ホームページ(議会事務局)",
+      "url": "https://www.pref.okayama.lg.jp/site/gikai/1016591.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2026,
+      "title": "岡山県議会-令和8年2月定例会日程・概要等-岡山県ホームページ(議会事務局) 提出議案及び議決結果[PDFファイル/194KB]",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2025,
+      "title": "岡山県議会-令和7年11月定例会日程・概要等-岡山県ホームページ(議会事務局)",
+      "url": "https://www.pref.okayama.lg.jp/site/gikai/1007469.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2025,
+      "title": "岡山県議会-令和7年11月定例会日程・概要等-岡山県ホームページ(議会事務局) 提出議案及び議決結果[PDFファイル/118KB]",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2025,
+      "title": "岡山県議会-令和7年9月定例会日程・概要等-岡山県ホームページ(議会事務局)",
+      "url": "https://www.pref.okayama.lg.jp/site/gikai/992420.html",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年9月定例会 提出議案及び議決結果",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/397156.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2025,
+      "title": "令和7年2月定例会 提出議案及び議決結果[PDFファイル/213KB]",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2024,
+      "title": "令和6年11月定例会 提出議案及び議決結果[PDFファイル/108KB]",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2024,
+      "title": "令和6年9月定例会 提出議案及び議決結果[PDFファイル/72KB]",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/376183.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2024,
+      "title": "令和6年2月定例会 提出議案及び議決結果[PDFファイル/209KB]",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2023,
+      "title": "令和5年11月定例会 提出議案及び議決結果[PDFファイル/102KB]",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2023,
+      "title": "岡山県議会-令和5年9月定例会日程・概要等-岡山県ホームページ(議会事務局) 提出議案及び議決結果[PDFファイル/79KB]",
+      "url": "https://www.pref.okayama.lg.jp/uploaded/attachment/354290.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "海区漁業調整委員会委員の任命同意について",
+      "number": "議第102号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/416789.pdf"
+    },
+    {
+      "name": "収用委員会予備委員の任命同意について",
+      "number": "議第101号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/416789.pdf"
+    },
+    {
+      "name": "収用委員会委員の任命同意について",
+      "number": "議第100号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/416789.pdf"
+    },
+    {
+      "name": "人事委員会委員の選任同意について",
+      "number": "議第99号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/416789.pdf"
+    },
+    {
+      "name": "教育委員会委員の任命同意について",
+      "number": "議第98号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/416789.pdf"
+    },
+    {
+      "name": "令和8年度岡山県一般会計補正予算(第2号)",
+      "number": "議第97号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/416789.pdf"
+    },
+    {
+      "name": "就学前の子どもに関する教育、保育等の総合的な提供の推進に関する法律に基づく幼保連携型認定こども園の設備及び運営の基準を定める条例等の一部を改正する条例",
+      "number": "議第96号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/416789.pdf"
+    },
+    {
+      "name": "児童福祉法に基づく児童福祉施設の設備及び運営の基準を定める条例等の一部を改正する条例",
+      "number": "議第95号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/416789.pdf"
+    },
+    {
+      "name": "就学前の子どもに関する教育、保育等の総合的な提供の推進に関する法律に基づく幼保連携型認定こども園以外の認定こども園の認定の要件を定める条例等の一部を改正する条例",
+      "number": "議第94号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/416789.pdf"
+    },
+    {
+      "name": "地方活力向上地域における県税の特例に関する条例の一部を改正する条例",
+      "number": "議第93号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/416789.pdf"
+    },
+    {
+      "name": "岡山県税条例の一部を改正する条例",
+      "number": "議第92号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/416789.pdf"
+    },
+    {
+      "name": "岡山県職員特殊勤務手当支給条例の一部を改正する条例",
+      "number": "議第91号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/416789.pdf"
+    },
+    {
+      "name": "岡山県地域未来基金条例",
+      "number": "議第90号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/416789.pdf"
+    },
+    {
+      "name": "工事請負契約締結の変更について",
+      "number": "議第89号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/416789.pdf"
+    },
+    {
+      "name": "令和8年度岡山県一般会計補正予算(第1号)",
+      "number": "議第88号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/416789.pdf"
+    },
+    {
+      "name": "知事等の損害賠償責任の一部免責に関する条例等の一部を改正する条例",
+      "number": "議第87号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/413438.pdf"
+    },
+    {
+      "name": "岡山県公立高等学校等教育改革促進基金条例",
+      "number": "議第197号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県物価高騰等対応中小企業支援基金条例",
+      "number": "議第196号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県中小企業高度化資金貸付金の連帯保証債務の弁済に係る和解について",
+      "number": "議第193号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県中小企業高度化資金貸付金の連帯保証債務の弁済に係る和解について",
+      "number": "議第192号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "議第190号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和7年度岡山県流域下水道事業会計補正予算(第2号)",
+      "number": "議第189号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和7年度岡山県営工業用水道事業会計補正予算(第2号)",
+      "number": "議第188号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和7年度岡山県営電気事業会計補正予算(第3号)",
+      "number": "議第187号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和7年度岡山県公債管理特別会計補正予算(第1号)",
+      "number": "議第186号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和7年度岡山県用品調達特別会計補正予算(第1号)",
+      "number": "議第185号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和7年度岡山県収入証紙等特別会計補正予算(第1号)",
+      "number": "議第184号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和7年度岡山県港湾整備事業特別会計補正予算(第3号)",
+      "number": "議第183号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和7年度岡山県公共用地等取得事業特別会計補正予算(第1号)",
+      "number": "議第182号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和7年度岡山県内陸工業団地及び流通業務団地造成事業特別会計補正予算(第1号)",
+      "number": "議第181号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和7年度岡山県中小企業支援資金貸付金特別会計補正予算(第1号)",
+      "number": "議第180号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和7年度岡山県造林事業等特別会計補正予算(第2号)",
+      "number": "議第179号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和7年度岡山県営食肉地方卸売市場特別会計補正予算(第2号)",
+      "number": "議第178号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和7年度岡山県国民健康保険事業特別会計補正予算(第2号)",
+      "number": "議第177号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和7年度岡山県一般会計補正予算(第10号)",
+      "number": "議第176号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和7年度岡山県一般会計補正予算(第9号)",
+      "number": "議第175号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県警察関係手数料徴収条例の一部を改正する条例",
+      "number": "議第86号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県警察職員定員条例の一部を改正する条例",
+      "number": "議第85号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県立図書館条例の一部を改正する条例",
+      "number": "議第84号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県教育関係手数料徴収条例の一部を改正する条例",
+      "number": "議第83号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県生涯学習センター条例の一部を改正する条例",
+      "number": "議第82号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県立博物館条例の一部を改正する条例",
+      "number": "議第81号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県青少年教育センター閑谷学校条例の一部を改正する条例",
+      "number": "議第80号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県渋川青年の家条例の一部を改正する条例",
+      "number": "議第79号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県立学校施設使用料徴収条例の一部を改正する条例",
+      "number": "議第78号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県立都市公園条例の一部を改正する条例",
+      "number": "議第77号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県屋外広告物条例の一部を改正する条例",
+      "number": "議第76号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県牛窓ヨットハーバー条例の一部を改正する条例",
+      "number": "議第75号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県港湾施設管理及び利用条例の一部を改正する条例",
+      "number": "議第74号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県道路占用料等徴収条例の一部を改正する条例",
+      "number": "議第73号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県土木関係手数料徴収条例等の一部を改正する条例",
+      "number": "議第72号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県漁港管理条例の一部を改正する条例",
+      "number": "議第71号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県畜産関係講習手数料徴収条例の一部を改正する条例",
+      "number": "議第69号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県家畜保健衛生所条例の一部を改正する条例",
+      "number": "議第68号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県農林水産関係手数料徴収条例の一部を改正する条例",
+      "number": "議第67号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県農林水産総合センター条例の一部を改正する条例",
+      "number": "議第66号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県岡山リサーチパークインキュベーションセンター条例の一部を改正する条例",
+      "number": "議第65号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県計量法関係手数料徴収条例の一部を改正する条例",
+      "number": "議第64号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県テクノサポート岡山条例の一部を改正する条例",
+      "number": "議第63号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県岡山セラミックスセンター条例の一部を改正する条例",
+      "number": "議第62号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県総合展示場コンベックス岡山条例の一部を改正する条例",
+      "number": "議第61号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県総合福祉・ボランティア・NPO会館条例の一部を改正する条例",
+      "number": "議第58号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県子ども・福祉関係手数料徴収条例の一部を改正する条例",
+      "number": "議第57号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県保健医療関係手数料徴収条例の一部を改正する条例",
+      "number": "議第51号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県ふぐ処理等規制条例の一部を改正する条例",
+      "number": "議第50号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県動物の愛護及び管理に関する条例の一部を改正する条例",
+      "number": "議第49号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県健康づくりセンター条例の一部を改正する条例",
+      "number": "議第47号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県精神保健福祉センター条例の一部を改正する条例",
+      "number": "議第46号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県保健医療関係手数料徴収条例の一部を改正する条例",
+      "number": "議第45号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県笠岡陸上競技場条例の一部を改正する条例",
+      "number": "議第44号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県津山陸上競技場条例の一部を改正する条例",
+      "number": "議第43号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県備前テニスセンター条例の一部を改正する条例",
+      "number": "議第42号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県美作ラグビー・サッカー場条例の一部を改正する条例",
+      "number": "議第41号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県津山体育館条例の一部を改正する条例",
+      "number": "議第40号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県天神山文化プラザ条例の一部を改正する条例",
+      "number": "議第38号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県おかやま旧日銀ホール条例の一部を改正する条例",
+      "number": "議第37号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県立美術館条例の一部を改正する条例",
+      "number": "議第36号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県環境影響評価等に関する条例の一部を改正する条例",
+      "number": "議第35号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県環境影響評価等に関する条例の一部を改正する条例",
+      "number": "議第34号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県環境保健センター条例の一部を改正する条例",
+      "number": "議第33号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県男女共同参画推進センター条例の一部を改正する条例",
+      "number": "議第32号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県岡山国際交流センター条例の一部を改正する条例",
+      "number": "議第31号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県県土保全条例の一部を改正する条例",
+      "number": "議第30号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県ボランティア・NPO活動支援センター条例の一部を改正する条例",
+      "number": "議第29号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県税条例の一部を改正する条例",
+      "number": "議第28号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県行政手続等における情報通信の技術の利用に関する条例の一部を改正する条例",
+      "number": "議第26号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県行政手続条例及び岡山県金属くず取扱業条例の一部を改正する条例",
+      "number": "議第25号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県職員等定数条例の一部を改正する条例",
+      "number": "議第24号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県職員給与条例等の一部を改正する条例",
+      "number": "議第23号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県公益認定等委員会条例の一部を改正する条例",
+      "number": "議第22号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "岡山県広域水道企業団出資について",
+      "number": "議第19号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和8年度岡山県流域下水道事業会計予算",
+      "number": "議第18号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和8年度岡山県営工業用水道事業会計予算",
+      "number": "議第17号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和8年度岡山県営電気事業会計予算",
+      "number": "議第16号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和8年度岡山県公債管理特別会計予算",
+      "number": "議第15号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和8年度岡山県用品調達特別会計予算",
+      "number": "議第14号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和8年度岡山県収入証紙等特別会計予算",
+      "number": "議第13号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和8年度岡山県港湾整備事業特別会計予算",
+      "number": "議第12号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和8年度岡山県後楽園特別会計予算",
+      "number": "議第11号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和8年度岡山県公共用地等取得事業特別会計予算",
+      "number": "議第10号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和8年度岡山県内陸工業団地及び流通業務団地造成事業特別会計予算",
+      "number": "議第9号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和8年度岡山県中小企業支援資金貸付金特別会計予算",
+      "number": "議第8号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和8年度岡山県沿岸漁業改善資金貸付金特別会計予算",
+      "number": "議第7号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和8年度岡山県林業改善資金貸付金特別会計予算",
+      "number": "議第6号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和8年度岡山県造林事業等特別会計予算",
+      "number": "議第5号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和8年度岡山県営食肉地方卸売市場特別会計予算",
+      "number": "議第4号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和8年度岡山県国民健康保険事業特別会計予算",
+      "number": "議第3号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和8年度岡山県母子父子寡婦福祉資金貸付金特別会計予算",
+      "number": "議第2号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "令和8年度岡山県一般会計予算",
+      "number": "議第1号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/408751.pdf"
+    },
+    {
+      "name": "教育委員会委員の任命同意について",
+      "number": "議第173号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "岡山県職員給与条例等の一部を改正する条例",
+      "number": "議第172号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "令和7年度岡山県流域下水道事業会計補正予算(第1号)",
+      "number": "議第171号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "令和7年度岡山県営工業用水道事業会計補正予算(第1号)",
+      "number": "議第170号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "令和7年度岡山県営電気事業会計補正予算(第2号)",
+      "number": "議第169号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "令和7年度岡山県造林事業等特別会計補正予算(第1号)",
+      "number": "議第168号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "令和7年度岡山県営食肉地方卸売市場特別会計補正予算(第1号)",
+      "number": "議第167号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "令和7年度岡山県国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議第166号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "令和7年度岡山県一般会計補正予算(第5号)",
+      "number": "議第165号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "岡山県土木関係手数料徴収条例の一部を改正する条例",
+      "number": "議第164号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "就学前の子どもに関する教育、保育等の総合的な提供の推進に関する法律に基づく幼保連携型認定こども園の設備及び運営の基準を定める条例の一部を改正する条例",
+      "number": "議第163号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "児童福祉法に基づく指定障害児入所施設等の人員、設備及び運営の基準等を定める条例の一部を改正する条例",
+      "number": "議第162号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "児童福祉法に基づく指定通所支援の事業等の人員、設備及び運営の基準等を定める条例の一部を改正する条例",
+      "number": "議第161号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "児童福祉法に基づく児童福祉施設の設備及び運営の基準を定める条例の一部を改正する条例",
+      "number": "議第160号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "住民基本台帳法に基づく本人確認情報の提供及び利用に関する条例の一部を改正する条例",
+      "number": "議第159号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "岡山県県民生活関係手数料徴収条例の一部を改正する条例",
+      "number": "議第158号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "令和6年度岡山県歳入歳出決算の認定について",
+      "number": "議第156号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "岡山県青少年教育センター閑谷学校の指定管理者の指定について",
+      "number": "議第155号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "岡山県渋川青年の家の指定管理者の指定について",
+      "number": "議第154号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "岡山県天神山文化プラザの指定管理者の指定について",
+      "number": "議第153号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "岡山県ボランティア・NPO活動支援センターの指定管理者の指定について",
+      "number": "議第152号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "議第151号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "議第150号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "当せん金付証票の発売について",
+      "number": "議第149号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "令和7年度岡山県営電気事業会計補正予算(第1号)",
+      "number": "議第148号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "令和7年度岡山県港湾整備事業特別会計補正予算(第2号)",
+      "number": "議第147号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "令和7年度岡山県沿岸漁業改善資金貸付金特別会計補正予算(第1号)",
+      "number": "議第146号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "令和7年度岡山県一般会計補正予算(第4号)",
+      "number": "議第145号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/402387.pdf"
+    },
+    {
+      "name": "土地利用審査会委員の任命同意について",
+      "number": "議第144号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/397156.pdf"
+    },
+    {
+      "name": "公安委員会委員の任命同意について",
+      "number": "議第143号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/397156.pdf"
+    },
+    {
+      "name": "岡山県警察官被服支給及び装備品貸与条例及び岡山県警察交通巡視員被服支給及び装備品貸与条例の一部を改正する条例",
+      "number": "議第142号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/397156.pdf"
+    },
+    {
+      "name": "長期継続契約を締結することができる契約を定める条例の一部を改正する条例",
+      "number": "議第141号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/397156.pdf"
+    },
+    {
+      "name": "岡山県県営土地改良事業分担金等徴収条例の一部を改正する条例",
+      "number": "議第140号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/397156.pdf"
+    },
+    {
+      "name": "介護保険法に基づく介護医療院の人員、施設及び設備並びに運営の基準を定める条例の一部を改正する条例",
+      "number": "議第139号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/397156.pdf"
+    },
+    {
+      "name": "児童福祉法に基づく児童福祉施設の設備及び運営の基準を定める条例等の一部を改正する条例",
+      "number": "議第138号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/397156.pdf"
+    },
+    {
+      "name": "岡山県議会の議員及び岡山県知事の選挙における選挙運動用自動車の使用等の公営に関する条例の一部を改正する条例",
+      "number": "議第137号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/397156.pdf"
+    },
+    {
+      "name": "岡山県税条例の一部を改正する条例",
+      "number": "議第136号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/397156.pdf"
+    },
+    {
+      "name": "岡山県公布式条例の一部を改正する条例",
+      "number": "議第135号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/397156.pdf"
+    },
+    {
+      "name": "令和6年度岡山県流域下水道事業会計の決算認定について",
+      "number": "議第134号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/397156.pdf"
+    },
+    {
+      "name": "令和6年度岡山県営工業用水道事業会計における剰余金の処分及び決算認定について",
+      "number": "議第133号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/397156.pdf"
+    },
+    {
+      "name": "令和6年度岡山県営電気事業会計における剰余金の処分及び決算認定について",
+      "number": "議第132号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/397156.pdf"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "議第131号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/397156.pdf"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "議第130号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/397156.pdf"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "議第129号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/397156.pdf"
+    },
+    {
+      "name": "令和7年度岡山県港湾整備事業特別会計補正予算(第1号)",
+      "number": "議第128号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/397156.pdf"
+    },
+    {
+      "name": "令和7年度岡山県一般会計補正予算(第3号)",
+      "number": "議第127号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/397156.pdf"
+    },
+    {
+      "name": "令和6年度岡山県一般会計補正予算(第8号)",
+      "number": "議第175号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県子ども食堂応援基金条例",
+      "number": "議第174号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "議第170号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和6年度岡山県流域下水道事業会計補正予算(第2号)",
+      "number": "議第169号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和6年度岡山県営工業用水道事業会計補正予算(第2号)",
+      "number": "議第168号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和6年度岡山県営電気事業会計補正予算(第2号)",
+      "number": "議第167号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和6年度岡山県公債管理特別会計補正予算(第1号)",
+      "number": "議第166号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和6年度岡山県用品調達特別会計補正予算(第1号)",
+      "number": "議第165号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和6年度岡山県収入証紙等特別会計補正予算(第1号)",
+      "number": "議第164号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和6年度岡山県港湾整備事業特別会計補正予算(第2号)",
+      "number": "議第163号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和6年度岡山県公共用地等取得事業特別会計補正予算(第1号)",
+      "number": "議第162号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和6年度岡山県内陸工業団地及び流通業務団地造成事業特別会計補正予算(第1号)",
+      "number": "議第161号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和6年度岡山県中小企業支援資金貸付金特別会計補正予算(第1号)",
+      "number": "議第160号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和6年度岡山県沿岸漁業改善資金貸付金特別会計補正予算(第1号)",
+      "number": "議第159号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和6年度岡山県造林事業等特別会計補正予算(第2号)",
+      "number": "議第158号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和6年度岡山県営食肉地方卸売市場特別会計補正予算(第2号)",
+      "number": "議第157号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和6年度岡山県国民健康保険事業特別会計補正予算(第2号)",
+      "number": "議第156号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和6年度岡山県一般会計補正予算(第7号)",
+      "number": "議第155号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和6年度岡山県一般会計補正予算(第6号)",
+      "number": "議第154号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "教育委員会委員の任命同意について",
+      "number": "議第112号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県警察関係手数料徴収条例の一部を改正する条例",
+      "number": "議第111号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県立図書館条例の一部を改正する条例",
+      "number": "議第110号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県教育関係手数料徴収条例の一部を改正する条例",
+      "number": "議第109号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県生涯学習センター条例の一部を改正する条例",
+      "number": "議第108号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県立博物館条例の一部を改正する条例",
+      "number": "議第107号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県青少年教育センター閑谷学校条例の一部を改正する条例",
+      "number": "議第106号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県渋川青年の家条例の一部を改正する条例",
+      "number": "議第105号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県立学校施設使用料徴収条例の一部を改正する条例",
+      "number": "議第104号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県営住宅条例の一部を改正する条例",
+      "number": "議第102号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県立都市公園条例の一部を改正する条例",
+      "number": "議第101号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県屋外広告物条例の一部を改正する条例",
+      "number": "議第100号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県港湾区域占用料等徴収条例の一部を改正する条例",
+      "number": "議第99号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県牛窓ヨットハーバー条例の一部を改正する条例",
+      "number": "議第98号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県港湾施設管理及び利用条例の一部を改正する条例",
+      "number": "議第97号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県土木関係手数料徴収条例等の一部を改正する条例",
+      "number": "議第96号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県普通海域管理条例の一部を改正する条例",
+      "number": "議第95号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県漁港管理条例の一部を改正する条例",
+      "number": "議第94号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県漁港管理条例の一部を改正する条例",
+      "number": "議第93号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県児島湖面における船舶の放置等の防止に関する条例",
+      "number": "議第90号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県畜産関係講習手数料徴収条例の一部を改正する条例",
+      "number": "議第89号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県営食肉地方卸売市場条例の一部を改正する条例",
+      "number": "議第88号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県家畜保健衛生所条例の一部を改正する条例",
+      "number": "議第87号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県営と畜場条例の一部を改正する条例",
+      "number": "議第86号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県農林水産関係手数料徴収条例の一部を改正する条例",
+      "number": "議第85号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県立青少年農林文化センター三徳園条例の一部を改正する条例",
+      "number": "議第84号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県農林水産総合センター条例の一部を改正する条例",
+      "number": "議第83号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県立職業能力開発校条例の一部を改正する条例",
+      "number": "議第82号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県岡山リサーチパークインキュベーションセンター条例の一部を改正する条例",
+      "number": "議第81号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県計量法関係手数料徴収条例の一部を改正する条例",
+      "number": "議第80号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県テクノサポート岡山条例の一部を改正する条例",
+      "number": "議第79号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県岡山セラミックスセンター条例の一部を改正する条例",
+      "number": "議第78号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県工業技術センター手数料等徴収条例の一部を改正する条例",
+      "number": "議第77号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県工業振興特別基金条例を廃止する条例",
+      "number": "議第76号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県総合展示場コンベックス岡山条例の一部を改正する条例",
+      "number": "議第75号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県総合福祉・ボランティア・NPO会館条例の一部を改正する条例",
+      "number": "議第72号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県子ども・福祉関係手数料徴収条例の一部を改正する条例",
+      "number": "議第71号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県ふぐ処理等規制条例の一部を改正する条例",
+      "number": "議第54号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県動物の愛護及び管理に関する条例の一部を改正する条例",
+      "number": "議第53号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県健康づくりセンター条例の一部を改正する条例",
+      "number": "議第51号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県精神保健福祉センター条例の一部を改正する条例",
+      "number": "議第50号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県保健医療関係手数料徴収条例の一部を改正する条例",
+      "number": "議第49号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県笠岡陸上競技場条例の一部を改正する条例",
+      "number": "議第48号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県津山陸上競技場条例の一部を改正する条例",
+      "number": "議第47号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県備前テニスセンター条例の一部を改正する条例",
+      "number": "議第46号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県美作ラグビー・サッカー場条例の一部を改正する条例",
+      "number": "議第45号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県津山体育館条例の一部を改正する条例",
+      "number": "議第44号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県天神山文化プラザ条例の一部を改正する条例",
+      "number": "議第42号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県おかやま旧日銀ホール条例の一部を改正する条例",
+      "number": "議第41号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県立美術館条例の一部を改正する条例",
+      "number": "議第40号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県環境文化関係手数料徴収条例の一部を改正する条例",
+      "number": "議第39号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県太陽光発電施設の安全な導入を促進する条例の一部を改正する条例",
+      "number": "議第38号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県環境保健センター条例の一部を改正する条例",
+      "number": "議第36号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県男女共同参画推進センター条例の一部を改正する条例",
+      "number": "議第35号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県岡山国際交流センター条例の一部を改正する条例",
+      "number": "議第34号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県県土保全条例の一部を改正する条例",
+      "number": "議第33号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県県土保全条例の一部を改正する条例",
+      "number": "議第32号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県ボランティア・NPO活動支援センター条例の一部を改正する条例",
+      "number": "議第31号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県税条例の一部を改正する条例",
+      "number": "議第30号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県職員等定数条例の一部を改正する条例",
+      "number": "議第29号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県職員の退職手当に関する条例の一部を改正する条例",
+      "number": "議第28号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県職員等の旅費に関する条例等の一部を改正する条例",
+      "number": "議第27号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県職員給与条例等の一部を改正する条例",
+      "number": "議第25号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県広域水道企業団出資について",
+      "number": "議第19号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和7年度岡山県流域下水道事業会計予算",
+      "number": "議第18号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和7年度岡山県営工業用水道事業会計予算",
+      "number": "議第17号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和7年度岡山県営電気事業会計予算",
+      "number": "議第16号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和7年度岡山県公債管理特別会計予算",
+      "number": "議第15号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和7年度岡山県用品調達特別会計予算",
+      "number": "議第14号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和7年度岡山県収入証紙等特別会計予算",
+      "number": "議第13号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和7年度岡山県港湾整備事業特別会計予算",
+      "number": "議第12号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和7年度岡山県後楽園特別会計予算",
+      "number": "議第11号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和7年度岡山県公共用地等取得事業特別会計予算",
+      "number": "議第10号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和7年度岡山県内陸工業団地及び流通業務団地造成事業特別会計予算",
+      "number": "議第9号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和7年度岡山県中小企業支援資金貸付金特別会計予算",
+      "number": "議第8号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和7年度岡山県沿岸漁業改善資金貸付金特別会計予算",
+      "number": "議第7号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和7年度岡山県林業改善資金貸付金特別会計予算",
+      "number": "議第6号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和7年度岡山県造林事業等特別会計予算",
+      "number": "議第5号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和7年度岡山県営食肉地方卸売市場特別会計予算",
+      "number": "議第4号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和7年度岡山県国民健康保険事業特別会計予算",
+      "number": "議第3号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和7年度岡山県母子父子寡婦福祉資金貸付金特別会計予算",
+      "number": "議第2号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "令和7年度岡山県一般会計予算",
+      "number": "議第1号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/386409.pdf"
+    },
+    {
+      "name": "岡山県職員給与条例等の一部を改正する条例",
+      "number": "議第152号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "令和6年度岡山県流域下水道事業会計補正予算(第1号)",
+      "number": "議第151号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "令和6年度岡山県営工業用水道事業会計補正予算(第1号)",
+      "number": "議第150号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "令和6年度岡山県営電気事業会計補正予算(第1号)",
+      "number": "議第149号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "令和6年度岡山県造林事業等特別会計補正予算(第1号)",
+      "number": "議第148号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "令和6年度岡山県営食肉地方卸売市場特別会計補正予算(第1号)",
+      "number": "議第147号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "令和6年度岡山県国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議第146号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "令和6年度岡山県一般会計補正予算(第5号)",
+      "number": "議第145号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "岡山県警察関係手数料徴収条例の一部を改正する条例",
+      "number": "議第144号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "岡山県土木関係手数料徴収条例の一部を改正する条例",
+      "number": "議第143号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "知事の権限に属する事務の処理の特例に関する条例の一部を改正する条例",
+      "number": "議第142号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "児童福祉法に基づく児童福祉施設の設備及び運営の基準を定める条例の一部を改正する条例",
+      "number": "議第141号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "岡山県子ども・若者未来会議条例",
+      "number": "議第140号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "生活保護法に基づく保護施設の設備及び運営の基準を定める条例の一部を改正する条例",
+      "number": "議第139号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "岡山県保健医療関係手数料徴収条例の一部を改正する条例",
+      "number": "議第138号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "岡山県県民生活関係手数料徴収条例の一部を改正する条例",
+      "number": "議第137号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "岡山県税条例等の一部を改正する条例",
+      "number": "議第136号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "令和5年度岡山県歳入歳出決算の認定について",
+      "number": "議第135号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "岡山県牛窓ヨットハーバーの指定管理者の指定について",
+      "number": "議第134号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "岡山県総合福祉・ボランティア・NPO会館の指定管理者の指定について",
+      "number": "議第133号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "岡山県笠岡陸上競技場の指定管理者の指定について",
+      "number": "議第132号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "岡山県自然保護センターの指定管理者の指定について",
+      "number": "議第131号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "訴えの提起について",
+      "number": "議第130号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "公立大学法人岡山県立大学に係る第4期中期目標を定めることについて",
+      "number": "議第129号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "当せん金付証票の発売について",
+      "number": "議第128号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "令和6年度岡山県港湾整備事業特別会計補正予算(第1号)",
+      "number": "議第127号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "令和6年度岡山県一般会計補正予算(第4号)",
+      "number": "議第126号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/381528.pdf"
+    },
+    {
+      "name": "公安委員会委員の任命同意について",
+      "number": "議第125号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/376183.pdf"
+    },
+    {
+      "name": "監査委員の選任同意について",
+      "number": "議第124号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/376183.pdf"
+    },
+    {
+      "name": "岡山県土木関係手数料徴収条例の一部を改正する条例",
+      "number": "議第123号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/376183.pdf"
+    },
+    {
+      "name": "令和5年度岡山県流域下水道事業会計の決算認定について",
+      "number": "議第121号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/376183.pdf"
+    },
+    {
+      "name": "令和5年度岡山県営工業用水道事業会計における剰余金の処分及び決算認定について",
+      "number": "議第120号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/376183.pdf"
+    },
+    {
+      "name": "令和5年度岡山県営電気事業会計における剰余金の処分及び決算認定について",
+      "number": "議第119号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/376183.pdf"
+    },
+    {
+      "name": "工事請負契約締結の変更について",
+      "number": "議第118号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/376183.pdf"
+    },
+    {
+      "name": "工事請負契約の締結について",
+      "number": "議第117号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/376183.pdf"
+    },
+    {
+      "name": "令和6年度岡山県一般会計補正予算(第2号)",
+      "number": "議第116号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/376183.pdf"
+    },
+    {
+      "name": "岡山県外国人材等支援推進条例案",
+      "number": "発議第4号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/376183.pdf"
+    },
+    {
+      "name": "岡山県公立学校情報機器整備基金条例",
+      "number": "議第129号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "工事請負契約締結の変更について",
+      "number": "議第125号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "工事請負契約締結の変更について",
+      "number": "議第124号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "工事請負契約締結の変更について",
+      "number": "議第123号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和5年度岡山県流域下水道事業会計補正予算(第2号)",
+      "number": "議第122号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和5年度岡山県営工業用水道事業会計補正予算(第2号)",
+      "number": "議第121号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和5年度岡山県営電気事業会計補正予算(第3号)",
+      "number": "議第120号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和5年度岡山県公債管理特別会計補正予算(第1号)",
+      "number": "議第119号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和5年度岡山県用品調達特別会計補正予算(第1号)",
+      "number": "議第118号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和5年度岡山県収入証紙等特別会計補正予算(第1号)",
+      "number": "議第117号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和5年度岡山県港湾整備事業特別会計補正予算(第3号)",
+      "number": "議第116号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和5年度岡山県公共用地等取得事業特別会計補正予算(第1号)",
+      "number": "議第115号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和5年度岡山県内陸工業団地及び流通業務団地造成事業特別会計補正予算(第1号)",
+      "number": "議第114号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和5年度岡山県中小企業支援資金貸付金特別会計補正予算(第1号)",
+      "number": "議第113号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和5年度岡山県沿岸漁業改善資金貸付金特別会計補正予算(第1号)",
+      "number": "議第112号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和5年度岡山県造林事業等特別会計補正予算(第3号)",
+      "number": "議第111号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和5年度岡山県営食肉地方卸売市場特別会計補正予算(第3号)",
+      "number": "議第110号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和5年度岡山県国民健康保険事業特別会計補正予算(第2号)",
+      "number": "議第109号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和5年度岡山県一般会計補正予算(第6号)",
+      "number": "議第108号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "収用委員会委員の任命同意について",
+      "number": "議第103号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "教育委員会教育長の任命同意について",
+      "number": "議第102号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "副知事の選任同意について",
+      "number": "議第101号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "介護保険法に基づく介護医療院の人員、施設及び設備並びに運営の基準を定める条例の一部を改正する条例",
+      "number": "議第100号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "介護保険法に基づく指定介護予防サービス等の事業の人員、設備及び運営並びに指定介護予防サービス等に係る介護予防のための効果的な支援の方法の基準等を定める条例等の一部を改正する条例",
+      "number": "議第98号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "介護保険法に基づく介護老人保健施設の人員、施設及び設備並びに運営の基準を定める条例の一部を改正する条例",
+      "number": "議第97号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "介護保険法に基づく指定介護老人福祉施設の人員、設備及び運営の基準等を定める条例の一部を改正する条例",
+      "number": "議第96号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "介護保険法に基づく指定居宅サービス等の事業の人員、設備及び運営の基準等を定める条例等の一部を改正する条例",
+      "number": "議第95号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "老人福祉法に基づく特別養護老人ホームの設備及び運営の基準を定める条例の一部を改正する条例",
+      "number": "議第94号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "老人福祉法に基づく養護老人ホームの設備及び運営の基準を定める条例の一部を改正する条例",
+      "number": "議第93号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "社会福祉法に基づく軽費老人ホームの設備及び運営の基準を定める条例の一部を改正する条例",
+      "number": "議第92号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "障害者の日常生活及び社会生活を総合的に支援するための法律に基づく障害者支援施設の設備及び運営の基準を定める条例の一部を改正する条例",
+      "number": "議第91号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "障害者の日常生活及び社会生活を総合的に支援するための法律に基づく障害福祉サービス事業の設備及び運営の基準を定める条例の一部を改正する条例",
+      "number": "議第90号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "障害者の日常生活及び社会生活を総合的に支援するための法律に基づく指定障害者支援施設の人員、設備及び運営の基準等を定める条例の一部を改正する条例",
+      "number": "議第89号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "障害者の日常生活及び社会生活を総合的に支援するための法律に基づく指定障害福祉サービスの事業等の人員、設備及び運営の基準等を定める条例の一部を改正する条例",
+      "number": "議第88号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "児童福祉法に基づく指定障害児入所施設等の人員、設備及び運営の基準等を定める条例の一部を改正する条例",
+      "number": "議第87号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "児童福祉法に基づく指定通所支援の事業等の人員、設備及び運営の基準等を定める条例の一部を改正する条例",
+      "number": "議第86号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "児童福祉法に基づく児童福祉施設の設備及び運営の基準を定める条例の一部を改正する条例",
+      "number": "議第85号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県警察関係手数料徴収条例の一部を改正する条例",
+      "number": "議第84号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県警察職員定員条例の一部を改正する条例",
+      "number": "議第83号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県立図書館条例の一部を改正する条例",
+      "number": "議第82号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県教育関係手数料徴収条例の一部を改正する条例",
+      "number": "議第81号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県生涯学習センター条例の一部を改正する条例",
+      "number": "議第80号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県立博物館条例の一部を改正する条例",
+      "number": "議第79号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県青少年教育センター閑谷学校条例の一部を改正する条例",
+      "number": "議第78号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県渋川青年の家条例の一部を改正する条例",
+      "number": "議第77号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県立学校施設使用料徴収条例の一部を改正する条例",
+      "number": "議第76号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県営住宅条例の一部を改正する条例",
+      "number": "議第75号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "建築物等の制限に関する条例の一部を改正する条例",
+      "number": "議第74号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県立都市公園条例の一部を改正する条例",
+      "number": "議第73号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県屋外広告物条例の一部を改正する条例",
+      "number": "議第72号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県牛窓ヨットハーバー条例の一部を改正する条例",
+      "number": "議第71号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県港湾施設管理及び利用条例の一部を改正する条例",
+      "number": "議第70号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県土木関係手数料徴収条例等の一部を改正する条例",
+      "number": "議第69号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県漁港管理条例及び岡山県普通海域管理条例の一部を改正する条例",
+      "number": "議第68号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県漁港管理条例の一部を改正する条例",
+      "number": "議第67号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県県営土地改良事業分担金等徴収条例の一部を改正する条例",
+      "number": "議第66号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県農林水産関係手数料徴収条例の一部を改正する条例",
+      "number": "議第65号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県営食肉地方卸売市場条例の一部を改正する条例",
+      "number": "議第64号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県営と畜場条例の一部を改正する条例",
+      "number": "議第63号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県立青少年農林文化センター三徳園条例の一部を改正する条例",
+      "number": "議第62号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県農林水産総合センター条例の一部を改正する条例",
+      "number": "議第61号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県岡山リサーチパークインキュベーションセンター条例の一部を改正する条例",
+      "number": "議第60号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県計量法関係手数料徴収条例の一部を改正する条例",
+      "number": "議第59号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県テクノサポート岡山条例の一部を改正する条例",
+      "number": "議第58号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県岡山セラミックスセンター条例の一部を改正する条例",
+      "number": "議第57号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県工業技術センター手数料等徴収条例の一部を改正する条例",
+      "number": "議第56号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県総合展示場コンベックス岡山条例の一部を改正する条例",
+      "number": "議第55号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県子ども・福祉関係手数料徴収条例の一部を改正する条例",
+      "number": "議第54号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "社会福祉法に基づく無料低額宿泊所の設備及び運営の基準を定める条例の一部を改正する条例",
+      "number": "議第53号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県総合福祉・ボランティア・NPO会館条例の一部を改正する条例",
+      "number": "議第52号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県国家戦略特別区域外国人滞在施設経営事業に関する条例",
+      "number": "議第51号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県ふぐ処理等規制条例の一部を改正する条例",
+      "number": "議第50号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "知事の権限に属する事務の処理の特例に関する条例の一部を改正する条例",
+      "number": "議第49号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県健康づくりセンター条例の一部を改正する条例",
+      "number": "議第48号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県精神保健福祉センター条例及び精神保健及び精神障害者福祉に関する法律に基づく精神科病院の管理者の報告に関する条例の一部を改正する条例",
+      "number": "議第47号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県保健医療関係手数料徴収条例の一部を改正する条例",
+      "number": "議第46号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "医療法に基づく病院及び診療所の人員及び施設等の基準を定める条例の一部を改正する条例",
+      "number": "議第45号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "貸付金の返還免除に関する条例の一部を改正する条例",
+      "number": "議第44号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県笠岡陸上競技場条例の一部を改正する条例",
+      "number": "議第43号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県津山陸上競技場条例の一部を改正する条例",
+      "number": "議第42号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県備前テニスセンター条例の一部を改正する条例",
+      "number": "議第41号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県美作ラグビー・サッカー場条例の一部を改正する条例",
+      "number": "議第40号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県津山体育館条例の一部を改正する条例",
+      "number": "議第39号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山武道館条例の一部を改正する条例",
+      "number": "議第38号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県天神山文化プラザ条例の一部を改正する条例",
+      "number": "議第37号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県おかやま旧日銀ホール条例の一部を改正する条例",
+      "number": "議第36号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県立美術館条例の一部を改正する条例",
+      "number": "議第35号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県環境文化関係手数料徴収条例の一部を改正する条例",
+      "number": "議第34号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県環境保健センター条例の一部を改正する条例",
+      "number": "議第33号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県自転車の安全で適正な利用の促進に関する条例",
+      "number": "議第32号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県県民生活関係手数料徴収条例の一部を改正する条例",
+      "number": "議第31号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県税条例及び長期継続契約を締結することができる契約を定める条例の一部を改正する条例",
+      "number": "議第30号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県行政財産使用料徴収条例の一部を改正する条例",
+      "number": "議第29号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県職員等定数条例の一部を改正する条例",
+      "number": "議第27号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "知事等の損害賠償責任の一部免責に関する条例の一部を改正する条例",
+      "number": "議第26号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県職員特殊勤務手当支給条例等の一部を改正する条例",
+      "number": "議第25号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県職員特殊勤務手当支給条例の一部を改正する条例",
+      "number": "議第24号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県行政不服等審査会条例及び住民基本台帳法に基づく本人確認情報の提供及び利用に関する条例の一部を改正する条例",
+      "number": "議第23号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県総務関係手数料徴収条例の一部を改正する条例",
+      "number": "議第22号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "公立大学法人岡山県立大学定款の変更について",
+      "number": "議第21号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "包括外部監査契約の締結について",
+      "number": "議第20号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "岡山県広域水道企業団出資について",
+      "number": "議第19号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和6年度岡山県流域下水道事業会計予算",
+      "number": "議第18号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和6年度岡山県営工業用水道事業会計予算",
+      "number": "議第17号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和6年度岡山県営電気事業会計予算",
+      "number": "議第16号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和6年度岡山県公債管理特別会計予算",
+      "number": "議第15号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和6年度岡山県用品調達特別会計予算",
+      "number": "議第14号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和6年度岡山県収入証紙等特別会計予算",
+      "number": "議第13号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和6年度岡山県港湾整備事業特別会計予算",
+      "number": "議第12号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和6年度岡山県後楽園特別会計予算",
+      "number": "議第11号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和6年度岡山県公共用地等取得事業特別会計予算",
+      "number": "議第10号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和6年度岡山県内陸工業団地及び流通業務団地造成事業特別会計予算",
+      "number": "議第9号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和6年度岡山県中小企業支援資金貸付金特別会計予算",
+      "number": "議第8号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和6年度岡山県沿岸漁業改善資金貸付金特別会計予算",
+      "number": "議第7号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和6年度岡山県林業改善資金貸付金特別会計予算",
+      "number": "議第6号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和6年度岡山県造林事業等特別会計予算",
+      "number": "議第5号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和6年度岡山県営食肉地方卸売市場特別会計予算",
+      "number": "議第4号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和6年度岡山県国民健康保険事業特別会計予算",
+      "number": "議第3号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和6年度岡山県母子父子寡婦福祉資金貸付金特別会計予算",
+      "number": "議第2号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "令和6年度岡山県一般会計予算",
+      "number": "議第1号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/364573.pdf"
+    },
+    {
+      "name": "教育委員会委員の任命同意について",
+      "number": "議第107号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "岡山県職員給与条例等の一部を改正する条例",
+      "number": "議第106号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "令和5年度岡山県流域下水道事業会計補正予算(第1号)",
+      "number": "議第105号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "令和5年度岡山県営工業用水道事業会計補正予算(第1号)",
+      "number": "議第104号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "令和5年度岡山県営電気事業会計補正予算(第2号)",
+      "number": "議第103号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "令和5年度岡山県造林事業等特別会計補正予算(第2号)",
+      "number": "議第102号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "令和5年度岡山県営食肉地方卸売市場特別会計補正予算(第2号)",
+      "number": "議第101号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "令和5年度岡山県国民健康保険事業特別会計補正予算(第1号)",
+      "number": "議第100号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "令和5年度岡山県一般会計補正予算(第5号)",
+      "number": "議第99号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "岡山県警察関係手数料徴収条例の一部を改正する条例",
+      "number": "議第98号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "都市計画法に係る開発行為の許可の基準に関する条例の一部を改正する条例",
+      "number": "議第97号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "森林の保全に係る県民税の特例に関する条例の一部を改正する条例",
+      "number": "議第96号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "岡山県総務関係手数料徴収条例の一部を改正する条例",
+      "number": "議第95号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "令和4年度岡山県歳入歳出決算の認定について",
+      "number": "議第94号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "岡山セラミックスセンターの指定管理者の指定について",
+      "number": "議第93号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "岡山県総合展示場コンベックス岡山の指定管理者の指定について",
+      "number": "議第92号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "岡山県健康の森学園就労継続支援事業所及び障害者支援施設の指定管理者の指定について",
+      "number": "議第91号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "岡山県聴覚障害者センターの指定管理者の指定について",
+      "number": "議第90号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "岡山県視覚障害者センターの指定管理者の指定について",
+      "number": "議第89号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "公有財産の処分について",
+      "number": "議第88号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "公有財産の処分について",
+      "number": "議第87号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "工事請負契約締結の変更について",
+      "number": "議第86号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "工事請負契約締結の変更について",
+      "number": "議第85号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "当せん金付証票の発売について",
+      "number": "議第84号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "令和5年度岡山県港湾整備事業特別会計補正予算(第2号)",
+      "number": "議第83号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "令和5年度岡山県造林事業等特別会計補正予算(第1号)",
+      "number": "議第82号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "令和5年度岡山県営食肉地方卸売市場特別会計補正予算(第1号)",
+      "number": "議第81号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "令和5年度岡山県一般会計補正予算(第4号)",
+      "number": "議第80号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/360068.pdf"
+    },
+    {
+      "name": "海区漁業調整委員会委員の任命同意について",
+      "number": "議第79号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/354290.pdf"
+    },
+    {
+      "name": "公安委員会委員の任命同意について",
+      "number": "議第78号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/354290.pdf"
+    },
+    {
+      "name": "人事委員会委員の選任同意について",
+      "number": "議第77号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/354290.pdf"
+    },
+    {
+      "name": "岡山県土木関係手数料徴収条例の一部を改正する条例",
+      "number": "議第76号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/354290.pdf"
+    },
+    {
+      "name": "旅館業法施行条例及び岡山県保健医療関係手数料徴収条例の一部を改正する条例",
+      "number": "議第75号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/354290.pdf"
+    },
+    {
+      "name": "知事等の損害賠償責任の一部免責に関する条例等の一部を改正する条例",
+      "number": "議第74号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/354290.pdf"
+    },
+    {
+      "name": "令和4年度岡山県流域下水道事業会計の決算認定について",
+      "number": "議第73号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/354290.pdf"
+    },
+    {
+      "name": "令和4年度岡山県営工業用水道事業会計における剰余金の処分及び決算認定について",
+      "number": "議第72号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/354290.pdf"
+    },
+    {
+      "name": "令和4年度岡山県営電気事業会計における剰余金の処分及び決算認定について",
+      "number": "議第71号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/354290.pdf"
+    },
+    {
+      "name": "調停の合意及び権利の放棄について",
+      "number": "議第70号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/354290.pdf"
+    },
+    {
+      "name": "令和5年度岡山県営電気事業会計補正予算(第1号)",
+      "number": "議第69号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/354290.pdf"
+    },
+    {
+      "name": "令和5年度岡山県港湾整備事業特別会計補正予算(第1号)",
+      "number": "議第68号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/354290.pdf"
+    },
+    {
+      "name": "令和5年度岡山県一般会計補正予算(第3号)",
+      "number": "議第67号",
+      "source": "https://www.pref.okayama.lg.jp/uploaded/attachment/354290.pdf"
+    }
+  ]
+}

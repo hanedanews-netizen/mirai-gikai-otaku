@@ -1,0 +1,663 @@
+{
+  "code": "28227",
+  "name": "宍粟市",
+  "url": "https://www.city.shiso.lg.jp/soshiki/sonotabukyoku/gikaijimukyoku/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "2026年 第131回宍粟市議会定例会議案書(第145号議案)(PDFファイル:79.5KB)",
+      "url": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1211.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 第131回宍粟市議会定例会議案書(第116号議案~第144号議案)(PDFファイル:8.9MB)",
+      "url": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 第130回宍粟市議会定例会議案書(第92号議案~第115議案、報告第13号、報告第14号)(PDFファイル:7.7MB)",
+      "url": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 第126回宍粟市議会臨時会議案書(第1号議案~12号議案)(PDFファイル:4.2MB)",
+      "url": "https://www.city.shiso.lg.jp/material/files/group/31/126-rinji-0116.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年9月定例会提出議案一覧(令和8年8月28日)(PDFファイル:116.9KB)",
+      "url": "https://www.city.shiso.lg.jp/material/files/group/46/130jouteigianichiran.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年3月定例会追加提出議案一覧(令和8年3月27日)(PDFファイル:69.9KB)",
+      "url": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_tsuikagian2.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "令和8年3月定例会追加提出議案一覧(令和8年3月12日)(PDFファイル:67.0KB)",
+      "url": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_tsuikagian.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "令和8年3月定例会提出議案一覧(令和8年2月27日)(PDFファイル:208.8KB)",
+      "url": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "2025年 第122回宍粟市議会臨時会議案書(第60号議案~報告第4号)(PDFファイル:1.5MB)",
+      "url": "https://www.city.shiso.lg.jp/material/files/group/39/122-rinji_0520.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "2025年 第120回宍粟市議会臨時会議案書(第1号議案~第13号議案)(PDFファイル:2.4MB)",
+      "url": "https://www.city.shiso.lg.jp/material/files/group/31/120-rinji_0114.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "第117回宍粟市議会定例会議案書(第52号議案~報告第3号)(PDFファイル:2.7MB)",
+      "url": "https://www.city.shiso.lg.jp/material/files/group/31/117-teirei_0531.pdf",
+      "checked": "2026-12-28",
+      "topics": ""
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8年度宍粟市一般会計補正予算(第5号)",
+      "number": "第145号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1211.pdf"
+    },
+    {
+      "name": "第3次宍粟市総合計画基本構想及び前期基本計画の策定について",
+      "number": "第144号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "宍粟市千種ふれあいサロンに係る指定管理者の指定について",
+      "number": "第143号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "ばんしゅう戸倉スキー場及びくるみの里に係る指定管理者の指定について",
+      "number": "第140号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "音水湖カヌー競技場に係る指定管理者の指定について",
+      "number": "第139号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "つちのこホールに係る指定管理者の指定について",
+      "number": "第138号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "宍粟市波賀B&G海洋センター等に係る指定管理者の指定について",
+      "number": "第137号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "スポニックパーク一宮及び一宮ウッディパークキャンプ場に係る指定管理者の指定について",
+      "number": "第136号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "原不動滝公園施設に係る指定管理者の指定について",
+      "number": "第135号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "原観光りんご園に係る指定管理者の指定について",
+      "number": "第134号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "山崎アウトドアランドに係る指定管理者の指定について",
+      "number": "第131号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "伊沢の里等に係る指定管理者の指定について",
+      "number": "第130号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "債権の放棄について",
+      "number": "第129号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "宍粟市郷土資料館条例の一部改正について",
+      "number": "第128号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "宍粟市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正について",
+      "number": "第127号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "宍粟市特定教育・保育施設及び特定地域型保育事業の運営に関する基準等を定める条例の一部改正について",
+      "number": "第126号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "宍粟市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+      "number": "第125号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "宍粟市生活排水処理施設条例の一部改正について",
+      "number": "第124号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "宍粟市下水道条例の一部改正について",
+      "number": "第123号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "宍粟市職員等の旅費に関する条例の一部改正について",
+      "number": "第122号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "宍粟市特別職報酬等審議会条例の一部改正について",
+      "number": "第121号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "令和8年度宍粟市病院事業特別会計補正予算(第2号)",
+      "number": "第120号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "令和8年度宍粟市下水道事業特別会計補正予算(第2号)",
+      "number": "第119号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "令和8年度宍粟市介護保険事業特別会計補正予算(第2号)",
+      "number": "第118号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "令和8年度宍粟市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "第117号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "令和8年度宍粟市一般会計補正予算(第4号)",
+      "number": "第116号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/131-teirei_1127.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市病院事業特別会計歳入歳出決算の認定について",
+      "number": "第115号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市下水道事業特別会計歳入歳出決算の認定について",
+      "number": "第114号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市水道事業特別会計歳入歳出決算の認定について",
+      "number": "第113号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市訪問看護事業特別会計歳入歳出決算の認定について",
+      "number": "第112号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市介護保険事業特別会計歳入歳出決算の認定について",
+      "number": "第111号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市後期高齢者医療事業特別会計歳入歳出決算の認定について",
+      "number": "第110号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市国民健康保険診療所特別会計歳入歳出決算の認定について",
+      "number": "第109号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市国民健康保険事業特別会計歳入歳出決算の認定について",
+      "number": "第108号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市一般会計歳入歳出決算の認定について",
+      "number": "第107号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "市道路線の一部廃止について",
+      "number": "第106号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "財産の処分について",
+      "number": "第105号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "宍粟市税条例の一部改正について",
+      "number": "第104号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "宍粟市証人等の実費弁償支給条例の一部改正について",
+      "number": "第103号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "宍粟市一般職の職員の給与に関する条例の一部改正について",
+      "number": "第102号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "宍粟市職員等の旅費に関する条例の全部改正について",
+      "number": "第101号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "令和8年度宍粟市病院事業特別会計補正予算(第1号)",
+      "number": "第100号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "令和8年度宍粟市下水道事業特別会計補正予算(第1号)",
+      "number": "第99号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "令和8年度宍粟市水道事業特別会計補正予算(第1号)",
+      "number": "第98号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "令和8年度宍粟市訪問看護事業特別会計補正予算(第1号)",
+      "number": "第97号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "令和8年度宍粟市介護保険事業特別会計補正予算(第1号)",
+      "number": "第96号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "令和8年度宍粟市後期高齢者医療事業特別会計補正予算(第1号)",
+      "number": "第95号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "令和8年度宍粟市国民健康保険診療所特別会計補正予算(第2号)",
+      "number": "第94号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "令和8年度宍粟市国民健康保険事業特別会計補正予算(第1号)",
+      "number": "第93号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "令和8年度宍粟市一般会計補正予算(第3号)",
+      "number": "第92号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/3/130-teirei_0828.pdf"
+    },
+    {
+      "name": "宍粟市会計年度任用職員の給与等に関する条例の一部改正について",
+      "number": "第12号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/126-rinji-0116.pdf"
+    },
+    {
+      "name": "宍粟市一般職の任期付職員の採用等に関する条例の一部改正について",
+      "number": "第11号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/126-rinji-0116.pdf"
+    },
+    {
+      "name": "宍粟市一般職の職員の給与に関する条例の一部改正について",
+      "number": "第10号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/126-rinji-0116.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市病院事業特別会計補正予算(第3号)",
+      "number": "第9号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/126-rinji-0116.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市下水道事業特別会計補正予算(第2号)",
+      "number": "第8号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/126-rinji-0116.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市水道事業特別会計補正予算(第3号)",
+      "number": "第7号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/126-rinji-0116.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市訪問看護事業特別会計補正予算(第3号)",
+      "number": "第6号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/126-rinji-0116.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市介護保険事業特別会計補正予算(第3号)",
+      "number": "第5号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/126-rinji-0116.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市後期高齢者医療事業特別会計補正予算(第2号)",
+      "number": "第4号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/126-rinji-0116.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市国民健康保険診療所特別会計補正予算(第3号)",
+      "number": "第3号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/126-rinji-0116.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市国民健康保険事業特別会計補正予算(第2号)",
+      "number": "第2号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/126-rinji-0116.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市一般会計補正予算(第5号)",
+      "number": "第1号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/126-rinji-0116.pdf"
+    },
+    {
+      "name": "宍粟市営住宅条例の一部改正について",
+      "number": "52",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_tsuikagian2.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市一般会計補正予算(第8号)",
+      "number": "51",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_tsuikagian2.pdf"
+    },
+    {
+      "name": "宍粟市子ども・子育て会議条例の一部改正について",
+      "number": "50",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_tsuikagian.pdf"
+    },
+    {
+      "name": "市道路線の認定について",
+      "number": "49",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "旧慣による公有財産の使用権の廃止について",
+      "number": "48",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "辺地に係る宍粟市総合整備計画の策定について",
+      "number": "47",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "辺地に係る宍粟市総合整備計画の策定について",
+      "number": "46",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "宍粟市過疎地域持続的発展計画の策定について",
+      "number": "45",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "訴えの提起について",
+      "number": "44",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "訴えの提起について",
+      "number": "43",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "宍粟市人材確保・定住促進基金条例の廃止について",
+      "number": "42",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "宍粟市生涯学習センター条例の一部改正について",
+      "number": "41",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "宍粟市立認定こども園条例の一部改正について",
+      "number": "40",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "宍粟市地区計画の区域内における建築物の制限に関する条例の一部改正について",
+      "number": "39",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "観光施設等の使用料の見直しに伴う関係条例の整備に関する条例の制定について",
+      "number": "38",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "宍粟市介護保険条例の一部改正について",
+      "number": "37",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "宍粟市高齢者福祉計画及び介護保険事業計画推進委員会条例の一部改正について",
+      "number": "36",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "宍粟市国民健康保険税条例の一部改正について",
+      "number": "35",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "宍粟市信頼される市政のためのコンプライアンス条例の一部改正について",
+      "number": "34",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "宍粟市会計年度任用職員の給与等に関する条例の一部改正について",
+      "number": "33",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "宍粟市職員の特殊勤務手当に関する条例の一部改正について",
+      "number": "32",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "宍粟市消防団員等公務災害補償条例の一部改正について",
+      "number": "31",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市病院事業特別会計補正予算(第4号)",
+      "number": "30",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市下水道事業特別会計補正予算(第3号)",
+      "number": "29",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市水道事業特別会計補正予算(第4号)",
+      "number": "28",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市介護保険事業特別会計補正予算(第4号)",
+      "number": "27",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市後期高齢者医療事業特別会計補正予算(第3号)",
+      "number": "26",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市国民健康保険診療所特別会計補正予算(第4号)",
+      "number": "25",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市国民健康保険事業特別会計補正予算(第3号)",
+      "number": "24",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市一般会計補正予算(第7号)",
+      "number": "23",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "令和7年度宍粟市一般会計補正予算(第6号)の専決処分(専決第10号)の承認について",
+      "number": "13",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/46/r8-3_gianichiran.pdf"
+    },
+    {
+      "name": "宍粟市国民健康保険税条例の一部改正の専決処分(専決第6号)の承認について",
+      "number": "第62号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/39/122-rinji_0520.pdf"
+    },
+    {
+      "name": "宍粟市税条例の一部改正の専決処分(専決第5号)の承認について",
+      "number": "第61号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/39/122-rinji_0520.pdf"
+    },
+    {
+      "name": "令和6年度宍粟市一般会計補正予算(第8号)の専決処分(専決第4号)の承認について",
+      "number": "第60号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/39/122-rinji_0520.pdf"
+    },
+    {
+      "name": "宍粟市会計年度任用職員の給与等に関する条例の一部改正について",
+      "number": "第13号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/120-rinji_0114.pdf"
+    },
+    {
+      "name": "宍粟市一般職の職員の給与に関する条例の一部改正について",
+      "number": "第12号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/120-rinji_0114.pdf"
+    },
+    {
+      "name": "宍粟市特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正について",
+      "number": "第11号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/120-rinji_0114.pdf"
+    },
+    {
+      "name": "宍粟市議会議員の議員報酬及び費用弁償等に関する条例の一部改正について",
+      "number": "第10号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/120-rinji_0114.pdf"
+    },
+    {
+      "name": "令和6年度宍粟市病院事業特別会計補正予算(第2号)",
+      "number": "第9号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/120-rinji_0114.pdf"
+    },
+    {
+      "name": "令和6年度宍粟市下水道事業特別会計補正予算(第3号)",
+      "number": "第8号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/120-rinji_0114.pdf"
+    },
+    {
+      "name": "令和6年度宍粟市水道事業特別会計補正予算(第3号)",
+      "number": "第7号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/120-rinji_0114.pdf"
+    },
+    {
+      "name": "令和6年度宍粟市訪問看護事業特別会計補正予算(第3号)",
+      "number": "第6号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/120-rinji_0114.pdf"
+    },
+    {
+      "name": "令和6年度宍粟市介護保険事業特別会計補正予算(第3号)",
+      "number": "第5号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/120-rinji_0114.pdf"
+    },
+    {
+      "name": "令和6年度宍粟市後期高齢者医療事業特別会計補正予算(第2号)",
+      "number": "第4号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/120-rinji_0114.pdf"
+    },
+    {
+      "name": "令和6年度宍粟市国民健康保険診療所特別会計補正予算(第3号)",
+      "number": "第3号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/120-rinji_0114.pdf"
+    },
+    {
+      "name": "令和6年度宍粟市国民健康保険事業特別会計補正予算(第3号)",
+      "number": "第2号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/120-rinji_0114.pdf"
+    },
+    {
+      "name": "令和6年度宍粟市一般会計補正予算(第5号)",
+      "number": "第1号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/120-rinji_0114.pdf"
+    },
+    {
+      "name": "宍粟市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正について",
+      "number": "第62号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/117-teirei_0531.pdf"
+    },
+    {
+      "name": "宍粟市産業立地促進条例の一部改正について",
+      "number": "第61号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/117-teirei_0531.pdf"
+    },
+    {
+      "name": "宍粟市税条例の一部改正について",
+      "number": "第60号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/117-teirei_0531.pdf"
+    },
+    {
+      "name": "宍粟市国民健康保険条例の一部改正について",
+      "number": "第59号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/117-teirei_0531.pdf"
+    },
+    {
+      "name": "令和6年度宍粟市一般会計補正予算(第1号)",
+      "number": "第58号議案",
+      "source": "https://www.city.shiso.lg.jp/material/files/group/31/117-teirei_0531.pdf"
+    }
+  ]
+}

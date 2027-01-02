@@ -1,0 +1,933 @@
+{
+  "code": "07362",
+  "name": "下郷町",
+  "url": "https://www.town.shimogo.fukushima.jp/shimogo/gikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "2026年 議会資料 9月会議議決結果",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3818.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 議会資料 12月会議議決結果",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/0812giketukekka.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 議会資料 6月会議議決結果",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/5660.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "2026年 議会資料 7月第1回会議議決結果",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/80723giketu.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "2025年 議会資料 8月第1回会議議決結果",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3789.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "2025年 議会資料 1月第1回会議議決結果",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3810.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "2025年 議会資料 6月会議議決結果",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3781.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "2025年 議会資料 9月会議議決結果",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3791.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "2024年 議会資料 12月会議議決結果",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3761.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "2024年 議会資料 7月第1回会議議決結果",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3744.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "2024年 議会資料 3月会議議決結果",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3775.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "2024年 議会資料 9月会議議決結果",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3745.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "2024年 議会資料 6月会議議決結果",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3733.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回定例会(3月)から令和5年度6月会議まで",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50506gikaikatudou.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年第1回定例会 議会資料",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/103.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "2023年 下郷町議会資料（PDF）",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "2023年 議会資料 1月第1回会議議決結果",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50601giketu.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "2023年 議会資料 5月第1回会議議決結果",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50505giketu.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "2023年 議会資料 3月会議議決結果",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50603giketu.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "2023年 議会資料 12月会議議決結果",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50512giketu.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "2023年 議会資料 7月第1回会議議決結果",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50507giketu.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第3回定例会(9月)から令和4年第4回定例会(12月)まで",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50412gikaikatudou.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第2回定例会(6月)から令和4年第3回定例会(9月)まで",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50409gikaikatudou.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回定例会(3月)から令和4年第2回定例会(6月)まで",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50406gikaikatudou.pdf",
+      "checked": "2026-12-26",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第4回定例会 議会資料",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50412giketu.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第3回定例会 議会資料",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50409giketu.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第2回臨時会 議会資料",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50411giketu.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第2回定例会 議会資料",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50406giketu.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年第1回定例会 議会資料",
+      "url": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50403giketu.pdf",
+      "checked": "2026-12-27",
+      "topics": ""
+    }
+  ],
+  "bills": [],
+  "checked": "2026-12-26",
+  "titleIndex": [
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3818.pdf",
+      "name": "令和8年度下郷町一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3818.pdf",
+      "name": "令和8年度下郷町国民健康保険特別会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3818.pdf",
+      "name": "令和8年度下郷町後期高齢者医療特別会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3818.pdf",
+      "name": "令和8年度下郷町介護保険特別会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3818.pdf",
+      "name": "令和8年度下郷町一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3818.pdf",
+      "name": "副町長の選任について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/0812giketukekka.pdf",
+      "name": "令和8年度下郷町一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/0812giketukekka.pdf",
+      "name": "令和8年度下郷町簡易水道事業会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/0812giketukekka.pdf",
+      "name": "令和8年度下郷町一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/0812giketukekka.pdf",
+      "name": "下郷町税特別措置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/0812giketukekka.pdf",
+      "name": "下郷町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/5660.pdf",
+      "name": "令和8年度下郷町一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/5660.pdf",
+      "name": "令和8年度下郷町介護保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/5660.pdf",
+      "name": "下郷町簡易給水施設設置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/80723giketu.pdf",
+      "name": "令和8年度下郷町一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3789.pdf",
+      "name": "下郷町簡易給水施設設置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3810.pdf",
+      "name": "令和7年度下郷町一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3810.pdf",
+      "name": "下郷町議会委員会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3781.pdf",
+      "name": "令和7年度下郷町一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3781.pdf",
+      "name": "令和7年度下郷町介護保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3781.pdf",
+      "name": "記号式投票に関する条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3791.pdf",
+      "name": "令和7年度下郷町一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3791.pdf",
+      "name": "令和7年度下郷町国民健康保険特別会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3791.pdf",
+      "name": "令和7年度下郷町後期高齢者医療特別会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3791.pdf",
+      "name": "令和7年度下郷町介護保険特別会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3791.pdf",
+      "name": "下郷町税特別措置条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3761.pdf",
+      "name": "令和6年度下郷町一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3761.pdf",
+      "name": "令和6年度下郷町介護保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3761.pdf",
+      "name": "令和6年度下郷町一般会計補正予算(第9号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3761.pdf",
+      "name": "令和6年度下郷町国民健康保険特別会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3761.pdf",
+      "name": "下郷町公園条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3744.pdf",
+      "name": "令和6年度下郷町一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3775.pdf",
+      "name": "農業委員会委員の任命について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3775.pdf",
+      "name": "令和6年度下郷町一般会計補正予算(第12号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3775.pdf",
+      "name": "令和6年度下郷町後期高齢者医療特別会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3775.pdf",
+      "name": "令和7年度下郷町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3775.pdf",
+      "name": "令和7年度下郷町国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3775.pdf",
+      "name": "令和7年度下郷町後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3775.pdf",
+      "name": "令和7年度下郷町介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3775.pdf",
+      "name": "令和7年度下郷町簡易水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3775.pdf",
+      "name": "下郷町野外活動施設条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3775.pdf",
+      "name": "下郷町給水条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3775.pdf",
+      "name": "固定資産評価審査委員会委員の選任について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3745.pdf",
+      "name": "監査委員の選任について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3745.pdf",
+      "name": "令和6年度下郷町一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3745.pdf",
+      "name": "令和6年度下郷町介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3745.pdf",
+      "name": "令和6年度下郷町簡易水道事業会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3745.pdf",
+      "name": "令和6年度下郷町一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3745.pdf",
+      "name": "下郷町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3733.pdf",
+      "name": "令和6年度下郷町一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3733.pdf",
+      "name": "令和6年度国民健康保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/3733.pdf",
+      "name": "令和6年度下郷町介護保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/103.pdf",
+      "name": "福島県最低賃金の引き上げと早期発効を求める意見書",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/103.pdf",
+      "name": "令和4年度下郷町一般会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/103.pdf",
+      "name": "令和4年度下郷町国民健康保険特別会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/103.pdf",
+      "name": "下郷町議会議員及び下郷町長の選挙における選挙運動の公営に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/103.pdf",
+      "name": "下郷町特別導入事業基金条例を廃止する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/103.pdf",
+      "name": "下郷町国民健康保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/103.pdf",
+      "name": "下郷町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/103.pdf",
+      "name": "下郷町公園条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/103.pdf",
+      "name": "下郷町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "令和5年度下郷町農業集落排水事業特別会計予算",
+      "number": "議案第28号"
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "令和5年度下郷町簡易水道事業特別会計予算",
+      "number": "議案第27号"
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "令和5年度下郷町介護保険特別会計予算",
+      "number": "議案第26号"
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "令和5年度下郷町後期高齢者医療特別会計予算",
+      "number": "議案第25号"
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "令和5年度下郷町国民健康保険特別会計予算",
+      "number": "議案第24号"
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "令和5年度下郷町一般会計予算",
+      "number": "議案第23号"
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "令和4年度下郷町介護保険特別会計補正予算(第4号)",
+      "number": "議案第22号"
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "令和4年度下郷町国民健康保険特別会計補正予算(第4号)",
+      "number": "議案第20号"
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "令和4年度下郷町一般会計補正予算(第7号)",
+      "number": "議案第19号"
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "橋梁補修工事(湯野上橋)請負変更契約について",
+      "number": "議案第18号"
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "町道の路線変更について",
+      "number": "議案第17号"
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "町道の路線認定について",
+      "number": "議案第16号"
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "下郷町土地改良事業分担金徴収条例の一部を改正する条例",
+      "number": "議案第15号"
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "民法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例",
+      "number": "議案第14号"
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "職員の高齢者部分休業に関する条例の設定について",
+      "number": "議案第12号"
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "地方公務員法の一部を改正する法律の施行に伴う関係条例",
+      "number": "議案第11号"
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "下郷町公園条例の一部を改正する条例の設定について",
+      "number": "議案第9号"
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "下郷町国民健康保険条例の一部を改正する条例の設定について",
+      "number": "議案第7号"
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "下郷町特別導入事業基金条例を廃止する条例の設定について",
+      "number": "議案第6号"
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "下郷町個人情報保護法施行条例の設定について",
+      "number": "議案第5号"
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "下郷町子宝祝金支給に関する条例の設定について",
+      "number": "議案第4号"
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "特別職の職員で非常勤のものの報酬及び費用弁償に関する条例",
+      "number": "議案第3号"
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "専決処分につき承認を求めることについて",
+      "number": "議案第1号"
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50601giketu.pdf",
+      "name": "令和5年度下郷町一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50601giketu.pdf",
+      "name": "令和5年度下郷町介護保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50601giketu.pdf",
+      "name": "令和5年度下郷町農業集落排水事業特別会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50601giketu.pdf",
+      "name": "下郷町手数料徴収条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50505giketu.pdf",
+      "name": "令和5年度下郷町一般会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50505giketu.pdf",
+      "name": "下郷町税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50603giketu.pdf",
+      "name": "令和5年度下郷町一般会計補正予算(第7号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50603giketu.pdf",
+      "name": "令和5年度下郷町介護保険特別会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50603giketu.pdf",
+      "name": "令和6年度下郷町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50603giketu.pdf",
+      "name": "令和6年度下郷町国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50603giketu.pdf",
+      "name": "令和6年度下郷町後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50603giketu.pdf",
+      "name": "令和6年度下郷町介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50603giketu.pdf",
+      "name": "令和6年度下郷町簡易水道事業会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50603giketu.pdf",
+      "name": "下郷町消防団設置等に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50603giketu.pdf",
+      "name": "下郷町介護保険条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50603giketu.pdf",
+      "name": "下郷町道路占用料徴収条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50603giketu.pdf",
+      "name": "下郷町野外活動施設等の指定管理者の指定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50603giketu.pdf",
+      "name": "下郷町観光案内施設の指定管理者の指定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50603giketu.pdf",
+      "name": "下郷町林業集落排水施設の指定管理者の指定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50603giketu.pdf",
+      "name": "下郷町議会議員定数条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50603giketu.pdf",
+      "name": "道の駅しもごうの指定管理者の指定について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "令和4年度下郷町一般会計補正予算(第6号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "令和4年度下郷町後期高齢者医療特別会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "令和5年度介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "下郷町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/kaigiroku_202303.pdf",
+      "name": "特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50512giketu.pdf",
+      "name": "令和5年度下郷町一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50512giketu.pdf",
+      "name": "令和5年度下郷町介護保険特別会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50512giketu.pdf",
+      "name": "令和5年度下郷町一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50512giketu.pdf",
+      "name": "下郷町育英資金貸付基金条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50507giketu.pdf",
+      "name": "監査委員の選任について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50412giketu.pdf",
+      "name": "令和4年度下郷町一般会計補正予算(第5号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50412giketu.pdf",
+      "name": "令和4年度下郷町農業集落排水事業特別会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50409giketu.pdf",
+      "name": "令和4年度下郷町一般会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50409giketu.pdf",
+      "name": "令和4年度下郷町国民健康保険特別会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50409giketu.pdf",
+      "name": "令和4年度下郷町後期高齢者医療特別会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50409giketu.pdf",
+      "name": "令和4年度下郷町介護保険特別会計補正予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50411giketu.pdf",
+      "name": "令和4年度下郷町一般会計補正予算(第4号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50411giketu.pdf",
+      "name": "副町長の選任について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50406giketu.pdf",
+      "name": "監査委員の選任について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50406giketu.pdf",
+      "name": "令和4年度下郷町一般会計補正予算(第2号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50406giketu.pdf",
+      "name": "令和4年度下郷町国民健康保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50406giketu.pdf",
+      "name": "令和4年度下郷町介護保険特別会計補正予算(第1号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50406giketu.pdf",
+      "name": "下郷町税条例等の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50403giketu.pdf",
+      "name": "農業委員会委員の任命について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50403giketu.pdf",
+      "name": "教育委員会委員の任命について",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50403giketu.pdf",
+      "name": "福島県最低賃金の引き上げと早期発効を求める意見書",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50403giketu.pdf",
+      "name": "令和3年度下郷町一般会計補正予算(第8号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50403giketu.pdf",
+      "name": "令和3年度下郷町国民健康保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50403giketu.pdf",
+      "name": "令和3年度下郷町介護保険特別会計補正予算(第3号)",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50403giketu.pdf",
+      "name": "令和4年度下郷町一般会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50403giketu.pdf",
+      "name": "令和4年度下郷町国民健康保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50403giketu.pdf",
+      "name": "令和4年度下郷町後期高齢者医療特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50403giketu.pdf",
+      "name": "令和4年度下郷町介護保険特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50403giketu.pdf",
+      "name": "令和4年度下郷町農業集落排水事業特別会計予算",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50403giketu.pdf",
+      "name": "下郷町国民健康保険税条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50403giketu.pdf",
+      "name": "下郷町就学指導審議会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50403giketu.pdf",
+      "name": "下郷町議会委員会条例の一部を改正する条例",
+      "number": ""
+    },
+    {
+      "source": "https://www.town.shimogo.fukushima.jp/material/files/group/9/50403giketu.pdf",
+      "name": "固定資産評価審査委員会委員の選任について",
+      "number": ""
+    }
+  ]
+}

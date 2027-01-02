@@ -1,0 +1,461 @@
+{
+  "code": "47362",
+  "name": "八重瀬町",
+  "url": "https://www.town.yaese.lg.jp/",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年第10回八重瀬町議会定例会(12月)日程のお知らせ|八重瀬町",
+      "url": "https://www.town.yaese.lg.jp/docs/2026111800016/",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 120
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第9回八重瀬町議会臨時会(11月)議決結果について|八重瀬町",
+      "url": "https://www.town.yaese.lg.jp/docs/2026111700033/",
+      "checked": "2026-12-28",
+      "topics": "",
+      "sequence": 110
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第8回八重瀬町議会定例会(9月)日程のお知らせ|八重瀬町",
+      "url": "https://www.town.yaese.lg.jp/docs/2026082600035/",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年第8回八重瀬町議会定例会(9月)日程のお知らせ|八重瀬町 議案一覧[PDF:90.8KB]",
+      "url": "https://www.town.yaese.lg.jp/docs/2026082600035/file_contents/gian.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 90
+    },
+    {
+      "year": 2026,
+      "title": "令和8年八重瀬町議会第7回臨時会議決結果について|八重瀬町",
+      "url": "https://www.town.yaese.lg.jp/docs/2026081200014/",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年八重瀬町議会第5回臨時会(7月)議決結果について|八重瀬町",
+      "url": "https://www.town.yaese.lg.jp/docs/2025073000014/",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年八重瀬町議会第8回定例会(12月議会)議決結果について|八重瀬町",
+      "url": "https://www.town.yaese.lg.jp/docs/2024111800043/",
+      "checked": "2026-12-28",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年八重瀬町議会第7回定例会(12月議会)議決結果について|八重瀬町",
+      "url": "https://www.town.yaese.lg.jp/docs/2023121800050/",
+      "checked": "2026-12-28",
+      "topics": ""
+    }
+  ],
+  "bills": [
+    {
+      "year": 2026,
+      "session": "令和8年第9回八重瀬町議会臨時会(11月)議決結果について",
+      "number": "議案第79号",
+      "name": "南部広域市町村圏事務組合規約の変更について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.yaese.lg.jp/docs/2026111700033/",
+      "evidence": "https://www.town.yaese.lg.jp/docs/2026111700033/",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第9回八重瀬町議会臨時会(11月)議決結果について",
+      "number": "議案第78号",
+      "name": "八重瀬町スクールバス購入の売買契約の締結について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.yaese.lg.jp/docs/2026111700033/",
+      "evidence": "https://www.town.yaese.lg.jp/docs/2026111700033/",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第9回八重瀬町議会臨時会(11月)議決結果について",
+      "number": "議案第77号",
+      "name": "八重瀬町議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.yaese.lg.jp/docs/2026111700033/",
+      "evidence": "https://www.town.yaese.lg.jp/docs/2026111700033/",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第9回八重瀬町議会臨時会(11月)議決結果について",
+      "number": "議案第76号",
+      "name": "八重瀬町特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.yaese.lg.jp/docs/2026111700033/",
+      "evidence": "https://www.town.yaese.lg.jp/docs/2026111700033/",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第9回八重瀬町議会臨時会(11月)議決結果について",
+      "number": "議案第75号",
+      "name": "八重瀬町会計年度任用職員の給与及び費用弁償等に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.yaese.lg.jp/docs/2026111700033/",
+      "evidence": "https://www.town.yaese.lg.jp/docs/2026111700033/",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第9回八重瀬町議会臨時会(11月)議決結果について",
+      "number": "議案第74号",
+      "name": "八重瀬町一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.yaese.lg.jp/docs/2026111700033/",
+      "evidence": "https://www.town.yaese.lg.jp/docs/2026111700033/",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第9回八重瀬町議会臨時会(11月)議決結果について",
+      "number": "議案第73号",
+      "name": "八重瀬町職員の給与に関する条例の一部を改正する条例について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.yaese.lg.jp/docs/2026111700033/",
+      "evidence": "https://www.town.yaese.lg.jp/docs/2026111700033/",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第9回八重瀬町議会臨時会(11月)議決結果について",
+      "number": "議案第72号",
+      "name": "令和8年度八重瀬町集落排水事業会計補正予算(第2号)について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.yaese.lg.jp/docs/2026111700033/",
+      "evidence": "https://www.town.yaese.lg.jp/docs/2026111700033/",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第9回八重瀬町議会臨時会(11月)議決結果について",
+      "number": "議案第71号",
+      "name": "令和8年度八重瀬町土地区画整理事業特別会計補正予算(第2号)について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.yaese.lg.jp/docs/2026111700033/",
+      "evidence": "https://www.town.yaese.lg.jp/docs/2026111700033/",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第9回八重瀬町議会臨時会(11月)議決結果について",
+      "number": "議案第70号",
+      "name": "令和8年度八重瀬町国民健康保険特別会計補正予算(第3号)について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.yaese.lg.jp/docs/2026111700033/",
+      "evidence": "https://www.town.yaese.lg.jp/docs/2026111700033/",
+      "verified": "2026-12-28",
+      "tags": []
+    },
+    {
+      "year": 2026,
+      "session": "令和8年第9回八重瀬町議会臨時会(11月)議決結果について",
+      "number": "議案第69号",
+      "name": "令和8年八重瀬町一般会計補正予算(第7号)について",
+      "result": "原案可決",
+      "status": "enacted",
+      "source": "https://www.town.yaese.lg.jp/docs/2026111700033/",
+      "evidence": "https://www.town.yaese.lg.jp/docs/2026111700033/",
+      "verified": "2026-12-28",
+      "tags": []
+    }
+  ],
+  "guides": [],
+  "municipal": true,
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "指定管理者の指定(八重瀬町バイオガスプラント)について",
+      "number": "議案第83号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026111800016/"
+    },
+    {
+      "name": "指定管理者の指定(八重瀬町種苗センター)について",
+      "number": "議案第82号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026111800016/"
+    },
+    {
+      "name": "八重瀬町税条例の一部を改正する条例について",
+      "number": "議案第81号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026111800016/"
+    },
+    {
+      "name": "令和8年度八重瀬町一般会計補正予算(第8号)について",
+      "number": "議案第80号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026111800016/"
+    },
+    {
+      "name": "指定管理者の指定(東風平西部地区地域農業活動拠点施設)について",
+      "number": "議案第69号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026082600035/"
+    },
+    {
+      "name": "指定管理者の指定(玻名城地区農村集落総合管理施設)について",
+      "number": "議案第68号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026082600035/"
+    },
+    {
+      "name": "指定管理者の指定(八重瀬町農村婦人の家)について",
+      "number": "議案第67号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026082600035/"
+    },
+    {
+      "name": "指定管理者の指定(八重瀬町北部老人福祉センター)について",
+      "number": "議案第66号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026082600035/"
+    },
+    {
+      "name": "指定管理者の指定(八重瀬町志多伯老人福祉センター)について",
+      "number": "議案第65号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026082600035/"
+    },
+    {
+      "name": "指定管理者の指定(八重瀬町社会福祉会館)について",
+      "number": "議案第64号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026082600035/"
+    },
+    {
+      "name": "指定管理者の指定(仲座コミュニティ供用施設)について",
+      "number": "議案第63号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026082600035/"
+    },
+    {
+      "name": "指定管理者の指定(港川コミュニティ供用施設)について",
+      "number": "議案第62号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026082600035/"
+    },
+    {
+      "name": "指定管理者の指定(安里コミュニティ供用施設)について",
+      "number": "議案第61号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026082600035/"
+    },
+    {
+      "name": "指定管理者の指定(友寄第一団地コミュニティ供用施設)について",
+      "number": "議案第60号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026082600035/"
+    },
+    {
+      "name": "指定管理者の指定(世名城コミュニティ供用施設)について",
+      "number": "議案第59号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026082600035/"
+    },
+    {
+      "name": "指定管理者の指定(富盛コミュニティ供用施設)について",
+      "number": "議案第58号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026082600035/"
+    },
+    {
+      "name": "指定管理者の指定(東風平コミュニティ供用施設)について",
+      "number": "議案第57号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026082600035/"
+    },
+    {
+      "name": "八重瀬町集落排水処理施設使用料審議会設置条例の新規制定について",
+      "number": "議案第56号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026082600035/"
+    },
+    {
+      "name": "八重瀬町特定乳児等通園支援事業の運営に関する基準を定める条例の新規制定について",
+      "number": "議案第55号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026082600035/"
+    },
+    {
+      "name": "八重瀬町印鑑の登録及び証明に関する条例の一部を改正する条例について",
+      "number": "議案第54号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026082600035/"
+    },
+    {
+      "name": "八重瀬町認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について",
+      "number": "議案第53号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026082600035/"
+    },
+    {
+      "name": "令和8年度八重瀬町集落排水事業会計補正予算(第1号)について",
+      "number": "議案第52号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026082600035/"
+    },
+    {
+      "name": "令和8年度八重瀬町集落排水事業特別会計補正予算(第1号)について",
+      "number": "議案第52号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026082600035/file_contents/gian.pdf"
+    },
+    {
+      "name": "令和8年度八重瀬町土地区画整理事業特別会計補正予算(第1号)について",
+      "number": "議案第51号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026082600035/"
+    },
+    {
+      "name": "令和8年度八重瀬町後期高齢者医療特別会計補正予算(第1号)について",
+      "number": "議案第50号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026082600035/"
+    },
+    {
+      "name": "令和8年度八重瀬町国民健康保険特別会計補正予算(第2号)について",
+      "number": "議案第49号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026082600035/"
+    },
+    {
+      "name": "令和8年度八重瀬町一般会計補正予算(第6号)について",
+      "number": "議案第48号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026082600035/"
+    },
+    {
+      "name": "新城小学校教室増築工事R8(建築)の請負契約の締結について",
+      "number": "議案第47号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026081200014/"
+    },
+    {
+      "name": "八重瀬町手数料条例の一部を改正する条例について",
+      "number": "議案第46号",
+      "source": "https://www.town.yaese.lg.jp/docs/2026081200014/"
+    },
+    {
+      "name": "令和7年度八重瀬町一般会計補正予算(第3号)について",
+      "number": "議案第48号",
+      "source": "https://www.town.yaese.lg.jp/docs/2025073000014/"
+    },
+    {
+      "name": "八重瀬町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第64号",
+      "source": "https://www.town.yaese.lg.jp/docs/2024111800043/"
+    },
+    {
+      "name": "八重瀬町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+      "number": "議案第63号",
+      "source": "https://www.town.yaese.lg.jp/docs/2024111800043/"
+    },
+    {
+      "name": "八重瀬町固定資産税の課税免除に関する条例の一部を改正する条例について",
+      "number": "議案第62号",
+      "source": "https://www.town.yaese.lg.jp/docs/2024111800043/"
+    },
+    {
+      "name": "八重瀬町刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について",
+      "number": "議案第61号",
+      "source": "https://www.town.yaese.lg.jp/docs/2024111800043/"
+    },
+    {
+      "name": "令和6年度八重瀬町集落排水事業特別会計補正予算(第2号)について",
+      "number": "議案第58号",
+      "source": "https://www.town.yaese.lg.jp/docs/2024111800043/"
+    },
+    {
+      "name": "令和6年度八重瀬町国民健康保険特別会計補正予算(第3号)について",
+      "number": "議案第57号",
+      "source": "https://www.town.yaese.lg.jp/docs/2024111800043/"
+    },
+    {
+      "name": "令和6年度八重瀬町一般会計補正予算(第6号)について",
+      "number": "議案第56号",
+      "source": "https://www.town.yaese.lg.jp/docs/2024111800043/"
+    },
+    {
+      "name": "令和5年度八重瀬町集落排水事業特別会計補正予算(第3号)について",
+      "number": "議案第72号",
+      "source": "https://www.town.yaese.lg.jp/docs/2023121800050/"
+    },
+    {
+      "name": "令和5年度八重瀬町後期高齢者医療特別会計補正予算(第2号)について",
+      "number": "議案第71号",
+      "source": "https://www.town.yaese.lg.jp/docs/2023121800050/"
+    },
+    {
+      "name": "令和5年度八重瀬町国民健康保険特別会計補正予算(第4号)について",
+      "number": "議案第70号",
+      "source": "https://www.town.yaese.lg.jp/docs/2023121800050/"
+    },
+    {
+      "name": "令和5年度八重瀬町一般会計補正予算(第7号)について",
+      "number": "議案第69号",
+      "source": "https://www.town.yaese.lg.jp/docs/2023121800050/"
+    },
+    {
+      "name": "八重瀬町集落排水事業の剰余金の処分等に関する条例の制定について",
+      "number": "議案第68号",
+      "source": "https://www.town.yaese.lg.jp/docs/2023121800050/"
+    },
+    {
+      "name": "八重瀬町集落排水事業の設置等に関する条例の制定について",
+      "number": "議案第67号",
+      "source": "https://www.town.yaese.lg.jp/docs/2023121800050/"
+    },
+    {
+      "name": "八重瀬町集落排水事業特別会計設置条例の廃止について",
+      "number": "議案第66号",
+      "source": "https://www.town.yaese.lg.jp/docs/2023121800050/"
+    },
+    {
+      "name": "八重瀬町集落排水設備及び水洗便所改造等資金の融資に関する条例の一部を改正する条例について",
+      "number": "議案第65号",
+      "source": "https://www.town.yaese.lg.jp/docs/2023121800050/"
+    },
+    {
+      "name": "八重瀬町集落排水処理施設の設置及び管理に関する条例の一部を改正する条例について",
+      "number": "議案第64号",
+      "source": "https://www.town.yaese.lg.jp/docs/2023121800050/"
+    },
+    {
+      "name": "八重瀬町監査委員条例の一部を改正する条例について",
+      "number": "議案第63号",
+      "source": "https://www.town.yaese.lg.jp/docs/2023121800050/"
+    },
+    {
+      "name": "八重瀬町廃棄物の処理及び清掃に関する条例の一部を改正する条例について",
+      "number": "議案第62号",
+      "source": "https://www.town.yaese.lg.jp/docs/2023121800050/"
+    },
+    {
+      "name": "八重瀬町国民健康保険税条例の一部を改正する条例について",
+      "number": "議案第61号",
+      "source": "https://www.town.yaese.lg.jp/docs/2023121800050/"
+    },
+    {
+      "name": "八重瀬町手数料条例の一部を改正する条例について",
+      "number": "議案第60号",
+      "source": "https://www.town.yaese.lg.jp/docs/2023121800050/"
+    },
+    {
+      "name": "八重瀬町特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例について",
+      "number": "議案第58号",
+      "source": "https://www.town.yaese.lg.jp/docs/2023121800050/"
+    }
+  ]
+}

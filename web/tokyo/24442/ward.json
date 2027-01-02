@@ -1,0 +1,737 @@
+{
+  "code": "24442",
+  "name": "明和町",
+  "url": "https://www.town.meiwa.mie.jp/gyosei_joho/gikai/index.html",
+  "sources": [
+    {
+      "year": 2026,
+      "title": "令和8年6月10日第2回定例会(第1日)(PDFファイル:255.8KB)",
+      "url": "https://www.town.meiwa.mie.jp/material/files/group/32/R80610meiwateirei.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 60
+    },
+    {
+      "year": 2026,
+      "title": "令和8年3月19日第1回定例会(最終日)(PDFファイル:540.3KB)",
+      "url": "https://www.town.meiwa.mie.jp/material/files/group/32/R80319T11meiwateireikai.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "令和8年3月3日第1回定例会(第1日)(PDFファイル:356.8KB)",
+      "url": "https://www.town.meiwa.mie.jp/material/files/group/32/R80303meiwateirei.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2026,
+      "title": "令和8年定例会議事録/明和町ホームページ-多気郡",
+      "url": "https://www.town.meiwa.mie.jp/main/soshiki/gikai/shomuk/gikaigiziroku/teireikaigiziroku/5371.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2026,
+      "title": "令和8年定例会議事録/明和町ホームページ-多気郡",
+      "url": "https://www.town.meiwa.mie.jp/gyosei_joho/gikai/gijiroku/5373.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年3月14日第1回定例会(最終日)(PDFファイル:267.8KB)",
+      "url": "https://www.town.meiwa.mie.jp/material/files/group/32/0314T41meiwateirei.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年3月3日第1回定例会(第4日)(PDFファイル:243.4KB)",
+      "url": "https://www.town.meiwa.mie.jp/material/files/group/32/0303T21meiwateireikai.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2025,
+      "title": "令和7年2月28日第1回定例会(第1日)(PDFファイル:491.7KB)",
+      "url": "https://www.town.meiwa.mie.jp/material/files/group/32/0228T11meiwateireikai.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 20
+    },
+    {
+      "year": 2025,
+      "title": "令和7年定例会議事録/明和町ホームページ-多気郡",
+      "url": "https://www.town.meiwa.mie.jp/main/soshiki/gikai/shomuk/gikaigiziroku/teireikaigiziroku/4241.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2025,
+      "title": "令和7年定例会議事録/明和町ホームページ-多気郡",
+      "url": "https://www.town.meiwa.mie.jp/gyosei_joho/gikai/gijiroku/4308.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年3月15日第1回定例会(最終日)(PDFファイル:278.5KB)",
+      "url": "https://www.town.meiwa.mie.jp/material/files/group/32/0315T31meiwateirei.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年3月8日第1回定例会(第4日目)(PDFファイル:314.0KB)",
+      "url": "https://www.town.meiwa.mie.jp/material/files/group/32/0308T21meiwateirei.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年3月5日第1回定例会(第1日目)(PDFファイル:496.0KB)",
+      "url": "https://www.town.meiwa.mie.jp/material/files/group/32/0305T11meiwateirei.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2024,
+      "title": "令和6年定例会議事録/明和町ホームページ-多気郡",
+      "url": "https://www.town.meiwa.mie.jp/gyosei_joho/gikai/gijiroku/3779.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2024,
+      "title": "令和6年定例会議事録/明和町ホームページ-多気郡",
+      "url": "https://www.town.meiwa.mie.jp/main/soshiki/gikai/shomuk/gikaigiziroku/teireikaigiziroku/3756.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年3月15日第1回定例会(最終日)(PDFファイル:324.9KB)",
+      "url": "https://www.town.meiwa.mie.jp/material/files/group/32/0315T41meiwateirei.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年3月3日第1回定例会(第2日)(PDFファイル:416.5KB)",
+      "url": "https://www.town.meiwa.mie.jp/material/files/group/32/0303T21meiwateirei.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年3月2日第1回定例会(第1日)(PDFファイル:537.1KB)",
+      "url": "https://www.town.meiwa.mie.jp/material/files/group/32/0302T11meiwateirei.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2023,
+      "title": "令和5年定例会議事録/明和町ホームページ-多気郡",
+      "url": "https://www.town.meiwa.mie.jp/gyosei_joho/gikai/gijiroku/2901.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2023,
+      "title": "令和5年定例会議事録/明和町ホームページ-多気郡",
+      "url": "https://www.town.meiwa.mie.jp/main/soshiki/gikai/shomuk/gikaigiziroku/teireikaigiziroku/2756.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年3月16日第1回定例会(最終日)(PDFファイル:251.0KB)",
+      "url": "https://www.town.meiwa.mie.jp/material/files/group/32/R040316T41meiwateirei.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年3月4日第1回定例会(第2日)(PDFファイル:382.9KB)",
+      "url": "https://www.town.meiwa.mie.jp/material/files/group/32/R040304T21meiwateirei.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年3月3日第1回定例会(第1日)(PDFファイル:558.0KB)",
+      "url": "https://www.town.meiwa.mie.jp/material/files/group/32/R040303T11meiwateirei.pdf",
+      "checked": "2026-12-27",
+      "topics": "",
+      "sequence": 30
+    },
+    {
+      "year": 2022,
+      "title": "令和4年定例会議事録/明和町ホームページ-多気郡",
+      "url": "https://www.town.meiwa.mie.jp/gyosei_joho/gikai/gijiroku/1914.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    },
+    {
+      "year": 2022,
+      "title": "令和4年定例会議事録/明和町ホームページ-多気郡",
+      "url": "https://www.town.meiwa.mie.jp/main/soshiki/gikai/shomuk/gikaigiziroku/teireikaigiziroku/1651129786712.html",
+      "checked": "2026-12-27",
+      "topics": ""
+    }
+  ],
+  "bills": [],
+  "guides": [],
+  "checked": "2026-12-27",
+  "titleIndex": [
+    {
+      "name": "令和8年度明和町下水道事業会計補正予算(第1号)",
+      "number": "議案第41号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80610meiwateirei.pdf"
+    },
+    {
+      "name": "令和8年度明和町介護保険特別会計補正予算(第1号)",
+      "number": "議案第40号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80610meiwateirei.pdf"
+    },
+    {
+      "name": "令和8年度明和町一般会計補正予算(第1号)",
+      "number": "議案第39号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80610meiwateirei.pdf"
+    },
+    {
+      "name": "財産の無償貸与について",
+      "number": "議案第36号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80610meiwateirei.pdf"
+    },
+    {
+      "name": "令和7年度明和町水道事業会計補正予算(第4号)",
+      "number": "議案第33号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80319T11meiwateireikai.pdf"
+    },
+    {
+      "name": "令和7年度明和町斎宮跡保存事業特別会計補正予算(第3号)",
+      "number": "議案第11号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80319T11meiwateireikai.pdf"
+    },
+    {
+      "name": "令和7年度明和町一般会計補正予算(第10号)",
+      "number": "議案第10号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80319T11meiwateireikai.pdf"
+    },
+    {
+      "name": "明和町旧修正小学校グラウンド使用料条例を廃止する条例",
+      "number": "議案第7号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80319T11meiwateireikai.pdf"
+    },
+    {
+      "name": "令和8年度明和町下水道事業会計予算",
+      "number": "議案第32号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80303meiwateirei.pdf"
+    },
+    {
+      "name": "令和8年度明和町水道事業会計予算",
+      "number": "議案第31号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80303meiwateirei.pdf"
+    },
+    {
+      "name": "令和8年度明和町後期高齢者医療特別会計予算",
+      "number": "議案第30号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80303meiwateirei.pdf"
+    },
+    {
+      "name": "令和8年度明和町介護保険特別会計予算",
+      "number": "議案第29号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80303meiwateirei.pdf"
+    },
+    {
+      "name": "令和8年度明和町国民健康保険特別会計予算",
+      "number": "議案第28号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80303meiwateirei.pdf"
+    },
+    {
+      "name": "令和8年度明和町一般会計予算",
+      "number": "議案第27号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80303meiwateirei.pdf"
+    },
+    {
+      "name": "明和町国民健康保険税条例の一部を改正する条例",
+      "number": "議案第26号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80303meiwateirei.pdf"
+    },
+    {
+      "name": "明和町一般職の任期付職員の採用等に関する条例",
+      "number": "議案第17号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80303meiwateirei.pdf"
+    },
+    {
+      "name": "令和7年度明和町下水道事業会計補正予算(第3号)",
+      "number": "議案第16号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80303meiwateirei.pdf"
+    },
+    {
+      "name": "令和7年度明和町後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第15号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80303meiwateirei.pdf"
+    },
+    {
+      "name": "令和7年度明和町介護保険特別会計補正予算(第4号)",
+      "number": "議案第14号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80303meiwateirei.pdf"
+    },
+    {
+      "name": "令和7年度明和町国民健康保険特別会計補正予算(第3号)",
+      "number": "議案第12号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80303meiwateirei.pdf"
+    },
+    {
+      "name": "明和町道路線の認定について",
+      "number": "議案第9号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80303meiwateirei.pdf"
+    },
+    {
+      "name": "明和町旧学校施設条例の制定",
+      "number": "議案第6号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80303meiwateirei.pdf"
+    },
+    {
+      "name": "明和町介護保険条例の一部を改正する条例",
+      "number": "議案第5号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80303meiwateirei.pdf"
+    },
+    {
+      "name": "明和町行政手続条例の一部を改正する条例",
+      "number": "議案第3号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R80303meiwateirei.pdf"
+    },
+    {
+      "name": "令和6年度明和町一般会計補正予算(第9号)",
+      "number": "議案第37号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0314T41meiwateirei.pdf"
+    },
+    {
+      "name": "令和7年度明和町下水道事業会計予算",
+      "number": "議案第34号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0314T41meiwateirei.pdf"
+    },
+    {
+      "name": "令和7年度明和町水道事業会計予算",
+      "number": "議案第33号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0314T41meiwateirei.pdf"
+    },
+    {
+      "name": "令和7年度明和町後期高齢者医療特別会計予算",
+      "number": "議案第32号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0314T41meiwateirei.pdf"
+    },
+    {
+      "name": "令和7年度明和町介護保険特別会計予算",
+      "number": "議案第31号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0314T41meiwateirei.pdf"
+    },
+    {
+      "name": "令和7年度明和町住宅新築資金等貸付事業特別会計予算",
+      "number": "議案第30号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0314T41meiwateirei.pdf"
+    },
+    {
+      "name": "令和7年度明和町国民健康保険特別会計予算",
+      "number": "議案第29号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0314T41meiwateirei.pdf"
+    },
+    {
+      "name": "令和7年度明和町斎宮跡保存事業特別会計予算",
+      "number": "議案第28号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0314T41meiwateirei.pdf"
+    },
+    {
+      "name": "令和7年度明和町一般会計予算",
+      "number": "議案第27号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0314T41meiwateirei.pdf"
+    },
+    {
+      "name": "明和町事業所設置奨励条例の一部を改正する条例",
+      "number": "議案第26号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0314T41meiwateirei.pdf"
+    },
+    {
+      "name": "明和町国民健康保険税条例の一部を改正する条例",
+      "number": "議案第24号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0314T41meiwateirei.pdf"
+    },
+    {
+      "name": "明和町職員の給与に関する条例の一部を改正する条例",
+      "number": "議案第22号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0314T41meiwateirei.pdf"
+    },
+    {
+      "name": "明和町一般職の任期付職員の採用等に関する条例",
+      "number": "議案第20号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0314T41meiwateirei.pdf"
+    },
+    {
+      "name": "令和6年度明和町後期高齢者医療特別会計補正予算(第3号)",
+      "number": "議案第19号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0303T21meiwateireikai.pdf"
+    },
+    {
+      "name": "令和6年度明和町介護保険特別会計補正予算(第4号)",
+      "number": "議案第18号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0303T21meiwateireikai.pdf"
+    },
+    {
+      "name": "令和6年度明和町国民健康保険特別会計補正予算(第3号)",
+      "number": "議案第17号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0303T21meiwateireikai.pdf"
+    },
+    {
+      "name": "令和6年度明和町斎宮跡保存事業特別会計補正予算(第6号)",
+      "number": "議案第16号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0303T21meiwateireikai.pdf"
+    },
+    {
+      "name": "令和6年度明和町一般会計補正予算(第8号)",
+      "number": "議案第15号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0303T21meiwateireikai.pdf"
+    },
+    {
+      "name": "明和町道路線の認定について",
+      "number": "議案第14号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0228T11meiwateireikai.pdf"
+    },
+    {
+      "name": "令和5年度明和町一般会計補正予算(第10号)",
+      "number": "議案第36号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0315T31meiwateirei.pdf"
+    },
+    {
+      "name": "明和町税条例の一部を改正する条例",
+      "number": "議案第35号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0315T31meiwateirei.pdf"
+    },
+    {
+      "name": "令和6年度明和町住宅新築資金等貸付事業特別会計予算",
+      "number": "議案第30号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0315T31meiwateirei.pdf"
+    },
+    {
+      "name": "明和町職員の給与に関する条例の一部を改正する条例",
+      "number": "議案第22号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0315T31meiwateirei.pdf"
+    },
+    {
+      "name": "令和6年度明和町下水道事業会計予算",
+      "number": "議案第34号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0308T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和6年度明和町水道事業会計予算",
+      "number": "議案第33号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0308T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和6年度明和町後期高齢者医療特別会計予算",
+      "number": "議案第32号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0308T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和6年度明和町介護保険特別会計予算",
+      "number": "議案第31号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0308T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和6年度明和町国民健康保険特別会計予算",
+      "number": "議案第29号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0308T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和6年度明和町斎宮跡保存事業特別会計予算",
+      "number": "議案第28号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0308T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和6年度明和町一般会計予算",
+      "number": "議案第27号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0308T21meiwateirei.pdf"
+    },
+    {
+      "name": "明和町介護保険条例の一部を改正する条例",
+      "number": "議案第25号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0308T21meiwateirei.pdf"
+    },
+    {
+      "name": "明和町一般職の任期付職員の採用等に関する条例",
+      "number": "議案第21号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0308T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和5年度明和町下水道事業会計補正予算(第2号)",
+      "number": "議案第20号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0308T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和5年度明和町後期高齢者医療特別会計補正予算(第2号)",
+      "number": "議案第19号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0308T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和5年度明和町介護保険特別会計補正予算(第4号)",
+      "number": "議案第18号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0308T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和5年度明和町国民健康保険特別会計補正予算(第3号)",
+      "number": "議案第17号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0308T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和5年度明和町斎宮跡保存事業特別会計補正予算(第4号)",
+      "number": "議案第16号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0308T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和5年度明和町一般会計補正予算(第9号)",
+      "number": "議案第15号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0305T11meiwateirei.pdf"
+    },
+    {
+      "name": "明和町水道事業給水条例の一部を改正する条例",
+      "number": "議案第13号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0305T11meiwateirei.pdf"
+    },
+    {
+      "name": "明和町幼稚園条例を廃止する条例",
+      "number": "議案第11号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0305T11meiwateirei.pdf"
+    },
+    {
+      "name": "令和4年度明和町一般会計補正予算(第8号)",
+      "number": "議案第34号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0315T41meiwateirei.pdf"
+    },
+    {
+      "name": "令和5年度明和町住宅新築資金等貸付事業特別会計予算",
+      "number": "議案第27号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0315T41meiwateirei.pdf"
+    },
+    {
+      "name": "令和5年度明和町下水道事業会計予算",
+      "number": "議案第31号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0303T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和5年度明和町水道事業会計予算",
+      "number": "議案第30号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0303T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和5年度明和町後期高齢者医療特別会計予算",
+      "number": "議案第29号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0303T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和5年度明和町介護保険特別会計予算",
+      "number": "議案第28号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0303T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和5年度明和町国民健康保険特別会計予算",
+      "number": "議案第26号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0303T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和5年度明和町斎宮跡保存事業特別会計予算",
+      "number": "議案第25号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0303T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和5年度明和町一般会計予算",
+      "number": "議案第24号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0303T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和4年度明和町水道事業会計補正予算(第3号)",
+      "number": "議案第19号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0303T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和4年度明和町後期高齢者医療特別会計補正予算(第3号)",
+      "number": "議案第18号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0303T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和4年度明和町介護保険特別会計補正予算(第3号)",
+      "number": "議案第17号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0303T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和4年度明和町公共下水道事業特別会計補正予算(第3号)",
+      "number": "議案第16号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0303T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和4年度明和町国民健康保険特別会計補正予算(第4号)",
+      "number": "議案第14号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0303T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和4年度明和町斎宮跡保存事業特別会計補正予算(第4号)",
+      "number": "議案第13号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0303T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和4年度明和町一般会計補正予算(第7号)",
+      "number": "議案第12号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0302T11meiwateirei.pdf"
+    },
+    {
+      "name": "財産の譲渡について",
+      "number": "議案第11号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0302T11meiwateirei.pdf"
+    },
+    {
+      "name": "財産の無償貸与について",
+      "number": "議案第10号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0302T11meiwateirei.pdf"
+    },
+    {
+      "name": "明和町道路線の認定について",
+      "number": "議案第9号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0302T11meiwateirei.pdf"
+    },
+    {
+      "name": "明和町国民健康保険条例の一部を改正する条例",
+      "number": "議案第8号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0302T11meiwateirei.pdf"
+    },
+    {
+      "name": "明和町情報公開条例の一部を改正する条例",
+      "number": "議案第3号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0302T11meiwateirei.pdf"
+    },
+    {
+      "name": "明和町情報公開・個人情報保護審査会条例の制定",
+      "number": "議案第2号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/0302T11meiwateirei.pdf"
+    },
+    {
+      "name": "令和3年度明和町国民健康保険特別会計補正予算(第5号)",
+      "number": "議案第30号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R040316T41meiwateirei.pdf"
+    },
+    {
+      "name": "令和4年度明和町水道事業会計予算",
+      "number": "議案第29号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R040316T41meiwateirei.pdf"
+    },
+    {
+      "name": "令和4年度明和町後期高齢者医療特別会計予算",
+      "number": "議案第28号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R040316T41meiwateirei.pdf"
+    },
+    {
+      "name": "令和4年度明和町介護保険特別会計予算",
+      "number": "議案第27号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R040316T41meiwateirei.pdf"
+    },
+    {
+      "name": "令和4年度明和町公共下水道事業特別会計予算",
+      "number": "議案第26号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R040316T41meiwateirei.pdf"
+    },
+    {
+      "name": "令和4年度明和町農業集落排水事業特別会計予算",
+      "number": "議案第25号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R040316T41meiwateirei.pdf"
+    },
+    {
+      "name": "令和4年度明和町住宅新築資金等貸付事業特別会計予算",
+      "number": "議案第24号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R040316T41meiwateirei.pdf"
+    },
+    {
+      "name": "令和4年度明和町国民健康保険特別会計予算",
+      "number": "議案第23号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R040316T41meiwateirei.pdf"
+    },
+    {
+      "name": "令和4年度明和町斎宮跡保存事業特別会計予算",
+      "number": "議案第22号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R040316T41meiwateirei.pdf"
+    },
+    {
+      "name": "令和4年度明和町一般会計予算",
+      "number": "議案第21号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R040316T41meiwateirei.pdf"
+    },
+    {
+      "name": "令和3年度明和町後期高齢者医療特別会計補正予算(第3号)",
+      "number": "議案第15号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R040304T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和3年度明和町公共下水道事業特別会計補正予算(第4号)",
+      "number": "議案第13号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R040304T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和3年度明和町農業集落排水事業特別会計補正予算(第2号)",
+      "number": "議案第12号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R040304T21meiwateirei.pdf"
+    },
+    {
+      "name": "令和3年度明和町水道事業会計補正予算(第3号)",
+      "number": "議案第16号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R040303T11meiwateirei.pdf"
+    },
+    {
+      "name": "令和3年度明和町介護保険特別会計補正予算(第4号)",
+      "number": "議案第14号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R040303T11meiwateirei.pdf"
+    },
+    {
+      "name": "令和3年度明和町国民健康保険特別会計補正予算(第4号)",
+      "number": "議案第11号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R040303T11meiwateirei.pdf"
+    },
+    {
+      "name": "令和3年度明和町一般会計補正予算(第12号)",
+      "number": "議案第10号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R040303T11meiwateirei.pdf"
+    },
+    {
+      "name": "明和町道路線の認定について",
+      "number": "議案第8号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R040303T11meiwateirei.pdf"
+    },
+    {
+      "name": "明和町都市公園条例の一部を改正する条例",
+      "number": "議案第5号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R040303T11meiwateirei.pdf"
+    },
+    {
+      "name": "明和町国民健康保険税条例の一部を改正する条例",
+      "number": "議案第4号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R040303T11meiwateirei.pdf"
+    },
+    {
+      "name": "明和町個人情報保護条例の一部を改正する条例",
+      "number": "議案第2号",
+      "source": "https://www.town.meiwa.mie.jp/material/files/group/32/R040303T11meiwateirei.pdf"
+    }
+  ]
+}
