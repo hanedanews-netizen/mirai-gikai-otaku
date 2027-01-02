@@ -199,3 +199,46 @@ class RegisterTest(unittest.TestCase):
         self.assertEqual(newsletter(page,ward)['year'],2025)
         words[1]=(66,210,words[1][2])
         self.assertIsNone(newsletter(page,ward))
+
+
+class LedgerTests(unittest.TestCase):
+    def page(self, sitting=1):
+        text=(f"議案処理簿（令和８年{sitting}定）\n議案番号 件名 提出年月日 付託委員会 議決年月日 議決状況\n"
+              "議案第１号 試験県学校条例の一部を 8.2.20 教育 8.3.19 原案可決\n"
+              "  改正する条例案\n議案第２号 試験県一般会計補正予算 8.2.20 予算 8.3.19 否決\n"
+              "（第１号）\n報告第１号 試験県公園条例案 8.2.20 報告のみ\f")
+        return dict(method="text",pdf=True,pageCount=1,text=text,rawOrder=text,
+                    url=f"https://example.org/{sitting}.pdf",label="提出議案一覧")
+
+    def test_dual_order(self):
+        from council_register import ledger
+        p=self.page()
+        w=dict(name="試験県")
+        d=ledger(p,w)
+        self.assertEqual(d["rows"],[["議案第1号","試験県学校条例の一部を改正する条例案",""],
+                                     ["議案第2号","試験県一般会計補正予算(第1号)",""]])
+        self.assertIsNone(ledger(dict(p,label="令和7年提出議案一覧"),w))
+        self.assertIsNone(ledger(dict(p,rawOrder=p["text"].replace("8.2.20","8.2.31")),w))
+        changed=p["text"].replace("学校","給食")
+        self.assertEqual(ledger(dict(p,rawOrder=changed),w)["rows"],d["rows"][1:])
+
+    def test_repeat_across_sittings(self):
+        from council_register import integrate,ledger
+        from unittest.mock import patch
+        w=dict(name='試験県',code='01000',bills=[],sources=[])
+        with patch("daily.sort_ward",lambda ward:ward):
+            for n in (1,2,2):
+                w=integrate(w,ledger(self.page(n),w),"2027-01-02")
+        self.assertEqual(len(w["titleIndex"]),4)
+
+    def test_minutes_need_quote(self):
+        from council_register import plenary_minutes
+        text="令和8年第3回試験町議会定例会会議録\n〇日程第1 議案第4号 試験町公園条例案\n"
+        p=dict(pdf=True,method="text",pageCount=1,text=text+"\f",url="https://example.org/minutes")
+        self.assertIsNone(plenary_minutes(p,dict(name="試験町")))
+        p["text"]=text+"議案第4号「試験町公園条例案」\f"
+        self.assertEqual(len(plenary_minutes(p,dict(name="試験町"))["rows"]),1)
+
+    def test_submission_routes(self):
+        self.assertLess(rank("提出案件一覧","",{2026}),rank("本会議","",{2026}))
+        self.assertIsNone(rank("令和3年第1回定例会","",{2026}))

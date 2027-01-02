@@ -175,8 +175,120 @@ def integrate(ward,doc,day):
         matches=[(n,t) for n,t,_ in doc["rows"] if n and t==old["name"]+"案"]
         if len(matches)==1:
             old["number"],old["name"]=matches[0]
+    # A dated ledger can restart numbering at every sitting. Exclude only
+    # independently dated other sittings from the annual ambiguity check.
+    held=[]
+    if doc.get("ledger"):
+        other={s["url"] for s in candidate["sources"] if s["year"]==doc["year"]
+               and s["url"]!=doc["url"] and re.fullmatch(r"令和\d+年第\d+回(?:定例会|臨時会)・議案",s["title"])
+               and s["title"]!=doc["session"]+"・議案"}
+        held=[b for b in candidate.get("titleIndex",[]) if b["source"] in other]
+        if held:
+            candidate["titleIndex"]=[b for b in candidate["titleIndex"] if b["source"] not in other]
     if duplicate_alias(candidate,[doc]):
         raise ValueError("ambiguous register alias")
     merged=merge(candidate,[doc],day)
+    if held:
+        merged.setdefault("titleIndex",[]).extend(held)
+        positions={(t["source"],t["number"],t["name"]):i for i,t in enumerate(ward["titleIndex"])}
+        merged["titleIndex"].sort(key=lambda t:positions.get((t["source"],t["number"],t["name"]),len(positions)))
     validate(merged)
     return merged
+
+
+def ledger(page,ward):
+    """Require agreement of numbered rows in both Poppler text orders."""
+    if not page.get("pdf") or page.get("method")!="text" or page.get("more"):
+        return
+    if re.search("速報|予定|委員会審査|一部抜粋|訂正前",page.get("label","")):
+        return
+    readings=[]
+    for key in ("text","rawOrder"):
+        text=page.get(key,"")
+        if not text or text.count("\f")!=page.get("pageCount") or "�" in text:
+            return
+        prefix=normalize(text[:350])
+        match=re.match(r"議案処理簿\(令和(\d{1,2})年(\d{1,2})(定|臨)\)議案番号件名提出年月日付託委員会議決年月日議決状況",prefix)
+        if not match or not ward.get("name") or ward["name"] not in normalize(text):
+            return
+        era,seq,kind=match.groups()
+        year=2018+int(era)
+        session=f"令和{era}年第{seq}回"+("定例会" if kind=="定" else "臨時会")
+        if explicit_year(normalize(page.get("label","")))-{year}:
+            return
+        records={}
+        return_to_prior=False
+        for sheet in text.split("\f"):
+            if return_to_prior:break
+            headings=re.findall(r"議案処理簿\(([^)]+)\)",normalize(sheet))
+            if any(h!=f"令和{era}年{seq}{kind}" for h in headings):
+                return
+            current=None
+            lines=[line for line in sheet.splitlines() if line.strip()]
+            for i,original in enumerate(lines):
+                line=normalize(original)
+                if i+1<len(lines) and re.fullmatch(r"議案第\d+号.+予算",line) and re.match(r"^\(第\d+号\)\d+\.\d+\.\d+",normalize(lines[i+1])):
+                    lines[i+1]=line+normalize(lines[i+1])
+                    continue
+                # The number can be vertically centred on the second line.
+                if i+1<len(lines) and re.match(r"^[一-龥ぁ-んァ-ン]+.*?\d+\.\d+\.\d+",line) and "第" not in line[:5]:
+                    following=normalize(lines[i+1])
+                    if re.fullmatch(r"議案第\d+号[^0-9]+",following) and not re.search(r"第\d+号",line):
+                        parts=re.split(r"(\d+\.\d+\.\d+)",line,1)
+                        lines[i+1]=following.split("号",1)[0]+"号"+parts[0]+following.split("号",1)[1]+parts[1]
+                        continue
+                if not line:continue
+                m=re.match(r"^議案第(\d{1,4})号(.+?)(\d{1,2})\.(\d{1,2})\.(\d{1,2})(?!\d)",line)
+                if m:
+                    n,name,y,month,day=m.groups()
+                    if y!=era:return
+                    try:stamp=date(year,int(month),int(day))
+                    except ValueError:return
+                    if n in records:
+                        # An earlier filing reprinted after the new business is not new.
+                        if stamp<records[n][1]:
+                            return_to_prior=True
+                            break
+                        return
+                    current=n
+                    records[n]=[name,stamp]
+                elif re.match(r"^[一-龥]{0,9}第\d+号|^議案処理簿|^議案番号|^[-―]?\d+[-―]?$",line):
+                    current=None
+                elif current:
+                    records[current][0]+=line
+        readings.append((session,records))
+    if readings[0][0]!=readings[1][0] or not records or len(records)>500:return
+    rows=[]
+    for n,(name,_) in records.items():
+        if readings[0][1].get(n)!=records[n]:continue
+        # Committee names sometimes wrap in a separate column on the same line.
+        suffix=re.search(r"(?:条例案|に関する件|を求める件|予算(?:\(第\d+号\))?)([一-龥ァ-ヶー]+(?:対策|調査))$",name)
+        if suffix and re.search(r" {8,}"+re.escape(suffix[1])+r" *$",page["text"],re.M):
+            name=name[:suffix.start(1)]
+        if (valid_name(name) and not re.search(r"議決|第\d+号議案|付託|\d+\.\d+\.\d+|委員会提出",name)
+                and re.search(r"(?:予算(?:\(第\d+号\))?|条例案|に関する件|を求める件|同意を求める|の件|について|規約案|の承認|の認定|の同意|の指定|の変更|の締結|の処分|の決定)$",name)):
+            rows.append(["議案第"+n+"号",name,""])
+    if rows:return dict(year=year,session=session,url=page["url"],rows=rows,ledger=True)
+
+
+def plenary_minutes(page,ward):
+    """A complete agenda line must also appear as a quoted bill in the minutes."""
+    if not page.get("pdf") or page.get("method")!="text" or page.get("more"):
+        return
+    text=page.get("text","")
+    if not text or text.count("\f")!=page.get("pageCount") or not ward.get("name"):
+        return
+    head=re.match(r"(令和(\d+)年第\d+回"+re.escape(ward["name"])+r"議会(?:定例会|臨時会))会議録",normalize(text[:150]))
+    if not head or re.search("未定稿|速報|模擬|委員会会議録",text[:200]):return
+    year=int(head[2])+2018
+    if explicit_year(normalize(page.get("label","")))-{year}:return
+    flat=normalize(text)
+    rows={}
+    for line in text.splitlines():
+        m=re.fullmatch(r"[〇○]日程第\d+(議案第\d+号)(.{5,150}(?:について|の件|条例案|予算案))",normalize(line))
+        if not m:continue
+        n,name=m.groups()
+        if not valid_name(name) or n+"「"+name+"」" not in flat or "議案第" in name:continue
+        if n in rows and rows[n]!=name:return
+        rows[n]=name
+    if rows:return dict(year=year,session=head[1],url=page["url"],rows=[[n,t,""] for n,t in rows.items()])

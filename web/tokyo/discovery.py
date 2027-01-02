@@ -7,7 +7,7 @@ from pathlib import Path
 from urllib.parse import urldefrag, urljoin, urlsplit
 from integrity import parse_html, normalize, table_session
 from documents_scan import expand_table
-from council_register import official_link, register, newsletter, integrate
+from council_register import official_link, register, newsletter, integrate, ledger, plenary_minutes
 from gap_html import NUMBER
 from recovery import alternatives, office
 
@@ -37,6 +37,12 @@ def rank(label, context, window):
     y=years(label)
     if y and not window.intersection(y):
         return None
+    if re.fullmatch(r"(?:提出(?:案件|議案)(?:等)?一覧|議案処理簿)(?:\(PDF.*\))?",label):
+        return -3
+    if re.fullmatch(r"(?:第\d+期\()?本会議\)?",label):
+        return 0
+    if re.fullmatch(r"(?:令和\d+年)?第\d+回(?:定例会|臨時会)",label):
+        return 1
     if re.fullmatch(r".{0,12}(?:市|町|村|区|県|府|道|都)?議会(?:トップ|ホームページ|事務局|のページ)?(?:\(外部リンク\))?",label):
         return 0
     if re.search("会議の状況|議案の審議|議案処理|付議案件|議決の結果|議決結果|審議結果|議案一覧|議案等|採決結果|議案審議|会議結果|提出議案|会議の結果",label):
@@ -191,7 +197,9 @@ def explore_links(ward,seeds,read,allowed,now,end,additional=None,previous=None)
                 continue
             # HTML5 permits the closing html tag to be omitted. Still require
             # an explicit end of body and no trailing content except comments.
-            if not complete_html(data):raise ValueError("incomplete HTML")
+            complete=complete_html(data)
+            if not complete and not re.search(br"</(?:main|article)>",data,re.I):
+                raise ValueError("incomplete HTML")
             soup=parse_html(data)
             if not soup.title:raise ValueError("no title")
             title=normalize(soup.title.text)[:170]
@@ -213,6 +221,13 @@ def explore_links(ward,seeds,read,allowed,now,end,additional=None,previous=None)
                     dest=a.get("href",a.get("value",""))
                     if not dest or dest.startswith(("#","javascript:")):continue
                     text=normalize(a.get_text(strip=True) or a.get('title','') or a.get('alt','') or ''.join(i.get('alt','') for i in a.select("img")))
+                    if not text and urlsplit(dest).path.lower().endswith(".pdf"):
+                        tr=a.find_parent("tr")
+                        hint=normalize(tr.get_text()) if tr else ""
+                        meeting=re.findall(r"第\d+回(?:定例会|臨時会)",hint)
+                        if len(meeting)==1 and len(tr.select("a[href]"))==1 and not NO.search(hint):
+                            dates=years(hint)
+                            if len(dates)==1:text=str(next(iter(dates)))+"年"+meeting[0]+"会議録"
                     links.append((urldefrag(urljoin(base,dest)).url,text))
                 for dest,t in links:
                     if dest.startswith("http:"):
@@ -233,6 +248,7 @@ def explore_links(ward,seeds,read,allowed,now,end,additional=None,previous=None)
                     if r is None or (depth>1 and r==0 and not ward.get("municipal")):continue
                     if dest not in queue or queue[dest][0]>r:
                         queue[dest]=(r,t,ctx,depth+1)
+            if not complete:raise ValueError("incomplete HTML")
             if not NO.search(title) and not NO.search(label):
                 tables,sessions=council_tables(soup)
                 page.update(more=any(normalize(a.text) in ("次へ","次のページ","次ページ") for a in soup.select("a[href]")),
@@ -293,7 +309,7 @@ def apply_discovery(ward,result):
             if p.get("pdf") and not re.search("議案|議決|採決|付議|議事日程|本日の会議に付した事件",normalize(p.get("text","")[:9000])):continue
             original=p
             if p.get("pdf") and not fiscal:
-                doc=register(p,ward) or newsletter(p,ward)
+                doc=ledger(p,ward) or plenary_minutes(p,ward) or register(p,ward) or newsletter(p,ward)
                 if doc and doc["year"] in window:
                     updated=integrate(updated,doc,day)
                     continue
