@@ -166,3 +166,36 @@ class AgendaEvidence(unittest.TestCase):
             hosts={urlsplit(u).netloc for u in councils[c]}
             self.assertEqual(archive_links(c,lambda u:urlsplit(u).scheme=="https" and urlsplit(u).netloc in hosts),links)
             self.assertFalse(archive_links(c,lambda u:False))
+
+
+class RegisterTest(unittest.TestCase):
+    def test_http_upgrade(self):
+        from council_register import official_link
+        base='https://town.example/'
+        self.assertEqual(official_link(base,'http://town.example:80/files/\r\nx.pdf',lambda _:True),base+'files/x.pdf')
+        for host in ['town.example.bad','sub.town.example','user@town.example','town.example:81']:
+            self.assertFalse(official_link(base,'http://'+host+'/',lambda _:True))
+
+    def test_split_category(self):
+        from council_register import register
+        text='令和6年6月第3回定例会議決結果議案第1号6/12試験県公園条例案第2号6/12試験県手数料条例案\f'
+        header=['議案等番号','','件名','議決月日','表決方法','議決結果']
+        rows=[header,['議案','第1号','試験県公園条例案','6/12','起立','可決'],
+              [None,'第2号','試験県手数料条例案','6/12','起立','否決'],
+              ['請願','第1号','試験県手数料条例案','6/12','起立','採択']]
+        page=dict(method='text',pdf=True,text=text,rawOrder=text,grids=[rows],pageCount=1,url='https://town.example/x.pdf')
+        ward=dict(name='試験県')
+        self.assertEqual(register(page,ward)['rows'],[['議案第1号','試験県公園条例案',''],['議案第2号','試験県手数料条例案','']])
+        self.assertIsNone(register(dict(page,label='令和5年議決結果'),ward))
+        self.assertIsNone(register(dict(page,text=text[4:]),ward))
+        self.assertIsNone(register(dict(page,grids=[[header,rows[2]]]),ward))
+
+    def test_bands(self):
+        from council_register import newsletter
+        raw='2議会だより第1号令和7年第2回定例会を5月1日に開会。提案された議案。試験町公の施設に係る指定管理者の指定\f'
+        words=[(80,100,'試験町公の施設に係る'),(66,101,'指定管理者の指定')]
+        page=dict(rawOrder=raw,columns=[words],url='https://town.example/a.pdf')
+        ward=dict(name='試験町')
+        self.assertEqual(newsletter(page,ward)['year'],2025)
+        words[1]=(66,210,words[1][2])
+        self.assertIsNone(newsletter(page,ward))

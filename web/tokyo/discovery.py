@@ -7,6 +7,7 @@ from pathlib import Path
 from urllib.parse import urldefrag, urljoin, urlsplit
 from integrity import parse_html, normalize, table_session
 from documents_scan import expand_table
+from council_register import official_link, register, newsletter, integrate
 from gap_html import NUMBER
 from recovery import alternatives, office
 
@@ -214,7 +215,9 @@ def explore_links(ward,seeds,read,allowed,now,end,additional=None,previous=None)
                     text=normalize(a.get_text(strip=True) or a.get('title','') or a.get('alt','') or ''.join(i.get('alt','') for i in a.select("img")))
                     links.append((urldefrag(urljoin(base,dest)).url,text))
                 for dest,t in links:
-                    if len(dest)>1200 or dest in seen:continue
+                    if dest.startswith("http:"):
+                        dest=official_link(base,dest,allowed)
+                    if not dest or len(dest)>1200 or dest in seen:continue
                     if not allowed(dest):
                         if vendor(dest) and re.search("会議録|議事録",t) and not NO.search(t):
                             guides.setdefault(dest,dict(url=dest,title="会議録検索（議会が案内する外部サイト）",parent=base))
@@ -289,6 +292,11 @@ def apply_discovery(ward,result):
             if not (p.get("pdf") or p.get("tables")):continue
             if p.get("pdf") and not re.search("議案|議決|採決|付議|議事日程|本日の会議に付した事件",normalize(p.get("text","")[:9000])):continue
             original=p
+            if p.get("pdf") and not fiscal:
+                doc=register(p,ward) or newsletter(p,ward)
+                if doc and doc["year"] in window:
+                    updated=integrate(updated,doc,day)
+                    continue
             if p.get("rawOrder"):
                 from discovery_pdf import agreement, grid_agreement, ordered_table
                 for parse in (grid_agreement,ordered_table,agreement):

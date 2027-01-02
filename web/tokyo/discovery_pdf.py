@@ -17,9 +17,13 @@ def inspect_pdf(data,label,context):
             from documents_scan import read_pdf
             return dict(read_pdf(data,label),pdf=True)
         out=dict(pdf=True,pageCount=int(pages[1]),method="text",text=text)
+        if "議会だより" in clean(text[:2000]) and "提案された議案" in clean(text[:2000]):
+            from council_register import vertical_columns
+            out["rawOrder"]=command(["pdftotext","-raw",str(f),"-"])
+            out["columns"]=vertical_columns(command(["pdftotext","-f","1","-l","6","-bbox",str(f),"-"]))
         if int(pages[1])<=14 and re.search("議案|議決|採決|議事件|付議",clean(text[:900])):
             out['rawOrder']=command(['pdftotext','-raw',str(f),'-'])
-            if re.search(r"議案番号|議案件名|番号.{0,15}(?:件名|議案名|議案等)",clean(text[:650])):
+            if re.search(r"議案等?番号|議決結果|議案件名|番号.{0,15}(?:件名|議案名|議案等)",clean(text[:650])):
                 import subprocess, json, sys, documents_scan
                 with documents_scan.CPU:
                     try:
